@@ -1,0 +1,224 @@
+{
+ "titulo": "De 1 para 1 a 1.625: a inflação contada pelo peso argentino",
+ "kicker": "Entenda em 1 minuto",
+ "formato": "linha do tempo (candidato D) com escala que explode",
+ "conceito": "Um gráfico de pesos por dólar cuja escala precisa ser refeita a cada data: 1, 3,4, 16, 828, 1.625. Os pontos antigos viram chão. Não é o dólar que sobe, é o peso que compra menos; e o país cortou 13 zeros da moeda.",
+ "voz": {
+  "motor": "kokoro",
+  "nome": "pm_alex",
+  "velocidade": 1.06
+ },
+ "fontes": [
+  "Paridade 1 peso = 1 dólar de 1/1/1992 a jan/2002 (convertibilidade revogada em 6/1/2002): Acento (01/01/2022) https://acento.com.do/el-financiero/por-que-el-peso-de-argentina-que-equivalia-al-dolar-hoy-no-vale-ni-un-centavo-9019935.html e MDZ (peso atual desde 1/1/1992) https://www.mdzol.com/dinero/cuantos-ceros-le-saco-argentina-su-moneda-n1581876",
+  "Fim de 2002: dólar fechou em 3,39 (30/12/2002), Página12 https://www.pagina12.com.ar/diario/economia/2-14828-2002-12-31.html; CCL 3,37–3,38 em 30–31/12/2002, Rava https://www.rava.com/cotizaciones/historico/dolar-ccl/2002/12",
+  "Fim de 2016: 16,12 (referência BCRA), Diario de Cuyo https://www.diariodecuyo.com.ar/noticias/el-dolar-cerro-el-2016-cotizando-a-1612-572396.html; oficial venda 16,17 em 30/12/2016, DolarHistorico https://dolarhistorico.com/dolar-oficial/cotizacion/30-diciembre-2016",
+  "Fim de 2023: Banco Nación 828,25 (29/12/2023), Rava https://www.rava.com/cotizaciones/historico/dolar-oficial/2023/12/29 e El Economista https://eleconomista.com.ar/economia/dolar-hoy-dolar-blue-hoy-vivo-cuanto-cotiza-viernes-29-diciembre-n69739",
+  "Hoje: Banco Nación venda 1.625 (fechamento de 27/11/2026), La Nación https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-hoy-a-cuanto-cotiza-este-sabado-28-de-noviembre-nid28112026/ e Diario Mendoza https://www.diariomendoza.com.ar/economia/dolar-hoy-dolar-blue-hoy-cuanto-cotizan-sabado-28-noviembre-n187357",
+  "Inflação 2023: 211,4% (INDEC), Chequeado https://chequeado.com/el-explicador/la-inflacion-de-2024-fue-del-1178-casi-la-mitad-que-en-2023/ e Tiempo de San Juan https://www.tiempodesanjuan.com/el-pais/segun-el-indec-la-inflacion-del-2024-fue-1178-y-se-redujo-casi-la-mitad-el-indice-2023-n393246",
+  "Inflação out/2026: 2,2% no mês, 33,1% em 12 meses, 26,3% no ano (INDEC, 12/11/2026), Río Negro https://www.rionegro.com.ar/economia/la-inflacion-de-octubre-2026-subio-al-22-cuales-fueron-los-rubros-que-mas-aumentaron-segun-el-indec-4795781/ e Mejor Informado https://www.mejorinformado.com/nacionales/inflacion-volvio-subir-fue-2-2-octubre-llego-33-1-interanual_1794510600",
+  "13 zeros cortados de 1970 a 1992 (peso ley 1970: 2; peso argentino 1983: 4; austral 1985: 3; peso 1992: 4): MDZ https://www.mdzol.com/dinero/cuantos-ceros-le-saco-argentina-su-moneda-n1581876 e Infodolar https://www.infodolar.com/blog/index.php/cuantas-y-que-monedas-tuvo-argentina/",
+  "Plano Real, 1994 (fato histórico)"
+ ],
+ "cenas": [
+  {
+   "id": "gancho",
+   "falas": [
+    {
+     "fala": "{um} Um peso, um dólar. {era} Era assim na Argentina, de noventa e dois a dois mil e um.",
+     "legenda": "1 peso, 1 dólar. Era assim na Argentina, de 1992 a 2001."
+    },
+    {
+     "fala": "{hoje} Hoje, um dólar custa {mil} mil seiscentos e vinte e cinco pesos.",
+     "legenda": "Hoje, 1 dólar custa 1.625 pesos."
+    },
+    {
+     "fala": "{nome} O que aconteceu no meio tem nome: {inflacao} inflação.",
+     "legenda": "O que aconteceu no meio tem nome: inflação."
+    }
+   ]
+  },
+  {
+   "id": "escala",
+   "falas": [
+    {
+     "fala": "{d02} Em dois mil e dois, a paridade acabou. {tres} O dólar fechou o ano em três e quarenta.",
+     "legenda": "Em 2002, a paridade acabou. O dólar fechou o ano em 3,40."
+    },
+    {
+     "fala": "{d16} Em dois mil e dezesseis, {dezesseis} dezesseis pesos.",
+     "legenda": "Em 2016, 16 pesos."
+    },
+    {
+     "fala": "{d23} No fim de dois mil e vinte e três, {oito} oitocentos e vinte e oito.",
+     "legenda": "No fim de 2023, 828."
+    },
+    {
+     "fala": "{d26} E agora, {mil6} mil seiscentos e vinte e cinco.",
+     "legenda": "E agora, 1.625."
+    }
+   ]
+  },
+  {
+   "id": "conceito",
+   "falas": [
+    {
+     "fala": "{presta} Presta atenção: {naoe} não é o dólar que sobe. {peso} É o peso que compra cada vez menos.",
+     "legenda": "Presta atenção: não é o dólar que sobe. É o peso que compra cada vez menos."
+    },
+    {
+     "fala": "{i23} Em dois mil e vinte e três, os preços subiram {duzentos} duzentos e onze por cento. {i26} Hoje, trinta e três por cento, em doze meses.",
+     "legenda": "Em 2023, os preços subiram 211%. Hoje, 33%, em 12 meses."
+    }
+   ]
+  },
+  {
+   "id": "zeros",
+   "falas": [
+    {
+     "fala": "{zeros} E entre setenta e noventa e dois, o país cortou {treze} treze zeros da moeda.",
+     "legenda": "E entre 1970 e 1992, o país cortou 13 zeros da moeda."
+    },
+    {
+     "fala": "{ouseja} Ou seja: inflação é a moeda perdendo valor. {devagar} Devagar, ou de uma vez.",
+     "legenda": "Ou seja: inflação é a moeda perdendo valor. Devagar, ou de uma vez."
+    }
+   ]
+  },
+  {
+   "id": "patrimonio",
+   "falas": [
+    {
+     "fala": "{brasil} O Brasil conhece essa história: {real} o Real nasceu em noventa e quatro pra acabar com ela.",
+     "legenda": "O Brasil conhece essa história: o Real nasceu em 1994 pra acabar com ela."
+    },
+    {
+     "fala": "{patrimonio} Pra quem tem patrimônio, a pergunta não é quanto dinheiro você tem. {compra} É quanto ele compra.",
+     "legenda": "Pra quem tem patrimônio, a pergunta não é quanto dinheiro você tem. É quanto ele compra."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "falas": [
+    {
+     "fala": "{cta} Já foi pra Argentina e sentiu isso no câmbio? {comenta} Comenta aqui.",
+     "legenda": "Já foi pra Argentina e sentiu isso no câmbio? Comenta aqui."
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "em": "@um-0.05",
+   "tipo": "riser",
+   "ganho": 0.5
+  },
+  {
+   "em": "@um",
+   "tipo": "impacto",
+   "ganho": 0.7
+  },
+  {
+   "em": "@hoje",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@mil",
+   "tipo": "contagem",
+   "ganho": 0.8
+  },
+  {
+   "em": "@mil+1.0",
+   "tipo": "impacto",
+   "ganho": 0.8
+  },
+  {
+   "em": "@inflacao",
+   "tipo": "bip",
+   "ganho": 0.7
+  },
+  {
+   "em": "@d02",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@tres",
+   "tipo": "pop"
+  },
+  {
+   "em": "@dezesseis",
+   "tipo": "whoosh",
+   "ganho": 0.8
+  },
+  {
+   "em": "@oito-0.9",
+   "tipo": "riser",
+   "ganho": 0.5
+  },
+  {
+   "em": "@oito",
+   "tipo": "impacto",
+   "ganho": 0.8
+  },
+  {
+   "em": "@mil6",
+   "tipo": "impacto",
+   "ganho": 0.9
+  },
+  {
+   "em": "@presta",
+   "tipo": "bip",
+   "ganho": 0.7
+  },
+  {
+   "em": "@peso",
+   "tipo": "varredura",
+   "ganho": 0.6
+  },
+  {
+   "em": "@duzentos",
+   "tipo": "contagem",
+   "ganho": 0.7
+  },
+  {
+   "em": "@i26",
+   "tipo": "pop"
+  },
+  {
+   "em": "@zeros",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@treze",
+   "tipo": "varredura",
+   "ganho": 0.7
+  },
+  {
+   "em": "@brasil",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@compra",
+   "tipo": "brilho"
+  },
+  {
+   "em": "@cta",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@comenta+0.6",
+   "tipo": "pop"
+  },
+  {
+   "em": "@ouseja",
+   "tipo": "tique"
+  },
+  {
+   "em": "@real",
+   "tipo": "pop"
+  }
+ ],
+ "ritmo": {
+  "final": 2.5
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "cenas": [
+  {
+   "id": "gancho",
+   "ini": 0.0,
+   "fim": 10.518
+  },
+  {
+   "id": "escala",
+   "ini": 10.518,
+   "fim": 24.057
+  },
+  {
+   "id": "conceito",
+   "ini": 24.057,
+   "fim": 35.878
+  },
+  {
+   "id": "zeros",
+   "ini": 35.878,
+   "fim": 44.334
+  },
+  {
+   "id": "patrimonio",
+   "ini": 44.334,
+   "fim": 54.575
+  },
+  {
+   "id": "cta",
+   "ini": 54.575,
+   "fim": 60.548
+  }
+ ],
+ "legendas": [
+  {
+   "cena": "gancho",
+   "ini": 0.45,
+   "fim": 4.524,
+   "texto": "1 peso, 1 dólar. Era assim na Argentina, de 1992 a 2001."
+  },
+  {
+   "cena": "gancho",
+   "ini": 4.684,
+   "fim": 7.849,
+   "texto": "Hoje, 1 dólar custa 1.625 pesos."
+  },
+  {
+   "cena": "gancho",
+   "ini": 8.009,
+   "fim": 10.343,
+   "texto": "O que aconteceu no meio tem nome: inflação."
+  },
+  {
+   "cena": "escala",
+   "ini": 10.693,
+   "fim": 15.192,
+   "texto": "Em 2002, a paridade acabou. O dólar fechou o ano em 3,40."
+  },
+  {
+   "cena": "escala",
+   "ini": 15.352,
+   "fim": 17.785,
+   "texto": "Em 2016, 16 pesos."
+  },
+  {
+   "cena": "escala",
+   "ini": 17.945,
+   "fim": 21.422,
+   "texto": "No fim de 2023, 828."
+  },
+  {
+   "cena": "escala",
+   "ini": 21.582,
+   "fim": 23.882,
+   "texto": "E agora, 1.625."
+  },
+  {
+   "cena": "conceito",
+   "ini": 24.232,
+   "fim": 28.488,
+   "texto": "Presta atenção: não é o dólar que sobe. É o peso que compra cada vez menos."
+  },
+  {
+   "cena": "conceito",
+   "ini": 28.648,
+   "fim": 35.703,
+   "texto": "Em 2023, os preços subiram 211%. Hoje, 33%, em 12 meses."
+  },
+  {
+   "cena": "zeros",
+   "ini": 36.053,
+   "fim": 39.965,
+   "texto": "E entre 1970 e 1992, o país cortou 13 zeros da moeda."
+  },
+  {
+   "cena": "zeros",
+   "ini": 40.125,
+   "fim": 44.159,
+   "texto": "Ou seja: inflação é a moeda perdendo valor. Devagar, ou de uma vez."
+  },
+  {
+   "cena": "patrimonio",
+   "ini": 44.509,
+   "fim": 49.184,
+   "texto": "O Brasil conhece essa história: o Real nasceu em 1994 pra acabar com ela."
+  },
+  {
+   "cena": "patrimonio",
+   "ini": 49.344,
+   "fim": 54.4,
+   "texto": "Pra quem tem patrimônio, a pergunta não é quanto dinheiro você tem. É quanto ele compra."
+  },
+  {
+   "cena": "cta",
+   "ini": 54.75,
+   "fim": 58.048,
+   "texto": "Já foi pra Argentina e sentiu isso no câmbio? Comenta aqui."
+  }
+ ],
+ "cues": {
+  "um": 0.45,
+  "era": 0.97,
+  "hoje": 4.684,
+  "mil": 5.404,
+  "nome": 8.009,
+  "inflacao": 9.649,
+  "d02": 10.693,
+  "tres": 13.093,
+  "d16": 15.352,
+  "dezesseis": 17.152,
+  "d23": 17.945,
+  "oito": 19.835,
+  "d26": 21.582,
+  "mil6": 21.682,
+  "presta": 24.232,
+  "naoe": 25.192,
+  "peso": 26.512,
+  "i23": 28.648,
+  "duzentos": 30.628,
+  "i26": 32.648,
+  "zeros": 36.053,
+  "treze": 38.913,
+  "ouseja": 40.125,
+  "devagar": 42.385,
+  "brasil": 44.509,
+  "real": 45.669,
+  "patrimonio": 49.344,
+  "compra": 53.344,
+  "cta": 54.75,
+  "comenta": 57.35
+ },
+ "duracao": 60.548
+}

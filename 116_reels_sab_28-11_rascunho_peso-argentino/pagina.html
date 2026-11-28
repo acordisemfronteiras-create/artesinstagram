@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_kit_reels/base.css">
+<script src="../_kit_reels/personas.js"></script>
+<script src="../_kit_reels/base.js"></script>
+<style>
+/* Linha do tempo com escala que explode: pesos por 1 dólar, 1 -> 3,40 -> 16 -> 828 -> 1.625 */
+#cap p{font-size:44px;line-height:1.24}
+#cap{top:1345px}
+.lbl{font-size:24px;letter-spacing:.3em;text-transform:uppercase;color:#cfc6b6;font-weight:600}
+.num{font-family:"Fraunces",serif;font-weight:500;font-size:170px;line-height:1.02;letter-spacing:-.02em;color:#f6eedf}
+.say{font-family:"Fraunces",serif;font-weight:500;font-size:74px;line-height:1.08;color:#f6eedf}
+.hud{position:absolute;left:80px;right:80px;top:290px}
+.peso{color:#a9c4dc}
+.btn{display:inline-block;border-radius:28px;padding:30px 58px;font-family:"Fraunces",serif;font-size:62px}
+.stamp{position:absolute;border:5px solid #c9a45c;color:#e6c88a;border-radius:14px;padding:12px 28px;font-size:44px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;background:rgba(10,10,10,.85)}
+.z{font-family:"Fraunces",serif;font-size:104px;fill:#f1e8d8}
+</style></head>
+<body><div id="stage">
+
+<!-- 1. GANCHO: 1 peso = 1 dólar (1992-2001); hoje 1.625; nome: inflação -->
+<div class="scene" id="gancho">
+  <div class="hud" data-in="fade-up" data-at="@um-0.2" data-dur=".4" data-out="@hoje-0.3">
+    <div class="lbl">Argentina · 1992 a 2001</div>
+    <div class="num" style="margin-top:10px"><span class="peso">1</span> <span class="gold" style="font-size:120px">=</span> <span style="color:var(--gold2)">1</span></div>
+    <div class="lbl" style="margin-top:8px;font-size:26px;letter-spacing:.14em"><span class="peso">peso</span> &nbsp;·&nbsp; <span class="gold">dólar</span></div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@hoje" data-dur=".35" data-out="@nome-0.3">
+    <div class="lbl">1 dólar hoje · Banco Nación</div>
+    <div class="num" style="margin-top:10px"><span class="peso" data-count="1625" data-from="1" data-dec="0" data-at="@mil-0.1" data-dur="1.1">1</span> <span style="font-size:72px">pesos</span></div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@nome" data-dur=".35">
+    <div class="say">O que aconteceu no meio tem <span class="gold">nome</span>.</div>
+  </div>
+  <div class="abs card" style="left:80px;right:80px;top:650px;height:590px" data-in="fade-up" data-at="@um+0.1">
+    <svg viewBox="0 0 920 590" style="width:100%;height:100%">
+      <defs>
+        <g id="notaP"><rect x="0" y="0" width="300" height="140" rx="12" fill="#22303d" stroke="#a9c4dc" stroke-width="3"/><rect x="14" y="14" width="272" height="112" rx="8" fill="none" stroke="#a9c4dc" stroke-opacity=".35" stroke-width="2"/><circle cx="230" cy="70" r="36" fill="none" stroke="#a9c4dc" stroke-opacity=".5" stroke-width="3"/><text x="40" y="86" font-family="Fraunces,serif" font-size="48" fill="#cfe0ef">1 PESO</text></g>
+        <g id="notaD"><rect x="0" y="0" width="300" height="140" rx="12" fill="#2a2a1c" stroke="#c9a45c" stroke-width="3"/><rect x="14" y="14" width="272" height="112" rx="8" fill="none" stroke="#c9a45c" stroke-opacity=".35" stroke-width="2"/><circle cx="230" cy="70" r="36" fill="none" stroke="#c9a45c" stroke-opacity=".5" stroke-width="3"/><text x="40" y="86" font-family="Fraunces,serif" font-size="48" fill="#e6c88a">US$ 1</text></g>
+      </defs>
+      <!-- pilha de pesos: cresce com a contagem -->
+      <g id="pilha"></g>
+      <use href="#notaP" x="70" y="380"/>
+      <text x="460" y="470" text-anchor="middle" font-family="Fraunces,serif" font-size="80" fill="#c9a45c">=</text>
+      <use href="#notaD" x="550" y="380"/>
+      <text x="220" y="560" text-anchor="middle" font-family="Inter" font-weight="700" font-size="26" fill="#a9c4dc">peso</text>
+      <text x="700" y="560" text-anchor="middle" font-family="Inter" font-weight="700" font-size="26" fill="#e6c88a">dólar</text>
+      <text id="pilhaTxt" x="220" y="60" text-anchor="middle" font-family="Fraunces,serif" font-size="44" fill="#cfe0ef" opacity="0">1.625 pesos</text>
+    </svg>
+    <div class="stamp" style="left:300px;top:200px;transform:rotate(-7deg)" data-in="zoom" data-at="@inflacao-0.05" data-dur=".35">Inflação</div>
+  </div>
+</div>
+
+<!-- 2. ESCALA: pesos por dólar no fim de cada ano; a escala do gráfico precisa ser refeita a cada data -->
+<div class="scene" id="escala">
+  <div class="abs kick" style="left:80px;top:290px" data-in="fade-up" data-at="@d02-0.1">Pesos por 1 dólar · fim do ano</div>
+  <div class="hud" style="top:350px" data-in="fade-up" data-at="@d02" data-dur=".35" data-out="@d16-0.3">
+    <div class="lbl">2002 · acabou a paridade</div>
+    <div class="num" style="margin-top:6px"><span class="peso" data-count="3.4" data-from="1" data-dec="2" data-at="@tres-0.1" data-dur=".8">1,00</span></div>
+  </div>
+  <div class="hud" style="top:350px" data-in="fade-up" data-at="@d16" data-dur=".35" data-out="@d23-0.3">
+    <div class="lbl">2016</div>
+    <div class="num" style="margin-top:6px"><span class="peso" data-in="fade" data-dur=".2" data-count="16" data-from="3.4" data-dec="0" data-at="@dezesseis-0.1" data-dur=".7">3</span></div>
+  </div>
+  <div class="hud" style="top:350px" data-in="fade-up" data-at="@d23" data-dur=".35" data-out="@d26-0.2">
+    <div class="lbl">Fim de 2023</div>
+    <div class="num" style="margin-top:6px"><span class="peso" data-in="fade" data-dur=".2" data-count="828" data-from="16" data-dec="0" data-at="@oito-0.1" data-dur=".9">16</span></div>
+  </div>
+  <div class="hud" style="top:350px" data-in="fade-up" data-at="@d26" data-dur=".3">
+    <div class="lbl">Hoje · 27/11/2026</div>
+    <div class="num" style="margin-top:6px"><span style="color:var(--gold2)" data-count="1625" data-from="828" data-dec="0" data-at="@mil6-0.05" data-dur=".9">828</span></div>
+  </div>
+  <div class="abs card" style="left:80px;right:80px;top:650px;height:600px" data-in="fade-up" data-at="@d02+0.1">
+    <svg viewBox="0 0 920 600" style="width:100%;height:100%">
+      <g id="grade"></g>
+      <line x1="110" y1="500" x2="870" y2="500" stroke="#3a3328" stroke-width="3"/>
+      <g font-family="Inter" font-size="22" fill="#8f8a82" text-anchor="middle">
+        <text x="110" y="540">1992</text><text x="308" y="540">2001</text><text x="418" y="540">2010</text><text x="616" y="540">2016</text><text x="770" y="540">2023</text><text x="836" y="540">2026</text>
+      </g>
+      <polyline id="linha" fill="none" stroke="#a9c4dc" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" points=""/>
+      <g id="pontos"></g>
+      <text id="escTxt" x="870" y="44" text-anchor="end" font-family="Inter" font-size="22" fill="#8f8a82" letter-spacing="2">ESCALA: 0 A 4</text>
+      <g data-in="fade" data-at="@d02" data-out="@dezesseis-0.2"><text x="210" y="350" text-anchor="middle" font-family="Inter" font-weight="700" font-size="24" fill="#a9c4dc">1 peso = 1 dólar</text></g>
+    </svg>
+    <div class="abs" style="left:0;right:0;top:-38px;text-align:center" data-in="pop" data-at="@oito+0.2" data-dur=".4"><span class="chip">a escala não cabe mais</span></div>
+  </div>
+</div>
+
+<!-- 3. CONCEITO: não é o dólar que sobe; é o peso que compra menos. 211% (2023), 33% (12 meses até out/2026) -->
+<div class="scene" id="conceito">
+  <div class="abs kick" style="left:80px;top:290px" data-in="fade-up" data-at="@presta-0.1">Presta atenção</div>
+  <div class="hud" style="top:350px" data-in="fade-up" data-at="@naoe" data-dur=".35" data-out="@i23-0.3">
+    <div class="say">Não é o dólar que <span class="mute">sobe</span>.</div>
+    <div class="say" style="margin-top:14px" data-in="fade-up" data-at="@peso" data-dur=".35">É o peso que compra <span class="gold">cada vez menos</span>.</div>
+  </div>
+  <div class="hud" style="top:350px" data-in="fade-up" data-at="@i23" data-dur=".35">
+    <div class="lbl">Inflação na Argentina · 2023</div>
+    <div class="num" style="margin-top:6px"><span style="color:var(--gold2)" data-count="211" data-from="0" data-dec="0" data-suf="%" data-at="@duzentos-0.1" data-dur="1.0">0%</span></div>
+    <div class="say" style="font-size:52px;margin-top:2px" data-in="fade-up" data-at="@i26" data-dur=".35"><span class="peso">33%</span> <span style="font-family:Inter;font-weight:600;font-size:30px;color:#cfc6b6">em 12 meses, até outubro de 2026</span></div>
+  </div>
+  <div class="abs card" style="left:80px;right:80px;top:700px;height:540px" data-in="fade-up" data-at="@presta+0.1">
+    <svg viewBox="0 0 920 540" style="width:100%;height:100%">
+      <!-- a) a mesma nota compra menos -->
+      <g data-in="fade" data-at="@presta" data-dur=".2" data-out="@i23-0.3">
+        <rect x="60" y="190" width="300" height="140" rx="12" fill="#22303d" stroke="#a9c4dc" stroke-width="3"/>
+        <text x="210" y="276" text-anchor="middle" font-family="Fraunces,serif" font-size="56" fill="#cfe0ef">1.000</text>
+        <text x="210" y="350" text-anchor="middle" font-family="Inter" font-weight="700" font-size="24" fill="#a9c4dc">a mesma nota</text>
+        <path d="M390 260 H480" stroke="#c9a45c" stroke-width="5" stroke-linecap="round"/><path d="M466 246 L482 260 L466 274" fill="none" stroke="#c9a45c" stroke-width="5" stroke-linecap="round"/>
+        <g transform="translate(520 120)">
+          <path d="M0 40 h40 l40 220 h220 l40 -170 H70" fill="none" stroke="#cfc6b6" stroke-opacity=".7" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+          <circle cx="120" cy="290" r="16" fill="none" stroke="#cfc6b6" stroke-opacity=".7" stroke-width="6"/><circle cx="270" cy="290" r="16" fill="none" stroke="#cfc6b6" stroke-opacity=".7" stroke-width="6"/>
+          <g id="itens"></g>
+        </g>
+        <text x="700" y="460" text-anchor="middle" font-family="Inter" font-weight="700" font-size="24" fill="#e6c88a" data-in="fade" data-at="@peso+0.4">compra cada vez menos</text>
+      </g>
+      <!-- b) barras de inflação -->
+      <g data-in="fade" data-at="@i23-0.1" data-dur=".3">
+        <line x1="80" y1="440" x2="840" y2="440" stroke="#3a3328" stroke-width="3"/>
+        <rect id="ib1" x="180" y="440" width="200" height="0" rx="8" fill="#c9a45c"/>
+        <rect id="ib2" x="540" y="440" width="200" height="0" rx="8" fill="#a9c4dc"/>
+        <text x="280" y="490" text-anchor="middle" font-family="Inter" font-weight="700" font-size="26" fill="#e6c88a">2023</text>
+        <text x="640" y="490" text-anchor="middle" font-family="Inter" font-weight="700" font-size="26" fill="#cfe0ef" data-in="fade" data-at="@i26">12 meses até out/2026</text>
+        <text x="280" y="70" text-anchor="middle" font-family="Fraunces,serif" font-size="46" fill="#e6c88a" data-in="fade" data-at="@duzentos+0.8">211,4%</text>
+        <text x="640" y="350" text-anchor="middle" font-family="Fraunces,serif" font-size="46" fill="#cfe0ef" data-in="fade" data-at="@i26+0.5">33,1%</text>
+        <text x="460" y="528" text-anchor="middle" font-family="Inter" font-size="19" fill="#6f6a62" letter-spacing="3">PREÇOS AO CONSUMIDOR · INDEC</text>
+      </g>
+    </svg>
+  </div>
+</div>
+
+<!-- 4. ZEROS: 13 zeros cortados entre 1970 e 1992; inflação = moeda perdendo valor -->
+<div class="scene" id="zeros">
+  <div class="abs kick" style="left:80px;top:290px" data-in="fade-up" data-at="@zeros-0.1">1970 a 1992 · 4 moedas novas</div>
+  <div class="hud" style="top:350px" data-in="fade-up" data-at="@zeros" data-dur=".35" data-out="@ouseja-0.3">
+    <div class="lbl">Zeros cortados da moeda</div>
+    <div class="num" style="margin-top:6px"><span style="color:var(--gold2)" data-count="13" data-from="0" data-dec="0" data-at="@zeros+0.6" data-dur="2.4">0</span> <span style="font-size:80px">zeros</span></div>
+  </div>
+  <div class="hud" style="top:350px" data-in="fade-up" data-at="@ouseja" data-dur=".35">
+    <div class="say">Inflação é a moeda <span class="gold">perdendo valor</span>.</div>
+    <div class="say mute" style="margin-top:14px;font-size:62px" data-in="fade-up" data-at="@devagar" data-dur=".35">Devagar, ou de uma vez.</div>
+  </div>
+  <div class="abs card" style="left:80px;right:80px;top:700px;height:540px" data-in="fade-up" data-at="@zeros+0.1">
+    <svg viewBox="0 0 920 540" style="width:100%;height:100%">
+      <g id="zrow"></g>
+      <g id="zlab" font-family="Inter" text-anchor="middle"></g>
+      <text x="460" y="510" text-anchor="middle" font-family="Inter" font-size="19" fill="#6f6a62" letter-spacing="3">PESO LEY · PESO ARGENTINO · AUSTRAL · PESO</text>
+    </svg>
+  </div>
+</div>
+
+<!-- 5. BRASIL E PATRIMÔNIO: o Real (1994); não é quanto você tem, é quanto compra -->
+<div class="scene" id="patrimonio">
+  <div class="abs kick" style="left:80px;top:290px" data-in="fade-up" data-at="@brasil-0.1">E o Brasil?</div>
+  <div class="hud" style="top:350px" data-in="fade-up" data-at="@brasil" data-dur=".35" data-out="@patrimonio-0.3">
+    <div class="say">O Brasil conhece essa <span class="gold">história</span>.</div>
+  </div>
+  <div class="hud" style="top:350px" data-in="fade-up" data-at="@patrimonio" data-dur=".35">
+    <div class="lbl">Pra quem tem patrimônio</div>
+    <div class="say" style="margin-top:14px;font-size:66px">Não é quanto você <span class="mute">tem</span>.</div>
+    <div class="say" style="margin-top:8px;font-size:66px" data-in="fade-up" data-at="@compra" data-dur=".35">É quanto ele <span class="gold">compra</span>.</div>
+  </div>
+  <div class="abs card" style="left:80px;right:80px;top:700px;height:540px" data-in="fade-up" data-at="@brasil+0.1">
+    <div class="abs" style="inset:0" data-in="fade" data-at="@brasil" data-dur=".2" data-out="@patrimonio-0.3">
+      <svg viewBox="0 0 920 540" style="width:100%;height:100%">
+        <circle cx="460" cy="250" r="150" fill="#1e1c18" stroke="#c9a45c" stroke-width="6" data-in="pop" data-at="@real" data-dur=".45" class="tc"/>
+        <text x="460" y="290" text-anchor="middle" font-family="Fraunces,serif" font-size="120" fill="#e6c88a" data-in="pop" data-at="@real" data-dur=".45" class="tc">R$</text>
+        <text x="460" y="470" text-anchor="middle" font-family="Inter" font-weight="700" font-size="34" fill="#cfc6b6" data-in="fade" data-at="@real+0.3">Plano Real · 1994</text>
+      </svg>
+    </div>
+    <div class="abs" style="inset:0" data-in="fade" data-at="@patrimonio" data-dur=".3">
+      <div id="cT" class="abs card" style="left:50px;top:70px;width:360px;height:400px;text-align:center;padding-top:60px">
+        <svg viewBox="0 0 200 140" style="width:200px;height:140px">
+          <g fill="#1e1c18" stroke="#cfc6b6" stroke-width="3"><rect x="30" y="84" width="140" height="40" rx="6"/><rect x="38" y="60" width="140" height="40" rx="6"/><rect x="22" y="36" width="140" height="40" rx="6"/></g>
+          <text x="92" y="64" text-anchor="middle" font-family="Fraunces,serif" font-size="26" fill="#cfc6b6">$</text>
+        </svg>
+        <div style="font-size:32px;font-weight:700;margin-top:30px;color:#cfc6b6">quanto você tem</div>
+      </div>
+      <div id="cC" class="abs card" style="right:50px;top:70px;width:360px;height:400px;text-align:center;padding-top:60px">
+        <svg viewBox="0 0 200 140" style="width:200px;height:140px">
+          <g fill="none" stroke="#e6c88a" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"><path d="M10 20 h24 l20 80 h100 l18 -60 H44"/><circle cx="70" cy="122" r="9"/><circle cx="140" cy="122" r="9"/></g>
+        </svg>
+        <div style="font-size:32px;font-weight:700;margin-top:30px;color:#e6c88a">quanto ele compra</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 6. CTA -->
+<div class="scene" id="cta">
+  <div class="hud" style="text-align:center;top:330px">
+    <div class="lbl" style="color:var(--gold)" data-in="fade-up" data-at="@cta" data-dur=".35">Já foi pra Argentina?</div>
+    <div class="say" style="margin-top:26px" data-in="pop" data-at="@cta+0.4" data-dur=".45">Sentiu isso no <span class="gold">câmbio</span>?</div>
+  </div>
+  <div class="abs" style="left:0;right:0;top:620px;display:flex;justify-content:center;gap:40px">
+    <div class="btn card" data-in="pop" data-at="@cta+1.4" data-dur=".4"><span class="gold">Sim</span></div>
+    <div class="btn card" data-in="pop" data-at="@cta+1.8" data-dur=".4">Ainda não</div>
+  </div>
+  <div class="abs" style="left:0;right:0;top:820px;text-align:center" data-in="pop" data-at="@comenta" data-dur=".45"><span class="chip" style="font-size:34px;padding:14px 36px">Comenta aí ↓</span></div>
+  <div class="abs" style="left:80px;right:80px;top:950px;text-align:center" data-in="fade-up" data-at="@comenta+0.4" data-dur=".5">
+    <div class="serif" style="font-size:50px">Tiago Acordi <span class="gold" style="font-size:36px;margin-left:14px">@tiagoassessorxp</span></div>
+    <div class="tagp" style="font-size:19px;margin-top:10px">Assessor Alta Renda da XP Investimentos</div>
+    <div class="mute" style="font-size:21px;line-height:1.45;margin-top:18px">Conteúdo informativo. Não é recomendação de investimento.<br>Fontes: INDEC (inflação); cotação oficial de fim de ano (BCRA/Banco Nación,<br>via Página12, Diario de Cuyo, Rava); hoje: Banco Nación, 27/11/2026 (La Nación).</div>
+  </div>
+</div>
+
+</div>
+<script>
+document.querySelectorAll('[data-persona]').forEach(el => { el.innerHTML = persona(JSON.parse(el.dataset.persona)); });
+(function () {
+  const NS = 'http://www.w3.org/2000/svg';
+  const lin = (t, t0, d) => Math.max(0, Math.min(1, (t - t0) / d));
+  const $ = id => document.getElementById(id);
+  const mk = (tag, at, parent) => { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); parent.appendChild(e); return e; };
+  const br = v => v >= 1000 ? Math.round(v).toLocaleString('pt-BR') : (v < 10 && Math.abs(v - Math.round(v)) > 0.01 ? v.toFixed(2).replace('.', ',') : String(Math.round(v)));
+
+  // 1. pilha de notas de peso (até 40 notas) sobre a nota de 1 peso
+  const pilha = $('pilha'), notas = [];
+  for (let i = 0; i < 40; i++) notas.push(mk('rect', { x: 70 + (i % 2 ? 6 : -6), y: 372 - i * 7, width: 300, height: 140, rx: 12, fill: '#22303d', stroke: '#a9c4dc', 'stroke-opacity': .6, 'stroke-width': 2, opacity: 0 }, pilha));
+
+  // 2. gráfico: pontos (ano, pesos por dólar)
+  const P = [[1992, 1], [2001, 1], [2002, 3.39], [2016, 16.12], [2023, 828.25], [2026, 1625]];
+  const X = a => 110 + (a - 1992) * 22.35;
+  const grade = $('grade'), linhas = [], rots = [];
+  for (let i = 1; i <= 4; i++) {
+    linhas.push(mk('line', { x1: 110, x2: 870, stroke: '#c9a45c', 'stroke-opacity': .08, 'stroke-width': 2 }, grade));
+    const r = mk('text', { x: 98, 'text-anchor': 'end', 'font-family': 'Inter', 'font-size': 20, fill: '#6f6a62' }, grade); rots.push(r);
+  }
+  const pts = P.map(() => mk('circle', { r: 10, fill: '#a9c4dc', opacity: 0 }, $('pontos')));
+  const rot = mk('text', { 'text-anchor': 'end', 'font-family': 'Fraunces,serif', 'font-size': 40, fill: '#e6c88a', opacity: 0 }, $('pontos'));
+
+  // 3. carrinho: 8 itens que somem
+  const itens = [];
+  for (let i = 0; i < 8; i++) itens.push(mk('rect', { x: 96 + (i % 4) * 54, y: 190 - Math.floor(i / 4) * 54, width: 44, height: 44, rx: 6, fill: i % 2 ? '#c9a45c' : '#a9c4dc' }, $('itens')));
+
+  // 4. zeros: "1" + 13 zeros; grupos cortados da direita para a esquerda
+  const zrow = $('zrow'), zs = [];
+  const CW = 60, x0 = 460 - (14 * CW) / 2;
+  for (let i = 0; i < 14; i++) zs.push(mk('text', { x: x0 + i * CW + CW / 2, y: 230, 'text-anchor': 'middle', class: 'z' }, zrow));
+  zs.forEach((z, i) => z.textContent = i ? '0' : '1');
+  const G = [[12, 13, '1970', 'peso ley'], [8, 11, '1983', 'peso arg.'], [5, 7, '1985', 'austral'], [1, 4, '1992', 'peso']];
+  const cortes = G.map((g, k) => {
+    const xa = x0 + g[0] * CW + 6, xb = x0 + (g[1] + 1) * CW - 6, yb = k % 2 ? 380 : 320;
+    const ln = mk('line', { x1: xa, x2: xa, y1: 196, y2: 196, stroke: '#e6c88a', 'stroke-width': 7, 'stroke-linecap': 'round' }, zrow);
+    const br2 = mk('path', { d: `M${xa} 262 V${yb - 36} H${xb} V262`, fill: 'none', stroke: '#c9a45c', 'stroke-opacity': .5, 'stroke-width': 2, opacity: 0 }, $('zlab'));
+    const t1 = mk('text', { x: (xa + xb) / 2, y: yb, 'font-size': 26, 'font-weight': 700, fill: '#e6c88a', opacity: 0 }, $('zlab')); t1.textContent = g[2];
+    const t2 = mk('text', { x: (xa + xb) / 2, y: yb + 30, 'font-size': 20, fill: '#a9a39a', opacity: 0 }, $('zlab')); t2.textContent = g[3];
+    return { g, xa, xb, ln, br2, t1, t2 };
+  });
+
+  window.onSeek = function (t) {
+    // pilha
+    const kp = lin(t, cue('mil') - 0.1, 1.1);
+    notas.forEach((n, i) => n.setAttribute('opacity', kp * notas.length > i ? 1 : 0));
+    $('pilhaTxt').setAttribute('opacity', kp > .95 ? 1 : 0);
+
+    // escala: ymax em log, por etapas
+    const etapas = [[cue('d02'), 4], [cue('dezesseis') - 0.2, 20], [cue('oito') - 0.3, 1000], [cue('mil6') - 0.1, 1800]];
+    let ly = Math.log(4);
+    for (let i = 1; i < etapas.length; i++) {
+      const k = ease(lin(t, etapas[i][0], 0.9));
+      ly = ly + (Math.log(etapas[i][1]) - ly) * k;
+    }
+    const ymax = Math.exp(ly), Y = v => 500 - 440 * v / ymax;
+    const passo = ymax / 4;
+    linhas.forEach((l, i) => { const y = Y(passo * (i + 1)); l.setAttribute('y1', y); l.setAttribute('y2', y); });
+    rots.forEach((r, i) => { r.setAttribute('y', Y(passo * (i + 1)) + 7); r.textContent = br(passo * (i + 1)); });
+    $('escTxt').textContent = 'ESCALA: 0 A ' + br(ymax).toUpperCase();
+    // quanto da linha já foi revelado (em anos)
+    const rev = [[cue('d02') - 0.2, 0.7, 1992, 2001], [cue('tres') - 0.15, 0.5, 2001, 2002], [cue('dezesseis') - 0.3, 0.8, 2002, 2016], [cue('oito') - 0.4, 0.8, 2016, 2023], [cue('mil6') - 0.2, 0.7, 2023, 2026]];
+    let ano = 1992;
+    rev.forEach(([t0, d, a0, a1]) => { const k = lin(t, t0, d); if (k > 0) ano = a0 + (a1 - a0) * k; });
+    const v = [];
+    for (let i = 0; i < P.length; i++) {
+      const [a, val] = P[i];
+      if (a <= ano) v.push(X(a) + ',' + Y(val));
+      else { const [a0, v0] = P[i - 1]; const f = (ano - a0) / (a - a0); v.push(X(ano) + ',' + Y(v0 + (val - v0) * f)); break; }
+    }
+    $('linha').setAttribute('points', v.join(' '));
+    let ult = 0;
+    pts.forEach((c, i) => { const vis = P[i][0] <= ano + 0.01 && i !== 1; c.setAttribute('cx', X(P[i][0])); c.setAttribute('cy', Y(P[i][1])); c.setAttribute('opacity', vis ? 1 : 0); if (P[i][0] <= ano + 0.01) ult = i; });
+    rot.setAttribute('opacity', ano > 2002 - 0.01 ? 1 : 0);
+    rot.setAttribute('x', X(P[ult][0]) - 20); rot.setAttribute('y', Y(P[ult][1]) < 110 ? Y(P[ult][1]) + 52 : Y(P[ult][1]) - 22);
+    rot.textContent = ['1', '1', '3,40', '16', '828', '1.625'][ult];
+    pts[ult].setAttribute('fill', ult === 5 ? '#e6c88a' : '#a9c4dc');
+
+    // carrinho: 5 dos 8 itens somem a partir de {peso}
+    itens.forEach((it, i) => it.setAttribute('opacity', i < 3 ? 1 : 1 - lin(t, cue('peso') + (7 - i) * 0.25, 0.3)));
+    // barras de inflação: escala 0-220% = 360 px
+    const h1 = 360 * 211.4 / 220 * ease(lin(t, cue('duzentos') - 0.1, 1.0));
+    const h2 = 360 * 33.1 / 220 * ease(lin(t, cue('i26'), 0.6));
+    $('ib1').setAttribute('y', 440 - h1); $('ib1').setAttribute('height', h1);
+    $('ib2').setAttribute('y', 440 - h2); $('ib2').setAttribute('height', h2);
+
+    // zeros: corta um grupo a cada 0,6 s a partir de {zeros}+0,6
+    cortes.forEach((c, k) => {
+      const kk = lin(t, cue('zeros') + 0.6 + k * 0.6, 0.4);
+      c.ln.setAttribute('x2', c.xa + (c.xb - c.xa) * ease(kk));
+      for (let i = c.g[0]; i <= c.g[1]; i++) zs[i].setAttribute('fill-opacity', 1 - 0.7 * kk);
+      [c.br2, c.t1, c.t2].forEach(e => e.setAttribute('opacity', kk));
+    });
+
+    // patrimônio: "tem" apaga, "compra" acende
+    const kc = ease(lin(t, cue('compra') - 0.1, 0.5));
+    $('cT').style.opacity = 1 - 0.55 * kc;
+    $('cC').style.borderColor = kc > .5 ? '#c9a45c' : '';
+    $('cC').style.transform = `scale(${1 + 0.05 * kc})`;
+  };
+})();
+</script>
+</body></html>
