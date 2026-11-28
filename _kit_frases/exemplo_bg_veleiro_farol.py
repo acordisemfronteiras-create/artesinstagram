@@ -6,12 +6,12 @@ s = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox=
 s.append('''<defs>
 <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
  <stop offset="0" stop-color="#0f1116"/><stop offset="0.2" stop-color="#1a1a1c"/>
- <stop offset="0.30" stop-color="#2b2218"/><stop offset="0.355" stop-color="#1a1610"/><stop offset="0.395" stop-color="#0a0a0a"/><stop offset="1" stop-color="#0a0a0a"/></linearGradient>
-<radialGradient id="sun" cx="0.72" cy="0.33" r="0.34">
+ <stop offset="0.36" stop-color="#2b2218"/><stop offset="0.42" stop-color="#1a1610"/><stop offset="0.46" stop-color="#0a0a0a"/><stop offset="1" stop-color="#0a0a0a"/></linearGradient>
+<radialGradient id="sun" cx="0.72" cy="0.39" r="0.34">
  <stop offset="0" stop-color="#c9a45c" stop-opacity="0.34"/><stop offset="0.45" stop-color="#c9a45c" stop-opacity="0.08"/><stop offset="1" stop-color="#c9a45c" stop-opacity="0"/></radialGradient>
 <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
- <stop offset="0" stop-color="#0a0a0a" stop-opacity="0"/><stop offset="0.37" stop-color="#0a0a0a" stop-opacity="0"/>
- <stop offset="0.39" stop-color="#0a0a0a" stop-opacity="0.92"/><stop offset="0.405" stop-color="#0a0a0a" stop-opacity="1"/><stop offset="1" stop-color="#0a0a0a" stop-opacity="1"/></linearGradient>
+ <stop offset="0" stop-color="#0a0a0a" stop-opacity="0"/><stop offset="0.44" stop-color="#0a0a0a" stop-opacity="0"/>
+ <stop offset="0.46" stop-color="#0a0a0a" stop-opacity="0.92"/><stop offset="0.475" stop-color="#0a0a0a" stop-opacity="1"/><stop offset="1" stop-color="#0a0a0a" stop-opacity="1"/></linearGradient>
 <linearGradient id="beam" x1="1" y1="0" x2="0" y2="0">
  <stop offset="0" stop-color="#e2c27e" stop-opacity="0.35"/><stop offset="1" stop-color="#e2c27e" stop-opacity="0"/></linearGradient>
 </defs>
@@ -19,17 +19,17 @@ s.append('''<defs>
 for _ in range(60):
     x, y = random.uniform(0, W), random.uniform(60, 360)
     s.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="1" fill="#d8d2c4" opacity="{random.uniform(0.1,0.32):.2f}"/>')
-HY = 590  # horizonte
+HY = 720  # horizonte
 s.append(f'<circle cx="780" cy="{HY}" r="64" fill="#c9a45c" opacity="0.20"/>')
 s.append(f'<rect x="0" y="{HY}" width="{W}" height="200" fill="#0d0c0b"/>')
 s.append(f'<line x1="0" y1="{HY}" x2="{W}" y2="{HY}" stroke="#c9a45c" stroke-width="1.4" opacity="0.5"/>')
 # reflexo do sol na água
-for i in range(9):
+for i in range(12):
     y = HY + 10 + i * 11
     w = 120 - i * 6 + random.uniform(-10, 10)
     s.append(f'<rect x="{780-w/2:.0f}" y="{y}" width="{w:.0f}" height="2.5" fill="#c9a45c" opacity="{0.45 - i*0.028:.2f}"/>')
 # ondas
-for i in range(6):
+for i in range(8):
     y = HY + 22 + i * 18
     d = "M0," + str(y) + "".join(f" Q{x+30},{y-5} {x+60},{y}" for x in range(0, W, 60))
     s.append(f'<path d="{d}" fill="none" stroke="#8f8a82" stroke-width="1" opacity="{0.10 + i*0.015:.2f}"/>')

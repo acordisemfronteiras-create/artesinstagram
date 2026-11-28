@@ -4,7 +4,7 @@ Pedido do Tiago em 28/11/2026: "todo domingo, final do dia, postar também algum
 Referência visual (exemplo enviado em 28/11/2026): `referencia_seneca_29-11.jpg`.
 
 ## Ideia
-Um Stories por domingo à noite, para abrir a semana: uma frase curta sobre futuro, planejamento, constância, legado, disciplina ou família; uma reflexão de 2 linhas na voz do Tiago, ligando a frase à vida de quem tem empresa, fazenda ou patrimônio para cuidar; 3 itens práticos "Para a semana" (organização, não finanças); e uma "Pergunta da semana" ao seguidor, ligando a frase ao planejamento do próximo ano (objetivos, planejamento financeiro, família, empresa).
+Um Stories por domingo à noite, para abrir a semana, com SÓ duas coisas (padrão aprovado pelo Tiago em 28/11/2026): uma frase curta sobre futuro, planejamento, constância, legado, disciplina ou família; e uma "Pergunta da semana" ao seguidor, ligando a frase ao planejamento do próximo ano (objetivos, planejamento financeiro, família, empresa). Sem reflexão, sem lista "Para a semana", sem nome do autor.
 
 ## Frase
 - Só duas origens permitidas:
@@ -22,9 +22,9 @@ Um Stories por domingo à noite, para abrir a semana: uma frase curta sobre futu
 
 ## Visual
 - 1080x1920, mesma paleta dos Stories de notícia (escuro + dourado #c9a45c, Fraunces + Inter). Frase em Fraunces itálico, uma palavra-chave em dourado (`<em>`).
-- Ilustração SVG desenhada para a frase (até y≈720 com a pergunta) (ex.: veleiro e farol para "porto"; estrada ao amanhecer; árvore com raízes; escada; semente brotando; bússola; ponte), entre y≈380 e y≈790; abaixo de ~y=840, fundo #0a0a0a. Sem logos, marcas ou pessoas reais. Não repetir a ilustração da semana anterior.
+- Ilustração SVG desenhada para a frase (ex.: veleiro e farol para "porto"; estrada ao amanhecer; árvore com raízes; escada; semente brotando; bússola; ponte), entre y≈380 e y≈850; abaixo de ~y=900, fundo #0a0a0a. Sem logos, marcas ou pessoas reais. Não repetir a ilustração da semana anterior.
 - Zonas seguras: nada importante acima de y=230 nem abaixo de y=1745.
-- Frase de até 4 linhas (ideal 2 ou 3); reflexão até 3 linhas; itens com até ~40 caracteres (uma linha).
+- Frase de até 3 linhas (no tamanho grande do layout "solo"); pergunta de até 3 linhas. Campos sub e items ficam vazios.
 
 ## Como gerar
 1. Script Python novo que gera `bg.svg` (exemplo: `exemplo_bg_veleiro_farol.py`).
@@ -32,7 +32,7 @@ Um Stories por domingo à noite, para abrir a semana: uma frase curta sobre futu
 3. `python3 _kit_frases/render_frase.py spec.json bg.svg saida.png`, conferir, depois JPG qualidade 94.
 
 ## Publicação
-Automática no HubPost como STORY (sem legenda), agora + 3 min, todo domingo à noite. Se houver dúvida de autoria ou de compliance, trocar por uma frase autoral; se ainda houver dúvida, rascunho e pedir o OK do Tiago.
+SEMPRE com aprovação do Tiago (decisão de 28/11/2026): a tarefa de domingo gera a arte, sobe como RASCUNHO no HubPost (STORY, sem legenda) e manda para ele. Só agenda (agora + 3 min) depois do OK dele por escrito na sessão.
 
 ## Aprendizados
-- 28/11/2026: kit criado; exemplo com Sêneca (Cartas a Lucílio, 71) enviado ao Tiago. Ele gostou e pediu: tirar o nome do autor da arte e incluir uma pergunta embaixo sobre planejamento para 2027 (objetivos do ano, planejamento financeiro). Exemplo ajustado aprovado para virar o padrão.
+- 28/11/2026: kit criado; exemplo com Sêneca (Cartas a Lucílio, 71) enviado ao Tiago. Ele gostou e pediu: tirar o nome do autor da arte e incluir uma pergunta embaixo sobre planejamento para 2027 (objetivos do ano, planejamento financeiro). Depois pediu para deixar só a frase e a pergunta (tirar reflexão e "Para a semana") e para sempre aprovar antes de postar.

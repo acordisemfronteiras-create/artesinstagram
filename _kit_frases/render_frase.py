@@ -10,9 +10,8 @@ spec.json:
   "quote_html": "Nenhum vento ajuda quem não sabe a que <em>porto</em> vai.",   # <em> = dourado; até 4 linhas
   "author": "Sêneca",                         # autor verificado; "" para frase autoral do Tiago
   "work": "Cartas a Lucílio, 71",            # obra/origem (opcional)
-  "sub": "Reflexão curta do Tiago, até 3 linhas.",
-  "items_title": "Para a semana",
-  "items": ["...", "...", "..."],             # 3 itens curtos (opcional)
+  "sub": "",                                  # opcional (padrão aprovado em 28/11/2026: vazio)
+  "items": [],                                # opcional (padrão aprovado: vazio)
   "question": "Pergunta da semana ao seguidor (até 3 linhas)",   # opcional, caixa com borda dourada
   "note": ""                                  # opcional, rodapé direito
 }
@@ -50,6 +49,7 @@ h1 em{font-style:italic;color:#c9a45c}
 .q{margin-top:30px;border:1.5px solid #c9a45c;padding:22px 26px 24px;background:rgba(201,164,92,.06)}
 .q .t{font-size:18px;letter-spacing:.28em;color:#c9a45c;text-transform:uppercase}
 .q .p{font-family:"Fraunces";font-size:34px;line-height:1.22;color:#f1e8d8;margin-top:10px}
+.solo h1{font-size:92px;line-height:1.08}.solo .qm{font-size:150px;height:62px}.solo .q{margin-top:56px;padding:26px 30px 30px}.solo .q .p{font-size:42px}
 .foot{position:absolute;left:96px;right:96px;bottom:175px;display:flex;justify-content:space-between;align-items:flex-end;border-top:1px solid #2a2824;padding-top:24px}
 .name{font-family:"Fraunces";font-size:36px}.role{white-space:nowrap;font-size:15px;letter-spacing:.2em;color:#8f8a82;text-transform:uppercase;margin-top:6px}
 .h{font-family:"Fraunces";font-size:32px;color:#c9a45c;text-align:right}.src{font-size:16px;color:#8f8a82;margin-top:8px;text-align:right}
@@ -69,11 +69,13 @@ def build_html(spec):
     q = ""
     if spec.get("question"):
         q = f'<div class="q"><div class="t">{e(spec.get("question_title","Pergunta da semana"))}</div><div class="p">{e(spec["question"])}</div></div>'
+    sub = f'<p class="sub">{e(spec["sub"])}</p>' if spec.get("sub") else ""
+    solo = "" if (spec.get("sub") or spec.get("items")) else " solo"
     note = f'<div class="src">{e(spec["note"])}</div>' if spec.get("note") else ""
     return f"""<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><style>{CSS}</style></head><body>
 <div class="a"><img class="bg" src="bg.svg">
 <div class="top"><span class="k">{e(spec['kicker'])}</span><span class="d">{e(spec['date'])}</span></div>
-<div class="c"><div class="qm">“</div><h1>{spec['quote_html']}</h1>{au}<p class="sub">{e(spec.get('sub',''))}</p>{items}{q}</div>
+<div class="c{solo}"><div class="qm">“</div><h1>{spec['quote_html']}</h1>{au}{sub}{items}{q}</div>
 <div class="foot"><div><div class="name">Tiago Acordi</div><div class="role">Assessor Alta Renda da XP Investimentos</div></div>
 <div><div class="h">@tiagoassessorxp</div>{note}</div></div>
 </div></body></html>"""
