@@ -1,0 +1,13 @@
+{
+ "kicker": "Combustíveis · Fiscal",
+ "date": "28.11.2026",
+ "headline_html": "Governo renova subsídio ao diesel de <em>R$ 2,12</em> por litro.",
+ "sub": "Portaria da Fazenda estende a subvenção por mais 30 dias, a partir deste sábado.",
+ "cells": [
+  {"label": "Subvenção", "value": "R$ 2,12", "note": "por litro de diesel"},
+  {"label": "Prorrogação", "value": "30 dias", "arrow": "→", "note": "em vigor desde 28.11"},
+  {"label": "Custo adicional", "value": "R$ 8 a 10,5 bi", "note": "estimativa do Planejamento"},
+  {"label": "Diesel importado", "value": "Mais de 25%", "note": "do consumo no país"}
+ ],
+ "source": "Fazenda, Agência Brasil, Folhapress"
+}
