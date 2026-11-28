@@ -13,10 +13,11 @@ spec.json:
   "sub": "Reflexão curta do Tiago, até 3 linhas.",
   "items_title": "Para a semana",
   "items": ["...", "...", "..."],             # 3 itens curtos (opcional)
-  "note": "Tradução livre do latim."          # opcional, rodapé direito
+  "question": "Pergunta da semana ao seguidor (até 3 linhas)",   # opcional, caixa com borda dourada
+  "note": ""                                  # opcional, rodapé direito
 }
 
-bg.svg: ilustração 1080x1920 entre y≈380 e y≈740; de ~y=780 para baixo, fundo #0a0a0a.
+bg.svg: ilustração 1080x1920 entre y≈380 e y≈720; de ~y=760 para baixo, fundo #0a0a0a.
 Zonas seguras: nada importante acima de y=230 nem abaixo de y=1745.
 """
 import asyncio, html, json, shutil, sys, tempfile
@@ -44,8 +45,11 @@ h1 em{font-style:italic;color:#c9a45c}
 .sub{font-size:30px;line-height:1.45;color:#d4cdc2;margin-top:30px;padding-top:26px;border-top:1px solid #2a2824}
 .it{margin-top:30px}
 .it .t{font-size:18px;letter-spacing:.28em;color:#8f8a82;text-transform:uppercase;margin-bottom:10px}
-.it .r{display:flex;align-items:baseline;gap:22px;padding:12px 0;border-bottom:1px solid #2a2824;font-size:28px;color:#e6dccb}
+.it .r{display:flex;align-items:baseline;gap:22px;padding:10px 0;border-bottom:1px solid #2a2824;font-size:28px;color:#e6dccb}
 .it .n{font-family:"Fraunces";font-size:30px;color:#c9a45c;min-width:28px}
+.q{margin-top:30px;border:1.5px solid #c9a45c;padding:22px 26px 24px;background:rgba(201,164,92,.06)}
+.q .t{font-size:18px;letter-spacing:.28em;color:#c9a45c;text-transform:uppercase}
+.q .p{font-family:"Fraunces";font-size:34px;line-height:1.22;color:#f1e8d8;margin-top:10px}
 .foot{position:absolute;left:96px;right:96px;bottom:175px;display:flex;justify-content:space-between;align-items:flex-end;border-top:1px solid #2a2824;padding-top:24px}
 .name{font-family:"Fraunces";font-size:36px}.role{white-space:nowrap;font-size:15px;letter-spacing:.2em;color:#8f8a82;text-transform:uppercase;margin-top:6px}
 .h{font-family:"Fraunces";font-size:32px;color:#c9a45c;text-align:right}.src{font-size:16px;color:#8f8a82;margin-top:8px;text-align:right}
@@ -62,11 +66,14 @@ def build_html(spec):
         rows = "".join(f'<div class="r"><span class="n">{i}</span><span>{e(x)}</span></div>'
                        for i, x in enumerate(spec["items"], 1))
         items = f'<div class="it"><div class="t">{e(spec.get("items_title","Para a semana"))}</div>{rows}</div>'
+    q = ""
+    if spec.get("question"):
+        q = f'<div class="q"><div class="t">{e(spec.get("question_title","Pergunta da semana"))}</div><div class="p">{e(spec["question"])}</div></div>'
     note = f'<div class="src">{e(spec["note"])}</div>' if spec.get("note") else ""
     return f"""<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><style>{CSS}</style></head><body>
 <div class="a"><img class="bg" src="bg.svg">
 <div class="top"><span class="k">{e(spec['kicker'])}</span><span class="d">{e(spec['date'])}</span></div>
-<div class="c"><div class="qm">“</div><h1>{spec['quote_html']}</h1>{au}<p class="sub">{e(spec.get('sub',''))}</p>{items}</div>
+<div class="c"><div class="qm">“</div><h1>{spec['quote_html']}</h1>{au}<p class="sub">{e(spec.get('sub',''))}</p>{items}{q}</div>
 <div class="foot"><div><div class="name">Tiago Acordi</div><div class="role">Assessor Alta Renda da XP Investimentos</div></div>
 <div><div class="h">@tiagoassessorxp</div>{note}</div></div>
 </div></body></html>"""
