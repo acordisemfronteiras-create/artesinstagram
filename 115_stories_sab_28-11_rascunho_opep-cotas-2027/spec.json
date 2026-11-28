@@ -1,0 +1,31 @@
+{
+ "kicker": "Petróleo · Opep+",
+ "date": "28.11.2026",
+ "headline_html": "Brent a <em>US$ 95</em> antes da Opep+.",
+ "sub": "Grupo de 21 países se reúne neste domingo para definir as cotas de 2027. Fontes da Reuters falam em manter as metas no início do ano.",
+ "cells": [
+  {
+   "label": "Brent na sexta",
+   "value": "US$ 95,44",
+   "arrow": "↓",
+   "note": "queda de 1,2% no dia"
+  },
+  {
+   "label": "Brent na semana",
+   "value": "+3%",
+   "arrow": "↑",
+   "note": "1º ganho semanal de novembro"
+  },
+  {
+   "label": "Brent em 30.10",
+   "value": "≈ US$ 118",
+   "note": "maior nível desde abril"
+  },
+  {
+   "label": "Reunião da Opep+",
+   "value": "29.11",
+   "note": "define a produção de 2027"
+  }
+ ],
+ "source": "Reuters/InfoMoney, CNBC, Click Petróleo"
+}
