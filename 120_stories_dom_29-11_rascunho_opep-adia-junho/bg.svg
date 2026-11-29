@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0" stop-color="#0e0f12"/><stop offset="0.25" stop-color="#17150f"/>
+ <stop offset="0.40" stop-color="#1d1810"/><stop offset="0.46" stop-color="#0d0c0a"/><stop offset="0.48" stop-color="#0a0a0a"/><stop offset="1" stop-color="#0a0a0a"/></linearGradient>
+<radialGradient id="halo" cx="0.5" cy="0.31" r="0.32">
+ <stop offset="0" stop-color="#c9a45c" stop-opacity="0.14"/><stop offset="0.6" stop-color="#c9a45c" stop-opacity="0.03"/><stop offset="1" stop-color="#c9a45c" stop-opacity="0"/></radialGradient>
+<linearGradient id="drop" x1="0" y1="0" x2="1" y2="1">
+ <stop offset="0" stop-color="#2a2318"/><stop offset="0.55" stop-color="#141210"/><stop offset="1" stop-color="#0c0b0a"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+ <stop offset="0" stop-color="#c9a45c" stop-opacity="0.55"/><stop offset="1" stop-color="#c9a45c" stop-opacity="0"/></radialGradient>
+<marker id="ah" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="11" markerHeight="11" orient="auto">
+ <path d="M1,1 L11,6 L1,11 Z" fill="#c9a45c"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="url(#sky)"/><rect width="100%" height="100%" fill="url(#halo)"/>
+<circle cx="955" cy="226" r="1" fill="#d8d2c4" opacity="0.25"/>
+<circle cx="673" cy="395" r="1" fill="#d8d2c4" opacity="0.09"/>
+<circle cx="343" cy="105" r="1" fill="#d8d2c4" opacity="0.12"/>
+<circle cx="685" cy="393" r="1" fill="#d8d2c4" opacity="0.27"/>
+<circle cx="148" cy="265" r="1" fill="#d8d2c4" opacity="0.17"/>
+<circle cx="742" cy="323" r="1" fill="#d8d2c4" opacity="0.25"/>
+<circle cx="1052" cy="65" r="1" fill="#d8d2c4" opacity="0.25"/>
+<circle cx="97" cy="164" r="1" fill="#d8d2c4" opacity="0.20"/>
+<circle cx="355" cy="271" r="1" fill="#d8d2c4" opacity="0.11"/>
+<circle cx="421" cy="60" r="1" fill="#d8d2c4" opacity="0.11"/>
+<circle cx="135" cy="320" r="1" fill="#d8d2c4" opacity="0.09"/>
+<circle cx="503" cy="221" r="1" fill="#d8d2c4" opacity="0.08"/>
+<circle cx="455" cy="95" r="1" fill="#d8d2c4" opacity="0.20"/>
+<circle cx="379" cy="61" r="1" fill="#d8d2c4" opacity="0.12"/>
+<circle cx="395" cy="323" r="1" fill="#d8d2c4" opacity="0.15"/>
+<circle cx="617" cy="273" r="1" fill="#d8d2c4" opacity="0.09"/>
+<circle cx="295" cy="216" r="1" fill="#d8d2c4" opacity="0.26"/>
+<circle cx="1010" cy="114" r="1" fill="#d8d2c4" opacity="0.22"/>
+<circle cx="442" cy="65" r="1" fill="#d8d2c4" opacity="0.09"/>
+<circle cx="689" cy="264" r="1" fill="#d8d2c4" opacity="0.25"/>
+<circle cx="734" cy="300" r="1" fill="#d8d2c4" opacity="0.19"/>
+<circle cx="284" cy="191" r="1" fill="#d8d2c4" opacity="0.14"/>
+<circle cx="186" cy="123" r="1" fill="#d8d2c4" opacity="0.15"/>
+<circle cx="435" cy="180" r="1" fill="#d8d2c4" opacity="0.22"/>
+<circle cx="1019" cy="96" r="1" fill="#d8d2c4" opacity="0.19"/>
+<circle cx="791" cy="122" r="1" fill="#d8d2c4" opacity="0.27"/>
+<circle cx="1007" cy="377" r="1" fill="#d8d2c4" opacity="0.15"/>
+<circle cx="53" cy="289" r="1" fill="#d8d2c4" opacity="0.08"/>
+<circle cx="878" cy="224" r="1" fill="#d8d2c4" opacity="0.12"/>
+<circle cx="116" cy="65" r="1" fill="#d8d2c4" opacity="0.09"/>
+<circle cx="307" cy="310" r="1" fill="#d8d2c4" opacity="0.23"/>
+<circle cx="420" cy="147" r="1" fill="#d8d2c4" opacity="0.17"/>
+<circle cx="427" cy="123" r="1" fill="#d8d2c4" opacity="0.28"/>
+<circle cx="396" cy="177" r="1" fill="#d8d2c4" opacity="0.13"/>
+<circle cx="909" cy="337" r="1" fill="#d8d2c4" opacity="0.18"/>
+<circle cx="360" cy="360" r="1" fill="#d8d2c4" opacity="0.21"/>
+<circle cx="100" cy="291" r="1" fill="#d8d2c4" opacity="0.20"/>
+<circle cx="542" cy="125" r="1" fill="#d8d2c4" opacity="0.13"/>
+<circle cx="443" cy="260" r="1" fill="#d8d2c4" opacity="0.13"/>
+<circle cx="717" cy="339" r="1" fill="#d8d2c4" opacity="0.11"/>
+<circle cx="773" cy="77" r="1" fill="#d8d2c4" opacity="0.26"/>
+<circle cx="581" cy="159" r="1" fill="#d8d2c4" opacity="0.26"/>
+<circle cx="58" cy="192" r="1" fill="#d8d2c4" opacity="0.11"/>
+<circle cx="152" cy="223" r="1" fill="#d8d2c4" opacity="0.12"/>
+<circle cx="286" cy="323" r="1" fill="#d8d2c4" opacity="0.20"/>
+<line x1="110" y1="780" x2="970" y2="780" stroke="#5c5444" stroke-width="2"/>
+<line x1="158.3" y1="770" x2="158.3" y2="790" stroke="#5c5444" stroke-width="2"/>
+<text x="222.2" y="756" font-family="Inter" font-size="19" letter-spacing="4" fill="#7d776c" text-anchor="middle">DEZ</text>
+<line x1="286.2" y1="770" x2="286.2" y2="790" stroke="#5c5444" stroke-width="2"/>
+<text x="350.2" y="756" font-family="Inter" font-size="19" letter-spacing="4" fill="#7d776c" text-anchor="middle">JAN</text>
+<line x1="414.1" y1="770" x2="414.1" y2="790" stroke="#5c5444" stroke-width="2"/>
+<text x="471.9" y="756" font-family="Inter" font-size="19" letter-spacing="4" fill="#7d776c" text-anchor="middle">FEV</text>
+<line x1="529.7" y1="770" x2="529.7" y2="790" stroke="#5c5444" stroke-width="2"/>
+<text x="593.7" y="756" font-family="Inter" font-size="19" letter-spacing="4" fill="#7d776c" text-anchor="middle">MAR</text>
+<line x1="657.6" y1="770" x2="657.6" y2="790" stroke="#5c5444" stroke-width="2"/>
+<text x="719.5" y="756" font-family="Inter" font-size="19" letter-spacing="4" fill="#7d776c" text-anchor="middle">ABR</text>
+<line x1="781.4" y1="770" x2="781.4" y2="790" stroke="#5c5444" stroke-width="2"/>
+<text x="845.4" y="756" font-family="Inter" font-size="19" letter-spacing="4" fill="#7d776c" text-anchor="middle">MAI</text>
+<line x1="909.4" y1="770" x2="909.4" y2="790" stroke="#5c5444" stroke-width="2"/>
+<circle cx="653.5" cy="780" r="15" fill="#0a0a0a" stroke="#c9a45c" stroke-width="2" stroke-dasharray="5 5" opacity="0.85"/>
+<circle cx="150" cy="780" r="11" fill="#c9a45c" opacity="0.9"/>
+<text x="154" y="836" font-family="Inter" font-size="22" letter-spacing="3" fill="#a9a39a" text-anchor="middle">29.11</text>
+<circle cx="930" cy="780" r="46" fill="url(#glow)"/>
+<circle cx="930" cy="780" r="18" fill="#0a0a0a" stroke="#c9a45c" stroke-width="3"/>
+<circle cx="930" cy="780" r="7" fill="#c9a45c"/>
+<path d="M158,764 C320,480 760,480 926,752" fill="none" stroke="#c9a45c" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round" opacity="0.9" marker-end="url(#ah)"/>
+<path d="M540,395 C580,485 690,565 690,590 A150,150 0 0 1 390,590 C390,565 500,485 540,395 Z" fill="url(#drop)" stroke="#c9a45c" stroke-width="2" stroke-opacity="0.35"/>
+<ellipse cx="470" cy="580" rx="16" ry="34" transform="rotate(20 470 580)" fill="#c9a45c" opacity="0.10"/>
+<text x="930" y="836" font-family="Inter" font-size="22" letter-spacing="3" fill="#c9a45c" text-anchor="middle">06.06</text>
+</svg>

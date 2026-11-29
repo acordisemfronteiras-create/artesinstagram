@@ -1,0 +1,13 @@
+{
+ "kicker": "Petróleo · Opep+",
+ "date": "29.11.2026",
+ "headline_html": "Opep+ deixa 2027 para <em>junho</em>.",
+ "sub": "Reunião deste domingo termina sem novas cotas no comunicado. Segundo delegados, as metas atuais seguem no 1º trimestre.",
+ "cells": [
+  {"label": "Próxima reunião", "value": "06.06.2027", "note": "ou antes, se o mercado permitir"},
+  {"label": "Revisão da capacidade", "value": "Fim de março", "note": "Iraque contesta sua estimativa"},
+  {"label": "Brent na sexta", "value": "US$ 95,44", "note": "último fechamento antes da reunião"},
+  {"label": "Países na Opep+", "value": "21", "note": "Arábia Saudita, Rússia e mais 19"}
+ ],
+ "source": "AFP, Reuters/InfoMoney, TASS, CNBC"
+}
