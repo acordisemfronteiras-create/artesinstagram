@@ -1,0 +1,5 @@
+{"kicker":"Atividade · Semana do PIB","date":"29.11.2026",
+"headline_html":"PIB pode interromper <em>20 trimestres</em> de alta.",
+"sub":"IBGE divulga o 3º trimestre na quarta (2/12); prévias do BC e da FGV indicam recuo.",
+"cells":[{"label":"IBC-Br 3º tri","value":"−0,9%","arrow":"↓","note":"ante o 2º tri (Banco Central)"},{"label":"Monitor do PIB","value":"−0,2%","arrow":"↓","note":"3º tri, estimativa da FGV"},{"label":"PIB 2º trimestre","value":"+0,5%","note":"último dado oficial do IBGE"},{"label":"Divulgação","value":"2.12 · 9h","note":"Copom e Fed em 8 e 9/12"}],
+"source":"Banco Central, FGV e IBGE"}
