@@ -1,0 +1,13 @@
+{
+ "kicker": "Atividade · Investimento",
+ "date": "29.11.2026",
+ "headline_html": "Lula quer elevar o investimento a mais de <em>20%</em> do PIB.",
+ "sub": "No dado mais recente do IBGE, a taxa de investimento do país foi de 16,1% do PIB.",
+ "cells": [
+  {"label": "Taxa de investimento", "value": "16,1%", "arrow": "↓", "note": "do PIB no 2º tri de 2026 (IBGE)"},
+  {"label": "Um ano antes", "value": "16,6%", "note": "do PIB no 2º tri de 2025 (IBGE)"},
+  {"label": "Meta citada", "value": "Acima de 20%", "note": "do PIB, no próximo mandato"},
+  {"label": "Próximo dado", "value": "2.12 · 9h", "note": "PIB do 3º tri, com nova taxa"}
+ ],
+ "source": "IBGE, CNN Brasil, Metrópoles"
+}
