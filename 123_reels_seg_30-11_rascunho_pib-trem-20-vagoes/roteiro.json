@@ -1,0 +1,188 @@
+{
+ "titulo": "O trem de 20 vagões do PIB: o que muda se vier um vermelho",
+ "kicker": "Entenda em 1 minuto",
+ "formato": "D (linha do tempo com câmera), variação nova 'trem de vagões': cada vagão é um trimestre do PIB",
+ "conceito": "A economia como um trem de 20 vagões verdes (20 trimestres seguidos de alta); na quarta (2/12) o IBGE engata o 21º e as prévias acendem o sinal vermelho; um vagão vermelho não é recessão técnica (são dois seguidos), e quem data recessões é o Codace/FGV; onde o trem perdeu força (IBC-Br por setor, Selic 13,75%); o trem passa na porta de quem tem empresa ou fazenda; carteira montada para subida e descida.",
+ "voz": {
+  "motor": "kokoro",
+  "nome": "pm_alex",
+  "velocidade": 1.06
+ },
+ "fontes": [
+  "Monitor do PIB-FGV: −0,2% no 3º tri/2026 ante o 2º (com ajuste), interrompe 20 trimestres consecutivos de crescimento (18/11/2026): Canal Rural/Estadão Conteúdo https://www.canalrural.com.br/economia/monitor-do-pib-da-fgv-mostra-queda-de-02-no-terceiro-trimestre-de-2026/ e Paraíba Business https://paraibabusiness.com.br/pib-recua-02-no-3o-trimestre-e-encerra-20-altas-seguidas-estima-fgv/ (também Jornal do Comércio https://www.jornaldocomercio.com/economia/2026/11/1270979-monitor-do-pib-medido-pela-fgv-aponta-queda-de-02-no-3-trimestre-ante-2-trimestre.html)",
+  "IBC-Br (Banco Central): −0,9% no 3º tri/2026 ante o 2º (−0,86%), agropecuária −2% (−1,98%), indústria −1,1% (−1,15%), serviços −0,5% (−0,46%), divulgado 16/11/2026: O Povo/Agência Brasil https://www.opovo.com.br/noticias/economia/2026/11/16/atividade-economica-tem-queda-de-09-no-terceiro-trimestre.html e IstoÉ https://istoe.com.br/previa-pib-cai-terceiro-trimestre-2026-banco-central",
+  "PIB do 3º tri/2026 divulgado pelo IBGE em 2/12/2026: O Popular https://opopular.com.br/economia/pib-do-brasil-desacelera-a-0-5-no-segundo-trimestre-1.3451074 e IstoÉ (acima); 9h conforme o post 119",
+  "Selic 13,75% ao ano: O Povo/Agência Brasil (acima); Focus de 19/11 (post 92)",
+  "Recessão técnica = dois trimestres seguidos de queda do PIB (convenção de mercado; já usada no post 119)",
+  "Codace (Comitê de Datação de Ciclos Econômicos), apoiado pelo FGV Ibre; avalia um conjunto amplo de variáveis, não só o PIB (produção industrial, vendas no comércio, emprego e rendimento do trabalho): Blog do Ibre https://blogdoibre.fgv.br/posts/datacao-dos-ciclos-economicos-brasileiros-de-1970-2023 e InfoMoney https://www.infomoney.com.br/economia/brasil-entrou-em-recessao-a-partir-do-1o-trimestre-de-2020-diz-comite-da-fgv/"
+ ],
+ "cenas": [
+  {
+   "id": "trem",
+   "falas": [
+    {
+     "fala": "{vagao} Esse vagão é um trimestre da economia brasileira.",
+     "legenda": "Esse vagão é um trimestre da economia brasileira."
+    },
+    {
+     "fala": "{trem} E esse trem já tem {vinte} vinte vagões verdes seguidos.",
+     "legenda": "E esse trem já tem 20 vagões verdes seguidos."
+    },
+    {
+     "fala": "{cinco} Vinte trimestres de pê-i-bê em alta. Cinco anos.",
+     "legenda": "20 trimestres de PIB em alta. 5 anos."
+    },
+    {
+     "fala": "{quarta} Na quarta, dia dois, o IBGE engata o vagão {v21} vinte e um.",
+     "legenda": "Na quarta, dia 2, o IBGE engata o vagão 21."
+    },
+    {
+     "fala": "{previas} E as prévias já acenderam a luz vermelha.",
+     "legenda": "E as prévias já acenderam a luz vermelha."
+    },
+    {
+     "fala": "{bc} O índice do Banco Central caiu {nove} zero vírgula nove por cento no trimestre. {fgv} O da FGV, {dois} zero vírgula dois.",
+     "legenda": "O índice do Banco Central caiu 0,9% no trimestre. O da FGV, 0,2%."
+    },
+    {
+     "fala": "{atencao} Presta atenção: um vagão vermelho, sozinho, {naoe} não é recessão técnica.",
+     "legenda": "Presta atenção: um vagão vermelho, sozinho, não é recessão técnica."
+    },
+    {
+     "fala": "{tecnica} Recessão técnica são {doisv} dois trimestres seguidos de queda.",
+     "legenda": "Recessão técnica são 2 trimestres seguidos de queda."
+    },
+    {
+     "fala": "{codace} E quem data recessão no Brasil é um comitê da FGV, {olha} que olha emprego, renda e produção.",
+     "legenda": "E quem data recessão no Brasil é um comitê da FGV, que olha emprego, renda e produção."
+    },
+    {
+     "fala": "{onde} Onde o trem perdeu força? {agro} O agro caiu dois por cento, {ind} a indústria, um vírgula um, {serv} os serviços, meio por cento.",
+     "legenda": "Onde o trem perdeu força? O agro caiu 2%, a indústria, 1,1%, os serviços, 0,5%."
+    },
+    {
+     "fala": "{selic} Tudo isso com a Selic em treze vírgula setenta e cinco.",
+     "legenda": "Tudo isso com a Selic em 13,75%."
+    },
+    {
+     "fala": "{ouseja} Ou seja: {porta} se você tem empresa ou fazenda, esse trem passa na sua porta.",
+     "legenda": "Ou seja: se você tem empresa ou fazenda, esse trem passa na sua porta."
+    },
+    {
+     "fala": "{carteira} E para quem tem patrimônio, a pergunta não é um vagão.",
+     "legenda": "E para quem tem patrimônio, a pergunta não é um vagão."
+    },
+    {
+     "fala": "{subida} É se a carteira foi montada para a subida e para a descida.",
+     "legenda": "É se a carteira foi montada para a subida e para a descida."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "falas": [
+    {
+     "fala": "{cta} E na sua empresa, o terceiro trimestre foi vagão verde ou vermelho? {comenta} Comenta aí.",
+     "legenda": "E na sua empresa, o 3º trimestre foi vagão verde ou vermelho? Comenta aí."
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "em": "@vagao",
+   "tipo": "pop",
+   "ganho": 0.8
+  },
+  {
+   "em": "@trem",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@vinte",
+   "tipo": "contagem",
+   "ganho": 0.7
+  },
+  {
+   "em": "@quarta",
+   "tipo": "whoosh",
+   "ganho": 0.8
+  },
+  {
+   "em": "@v21-0.8",
+   "tipo": "riser",
+   "ganho": 0.5
+  },
+  {
+   "em": "@v21",
+   "tipo": "impacto",
+   "ganho": 0.7
+  },
+  {
+   "em": "@previas",
+   "tipo": "bip",
+   "ganho": 0.6
+  },
+  {
+   "em": "@nove",
+   "tipo": "impacto",
+   "ganho": 0.7
+  },
+  {
+   "em": "@dois",
+   "tipo": "pop"
+  },
+  {
+   "em": "@atencao",
+   "tipo": "bip",
+   "ganho": 0.7
+  },
+  {
+   "em": "@doisv",
+   "tipo": "pop"
+  },
+  {
+   "em": "@codace",
+   "tipo": "whoosh",
+   "ganho": 0.7
+  },
+  {
+   "em": "@onde",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@agro",
+   "tipo": "varredura",
+   "ganho": 0.5
+  },
+  {
+   "em": "@selic",
+   "tipo": "impacto",
+   "ganho": 0.6
+  },
+  {
+   "em": "@ouseja",
+   "tipo": "tique"
+  },
+  {
+   "em": "@porta",
+   "tipo": "whoosh",
+   "ganho": 0.8
+  },
+  {
+   "em": "@subida",
+   "tipo": "brilho"
+  },
+  {
+   "em": "@cta",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@comenta+0.6",
+   "tipo": "pop"
+  }
+ ],
+ "ritmo": {
+  "final": 2.5
+ }
+}

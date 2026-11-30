@@ -1,0 +1,137 @@
+{
+ "cenas": [
+  {
+   "id": "trem",
+   "ini": 0.0,
+   "fim": 54.735
+  },
+  {
+   "id": "cta",
+   "ini": 54.735,
+   "fim": 61.858
+  }
+ ],
+ "legendas": [
+  {
+   "cena": "trem",
+   "ini": 0.45,
+   "fim": 3.362,
+   "texto": "Esse vagão é um trimestre da economia brasileira."
+  },
+  {
+   "cena": "trem",
+   "ini": 3.522,
+   "fim": 6.603,
+   "texto": "E esse trem já tem 20 vagões verdes seguidos."
+  },
+  {
+   "cena": "trem",
+   "ini": 6.763,
+   "fim": 9.593,
+   "texto": "20 trimestres de PIB em alta. 5 anos."
+  },
+  {
+   "cena": "trem",
+   "ini": 9.753,
+   "fim": 12.841,
+   "texto": "Na quarta, dia 2, o IBGE engata o vagão 21."
+  },
+  {
+   "cena": "trem",
+   "ini": 13.001,
+   "fim": 15.495,
+   "texto": "E as prévias já acenderam a luz vermelha."
+  },
+  {
+   "cena": "trem",
+   "ini": 15.655,
+   "fim": 21.987,
+   "texto": "O índice do Banco Central caiu 0,9% no trimestre. O da FGV, 0,2%."
+  },
+  {
+   "cena": "trem",
+   "ini": 22.147,
+   "fim": 25.822,
+   "texto": "Presta atenção: um vagão vermelho, sozinho, não é recessão técnica."
+  },
+  {
+   "cena": "trem",
+   "ini": 25.982,
+   "fim": 29.107,
+   "texto": "Recessão técnica são 2 trimestres seguidos de queda."
+  },
+  {
+   "cena": "trem",
+   "ini": 29.267,
+   "fim": 34.28,
+   "texto": "E quem data recessão no Brasil é um comitê da FGV, que olha emprego, renda e produção."
+  },
+  {
+   "cena": "trem",
+   "ini": 34.44,
+   "fim": 40.467,
+   "texto": "Onde o trem perdeu força? O agro caiu 2%, a indústria, 1,1%, os serviços, 0,5%."
+  },
+  {
+   "cena": "trem",
+   "ini": 40.627,
+   "fim": 43.9,
+   "texto": "Tudo isso com a Selic em 13,75%."
+  },
+  {
+   "cena": "trem",
+   "ini": 44.06,
+   "fim": 48.249,
+   "texto": "Ou seja: se você tem empresa ou fazenda, esse trem passa na sua porta."
+  },
+  {
+   "cena": "trem",
+   "ini": 48.409,
+   "fim": 51.405,
+   "texto": "E para quem tem patrimônio, a pergunta não é um vagão."
+  },
+  {
+   "cena": "trem",
+   "ini": 51.565,
+   "fim": 54.56,
+   "texto": "É se a carteira foi montada para a subida e para a descida."
+  },
+  {
+   "cena": "cta",
+   "ini": 54.91,
+   "fim": 59.358,
+   "texto": "E na sua empresa, o 3º trimestre foi vagão verde ou vermelho? Comenta aí."
+  }
+ ],
+ "cues": {
+  "vagao": 0.45,
+  "trem": 3.522,
+  "vinte": 4.642,
+  "cinco": 6.763,
+  "quarta": 9.753,
+  "v21": 12.133,
+  "previas": 13.001,
+  "bc": 15.655,
+  "nove": 16.895,
+  "fgv": 19.915,
+  "dois": 20.115,
+  "atencao": 22.147,
+  "naoe": 24.447,
+  "tecnica": 25.982,
+  "doisv": 27.182,
+  "codace": 29.267,
+  "olha": 32.307,
+  "onde": 34.44,
+  "agro": 35.38,
+  "ind": 36.74,
+  "serv": 38.18,
+  "selic": 40.627,
+  "ouseja": 44.06,
+  "porta": 44.76,
+  "carteira": 48.409,
+  "subida": 51.565,
+  "cta": 54.91,
+  "comenta": 58.77
+ },
+ "duracao": 61.858
+}
