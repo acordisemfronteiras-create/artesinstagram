@@ -1,0 +1,9 @@
+{"kicker": "Boletim Focus · Mercado", "date": "30.11.2026",
+ "headline_html": "Focus eleva IPCA de 2027 para <em>5,19%</em> e PIB cai abaixo de 1%.",
+ "sub": "Projeções de inflação sobem nos dois anos e as de juros ficam estáveis, segundo o boletim do Banco Central.",
+ "cells": [
+  {"label": "IPCA 2026 · 2027", "value": "5,17% · 5,19%", "note": "as duas projeções sobem"},
+  {"label": "PIB 2026 · 2027", "value": "1,70% · 0,90%", "note": "2026 estável; 2027 cai"},
+  {"label": "Câmbio 2026 · 2027", "value": "R$ 5,60 · 5,50", "note": "2026 sobe; 2027 estável"},
+  {"label": "Selic 2026 · 2027", "value": "13,75% · 13,00%", "note": "as duas estáveis"}],
+ "source": "Banco Central (Focus de 27/11)"}
