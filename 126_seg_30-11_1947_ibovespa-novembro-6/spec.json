@@ -1,0 +1,13 @@
+{
+ "kicker": "Bolsa · Balanço de novembro",
+ "date": "30.11.2026",
+ "headline_html": "Ibovespa fecha novembro com alta de <em>6,21%</em>.",
+ "sub": "Segundo melhor mês de 2026, atrás só de janeiro, com Trabuco confirmado na Fazenda.",
+ "cells": [
+  {"label": "Ibovespa", "value": "178.348", "arrow": "↑", "note": "alta de 1,01% nesta segunda"},
+  {"label": "Novembro", "value": "+6,21%", "note": "janeiro teve +12,56%"},
+  {"label": "Em 2026", "value": "+10,7%", "note": "acumulado no ano"},
+  {"label": "Dólar", "value": "R$ 5,57", "arrow": "↑", "note": "interrompe cinco quedas"}
+ ],
+ "source": "InfoMoney, Suno, BPMoney"
+}
