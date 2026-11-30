@@ -1,0 +1,14 @@
+{
+ "kicker": "Emprego · Caged",
+ "date": "30.11.2026",
+ "tag": "Urgente",
+ "headline_html": "Caged: só <em>3,3 mil</em> vagas em outubro.",
+ "sub": "Menor saldo para outubro na série do Novo Caged, iniciada em 2020, e muito abaixo das projeções do mercado.",
+ "cells": [
+  {"label": "Saldo de outubro", "value": "3.271", "note": "vagas com carteira assinada"},
+  {"label": "Outubro de 2025", "value": "92 mil", "note": "queda de 96% em um ano"},
+  {"label": "Admissões", "value": "2,108 mi", "note": "contratações no mês"},
+  {"label": "Desligamentos", "value": "2,104 mi", "note": "saídas no mês"}
+ ],
+ "source": "MTE/Novo Caged, via SBT e Metrópoles"
+}

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0" stop-color="#11151c"/><stop offset="0.25" stop-color="#1a1d22"/>
+ <stop offset="0.43" stop-color="#14120e"/><stop offset="0.5" stop-color="#0a0a0a"/><stop offset="1" stop-color="#0a0a0a"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.3" r="0.42">
+ <stop offset="0" stop-color="#c9a45c" stop-opacity="0.15"/><stop offset="1" stop-color="#c9a45c" stop-opacity="0"/></radialGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0" stop-color="#e8cc8c"/><stop offset="1" stop-color="#a8843f"/></linearGradient>
+<linearGradient id="pan" x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0" stop-color="#d9b874"/><stop offset="1" stop-color="#7a5f2c"/></linearGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0" stop-color="#0a0a0a" stop-opacity="0"/><stop offset="0.44" stop-color="#0a0a0a" stop-opacity="0"/>
+ <stop offset="0.47" stop-color="#0a0a0a" stop-opacity="0.9"/><stop offset="0.49" stop-color="#0a0a0a" stop-opacity="1"/><stop offset="1" stop-color="#0a0a0a" stop-opacity="1"/></linearGradient>
+<filter id="gl"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<rect width="100%" height="100%" fill="url(#sky)"/><rect width="100%" height="100%" fill="url(#glow)"/>
+<circle cx="582" cy="153" r="1" fill="#d8d2c4" opacity="0.11"/>
+<circle cx="706" cy="127" r="1" fill="#d8d2c4" opacity="0.16"/>
+<circle cx="429" cy="265" r="1" fill="#d8d2c4" opacity="0.35"/>
+<circle cx="498" cy="378" r="1" fill="#d8d2c4" opacity="0.35"/>
+<circle cx="262" cy="83" r="1" fill="#d8d2c4" opacity="0.14"/>
+<circle cx="909" cy="252" r="1" fill="#d8d2c4" opacity="0.33"/>
+<circle cx="1050" cy="269" r="1" fill="#d8d2c4" opacity="0.23"/>
+<circle cx="73" cy="68" r="1" fill="#d8d2c4" opacity="0.30"/>
+<circle cx="726" cy="304" r="1" fill="#d8d2c4" opacity="0.24"/>
+<circle cx="728" cy="264" r="1" fill="#d8d2c4" opacity="0.32"/>
+<circle cx="121" cy="218" r="1" fill="#d8d2c4" opacity="0.18"/>
+<circle cx="896" cy="341" r="1" fill="#d8d2c4" opacity="0.16"/>
+<circle cx="87" cy="138" r="1" fill="#d8d2c4" opacity="0.18"/>
+<circle cx="831" cy="191" r="1" fill="#d8d2c4" opacity="0.29"/>
+<circle cx="325" cy="228" r="1" fill="#d8d2c4" opacity="0.15"/>
+<circle cx="697" cy="224" r="1" fill="#d8d2c4" opacity="0.32"/>
+<circle cx="1024" cy="226" r="1" fill="#d8d2c4" opacity="0.12"/>
+<circle cx="1012" cy="362" r="1" fill="#d8d2c4" opacity="0.22"/>
+<circle cx="525" cy="358" r="1" fill="#d8d2c4" opacity="0.16"/>
+<circle cx="276" cy="282" r="1" fill="#d8d2c4" opacity="0.27"/>
+<circle cx="741" cy="325" r="1" fill="#d8d2c4" opacity="0.23"/>
+<circle cx="454" cy="132" r="1" fill="#d8d2c4" opacity="0.15"/>
+<circle cx="399" cy="198" r="1" fill="#d8d2c4" opacity="0.28"/>
+<circle cx="670" cy="223" r="1" fill="#d8d2c4" opacity="0.20"/>
+<circle cx="675" cy="182" r="1" fill="#d8d2c4" opacity="0.30"/>
+<circle cx="695" cy="282" r="1" fill="#d8d2c4" opacity="0.19"/>
+<circle cx="559" cy="291" r="1" fill="#d8d2c4" opacity="0.34"/>
+<circle cx="571" cy="163" r="1" fill="#d8d2c4" opacity="0.27"/>
+<circle cx="129" cy="167" r="1" fill="#d8d2c4" opacity="0.11"/>
+<circle cx="597" cy="141" r="1" fill="#d8d2c4" opacity="0.20"/>
+<circle cx="851" cy="263" r="1" fill="#d8d2c4" opacity="0.11"/>
+<circle cx="478" cy="62" r="1" fill="#d8d2c4" opacity="0.31"/>
+<circle cx="536" cy="332" r="1" fill="#d8d2c4" opacity="0.17"/>
+<circle cx="889" cy="104" r="1" fill="#d8d2c4" opacity="0.32"/>
+<circle cx="421" cy="83" r="1" fill="#d8d2c4" opacity="0.33"/>
+<circle cx="904" cy="122" r="1" fill="#d8d2c4" opacity="0.24"/>
+<circle cx="514" cy="106" r="1" fill="#d8d2c4" opacity="0.21"/>
+<circle cx="1051" cy="182" r="1" fill="#d8d2c4" opacity="0.29"/>
+<circle cx="821" cy="306" r="1" fill="#d8d2c4" opacity="0.25"/>
+<circle cx="974" cy="169" r="1" fill="#d8d2c4" opacity="0.22"/>
+<circle cx="483" cy="92" r="1" fill="#d8d2c4" opacity="0.22"/>
+<circle cx="823" cy="244" r="1" fill="#d8d2c4" opacity="0.14"/>
+<circle cx="262" cy="215" r="1" fill="#d8d2c4" opacity="0.13"/>
+<circle cx="217" cy="297" r="1" fill="#d8d2c4" opacity="0.13"/>
+<circle cx="124" cy="111" r="1" fill="#d8d2c4" opacity="0.23"/>
+<circle cx="23" cy="280" r="1" fill="#d8d2c4" opacity="0.24"/>
+<circle cx="820" cy="308" r="1" fill="#d8d2c4" opacity="0.28"/>
+<circle cx="559" cy="157" r="1" fill="#d8d2c4" opacity="0.25"/>
+<circle cx="162" cy="133" r="1" fill="#d8d2c4" opacity="0.27"/>
+<circle cx="645" cy="104" r="1" fill="#d8d2c4" opacity="0.21"/>
+<circle cx="646" cy="131" r="1" fill="#d8d2c4" opacity="0.26"/>
+<circle cx="155" cy="113" r="1" fill="#d8d2c4" opacity="0.20"/>
+<circle cx="311" cy="290" r="1" fill="#d8d2c4" opacity="0.20"/>
+<circle cx="313" cy="322" r="1" fill="#d8d2c4" opacity="0.31"/>
+<circle cx="834" cy="98" r="1" fill="#d8d2c4" opacity="0.17"/>
+<line x1="120" y1="500" x2="960" y2="500" stroke="#c9a45c" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="10 10"/>
+<rect x="531" y="500" width="18" height="330" fill="url(#gold)" opacity="0.9"/>
+<path d="M420,846 L660,846 L620,826 L460,826 Z" fill="url(#gold)" opacity="0.85"/>
+<rect x="390" y="846" width="300" height="12" rx="4" fill="#8f7038"/>
+<line x1="210.0" y1="504.0" x2="870.0" y2="496.0" stroke="#c9a45c" stroke-width="22" stroke-opacity="0.25" filter="url(#gl)"/>
+<line x1="210.0" y1="504.0" x2="870.0" y2="496.0" stroke="url(#gold)" stroke-width="12" stroke-linecap="round"/>
+<circle cx="540" cy="500" r="20" fill="#e8cc8c"/><circle cx="540" cy="500" r="8" fill="#0f0f0f"/>
+<path d="M540,456 L530,480 L550,480 Z" fill="#e8cc8c"/>
+<line x1="210.0" y1="504.0" x2="100.0" y2="714.0" stroke="#c9a45c" stroke-width="2.4" stroke-opacity="0.8"/>
+<line x1="210.0" y1="504.0" x2="320.0" y2="714.0" stroke="#c9a45c" stroke-width="2.4" stroke-opacity="0.8"/>
+<circle cx="210.0" cy="504.0" r="9" fill="#e8cc8c"/>
+<path d="M80.0,714.0 Q210.0,809.0 340.0,714.0 Z" fill="url(#pan)"/>
+<ellipse cx="210.0" cy="714.0" rx="130" ry="13" fill="#e8cc8c"/>
+<rect x="135.0" y="700.0" width="150" height="13" rx="6" fill="#c9a45c" opacity="0.55" stroke="#0a0a0a" stroke-width="1.5"/>
+<rect x="142.0" y="684.0" width="136" height="13" rx="6" fill="#c9a45c" opacity="0.63" stroke="#0a0a0a" stroke-width="1.5"/>
+<rect x="149.0" y="668.0" width="122" height="13" rx="6" fill="#c9a45c" opacity="0.71" stroke="#0a0a0a" stroke-width="1.5"/>
+<rect x="156.0" y="652.0" width="108" height="13" rx="6" fill="#c9a45c" opacity="0.79" stroke="#0a0a0a" stroke-width="1.5"/>
+<rect x="163.0" y="636.0" width="94" height="13" rx="6" fill="#c9a45c" opacity="0.87" stroke="#0a0a0a" stroke-width="1.5"/>
+<text x="210.0" y="806.0" text-anchor="middle" font-family="Inter, sans-serif" font-size="22" letter-spacing="6" fill="#c9a45c" opacity="0.9">ADMISSÕES</text>
+<line x1="870.0" y1="496.0" x2="760.0" y2="706.0" stroke="#c9a45c" stroke-width="2.4" stroke-opacity="0.8"/>
+<line x1="870.0" y1="496.0" x2="980.0" y2="706.0" stroke="#c9a45c" stroke-width="2.4" stroke-opacity="0.8"/>
+<circle cx="870.0" cy="496.0" r="9" fill="#e8cc8c"/>
+<path d="M740.0,706.0 Q870.0,801.0 1000.0,706.0 Z" fill="url(#pan)"/>
+<ellipse cx="870.0" cy="706.0" rx="130" ry="13" fill="#e8cc8c"/>
+<rect x="795.0" y="692.0" width="150" height="13" rx="6" fill="#c9a45c" opacity="0.55" stroke="#0a0a0a" stroke-width="1.5"/>
+<rect x="802.0" y="676.0" width="136" height="13" rx="6" fill="#c9a45c" opacity="0.63" stroke="#0a0a0a" stroke-width="1.5"/>
+<rect x="809.0" y="660.0" width="122" height="13" rx="6" fill="#c9a45c" opacity="0.71" stroke="#0a0a0a" stroke-width="1.5"/>
+<rect x="816.0" y="644.0" width="108" height="13" rx="6" fill="#c9a45c" opacity="0.79" stroke="#0a0a0a" stroke-width="1.5"/>
+<rect x="823.0" y="628.0" width="94" height="13" rx="6" fill="#c9a45c" opacity="0.87" stroke="#0a0a0a" stroke-width="1.5"/>
+<text x="870.0" y="798.0" text-anchor="middle" font-family="Inter, sans-serif" font-size="22" letter-spacing="6" fill="#c9a45c" opacity="0.9">DESLIGAMENTOS</text>
+<rect width="100%" height="100%" fill="url(#fade)"/></svg>
