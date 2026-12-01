@@ -1,0 +1,13 @@
+{
+ "kicker": "Bolsa · Fechamento",
+ "date": "01.12.2026",
+ "headline_html": "Ibovespa cai <em>2,08%</em> no dia da 1ª fala de Trabuco.",
+ "sub": "Na Febraban, o futuro ministro reafirmou as metas fiscais sem detalhar medidas.",
+ "cells": [
+  {"label": "Ibovespa", "value": "174.631", "arrow": "↓", "note": "queda de 2,08% no dia"},
+  {"label": "Dólar", "value": "R$ 5,59", "arrow": "↑", "note": "2ª alta seguida"},
+  {"label": "Novembro", "value": "+6,21%", "note": "alta do índice no mês"},
+  {"label": "PIB do 3º tri", "value": "Quarta, 2.12", "note": "IBGE divulga às 9h"}
+ ],
+ "source": "Suno, BPMoney, Exame, Metrópoles"
+}
