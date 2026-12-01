@@ -1,0 +1,31 @@
+{
+ "kicker": "Fiscal · Fazenda",
+ "date": "01.12.2026",
+ "tag": "Urgente",
+ "headline_html": "Trabuco promete estabilizar a <em>dívida</em>.",
+ "sub": "No primeiro discurso desde a indicação para a Fazenda, na Febraban, disse que vai cumprir as metas fiscais e conter o crescimento das despesas.",
+ "cells": [
+  {
+   "label": "Dívida bruta",
+   "value": "83,7%",
+   "arrow": "↑",
+   "note": "do PIB em outubro (BC)"
+  },
+  {
+   "label": "Posse na Fazenda",
+   "value": "2027",
+   "note": "sucede o ministro Durigan"
+  },
+  {
+   "label": "Banco Central",
+   "value": "0 de 22",
+   "note": "meses com IPCA em 3%, diz Galípolo"
+  },
+  {
+   "label": "Copom",
+   "value": "8 e 9/12",
+   "note": "Selic hoje em 13,75%"
+  }
+ ],
+ "source": "O Tempo, InvestNews, Reuters, BPMoney, BC"
+}
