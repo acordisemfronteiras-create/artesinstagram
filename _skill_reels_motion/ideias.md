@@ -34,6 +34,9 @@ Pautas que cabem na estratégia do Tiago (alta renda, empreendedores, produtores
 - [ ] O caminho de uma saca de soja até virar reais: preço em Chicago, prêmio, câmbio, frete
 - [ ] O que um assessor olha primeiro numa carteira: liquidez, concentração, prazo, moeda (descritivo)
 
+- [x] R$ 100 de dividendo: quanto sobra no Brasil (Lei 15.270) e em 5 países, isentos e parte lá fora (pedido do Tiago) — 30/11/2026
+- [ ] Dividendos e rendimentos do exterior: como o brasileiro é tributado aqui (Lei 14.754/2023, 15%) e o crédito do imposto pago lá fora
+
 ## Candidatos a outros formatos
 
 - [ ] Linha da vida em loop: o mesmo valor guardado em fases diferentes da vida, só com inflação realizada (IPCA), sem projetar rentabilidade
