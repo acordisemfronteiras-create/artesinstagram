@@ -1,0 +1,123 @@
+{
+ "cenas": [
+  {
+   "id": "mundo",
+   "ini": 0.0,
+   "fim": 53.556
+  },
+  {
+   "id": "cta",
+   "ini": 53.556,
+   "fim": 61.576
+  }
+ ],
+ "legendas": [
+  {
+   "cena": "mundo",
+   "ini": 0.45,
+   "fim": 3.647,
+   "texto": "R$ 100 de dividendo. Quanto sobra depois do imposto?"
+  },
+  {
+   "cena": "mundo",
+   "ini": 3.807,
+   "fim": 8.165,
+   "texto": "Pela maior alíquota, no Reino Unido, o imposto chega a 39%."
+  },
+  {
+   "cena": "mundo",
+   "ini": 8.325,
+   "fim": 14.681,
+   "texto": "Em Portugal, 28%. Na Alemanha, 26%. Nos EUA, quase 24%. No Japão, 20%."
+  },
+  {
+   "cena": "mundo",
+   "ini": 14.841,
+   "fim": 19.175,
+   "texto": "E no Brasil? Dividendo de até R$ 50 mil por mês, de cada empresa, é isento."
+  },
+  {
+   "cena": "mundo",
+   "ini": 19.335,
+   "fim": 22.63,
+   "texto": "Acima disso, desde janeiro, retenção de 10%."
+  },
+  {
+   "cena": "mundo",
+   "ini": 22.79,
+   "fim": 27.421,
+   "texto": "E renda acima de R$ 600 mil no ano entra no imposto mínimo, de até 10%."
+  },
+  {
+   "cena": "mundo",
+   "ini": 27.581,
+   "fim": 30.174,
+   "texto": "Presta atenção: LCI, LCA, CRI, CRA,"
+  },
+  {
+   "cena": "mundo",
+   "ini": 30.334,
+   "fim": 35.274,
+   "texto": "debêntures incentivadas e fundos imobiliários são, hoje, isentos para pessoa física."
+  },
+  {
+   "cena": "mundo",
+   "ini": 35.434,
+   "fim": 37.785,
+   "texto": "E ficam fora da conta do imposto mínimo."
+  },
+  {
+   "cena": "mundo",
+   "ini": 37.945,
+   "fim": 42.369,
+   "texto": "Ou seja: aqui, o jeito de organizar o patrimônio muda quanto imposto ele paga."
+  },
+  {
+   "cena": "mundo",
+   "ini": 42.529,
+   "fim": 48.391,
+   "texto": "Mas imposto não é o único risco. Patrimônio todo num país só depende de uma moeda e de uma economia."
+  },
+  {
+   "cena": "mundo",
+   "ini": 48.551,
+   "fim": 53.381,
+   "texto": "Por isso, uma parte lá fora também entra na conta, com a regra de imposto de cada lugar."
+  },
+  {
+   "cena": "cta",
+   "ini": 53.731,
+   "fim": 59.076,
+   "texto": "Você sabia que dividendo acima de R$ 50 mil por mês passou a ter imposto? Comenta sim ou não."
+  }
+ ],
+ "cues": {
+  "cem": 0.45,
+  "sobra": 1.85,
+  "maior": 3.807,
+  "uk": 4.827,
+  "pt": 8.325,
+  "de": 9.925,
+  "us": 11.485,
+  "jp": 13.765,
+  "br": 14.841,
+  "zero": 15.601,
+  "acima": 19.335,
+  "dez": 20.355,
+  "alta": 22.79,
+  "atencao": 27.581,
+  "isentos": 28.541,
+  "deb": 30.334,
+  "fii": 31.794,
+  "pf": 33.634,
+  "fora": 35.434,
+  "ouseja": 37.945,
+  "mas": 42.529,
+  "pais": 44.769,
+  "lafora": 48.551,
+  "regra": 51.151,
+  "cta": 53.731,
+  "comenta": 57.931
+ },
+ "duracao": 61.576
+}

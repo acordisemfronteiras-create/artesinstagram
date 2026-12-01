@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_kit_reels/base.css">
+<script src="../_kit_reels/personas.js"></script>
+<script src="../_kit_reels/base.js"></script>
+<style>
+/* R$ 100 de dividendo: uma barra de 100 moedas por país; o imposto arranca a sua parte. Brasil 2026 por último. */
+#cap p{font-size:44px;line-height:1.24}
+#cap{top:1345px}
+.lbl{font-size:28px;letter-spacing:.22em;text-transform:uppercase;color:#cfc6b6;font-weight:600}
+.num{font-family:"Fraunces",serif;font-weight:500;font-size:170px;line-height:1.02;letter-spacing:-.02em;color:#f6eedf}
+.say{font-family:"Fraunces",serif;font-weight:500;font-size:72px;line-height:1.08;color:#f6eedf}
+.ln{font-family:"Fraunces",serif;font-weight:500;font-size:46px;line-height:1.15;color:#f6eedf}
+.hud{position:absolute;left:80px;right:80px;top:290px}
+.verm{color:#e07a6c}
+.btn{display:inline-block;border-radius:28px;padding:30px 64px;font-family:"Fraunces",serif;font-size:62px}
+.stamp{position:absolute;border:5px solid #c9a45c;color:#e6c88a;border-radius:14px;padding:10px 26px;font-size:38px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:rgba(10,10,10,.9)}
+.painel{position:absolute;left:80px;right:80px;top:650px;height:600px}
+.ativo{display:flex;align-items:center;justify-content:center;height:118px;border-radius:18px;border:2px solid #c9a45c;background:#1a1812;font-family:"Fraunces",serif;font-size:50px;color:#f1e8d8}
+</style></head>
+<body><div id="stage">
+
+<div class="scene" id="mundo">
+  <!-- HUD -->
+  <div class="hud" data-in="fade-up" data-at="@cem-0.1" data-dur=".4" data-out="@maior-0.3">
+    <div class="lbl">Dividendo recebido</div>
+    <div class="num" style="margin-top:6px"><span class="gold">R$</span> 100</div>
+    <div class="say mute" style="font-size:56px;margin-top:6px" data-in="fade-up" data-at="@sobra" data-dur=".35">quanto sobra?</div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@maior" data-dur=".35" data-out="@br-0.3">
+    <div class="lbl">Maior alíquota · pessoa física residente</div>
+    <div class="say" style="margin-top:18px">De cada <span class="gold">R$ 100</span>, quanto sobra</div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@br" data-dur=".35" data-out="@atencao-0.3">
+    <div class="lbl" style="color:var(--gold)">Brasil · regras desde jan/2026</div>
+    <div class="ln" style="margin-top:18px" data-in="fade-up" data-at="@zero" data-dur=".35">Até R$ 50 mil/mês, por empresa: <span class="gold">isento</span></div>
+    <div class="ln" style="margin-top:14px" data-in="fade-up" data-at="@acima" data-dur=".35">Acima disso: <span class="verm">10% retidos</span> sobre o total</div>
+    <div class="ln" style="margin-top:14px;font-size:40px" data-in="fade-up" data-at="@alta" data-dur=".35">Renda acima de R$ 600 mil/ano: <span class="verm">imposto mínimo de até 10%</span></div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@atencao" data-dur=".35" data-out="@ouseja-0.3">
+    <div class="kick">Presta atenção</div>
+    <div class="say" style="margin-top:18px">Isentos de IR para <span class="gold">pessoa física</span>, hoje</div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@ouseja" data-dur=".35" data-out="@mas-0.3">
+    <div class="lbl">Ou seja</div>
+    <div class="say" style="margin-top:18px">Como o patrimônio é organizado <span class="gold">muda o imposto</span></div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@mas" data-dur=".35" data-out="@lafora-0.3">
+    <div class="lbl">O outro lado</div>
+    <div class="say" style="margin-top:18px">Um país só: <span class="gold">uma moeda</span>, uma economia</div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@lafora" data-dur=".35">
+    <div class="lbl">Diversificar também é geografia</div>
+    <div class="say" style="margin-top:18px">Uma parte <span class="gold">lá fora</span>, com a regra de cada lugar</div>
+  </div>
+
+  <!-- painel 1: barras de R$ 100 por país -->
+  <div class="painel card" data-in="fade-up" data-at="@cem+0.2" data-out="@atencao-0.3">
+    <svg viewBox="0 0 920 600" style="width:100%;height:100%">
+      <defs>
+        <pattern id="moedas" width="26" height="56" patternUnits="userSpaceOnUse">
+          <rect width="26" height="56" fill="#c9a45c"/><rect x="24" width="2" height="56" fill="#8f7240"/><rect y="0" width="26" height="6" fill="#e6c88a" opacity=".6"/>
+        </pattern>
+        <pattern id="imposto" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="16" height="16" fill="#6a2c25"/><rect width="7" height="16" fill="#c4574b"/></pattern>
+      </defs>
+      <text x="250" y="40" font-family="Inter" font-weight="700" font-size="22" fill="#8f8a82" letter-spacing="3">R$ 100 = 100 MOEDAS</text>
+      <text x="890" y="40" text-anchor="end" font-family="Inter" font-weight="700" font-size="22" fill="#8f8a82" letter-spacing="3">SOBRA</text>
+      <g id="linhas"></g>
+      <g id="chipAlta" opacity="0">
+        <rect x="30" y="540" width="860" height="48" rx="24" fill="#1a1210" stroke="#e07a6c" stroke-width="2"/>
+        <text x="460" y="572" text-anchor="middle" font-family="Inter" font-weight="700" font-size="24" fill="#f0a497">Brasil: + imposto mínimo de até 10% para renda acima de R$ 600 mil/ano</text>
+      </g>
+    </svg>
+  </div>
+
+  <!-- painel 2: isentos -->
+  <div class="painel card" data-in="fade-up" data-at="@atencao+0.1" data-out="@mas-0.3">
+    <div class="abs" style="left:40px;right:40px;top:40px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:22px">
+      <div class="ativo" data-in="pop" data-at="@isentos+0.0" data-dur=".35">LCI</div>
+      <div class="ativo" data-in="pop" data-at="@isentos+0.45" data-dur=".35">LCA</div>
+      <div class="ativo" data-in="pop" data-at="@isentos+0.9" data-dur=".35">CRI</div>
+      <div class="ativo" data-in="pop" data-at="@isentos+1.35" data-dur=".35">CRA</div>
+      <div class="ativo" style="font-size:34px;line-height:1.1;text-align:center" data-in="pop" data-at="@deb" data-dur=".35">Debêntures<br>incentivadas</div>
+      <div class="ativo" style="font-size:34px;line-height:1.1;text-align:center" data-in="pop" data-at="@fii" data-dur=".35">Fundos<br>imobiliários</div>
+    </div>
+    <div class="abs" style="left:40px;right:40px;top:340px;text-align:center" data-in="fade-up" data-at="@pf" data-dur=".4">
+      <span class="chip" style="font-size:34px">IR 0% para pessoa física</span>
+    </div>
+    <div class="stamp" style="left:190px;top:420px;transform:rotate(-4deg)" data-in="zoom" data-at="@fora+0.1" data-dur=".35">Fora do imposto mínimo</div>
+    <div class="abs mute" style="left:40px;right:40px;bottom:22px;text-align:center;font-size:20px;letter-spacing:.04em">Fundos imobiliários: cotas negociadas em bolsa e demais regras da lei. Regras vigentes em nov/2026.</div>
+  </div>
+
+  <!-- painel 3: um país só x parte lá fora -->
+  <div class="painel card" data-in="fade-up" data-at="@mas+0.1">
+    <svg viewBox="0 0 920 600" style="width:100%;height:100%">
+      <g id="liga" stroke="#c9a45c" stroke-opacity=".35" stroke-width="3" stroke-dasharray="8 8"></g>
+      <g id="bolas"></g>
+      <text id="tagUm" x="460" y="560" text-anchor="middle" font-family="Inter" font-weight="700" font-size="28" fill="#cfc6b6">tudo em uma moeda</text>
+    </svg>
+  </div>
+</div>
+
+<!-- CTA -->
+<div class="scene" id="cta">
+  <div class="hud" style="text-align:center;top:320px">
+    <div class="lbl" style="color:var(--gold)" data-in="fade-up" data-at="@cta" data-dur=".35">Você sabia?</div>
+    <div class="say" style="margin-top:26px;font-size:62px" data-in="pop" data-at="@cta+0.4" data-dur=".45">Dividendo acima de <span class="gold">R$ 50 mil/mês</span> passou a ter imposto</div>
+  </div>
+  <div class="abs" style="left:0;right:0;top:640px;display:flex;justify-content:center;gap:40px">
+    <div class="btn card" data-in="pop" data-at="@comenta-0.6" data-dur=".4"><span class="gold">Sim</span></div>
+    <div class="btn card" data-in="pop" data-at="@comenta-0.3" data-dur=".4">Não</div>
+  </div>
+  <div class="abs" style="left:0;right:0;top:830px;text-align:center" data-in="pop" data-at="@comenta+0.3" data-dur=".45"><span class="chip" style="font-size:34px;padding:14px 36px">Comenta aí ↓</span></div>
+  <div class="abs" style="left:80px;right:80px;top:950px;text-align:center" data-in="fade-up" data-at="@comenta+0.6" data-dur=".5">
+    <div class="serif" style="font-size:50px">Tiago Acordi <span class="gold" style="font-size:36px;margin-left:14px">@tiagoassessorxp</span></div>
+    <div class="tagp" style="font-size:19px;margin-top:10px">Assessor Alta Renda da XP Investimentos</div>
+    <div class="mute" style="font-size:21px;line-height:1.45;margin-top:18px">Conteúdo informativo. Não é recomendação de investimento.<br>Fontes: Lei 15.270/2025; GOV.UK/HMRC (2026/27); Portal das Finanças (CIRS art. 71);<br>PwC Worldwide Tax Summaries (Alemanha, Japão); IRS (NIIT) e Fidelity; Tax Foundation.<br>Maior alíquota para pessoa física residente; EUA: dividendos qualificados + 3,8%.</div>
+  </div>
+</div>
+
+</div>
+<script>
+(function () {
+  const NS = 'http://www.w3.org/2000/svg';
+  const lin = (t, t0, d) => Math.max(0, Math.min(1, (t - t0) / d));
+  const $ = id => document.getElementById(id);
+  const mk = (tag, at, parent) => { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); parent.appendChild(e); return e; };
+  const br = (v, d) => v.toLocaleString('pt-BR', { minimumFractionDigits: d, maximumFractionDigits: d });
+
+  // linhas: país, alíquota, deixa
+  const P = [['Reino Unido', 39.35, 'uk'], ['Portugal', 28, 'pt'], ['Alemanha', 26.375, 'de'], ['EUA', 23.8, 'us'], ['Japão', 20.315, 'jp'], ['Brasil', 0, 'zero']];
+  const X0 = 250, W = 440, H = 52, Y = i => 66 + i * 72;
+  const G = $('linhas'), L = [];
+  P.forEach(([nome, a, c], i) => {
+    const g = mk('g', { opacity: 0 }, G);
+    if (i === 5) mk('rect', { x: 14, y: Y(i) - 10, width: 892, height: H + 20, rx: 14, fill: '#1d1a12', stroke: '#c9a45c', 'stroke-width': 2 }, g);
+    const tn = mk('text', { x: 30, y: Y(i) + 36, 'font-family': 'Fraunces,serif', 'font-size': 32, fill: i === 5 ? '#e6c88a' : '#f1e8d8' }, g); tn.textContent = nome;
+    mk('rect', { x: X0, y: Y(i), width: W, height: H, rx: 8, fill: '#1a1812' }, g);
+    const fica = mk('rect', { x: X0, y: Y(i), width: W, height: H, rx: 8, fill: 'url(#moedas)' }, g);
+    const imp = mk('rect', { x: X0 + W, y: Y(i), width: 0, height: H, rx: 8, fill: 'url(#imposto)' }, g);
+    const ta = mk('text', { y: Y(i) + 38, 'text-anchor': 'middle', 'font-family': 'Inter', 'font-weight': 800, 'font-size': 24, fill: '#fff', opacity: 0 }, g);
+    const tv = mk('text', { x: 890, y: Y(i) + 40, 'text-anchor': 'end', 'font-family': 'Fraunces,serif', 'font-size': 38, fill: i === 5 ? '#e6c88a' : '#f1e8d8' }, g);
+    L.push({ g, fica, imp, ta, tv, a, c });
+  });
+  // Brasil: faixa de 10% acima de R$ 50 mil/mês (tracejada) e nota
+  const bL = L[5];
+  const dez = mk('rect', { x: X0 + W * 0.9, y: Y(5), width: W * 0.1, height: H, rx: 6, fill: 'url(#imposto)', 'fill-opacity': .55, stroke: '#e07a6c', 'stroke-width': 4, 'stroke-dasharray': '10 7', opacity: 0 }, bL.g);
+  const nota = mk('text', { x: 30, y: Y(5) + H + 38, 'font-family': 'Inter', 'font-weight': 700, 'font-size': 22, fill: '#f0a497', opacity: 0 }, bL.g);
+  nota.textContent = 'acima de R$ 50 mil/mês por empresa: 10% retidos, sobram R$ 90';
+  const isento = mk('text', { x: X0 + W * 0.45, y: Y(5) + 38, 'text-anchor': 'middle', 'font-family': 'Inter', 'font-weight': 800, 'font-size': 24, fill: '#14120e', opacity: 0 }, bL.g);
+  isento.textContent = 'ISENTO até R$ 50 mil/mês';
+
+  // painel 3: moedas
+  const B = $('bolas');
+  const bola = (r, sim, cor) => { const g = mk('g', {}, B); mk('circle', { r, fill: '#1a1812', stroke: cor, 'stroke-width': 5 }, g); const t = mk('text', { y: r * 0.3, 'text-anchor': 'middle', 'font-family': 'Fraunces,serif', 'font-size': r * 0.75, fill: cor }, g); t.textContent = sim; return g; };
+  const bR = bola(150, 'R$', '#e6c88a');
+  const outros = [['US$', '#a9c4dc', 650, 160], ['€', '#9fc7a8', 760, 330], ['¥', '#d8b4e2', 620, 470]].map(([s, c, x, y]) => ({ g: bola(70, s, c), x, y }));
+  const linhas = outros.map(o => mk('line', { x1: 300, y1: 290, x2: o.x, y2: o.y, opacity: 0 }, $('liga')));
+  const tags = outros.map(o => { const t = mk('text', { x: o.x, y: o.y + 104, 'text-anchor': 'middle', 'font-family': 'Inter', 'font-weight': 700, 'font-size': 22, fill: '#cfc6b6', opacity: 0 }, B); t.textContent = 'regra própria'; return t; });
+
+  window.onSeek = function (t) {
+    // barras
+    L.forEach((l, i) => {
+      const ent = cue('cem') + 0.4 + i * 0.12;
+      l.g.setAttribute('opacity', lin(t, ent, 0.35));
+      const k = ease(lin(t, cue(l.c), 0.8));
+      const w = W * l.a / 100 * k;
+      l.fica.setAttribute('width', W - w);
+      l.imp.setAttribute('x', X0 + W - w); l.imp.setAttribute('width', w);
+      l.ta.setAttribute('x', X0 + W - w / 2); l.ta.setAttribute('opacity', i < 5 ? lin(t, cue(l.c) + 0.6, 0.25) : 0);
+      l.ta.textContent = br(l.a, l.a % 1 ? (l.a * 100 % 10 ? 3 : 2) : 0).replace(/0+$/, '').replace(/,$/, '') + '%';
+      l.tv.textContent = 'R$ ' + br(100 - l.a * k, 2);
+    });
+    // Brasil
+    isento.setAttribute('opacity', lin(t, cue('zero') + 0.6, 0.3));
+    dez.setAttribute('opacity', lin(t, cue('dez') - 0.1, 0.3));
+    nota.setAttribute('opacity', lin(t, cue('dez'), 0.3));
+    $('chipAlta').setAttribute('opacity', lin(t, cue('alta') + 0.2, 0.3));
+
+    // painel 3: uma moeda -> parte lá fora
+    const ks = ease(lin(t, cue('lafora'), 1.0));
+    const cx = 460 + (300 - 460) * ks;
+    bR.setAttribute('transform', `translate(${cx} 290) scale(${1 - 0.25 * ks})`);
+    outros.forEach((o, i) => {
+      const k = ease(lin(t, cue('lafora') + 0.3 + i * 0.25, 0.7));
+      o.g.setAttribute('transform', `translate(${cx + (o.x - cx) * k} ${290 + (o.y - 290) * k}) scale(${0.2 + 0.8 * k})`);
+      o.g.setAttribute('opacity', k);
+      linhas[i].setAttribute('opacity', k);
+      tags[i].setAttribute('opacity', lin(t, cue('regra') + i * 0.2, 0.3));
+    });
+    $('tagUm').setAttribute('opacity', 1 - lin(t, cue('lafora') - 0.2, 0.3));
+  };
+})();
+</script>
+</body></html>

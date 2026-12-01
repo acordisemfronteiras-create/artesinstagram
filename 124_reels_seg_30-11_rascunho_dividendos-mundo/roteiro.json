@@ -1,0 +1,187 @@
+{
+ "titulo": "R$ 100 de dividendo: quanto sobra no Brasil e lá fora",
+ "kicker": "Entenda em 1 minuto",
+ "formato": "A (metáfora única com dados), variação 'R$ 100 de dividendo': uma barra de 100 moedas por país, o imposto arranca a sua parte",
+ "conceito": "R$ 100 de dividendo e a maior alíquota para residente em 5 países (Reino Unido 39,35%, Portugal 28%, Alemanha 26,375%, EUA 23,8%, Japão 20,315%) contra o Brasil de 2026 (isento até R$ 50 mil/mês por empresa; 10% acima; imposto mínimo de até 10% acima de R$ 600 mil/ano); categorias isentas para pessoa física e fora da base do imposto mínimo; organização do patrimônio muda o imposto; e o outro lado: patrimônio num país só depende de uma moeda e de uma economia.",
+ "voz": {
+  "motor": "kokoro",
+  "nome": "pm_alex",
+  "velocidade": 1.06
+ },
+ "fontes": [
+  "Brasil, Lei 15.270/2025 (Planalto, primária): art. 6º-A da Lei 9.250 (IRRF de 10% sobre o total pago por uma mesma PJ a uma mesma PF acima de R$ 50.000 no mês, desde jan/2026; transição para lucros até 2025 aprovados até 31/12/2025); art. 16-A (IRPFM a partir do ano-calendário 2026: renda acima de R$ 600 mil, alíquota até 10% a partir de R$ 1,2 mi; base exclui poupança, LCI, CRI, LCA, CRA, títulos do art. 2º da Lei 12.431, FII e Fiagro negociados em bolsa com 100+ cotistas, entre outros) https://planalto.gov.br/ccivil_03/_Ato2023-2026/2025/Lei/L15270.htm; Mayer Brown (3/12/2025) https://www.mayerbrown.com/pt/insights/publications/2025/12/enactment-of-law-no-15270-2025-which-establishes-dividend-taxation-expands-the-exemption-threshold-and-introduces-a-minimum-tax-on-high-incomes",
+  "Reino Unido: alíquota adicional sobre dividendos 39,35% (2026/27; básica 10,75%, superior 35,75%): GOV.UK https://www.gov.uk/tax-on-dividends/how-youre-taxed e HMRC (27/11/2025) https://www.gov.uk/government/publications/income-tax-changes-to-tax-rates-for-property-savings-and-dividend-income/income-tax-changes-to-tax-rates-for-property-savings-and-dividend-income; Tax Foundation 39,35% (2025) https://taxfoundation.org/data/all/eu/dividend-tax-rates-europe/",
+  "Portugal: taxa liberatória de 28% (CIRS art. 71) https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs71.aspx; Tax Foundation 28%",
+  "Alemanha: 25% + 5,5% de solidariedade = 26,375% (sem imposto de igreja): PwC (30/06/2026) https://taxsummaries.pwc.com/germany; Tax Foundation 26,38%",
+  "EUA: dividendos qualificados até 20% + 3,8% de NIIT = 23,8% (dividendos não qualificados seguem a tabela comum, até 37%): IRS https://www.irs.gov/individuals/net-investment-income-tax e Fidelity https://www.fidelity.com/tax-information/tax-topics/qualified-dividends",
+  "Japão: ações listadas, 20,315% (15,315% nacional + 5% local), tributação separada opcional: PwC (07/08/2026) https://taxsummaries.pwc.com/japan/individual/income-determination e Prefeitura de Inagi https://www.city.inagi.tokyo.jp/en/kurashi/zeikin/1002661/1002686.html",
+  "Quanto sobra de R$ 100: 100 menos a alíquota (conta simples)",
+  "Contexto: governo estuda IOF sobre isentos (out/2026, nada aprovado): BPMoney https://bpmoney.com.br/economia/governo-estuda-iof-sobre-lci-lca-titulos-isentos/"
+ ],
+ "cenas": [
+  {
+   "id": "mundo",
+   "falas": [
+    {
+     "fala": "{cem} Cem reais de dividendo. {sobra} Quanto sobra depois do imposto?",
+     "legenda": "R$ 100 de dividendo. Quanto sobra depois do imposto?"
+    },
+    {
+     "fala": "{maior} Pela maior alíquota, {uk} no Reino Unido, o imposto chega a trinta e nove por cento.",
+     "legenda": "Pela maior alíquota, no Reino Unido, o imposto chega a 39%."
+    },
+    {
+     "fala": "{pt} Em Portugal, vinte e oito. {de} Na Alemanha, vinte e seis. {us} Nos Estados Unidos, quase vinte e quatro. {jp} No Japão, vinte.",
+     "legenda": "Em Portugal, 28%. Na Alemanha, 26%. Nos EUA, quase 24%. No Japão, 20%."
+    },
+    {
+     "fala": "{br} E no Brasil? {zero} Dividendo de até cinquenta mil por mês, de cada empresa, é isento.",
+     "legenda": "E no Brasil? Dividendo de até R$ 50 mil por mês, de cada empresa, é isento."
+    },
+    {
+     "fala": "{acima} Acima disso, desde janeiro, {dez} retenção de dez por cento.",
+     "legenda": "Acima disso, desde janeiro, retenção de 10%."
+    },
+    {
+     "fala": "{alta} E renda acima de seiscentos mil no ano entra no imposto mínimo, de até dez por cento.",
+     "legenda": "E renda acima de R$ 600 mil no ano entra no imposto mínimo, de até 10%."
+    },
+    {
+     "fala": "{atencao} Presta atenção: {isentos} éle cê i, éle cê a, cri, crá,",
+     "legenda": "Presta atenção: LCI, LCA, CRI, CRA,"
+    },
+    {
+     "fala": "{deb} debêntures incentivadas e {fii} fundos imobiliários são, hoje, {pf} isentos para pessoa física.",
+     "legenda": "debêntures incentivadas e fundos imobiliários são, hoje, isentos para pessoa física."
+    },
+    {
+     "fala": "{fora} E ficam fora da conta do imposto mínimo.",
+     "legenda": "E ficam fora da conta do imposto mínimo."
+    },
+    {
+     "fala": "{ouseja} Ou seja: aqui, o jeito de organizar o patrimônio muda quanto imposto ele paga.",
+     "legenda": "Ou seja: aqui, o jeito de organizar o patrimônio muda quanto imposto ele paga."
+    },
+    {
+     "fala": "{mas} Mas imposto não é o único risco. {pais} Patrimônio todo num país só depende de uma moeda e de uma economia.",
+     "legenda": "Mas imposto não é o único risco. Patrimônio todo num país só depende de uma moeda e de uma economia."
+    },
+    {
+     "fala": "{lafora} Por isso, uma parte lá fora também entra na conta, {regra} com a regra de imposto de cada lugar.",
+     "legenda": "Por isso, uma parte lá fora também entra na conta, com a regra de imposto de cada lugar."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "falas": [
+    {
+     "fala": "{cta} Você sabia que dividendo acima de cinquenta mil por mês passou a ter imposto? {comenta} Comenta sim ou não.",
+     "legenda": "Você sabia que dividendo acima de R$ 50 mil por mês passou a ter imposto? Comenta sim ou não."
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "em": "@cem-0.6",
+   "tipo": "riser",
+   "ganho": 0.4
+  },
+  {
+   "em": "@cem",
+   "tipo": "impacto",
+   "ganho": 0.7
+  },
+  {
+   "em": "@sobra",
+   "tipo": "pop"
+  },
+  {
+   "em": "@uk",
+   "tipo": "whoosh",
+   "ganho": 0.8
+  },
+  {
+   "em": "@uk+0.5",
+   "tipo": "contagem",
+   "ganho": 0.5
+  },
+  {
+   "em": "@pt",
+   "tipo": "pop"
+  },
+  {
+   "em": "@de",
+   "tipo": "pop"
+  },
+  {
+   "em": "@us",
+   "tipo": "pop"
+  },
+  {
+   "em": "@jp",
+   "tipo": "pop"
+  },
+  {
+   "em": "@br",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@zero",
+   "tipo": "brilho"
+  },
+  {
+   "em": "@dez",
+   "tipo": "impacto",
+   "ganho": 0.6
+  },
+  {
+   "em": "@alta",
+   "tipo": "pop"
+  },
+  {
+   "em": "@atencao",
+   "tipo": "bip",
+   "ganho": 0.7
+  },
+  {
+   "em": "@isentos+0.2",
+   "tipo": "varredura",
+   "ganho": 0.5
+  },
+  {
+   "em": "@fora",
+   "tipo": "impacto",
+   "ganho": 0.5
+  },
+  {
+   "em": "@ouseja",
+   "tipo": "tique"
+  },
+  {
+   "em": "@mas",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@lafora",
+   "tipo": "whoosh",
+   "ganho": 0.8
+  },
+  {
+   "em": "@regra",
+   "tipo": "brilho"
+  },
+  {
+   "em": "@cta",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@comenta+0.6",
+   "tipo": "pop"
+  }
+ ],
+ "ritmo": {
+  "final": 2.5
+ }
+}
