@@ -1,0 +1,13 @@
+{
+ "kicker": "Contas públicas · Banco Central",
+ "date": "01.12.2026",
+ "headline_html": "Dívida bruta sobe a <em>83,7%</em> do PIB, apesar do superávit.",
+ "sub": "Setor público economizou R$ 49,1 bi em outubro, mas a conta de juros pesou mais.",
+ "cells": [
+  {"label": "Primário de outubro", "value": "R$ 49,1 bi", "note": "superávit do setor público"},
+  {"label": "Juros de outubro", "value": "R$ 125 bi", "note": "R$ 113,9 bi um ano antes"},
+  {"label": "Déficit nominal", "value": "9,43% do PIB", "note": "acumulado em 12 meses"},
+  {"label": "Dívida bruta", "value": "83,7% do PIB", "arrow": "↑", "note": "era 82,9% em setembro"}
+ ],
+ "source": "Banco Central, Agência Brasil, BM&C"
+}
