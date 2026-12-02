@@ -1,0 +1,13 @@
+{
+ "kicker": "Bolsa · Fechamento",
+ "date": "02.12.2026",
+ "headline_html": "PIB recua e Ibovespa cai <em>1,15%</em>, na mínima do dia.",
+ "sub": "Contração pior que a esperada reforça apostas de corte da Selic em 2027.",
+ "cells": [
+  {"label": "Ibovespa", "value": "172.625", "arrow": "↓", "note": "2ª queda seguida"},
+  {"label": "Dólar", "value": "R$ 5,59", "arrow": "→", "note": "estável, alta de 0,01%"},
+  {"label": "PIB do 3º tri", "value": "−0,4%", "note": "1ª queda desde 2021"},
+  {"label": "Próximo Copom", "value": "8 e 9.12", "note": "Selic hoje em 13,75%"}
+ ],
+ "source": "IBGE, Times Brasil, Estadão Conteúdo"
+}
