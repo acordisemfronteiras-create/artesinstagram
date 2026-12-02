@@ -1,0 +1,9 @@
+{"kicker":"Atividade · PIB do 3º tri","date":"02.12.2026","tag":"Urgente",
+"headline_html":"PIB recua <em>0,4%</em> e tem a 1ª queda desde 2021.",
+"sub":"A retração no 3º trimestre foi puxada pelos serviços e veio maior que a esperada.",
+"cells":[
+ {"label":"PIB 3º tri","value":"−0,4%","arrow":"↓","note":"ante o 2º trimestre"},
+ {"label":"Ante 3º tri 2025","value":"+1,1%","note":"comparação anual"},
+ {"label":"Expectativa","value":"−0,3%","note":"pesquisa Reuters"},
+ {"label":"Copom e Fed","value":"8 e 9.12","note":"Selic hoje em 13,75%"}],
+"source":"IBGE, InfoMoney, Exame, Metrópoles"}
