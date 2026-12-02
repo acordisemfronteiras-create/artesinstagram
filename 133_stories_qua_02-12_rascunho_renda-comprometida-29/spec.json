@@ -1,0 +1,30 @@
+{
+ "kicker": "Crédito · Banco Central",
+ "date": "02.12.2026",
+ "headline_html": "Dívidas tomam <em>29%</em> da renda.",
+ "sub": "Nas famílias, é a maior marca em 21 anos, diz a ata do Comitê de Estabilidade Financeira do BC, divulgada hoje, que pede mais cautela no crédito.",
+ "cells": [
+  {
+   "label": "Renda comprometida",
+   "value": "29%",
+   "arrow": "↑",
+   "note": "em setembro, máxima da série"
+  },
+  {
+   "label": "Endividamento",
+   "value": "50%",
+   "note": "da renda de 12 meses, setembro"
+  },
+  {
+   "label": "Inadimplência",
+   "value": "8,2%",
+   "note": "famílias, out., recorde desde 2011"
+  },
+  {
+   "label": "Cartão rotativo",
+   "value": "446%",
+   "note": "juros médios ao ano, outubro"
+  }
+ ],
+ "source": "Banco Central, Agência Brasil, Metrópoles"
+}
