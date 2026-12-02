@@ -1,0 +1,13 @@
+{
+ "kicker": "Benefício · Cartão XP Visa",
+ "date": "01.12.2026",
+ "headline_html": "Valet gratuito em <em>20+ restaurantes</em> de São Paulo.",
+ "sub": "XP e Visa lançam o benefício para clientes dos cartões XP Visa elegíveis. O cadastro da placa é pelo app.",
+ "cells": [
+  {"label": "Restaurantes", "value": "Mais de 20", "note": "na cidade de São Paulo"},
+  {"label": "Consumo mínimo", "value": "Sem exigência", "note": "nem limite de permanência"},
+  {"label": "Como usar", "value": "Placa no app", "note": "Central de Benefícios da XP"},
+  {"label": "Pagamento", "value": "No crédito", "note": "com o Cartão XP elegível"}
+ ],
+ "source": "XP, Visa, InfoMoney, Alta Renda Blog"
+}
