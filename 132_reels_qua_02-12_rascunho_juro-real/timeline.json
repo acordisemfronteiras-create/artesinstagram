@@ -1,0 +1,179 @@
+{
+ "cenas": [
+  {
+   "id": "gancho",
+   "ini": 0.0,
+   "fim": 11.106
+  },
+  {
+   "id": "barra",
+   "ini": 11.106,
+   "fim": 21.001
+  },
+  {
+   "id": "ranking",
+   "ini": 21.001,
+   "fim": 30.364
+  },
+  {
+   "id": "porque",
+   "ini": 30.364,
+   "fim": 40.66
+  },
+  {
+   "id": "pontas",
+   "ini": 40.66,
+   "fim": 51.729
+  },
+  {
+   "id": "copom",
+   "ini": 51.729,
+   "fim": 55.101
+  },
+  {
+   "id": "cta",
+   "ini": 55.101,
+   "fim": 61.792
+  }
+ ],
+ "legendas": [
+  {
+   "cena": "gancho",
+   "ini": 0.45,
+   "fim": 3.974,
+   "texto": "9,05% ao ano. Acima da inflação."
+  },
+  {
+   "cena": "gancho",
+   "ini": 4.134,
+   "fim": 7.74,
+   "texto": "É o juro real do Brasil, o maior num ranking de 40 países."
+  },
+  {
+   "cena": "gancho",
+   "ini": 7.9,
+   "fim": 10.931,
+   "texto": "Mas o que é juro real, e por que ele mexe com o seu dinheiro?"
+  },
+  {
+   "cena": "barra",
+   "ini": 11.281,
+   "fim": 14.023,
+   "texto": "Pensa nessa barra como o juro de mercado de um ano."
+  },
+  {
+   "cena": "barra",
+   "ini": 14.183,
+   "fim": 17.877,
+   "texto": "Agora tira dela a inflação esperada para os próximos 12 meses."
+  },
+  {
+   "cena": "barra",
+   "ini": 18.037,
+   "fim": 20.826,
+   "texto": "O que sobra, esse pedaço dourado, é o juro real."
+  },
+  {
+   "cena": "ranking",
+   "ini": 21.176,
+   "fim": 23.539,
+   "texto": "Agora coloca 40 países em fila."
+  },
+  {
+   "cena": "ranking",
+   "ini": 23.699,
+   "fim": 27.13,
+   "texto": "O Brasil lidera. Depois vêm Turquia, Argentina e Rússia."
+  },
+  {
+   "cena": "ranking",
+   "ini": 27.29,
+   "fim": 30.189,
+   "texto": "E a média dos 40? 1,3%."
+  },
+  {
+   "cena": "porque",
+   "ini": 30.539,
+   "fim": 33.364,
+   "texto": "A Selic está em 13,75%."
+  },
+  {
+   "cena": "porque",
+   "ini": 33.524,
+   "fim": 37.955,
+   "texto": "É o freio do Banco Central para trazer a inflação para a meta, de 3%."
+  },
+  {
+   "cena": "porque",
+   "ini": 38.115,
+   "fim": 40.485,
+   "texto": "E ela roda acima do teto, de 4,5%."
+  },
+  {
+   "cena": "pontas",
+   "ini": 40.835,
+   "fim": 43.191,
+   "texto": "Só que juro real alto tem duas pontas."
+  },
+  {
+   "cena": "pontas",
+   "ini": 43.351,
+   "fim": 47.407,
+   "texto": "Pra quem toma crédito, a empresa, o produtor, o dinheiro fica mais caro."
+  },
+  {
+   "cena": "pontas",
+   "ini": 47.567,
+   "fim": 51.554,
+   "texto": "Pra quem empresta, o mesmo número vira remuneração acima da inflação."
+  },
+  {
+   "cena": "copom",
+   "ini": 51.904,
+   "fim": 54.926,
+   "texto": "No dia 9 de dezembro, o Copom decide de novo."
+  },
+  {
+   "cena": "cta",
+   "ini": 55.276,
+   "fim": 59.392,
+   "texto": "E no seu caso, o juro real pesa mais no caixa ou no patrimônio? Comenta."
+  }
+ ],
+ "cues": {
+  "nove": 0.45,
+  "acima": 3.27,
+  "maior": 4.134,
+  "mundo": 5.614,
+  "oque": 7.9,
+  "porque": 8.9,
+  "barra": 11.281,
+  "corta": 14.183,
+  "sobra": 18.037,
+  "dourado": 18.677,
+  "fila": 21.176,
+  "br": 23.699,
+  "tur": 25.3,
+  "arg": 25.899,
+  "rus": 26.64,
+  "media": 27.29,
+  "um": 28.64,
+  "selic": 30.539,
+  "meta": 33.524,
+  "tres": 36.204,
+  "teto": 38.115,
+  "quatro": 39.535,
+  "pontas": 40.835,
+  "toma": 43.351,
+  "empresa": 44.591,
+  "produtor": 45.311,
+  "caro": 46.011,
+  "empresta": 47.567,
+  "vira": 48.747,
+  "dia": 51.904,
+  "cta": 55.276,
+  "caixa": 57.196,
+  "patri": 58.016
+ },
+ "duracao": 61.792
+}

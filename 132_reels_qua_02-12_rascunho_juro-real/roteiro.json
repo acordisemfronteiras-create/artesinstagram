@@ -1,0 +1,76 @@
+{
+ "titulo": "Juro real: por que o Brasil tem o maior do mundo",
+ "kicker": "Entenda em 1 minuto",
+ "formato": "personas",
+ "conceito": "Uma barra só: o juro de um ano menos a inflação esperada deixa um pedaço dourado, o juro real; esse pedaço deita e vira a primeira linha de um ranking de 40 países; depois a mesma barra mostra as duas pontas (quem toma crédito e quem empresta).",
+ "voz": {"motor": "kokoro", "nome": "pm_alex", "velocidade": 1.06},
+ "fontes": [
+  "Ranking de juros reais da Moneyou (40 países, 4/11/2026): Brasil 9,05%, Turquia 7,77%, Argentina 6,80%, Rússia 6,57%, média 1,27%; Selic 13,75% — Agência Brasil (Lucas Pordeus León, 6/11/2026), republicado em: https://www.acessa.com/economia/2026/11/343789-brasil-tem-maior-juro-real-do-mundo-seguido-por-turquia-e-argentina.html e Times Brasil/CNBC: https://timesbrasil.com.br/brasil/brasil-tem-maior-juro-real-do-mundo-enquanto-divida-publica-chega-a-829-do-pib/",
+  "Mesmo ranking, com a metodologia (taxa de mercado de 1 ano menos a inflação esperada para os próximos 12 meses, Focus 4,99% para o Brasil; 9,05% supõe 50% de chance de corte de 0,25 p.p. em 4/11; cenário de manutenção: 9,49%) — The Rio Times (6/11/2026): https://www.riotimesonline.com/brazil-real-interest-rate-world-highest-november-2026/",
+  "Bora Investir (B3), 6/11/2026: 'Brasil tem maior juro real do mundo, seguido por Turquia e Argentina': https://borainvestir.b3.com.br/tudo-sobre/juros-reais/",
+  "Copom mantém a Selic em 13,75% (4/11/2026), cita inflação acima do teto e piora das expectativas; próxima reunião 8 e 9/12 — InvestNews: https://investnews.com.br/investimentos/copom-mantem-selic-em-1375-ano/ e calendário: https://valorfinal.com.br/copom",
+  "IPCA de outubro/2026: 4,63% em 12 meses (IBGE, 12/11/2026), via Agência Gov: https://agenciagov.ebc.com.br/noticias/202611/inflacao-desacelera-e-fica-em-0-14-em-outubro e A Crítica: https://acritica.net/economia/ipca-outubro-sobe-014-acumula-463-12-meses-ibge/",
+  "Meta de inflação: 3%, com tolerância de 1,5 p.p. (teto 4,5%) — CMN/Banco Central"
+ ],
+ "cenas": [
+  {"id": "gancho", "falas": [
+   {"fala": "{nove} Nove vírgula zero cinco por cento ao ano. {acima} Acima da inflação.", "legenda": "9,05% ao ano. Acima da inflação."},
+   {"fala": "{maior} É o juro real do Brasil, {mundo} o maior num ranking de quarenta países.", "legenda": "É o juro real do Brasil, o maior num ranking de 40 países."},
+   {"fala": "{oque} Mas o que é juro real, {porque} e por que ele mexe com o seu dinheiro?", "legenda": "Mas o que é juro real, e por que ele mexe com o seu dinheiro?"}
+  ]},
+  {"id": "barra", "falas": [
+   {"fala": "{barra} Pensa nessa barra como o juro de mercado de um ano.", "legenda": "Pensa nessa barra como o juro de mercado de um ano."},
+   {"fala": "{corta} Agora tira dela a inflação esperada para os próximos doze meses.", "legenda": "Agora tira dela a inflação esperada para os próximos 12 meses."},
+   {"fala": "{sobra} O que sobra, {dourado} esse pedaço dourado, é o juro real.", "legenda": "O que sobra, esse pedaço dourado, é o juro real."}
+  ]},
+  {"id": "ranking", "falas": [
+   {"fala": "{fila} Agora coloca quarenta países em fila.", "legenda": "Agora coloca 40 países em fila."},
+   {"fala": "{br} O Brasil lidera. {tur} Depois vêm Turquia, {arg} Argentina {rus} e Rússia.", "legenda": "O Brasil lidera. Depois vêm Turquia, Argentina e Rússia."},
+   {"fala": "{media} E a média dos quarenta? {um} Um vírgula três por cento.", "legenda": "E a média dos 40? 1,3%."}
+  ]},
+  {"id": "porque", "falas": [
+   {"fala": "{selic} A Selic está em treze vírgula setenta e cinco.", "legenda": "A Selic está em 13,75%."},
+   {"fala": "{meta} É o freio do Banco Central para trazer a inflação para a meta, {tres} de três por cento.", "legenda": "É o freio do Banco Central para trazer a inflação para a meta, de 3%."},
+   {"fala": "{teto} E ela roda acima do teto, {quatro} de quatro e meio.", "legenda": "E ela roda acima do teto, de 4,5%."}
+  ]},
+  {"id": "pontas", "falas": [
+   {"fala": "{pontas} Só que juro real alto tem duas pontas.", "legenda": "Só que juro real alto tem duas pontas."},
+   {"fala": "{toma} Pra quem toma crédito, {empresa} a empresa, {produtor} o produtor, {caro} o dinheiro fica mais caro.", "legenda": "Pra quem toma crédito, a empresa, o produtor, o dinheiro fica mais caro."},
+   {"fala": "{empresta} Pra quem empresta, {vira} o mesmo número vira remuneração acima da inflação.", "legenda": "Pra quem empresta, o mesmo número vira remuneração acima da inflação."}
+  ]},
+  {"id": "copom", "falas": [
+   {"fala": "{dia} No dia nove de dezembro, o Copom decide de novo.", "legenda": "No dia 9 de dezembro, o Copom decide de novo."}
+  ]},
+  {"id": "cta", "falas": [
+   {"fala": "{cta} E no seu caso, o juro real pesa mais {caixa} no caixa ou {patri} no patrimônio? Comenta.", "legenda": "E no seu caso, o juro real pesa mais no caixa ou no patrimônio? Comenta."}
+  ]}
+ ],
+ "sfx": [
+  {"em": "@nove-0.05", "tipo": "riser", "ganho": 0.5},
+  {"em": "@nove", "tipo": "impacto", "ganho": 0.7},
+  {"em": "@mundo", "tipo": "pop"},
+  {"em": "@porque", "tipo": "whoosh"},
+  {"em": "@barra", "tipo": "whoosh"},
+  {"em": "@corta", "tipo": "tique"},
+  {"em": "@corta+0.4", "tipo": "whoosh", "ganho": 0.8},
+  {"em": "@dourado", "tipo": "brilho", "ganho": 0.8},
+  {"em": "@fila", "tipo": "whoosh"},
+  {"em": "@br", "tipo": "impacto", "ganho": 0.6},
+  {"em": "@tur", "tipo": "pop"},
+  {"em": "@arg", "tipo": "pop"},
+  {"em": "@rus", "tipo": "pop"},
+  {"em": "@media", "tipo": "varredura", "ganho": 0.6},
+  {"em": "@um", "tipo": "impacto", "ganho": 0.6},
+  {"em": "@selic", "tipo": "whoosh"},
+  {"em": "@tres", "tipo": "pop"},
+  {"em": "@quatro", "tipo": "bip", "ganho": 0.6},
+  {"em": "@pontas", "tipo": "whoosh"},
+  {"em": "@caro", "tipo": "tique"},
+  {"em": "@vira", "tipo": "brilho", "ganho": 0.8},
+  {"em": "@dia", "tipo": "whoosh"},
+  {"em": "@dia+0.6", "tipo": "pop"},
+  {"em": "@cta", "tipo": "whoosh"},
+  {"em": "@patri+1.2", "tipo": "pop"}
+ ],
+ "ritmo": {"final": 2.4}
+}

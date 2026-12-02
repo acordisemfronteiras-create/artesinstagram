@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_kit_reels/base.css">
+<script src="../_kit_reels/personas.js"></script>
+<script src="../_kit_reels/base.js"></script>
+<style>
+/* Formato B (personas) com uma barra só como fio condutor:
+   juro de 1 ano − inflação esperada = pedaço dourado (juro real) → a barra deita e vira a 1ª linha do ranking de 40 países */
+#cap p{font-size:44px;line-height:1.24}
+#cap{top:1345px}
+.lbl{font-size:24px;letter-spacing:.3em;text-transform:uppercase;color:#cfc6b6;font-weight:600}
+.num{font-family:"Fraunces",serif;font-weight:500;font-size:170px;line-height:1.02;letter-spacing:-.02em;color:#f6eedf}
+.say{font-family:"Fraunces",serif;font-weight:500;font-size:74px;line-height:1.08;color:#f6eedf}
+.hud{position:absolute;left:80px;right:80px;top:290px}
+.btn{display:inline-block;border-radius:28px;padding:30px 50px;font-family:"Fraunces",serif;font-size:62px}
+#mundo{position:absolute;left:80px;top:630px;width:920px;height:620px}
+</style></head>
+<body><div id="stage">
+
+<!-- MUNDO (fora das cenas, sempre o mesmo): a barra do juro, do gancho ao ranking. Tudo controlado em onSeek. -->
+<svg id="mundo" viewBox="0 0 920 620">
+  <g id="grade" stroke="#c9a45c" stroke-opacity=".07" stroke-width="2">
+    <line x1="0" y1="580" x2="920" y2="580" stroke-opacity=".3"/>
+    <line x1="0" y1="480" x2="920" y2="480"/><line x1="0" y1="380" x2="920" y2="380"/><line x1="0" y1="280" x2="920" y2="280"/><line x1="0" y1="180" x2="920" y2="180"/><line x1="0" y1="80" x2="920" y2="80"/>
+  </g>
+  <!-- barra de inflação esperada (parte de baixo do juro de 1 ano) -->
+  <rect id="GR" x="385" y="580" width="150" height="0" rx="8" fill="#5f5a52"/>
+  <text id="grTx" x="195" y="612" text-anchor="middle" font-family="Inter" font-weight="600" font-size="28" fill="#a9a39a" opacity="0">inflação esperada</text>
+  <!-- chave da esquerda: juro de mercado de 1 ano -->
+  <g id="chaveE" opacity="0">
+    <path d="M362 20 H350 V578 H362" fill="none" stroke="#cfc6b6" stroke-width="3"/>
+    <text x="330" y="290" text-anchor="end" font-family="Inter" font-weight="700" font-size="32" fill="#f1e8d8">juro de</text>
+    <text x="330" y="332" text-anchor="end" font-family="Inter" font-weight="700" font-size="32" fill="#f1e8d8">mercado</text>
+    <text x="330" y="374" text-anchor="end" font-family="Inter" font-size="28" fill="#a9a39a">1 ano</text>
+  </g>
+  <line id="corte" x1="330" y1="380" x2="590" y2="380" stroke="#e6c88a" stroke-width="4" stroke-dasharray="14 10" opacity="0"/>
+  <!-- a barra dourada (juro real do Brasil) -->
+  <rect id="G" x="385" y="580" width="150" height="0" rx="8" fill="#c9a45c"/>
+  <text id="gBr" x="460" y="616" text-anchor="middle" font-family="Inter" font-weight="800" font-size="28" letter-spacing="4" fill="#e6c88a" opacity="0">BRASIL</text>
+  <g id="chip1" opacity="0">
+    <rect x="565" y="200" width="300" height="64" rx="32" fill="rgba(10,10,10,.6)" stroke="#c9a45c" stroke-width="2"/>
+    <text x="715" y="242" text-anchor="middle" font-family="Inter" font-weight="600" font-size="30" fill="#c9a45c">1º de 40 países</text>
+  </g>
+  <!-- chave da direita: juro real -->
+  <g id="chaveD" opacity="0">
+    <path d="M558 220 H570 V578 H558" fill="none" stroke="#e6c88a" stroke-width="3"/>
+    <text x="596" y="390" font-family="Fraunces,serif" font-size="60" fill="#e6c88a">juro real</text>
+    <text x="598" y="436" font-family="Inter" font-size="28" fill="#cfc6b6">o que fica acima</text>
+    <text x="598" y="472" font-family="Inter" font-size="28" fill="#cfc6b6">da inflação</text>
+  </g>
+  <!-- ranking (linhas horizontais) -->
+  <g id="rank" opacity="0">
+    <g font-family="Inter" font-weight="700" font-size="36" text-anchor="end">
+      <text id="n0" x="190" y="78" fill="#e6c88a">Brasil</text>
+      <text id="n1" x="190" y="183" fill="#cfc6b6">Turquia</text>
+      <text id="n2" x="190" y="288" fill="#cfc6b6">Argentina</text>
+      <text id="n3" x="190" y="393" fill="#cfc6b6">Rússia</text>
+    </g>
+    <rect id="r1" x="210" y="135" width="0" height="72" rx="8" fill="#6b5d44"/>
+    <rect id="r2" x="210" y="240" width="0" height="72" rx="8" fill="#6b5d44"/>
+    <rect id="r3" x="210" y="345" width="0" height="72" rx="8" fill="#6b5d44"/>
+    <g font-family="Fraunces,serif" font-size="40">
+      <text id="v0" x="784" y="80" fill="#e6c88a">9,05%</text>
+      <text id="v1" x="704" y="185" fill="#f1e8d8">7,77%</text>
+      <text id="v2" x="645" y="290" fill="#f1e8d8">6,80%</text>
+      <text id="v3" x="630" y="395" fill="#f1e8d8">6,57%</text>
+    </g>
+    <text id="outros" x="320" y="490" font-family="Inter" font-weight="600" font-size="32" fill="#8f8a82">+ 36 países</text>
+    <line id="media" x1="289" y1="14" x2="289" y2="520" stroke="#e6c88a" stroke-width="4" stroke-dasharray="12 9"/>
+    <g id="mediaTx">
+      <rect x="150" y="540" width="380" height="66" rx="33" fill="rgba(10,10,10,.75)" stroke="#c9a45c" stroke-width="2"/>
+      <text x="340" y="584" text-anchor="middle" font-family="Inter" font-weight="600" font-size="30" fill="#e6c88a">média dos 40 · 1,27%</text>
+    </g>
+  </g>
+</svg>
+
+<!-- 1. GANCHO -->
+<div class="scene" id="gancho">
+  <div class="hud" data-in="fade-up" data-at="@nove-0.2" data-dur=".4" data-out="@oque-0.35">
+    <div class="lbl">Juro real · Brasil</div>
+    <div class="num" style="margin-top:10px"><span data-count="9.05" data-from="0" data-dec="2" data-suf="%" data-at="@nove" data-dur="1.1" style="color:var(--gold2)">0,00%</span></div>
+    <div class="lbl" style="margin-top:14px;font-size:30px;letter-spacing:.14em;color:#f1e8d8" data-in="fade-up" data-at="@acima" data-dur=".35">ao ano, <span class="gold">acima da inflação</span></div>
+  </div>
+  <div class="hud" style="top:360px" data-in="fade-up" data-at="@oque-0.1" data-dur=".35">
+    <div class="say">O que é <span class="gold">juro real</span>?</div>
+  </div>
+</div>
+
+<!-- 2. PEÇA 1 · O QUE É: juro de 1 ano − inflação esperada = juro real -->
+<div class="scene" id="barra">
+  <div class="abs kick" style="left:80px;top:290px" data-in="fade-up" data-at="@barra-0.1">Peça 1 · O que é juro real</div>
+  <div class="hud" style="top:355px" data-in="fade-up" data-at="@barra" data-dur=".35" data-out="@corta-0.3">
+    <div class="say">o juro de mercado<br>de <span class="gold">1 ano</span></div>
+  </div>
+  <div class="hud" style="top:355px" data-in="fade-up" data-at="@corta" data-dur=".35" data-out="@sobra-0.3">
+    <div class="say"><span class="mute">−</span> a inflação <span class="gold">esperada</span> para 12 meses</div>
+  </div>
+  <div class="hud" style="top:355px" data-in="fade-up" data-at="@sobra" data-dur=".35">
+    <div class="say"><span class="mute">=</span> o <span class="gold">juro real</span></div>
+  </div>
+</div>
+
+<!-- 3. PEÇA 2 · O RANKING (Moneyou, 40 países, 4/11/2026) -->
+<div class="scene" id="ranking">
+  <div class="abs kick" style="left:80px;top:290px" data-in="fade-up" data-at="@fila-0.1">Peça 2 · Ranking de 40 países</div>
+  <div class="hud" style="top:355px" data-in="fade-up" data-at="@fila" data-dur=".35" data-out="@br-0.3">
+    <div class="say">40 países <span class="gold">em fila</span></div>
+  </div>
+  <div class="hud" style="top:355px" data-in="fade-up" data-at="@br" data-dur=".35" data-out="@media-0.3">
+    <div class="say">O Brasil <span class="gold">lidera</span>.</div>
+  </div>
+  <div class="hud" style="top:355px" data-in="fade-up" data-at="@media" data-dur=".35">
+    <div class="say">E a média dos 40?</div>
+  </div>
+</div>
+
+<!-- 4. PEÇA 3 · POR QUE TÃO ALTO: Selic 13,75%, meta 3%, teto 4,5%, IPCA 12 meses 4,63% -->
+<div class="scene" id="porque">
+  <div class="abs kick" style="left:80px;top:290px" data-in="fade-up" data-at="@selic-0.1">Peça 3 · Por que tão alto</div>
+  <div class="hud" style="top:345px" data-in="fade-up" data-at="@selic" data-dur=".35" data-out="@meta-0.3">
+    <div class="lbl">Selic</div>
+    <div class="num" style="margin-top:6px"><span data-count="13.75" data-from="10" data-dec="2" data-suf="%" data-at="@selic+0.6" data-dur="1.0" style="color:var(--gold2)">10,00%</span></div>
+  </div>
+  <div class="hud" style="top:355px" data-in="fade-up" data-at="@meta" data-dur=".35">
+    <div class="say">o freio do BC para levar a inflação à <span class="gold">meta</span></div>
+  </div>
+  <div class="abs card" style="left:80px;right:80px;top:660px;height:560px" data-in="fade-up" data-at="@selic+0.2">
+    <svg viewBox="0 0 920 560" style="width:100%;height:100%">
+      <!-- régua 0% a 6%: x = 70 + 130·pct -->
+      <rect x="265" y="250" width="390" height="90" fill="#c9a45c" fill-opacity=".10" data-in="fade" data-at="@tres" data-dur=".4"/>
+      <line x1="70" y1="295" x2="850" y2="295" stroke="#cfc6b6" stroke-opacity=".55" stroke-width="4"/>
+      <g font-family="Inter" font-size="28" fill="#8f8a82" text-anchor="middle">
+        <text x="70" y="390">0%</text><text x="200" y="390">1%</text><text x="330" y="390">2%</text><text x="460" y="390">3%</text><text x="590" y="390">4%</text><text x="720" y="390">5%</text><text x="850" y="390">6%</text>
+      </g>
+      <g stroke="#cfc6b6" stroke-opacity=".55" stroke-width="3">
+        <line x1="70" y1="283" x2="70" y2="307"/><line x1="200" y1="283" x2="200" y2="307"/><line x1="330" y1="283" x2="330" y2="307"/><line x1="460" y1="283" x2="460" y2="307"/><line x1="590" y1="283" x2="590" y2="307"/><line x1="720" y1="283" x2="720" y2="307"/><line x1="850" y1="283" x2="850" y2="307"/>
+      </g>
+      <g data-in="fade" data-at="@tres" data-dur=".35">
+        <line x1="460" y1="230" x2="460" y2="360" stroke="#e6c88a" stroke-width="5"/>
+        <text x="460" y="212" text-anchor="middle" font-family="Fraunces,serif" font-size="46" fill="#e6c88a">meta 3%</text>
+      </g>
+      <g data-in="fade" data-at="@teto-0.1" data-dur=".35">
+        <line x1="655" y1="230" x2="655" y2="360" stroke="#cfc6b6" stroke-width="4" stroke-dasharray="10 8"/>
+        <text x="668" y="212" text-anchor="start" font-family="Inter" font-weight="700" font-size="32" fill="#cfc6b6">teto 4,5%</text>
+      </g>
+      <!-- marcador: inflação em 12 meses (IPCA até outubro, 4,63%) -->
+      <g id="mk" opacity="0">
+        <line id="mkL" x1="460" y1="295" x2="460" y2="455" stroke="#f1e8d8" stroke-width="3"/>
+        <circle id="mkC" cx="460" cy="295" r="18" fill="#f6eedf"/>
+        <text id="mkT" x="460" y="500" text-anchor="middle" font-family="Fraunces,serif" font-size="44" fill="#f6eedf">4,63%</text>
+        <text id="mkS" x="460" y="540" text-anchor="middle" font-family="Inter" font-size="26" fill="#a9a39a">IPCA em 12 meses</text>
+      </g>
+      <text x="460" y="90" text-anchor="middle" font-family="Inter" font-weight="600" font-size="28" letter-spacing="4" fill="#8f8a82">INFLAÇÃO × META</text>
+    </svg>
+  </div>
+</div>
+
+<!-- 5. NA PRÁTICA: duas pontas (quem toma crédito × quem empresta) -->
+<div class="scene" id="pontas">
+  <div class="abs kick" style="left:80px;top:290px" data-in="fade-up" data-at="@pontas-0.1">Na prática</div>
+  <div class="hud" style="top:355px" data-in="fade-up" data-at="@pontas" data-dur=".4">
+    <div class="say">Juro real alto tem <span class="gold">duas pontas</span>.</div>
+  </div>
+  <div class="abs card" style="left:80px;right:80px;top:640px;height:600px" data-in="fade-up" data-at="@pontas+0.1">
+    <svg class="abs" style="left:0;top:0;width:920px;height:600px" viewBox="0 0 920 600">
+      <!-- barra central (o mesmo pedaço dourado) -->
+      <rect id="pb" x="430" y="120" width="60" height="300" rx="8" fill="#c9a45c"/>
+      <text x="460" y="470" text-anchor="middle" font-family="Fraunces,serif" font-size="40" fill="#e6c88a">juro real</text>
+      <path d="M415 220 H330" stroke="#cfc6b6" stroke-width="5" stroke-linecap="round" fill="none" data-in="draw" data-at="@toma" data-dur=".5"/>
+      <path d="M342 204 L326 220 L342 236" stroke="#cfc6b6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" data-in="fade" data-at="@toma+0.4" data-dur=".2"/>
+      <path d="M505 220 H590" stroke="#e6c88a" stroke-width="5" stroke-linecap="round" fill="none" data-in="draw" data-at="@empresta" data-dur=".5"/>
+      <path d="M578 204 L594 220 L578 236" stroke="#e6c88a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" data-in="fade" data-at="@empresta+0.4" data-dur=".2"/>
+    </svg>
+    <div class="abs lbl" style="left:0px;width:400px;top:34px;text-align:center;font-size:22px;letter-spacing:.2em" data-in="fade" data-at="@toma">quem toma crédito</div>
+    <div class="abs" style="left:20px;top:90px;width:165px;height:290px" data-in="fade-up" data-at="@empresa-0.1"><div style="width:100%;height:100%" data-float="5" data-persona='{"tipo":"empresario","pele":"#c99a72","cabelo":"#3a2a1c"}'></div></div>
+    <div class="abs" style="left:180px;top:90px;width:165px;height:290px" data-in="fade-up" data-at="@produtor-0.1"><div style="width:100%;height:100%" data-float="5" data-persona='{"tipo":"produtor","pele":"#d1a882","cabelo":"#4a3322"}'></div></div>
+    <div class="abs" style="left:10px;width:350px;top:420px;text-align:center" data-in="pop" data-at="@caro" data-dur=".4"><span class="chip" style="font-size:30px;color:#f1e8d8;border-color:#cfc6b6">crédito mais caro</span></div>
+    <div class="abs lbl" style="left:570px;width:330px;top:34px;text-align:center;font-size:22px;color:#e6c88a" data-in="fade" data-at="@empresta">quem empresta</div>
+    <div class="abs" style="left:650px;top:90px;width:175px;height:290px" data-in="fade-up" data-at="@empresta-0.1"><div style="width:100%;height:100%" data-float="5" data-persona='{"tipo":"investidor","pele":"#d8b08a","cabelo":"#5a3a22","terno":"#2b3340"}'></div></div>
+    <div class="abs" style="left:560px;width:350px;top:405px;text-align:center" data-in="pop" data-at="@vira" data-dur=".4"><span class="chip" style="font-size:28px;line-height:1.25">remuneração acima<br>da inflação</span></div>
+  </div>
+</div>
+
+<!-- 6. PRÓXIMO PASSO: Copom 9/12 -->
+<div class="scene" id="copom">
+  <div class="abs kick" style="left:80px;top:290px" data-in="fade-up" data-at="@dia-0.1">Próxima decisão</div>
+  <div class="hud" style="top:355px" data-in="fade-up" data-at="@dia" data-dur=".35">
+    <div class="say">O Copom decide <span class="gold">de novo</span>.</div>
+  </div>
+  <div class="abs card" style="left:330px;width:420px;top:640px;height:480px;overflow:hidden" data-in="pop" data-at="@dia+0.5" data-dur=".5">
+    <div style="height:110px;background:#c9a45c;color:#14120e;font-weight:800;font-size:52px;letter-spacing:.2em;text-align:center;line-height:110px">DEZ</div>
+    <div class="serif" style="text-align:center;font-size:250px;line-height:300px;color:#f6eedf">9</div>
+  </div>
+  <div class="abs" style="left:0;right:0;top:1160px;text-align:center" data-in="fade-up" data-at="@dia+1.2" data-dur=".4"><span class="chip">última reunião do ano · Selic</span></div>
+</div>
+
+<!-- 7. CTA -->
+<div class="scene" id="cta">
+  <div class="hud" style="text-align:center;top:320px">
+    <div class="lbl" style="color:var(--gold)" data-in="fade-up" data-at="@cta" data-dur=".35">No seu caso</div>
+    <div class="say" style="margin-top:22px;font-size:70px" data-in="fade-up" data-at="@cta+0.4" data-dur=".4">o juro real pesa mais…</div>
+  </div>
+  <div class="abs" style="left:0;right:0;top:560px;display:flex;justify-content:center;gap:36px">
+    <div class="btn card" data-in="pop" data-at="@caixa" data-dur=".4"><span style="color:#f1e8d8">no caixa</span></div>
+    <div class="btn card" data-in="pop" data-at="@patri" data-dur=".4"><span class="gold">no patrimônio</span></div>
+  </div>
+  <div class="abs" style="left:0;right:0;top:770px;text-align:center" data-in="pop" data-at="@patri+1.2" data-dur=".45"><span class="chip" style="font-size:34px;padding:14px 36px">Comenta aí ↓</span></div>
+  <div class="abs" style="left:80px;right:80px;top:910px;text-align:center" data-in="fade-up" data-at="@patri+1.6" data-dur=".5">
+    <div class="serif" style="font-size:50px">Tiago Acordi <span class="gold" style="font-size:36px;margin-left:14px">@tiagoassessorxp</span></div>
+    <div class="tagp" style="font-size:19px;margin-top:10px">Assessor Alta Renda da XP Investimentos</div>
+    <div class="mute" style="font-size:21px;line-height:1.45;margin-top:18px">Conteúdo informativo. Não é recomendação de investimento.<br>Fontes: ranking de juros reais da Moneyou (40 países, 4/11/2026,<br>via Agência Brasil); Banco Central (Selic 13,75%; meta 3%, teto 4,5%);<br>IBGE (IPCA, 4,63% em 12 meses até out/2026).</div>
+  </div>
+</div>
+
+</div>
+<script>
+document.querySelectorAll('[data-persona]').forEach(el => { el.innerHTML = persona(JSON.parse(el.dataset.persona)); });
+(function () {
+  const lin = (t, t0, d) => Math.max(0, Math.min(1, (t - t0) / d));
+  const $ = id => document.getElementById(id);
+  const mix = (a, b, k) => a + (b - a) * k;
+  const S = 40;                 // vertical: 40 px por ponto percentual
+  const H = 9.05 * S;           // 362 px: o juro real do Brasil
+  const HI = 200;               // inflação esperada (desenho proporcional, sem número na tela)
+  const X = 61.9;               // ranking: px por ponto percentual (9,05% = 560 px)
+  function rect(el, x, y, w, h) { el.setAttribute('x', x); el.setAttribute('y', y); el.setAttribute('width', Math.max(0, w)); el.setAttribute('height', Math.max(0, h)); }
+  window.onSeek = function (t) {
+    // ---- gancho: a barra dourada sobe
+    const kUp = ease(lin(t, cue('nove'), 1.1));
+    // ---- peça 1: a barra vira o juro de 1 ano (sobe 200 px e aparece a inflação embaixo)
+    const kNom = ease(lin(t, cue('barra') - 0.1, 0.9));
+    const kCut = ease(lin(t, cue('corta') + 0.45, 0.9));      // a inflação sai para a esquerda
+    const kDrop = ease(lin(t, cue('sobra') - 0.05, 0.7));     // o dourado desce até a base
+    // ---- peça 2: o dourado deita e vira a 1ª linha do ranking
+    const kRank = ease(lin(t, cue('fila') - 0.1, 1.1));
+    // barra dourada
+    let gx = 385, gw = 150, gh = H * kUp, gy = 580 - gh;
+    gy -= HI * kNom * (1 - kDrop);
+    const rx = 210, ry = 30, rw = 9.05 * X, rh = 72;
+    rect($('G'), mix(gx, rx, kRank), mix(gy, ry, kRank), mix(gw, rw, kRank), mix(gh, rh, kRank));
+    // inflação esperada (cinza)
+    const grH = HI * kNom;
+    rect($('GR'), 385 - 265 * kCut, 380 + 200 * (1 - kNom), 150, grH);
+    $('GR').setAttribute('opacity', (1 - 0.55 * kCut) * (1 - kRank));
+    $('grTx').setAttribute('opacity', lin(t, cue('corta') + 1.0, 0.4) * (1 - kRank));
+    $('gBr').setAttribute('opacity', lin(t, cue('nove') + 0.4, 0.4) * (1 - lin(t, cue('barra') - 0.2, 0.3)));
+    $('chip1').setAttribute('opacity', lin(t, cue('mundo'), 0.35) * (1 - lin(t, cue('oque') - 0.2, 0.3)));
+    $('chaveE').setAttribute('opacity', lin(t, cue('barra') + 0.5, 0.4) * (1 - lin(t, cue('corta') + 0.2, 0.3)));
+    $('corte').setAttribute('opacity', lin(t, cue('corta'), 0.25) * (1 - lin(t, cue('corta') + 1.2, 0.3)));
+    $('chaveD').setAttribute('opacity', lin(t, cue('dourado'), 0.4) * (1 - lin(t, cue('fila') - 0.2, 0.3)));
+    $('grade').setAttribute('opacity', 1 - kRank);
+    // ranking
+    $('rank').setAttribute('opacity', lin(t, cue('fila') + 0.4, 0.4));
+    const cues = ['br', 'tur', 'arg', 'rus'], vals = [9.05, 7.77, 6.80, 6.57];
+    for (let i = 0; i < 4; i++) {
+      const k = lin(t, cue(cues[i]) - 0.1, 0.35);
+      $('n' + i).setAttribute('opacity', k);
+      $('v' + i).setAttribute('opacity', lin(t, cue(cues[i]) + 0.3, 0.3));
+      if (i > 0) rect($('r' + i), 210, 30 + 105 * i, vals[i] * X * ease(lin(t, cue(cues[i]) - 0.1, 0.6)), 72);
+    }
+    $('outros').setAttribute('opacity', lin(t, cue('media') - 0.1, 0.4));
+    const kM = ease(lin(t, cue('media') + 0.1, 0.7));
+    $('media').setAttribute('y2', 14 + 506 * kM); $('media').setAttribute('opacity', kM > 0 ? 1 : 0);
+    $('mediaTx').setAttribute('opacity', lin(t, cue('um'), 0.3));
+    // o mundo sai quando começa a peça 3
+    $('mundo').style.opacity = 1 - lin(t, cue('selic') - 0.45, 0.35);
+    // ---- peça 3: inflação sai da meta (3%) e passa do teto (4,63%)
+    const kMk = ease(lin(t, cue('teto') + 0.1, 1.1)), px = 70 + 130 * mix(3, 4.63, kMk);
+    $('mk').setAttribute('opacity', lin(t, cue('teto'), 0.25));
+    ['mkL'].forEach(id => { $(id).setAttribute('x1', px); $(id).setAttribute('x2', px); });
+    $('mkC').setAttribute('cx', px); $('mkT').setAttribute('x', px); $('mkS').setAttribute('x', px);
+    $('mkT').setAttribute('opacity', lin(t, cue('quatro'), 0.3)); $('mkS').setAttribute('opacity', lin(t, cue('quatro'), 0.3));
+    // ---- pontas: a barra central "respira"
+    const pb = 300 * ease(lin(t, cue('pontas'), 0.8));
+    rect($('pb'), 430, 420 - pb, 60, pb);
+  };
+})();
+</script>
+</body></html>
