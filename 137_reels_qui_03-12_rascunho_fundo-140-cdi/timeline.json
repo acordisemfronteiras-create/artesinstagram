@@ -1,0 +1,142 @@
+{
+ "cenas": [
+  {
+   "id": "gancho",
+   "ini": 0.0,
+   "fim": 10.672
+  },
+  {
+   "id": "trava",
+   "ini": 10.672,
+   "fim": 23.486
+  },
+  {
+   "id": "fundo",
+   "ini": 23.486,
+   "fim": 38.787
+  },
+  {
+   "id": "conta",
+   "ini": 38.787,
+   "fim": 45.794
+  },
+  {
+   "id": "cuidados",
+   "ini": 45.794,
+   "fim": 55.973
+  },
+  {
+   "id": "cta",
+   "ini": 55.973,
+   "fim": 62.118
+  }
+ ],
+ "legendas": [
+  {
+   "cena": "gancho",
+   "ini": 0.45,
+   "fim": 3.01,
+   "texto": "R$ 150 mil, por três meses."
+  },
+  {
+   "cena": "gancho",
+   "ini": 3.17,
+   "fim": 8.079,
+   "texto": "Numa aplicação, rendem R$ 6,8 mil. Na outra, R$ 3,8 mil."
+  },
+  {
+   "cena": "gancho",
+   "ini": 8.239,
+   "fim": 10.497,
+   "texto": "A diferença está em dois detalhes."
+  },
+  {
+   "cena": "trava",
+   "ini": 10.847,
+   "fim": 15.253,
+   "texto": "Muito CDB promocional paga uma taxa maior, mas só até R$ 5 mil."
+  },
+  {
+   "cena": "trava",
+   "ini": 15.413,
+   "fim": 18.82,
+   "texto": "O resto, 100% do CDI, e com imposto de renda."
+  },
+  {
+   "cena": "trava",
+   "ini": 18.98,
+   "fim": 23.311,
+   "texto": "Em R$ 150 mil, a taxa turbinada soma uns R$ 25."
+  },
+  {
+   "cena": "fundo",
+   "ini": 23.661,
+   "fim": 29.379,
+   "texto": "A XP abriu, para clientes novos, um fundo com retorno-alvo de 140% do CDI."
+  },
+  {
+   "cena": "fundo",
+   "ini": 29.539,
+   "fim": 34.304,
+   "texto": "No valor todo, até R$ 150 mil, e isento de imposto para pessoa física."
+  },
+  {
+   "cena": "fundo",
+   "ini": 34.464,
+   "fim": 38.612,
+   "texto": "Num CDB com imposto, seria como 180% do CDI."
+  },
+  {
+   "cena": "conta",
+   "ini": 38.962,
+   "fim": 45.619,
+   "texto": "Se o alvo for atingido, o fundo entrega R$ 6.870. O CDB, R$ 3.804."
+  },
+  {
+   "cena": "cuidados",
+   "ini": 45.969,
+   "fim": 51.47,
+   "texto": "Agora, os cuidados: retorno-alvo não é garantia, fundo não tem FGC e tem risco de crédito."
+  },
+  {
+   "cena": "cuidados",
+   "ini": 51.63,
+   "fim": 55.798,
+   "texto": "E o alvo de 140% vale até 1º de março. Depois, cai."
+  },
+  {
+   "cena": "cta",
+   "ini": 56.148,
+   "fim": 60.518,
+   "texto": "Você sabia que a taxa turbinada só vale até R$ 5 mil? Comenta sim ou não."
+  }
+ ],
+ "cues": {
+  "cento": 0.45,
+  "a": 3.17,
+  "b": 6.01,
+  "dois": 8.239,
+  "trava": 10.847,
+  "cinco": 13.467,
+  "resto": 15.413,
+  "ir": 17.733,
+  "quase": 18.98,
+  "xp": 23.661,
+  "alvo": 26.721,
+  "todo": 29.539,
+  "isento": 31.799,
+  "equiv": 34.464,
+  "se": 38.962,
+  "seis": 40.242,
+  "tres": 43.202,
+  "agora": 45.969,
+  "garantia": 47.229,
+  "fgc": 48.929,
+  "credito": 50.109,
+  "marco": 51.63,
+  "depois": 54.91,
+  "cta": 56.148,
+  "resp": 59.408
+ },
+ "duracao": 62.118
+}

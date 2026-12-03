@@ -1,0 +1,209 @@
+{
+ "titulo": "R$ 150 mil por 3 meses: taxa turbinada até R$ 5 mil × fundo com retorno-alvo de 140% do CDI",
+ "kicker": "Entenda em 1 minuto",
+ "formato": "personas",
+ "conceito": "Uma grade de 150 moedas (cada uma R$ 1 mil): na oferta comum, só 5 ficam douradas (taxa turbinada) e o resto rende 100% do CDI com IR; no fundo da campanha, as 150 viram douradas, isentas; as barras do líquido fecham a conta e um cartão de cuidados lembra que alvo não é garantia.",
+ "voz": {
+  "motor": "kokoro",
+  "nome": "pm_alex",
+  "velocidade": 1.06
+ },
+ "exemplo": "Ilustrativo: R$ 150.000 por 3 meses (63 dias úteis), CDI 13,65% a.a. (Selic 13,75% − 0,10). Fundo: retorno-alvo de 140% do CDI, IR 0% para PF (Lei 12.431) → R$ 6.870 se o alvo for atingido. CDB com trava (hipótese): 120% do CDI até R$ 5 mil e 100% no restante, IR 22,5% → bruto R$ 4.909, IR R$ 1.105, líquido R$ 3.804 (100% do CDI em tudo: R$ 3.779; a trava soma R$ 25). Equivalência: 140% isento ≈ 181% do CDI tributado a 22,5% (1,40 / 0,775).",
+ "fontes": [
+  "Campanha 'Fundo Promo Novos Clientes' (XP): retorno-alvo de até 140% do CDI por até 3 meses; mínimo R$ 50.000, máximo R$ 150.000; isenção de IR para pessoa física; resgate em 1 dia útil; novos clientes ou inativos; sem FGC; 'Retorno-alvo não representa promessa ou garantia de rentabilidade': https://lps.xpi.com.br/fundo-promo-novos-clientes/ e https://www.xpi.com.br/?F=2719",
+  "Regulamento do EXPERIENCE V INFRA SÊNIOR RENDA FIXA FIC FI-INFRA RESP LIMITADA (nov/2026): alvo de 140% do CDI até 01/03/2027 (Subclasse Sênior A), depois alvo menor; IR 0% para PF (Lei 12.431/2011), sem garantia de enquadramento; IOF no resgate antes de 30 dias; riscos de crédito, liquidez e descasamento; sem FGC: https://lps.xpi.com.br/wp-content/uploads/sites/36/2026/11/DOC_REGUL_99530_208307_2026_11.pdf",
+  "Selic 13,75% (Copom, 4/11/2026): https://investnews.com.br/investimentos/copom-mantem-selic-em-1375-ano/",
+  "IR regressivo da renda fixa (22,5% até 180 dias): https://www.topinvest.com.br/blog/operacoes-compromissadas/",
+  "Oferta comum de CDB com taxa maior até R$ 5 mil e 100% do CDI no restante: hipótese passada pelo Tiago (3/12/2026); a taxa de 120% sobre os R$ 5 mil foi assumida por nós"
+ ],
+ "cenas": [
+  {
+   "id": "gancho",
+   "falas": [
+    {
+     "fala": "{cento} Cento e cinquenta mil reais, por três meses.",
+     "legenda": "R$ 150 mil, por três meses."
+    },
+    {
+     "fala": "{a} Numa aplicação, rendem seis mil e oitocentos. {b} Na outra, três mil e oitocentos.",
+     "legenda": "Numa aplicação, rendem R$ 6,8 mil. Na outra, R$ 3,8 mil."
+    },
+    {
+     "fala": "{dois} A diferença está em dois detalhes.",
+     "legenda": "A diferença está em dois detalhes."
+    }
+   ]
+  },
+  {
+   "id": "trava",
+   "falas": [
+    {
+     "fala": "{trava} Muito CDB promocional paga uma taxa maior, {cinco} mas só até cinco mil reais.",
+     "legenda": "Muito CDB promocional paga uma taxa maior, mas só até R$ 5 mil."
+    },
+    {
+     "fala": "{resto} O resto, cem por cento do C D I, {ir} e com imposto de renda.",
+     "legenda": "O resto, 100% do CDI, e com imposto de renda."
+    },
+    {
+     "fala": "{quase} Em cento e cinquenta mil, a taxa turbinada soma uns vinte e cinco reais.",
+     "legenda": "Em R$ 150 mil, a taxa turbinada soma uns R$ 25."
+    }
+   ]
+  },
+  {
+   "id": "fundo",
+   "falas": [
+    {
+     "fala": "{xp} A XP abriu, para clientes novos, um fundo com retorno-alvo {alvo} de cento e quarenta por cento do C D I.",
+     "legenda": "A XP abriu, para clientes novos, um fundo com retorno-alvo de 140% do CDI."
+    },
+    {
+     "fala": "{todo} No valor todo, até cento e cinquenta mil, {isento} e isento de imposto para pessoa física.",
+     "legenda": "No valor todo, até R$ 150 mil, e isento de imposto para pessoa física."
+    },
+    {
+     "fala": "{equiv} Num CDB com imposto, seria como cento e oitenta por cento do C D I.",
+     "legenda": "Num CDB com imposto, seria como 180% do CDI."
+    }
+   ]
+  },
+  {
+   "id": "conta",
+   "falas": [
+    {
+     "fala": "{se} Se o alvo for atingido, {seis} o fundo entrega seis mil, oitocentos e setenta. {tres} O CDB, três mil, oitocentos e quatro.",
+     "legenda": "Se o alvo for atingido, o fundo entrega R$ 6.870. O CDB, R$ 3.804."
+    }
+   ]
+  },
+  {
+   "id": "cuidados",
+   "falas": [
+    {
+     "fala": "{agora} Agora, os cuidados: {garantia} retorno-alvo não é garantia, {fgc} fundo não tem FGC {credito} e tem risco de crédito.",
+     "legenda": "Agora, os cuidados: retorno-alvo não é garantia, fundo não tem FGC e tem risco de crédito."
+    },
+    {
+     "fala": "{marco} E o alvo de cento e quarenta vale até primeiro de março. {depois} Depois, cai.",
+     "legenda": "E o alvo de 140% vale até 1º de março. Depois, cai."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "falas": [
+    {
+     "fala": "{cta} Você sabia que a taxa turbinada só vale até cinco mil? {resp} Comenta sim ou não.",
+     "legenda": "Você sabia que a taxa turbinada só vale até R$ 5 mil? Comenta sim ou não."
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "em": "@cento-0.05",
+   "tipo": "riser",
+   "ganho": 0.5
+  },
+  {
+   "em": "@cento",
+   "tipo": "impacto",
+   "ganho": 0.7
+  },
+  {
+   "em": "@a",
+   "tipo": "pop"
+  },
+  {
+   "em": "@b",
+   "tipo": "pop"
+  },
+  {
+   "em": "@dois",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@trava",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@cinco",
+   "tipo": "brilho",
+   "ganho": 0.6
+  },
+  {
+   "em": "@ir",
+   "tipo": "tique"
+  },
+  {
+   "em": "@quase",
+   "tipo": "pop"
+  },
+  {
+   "em": "@xp",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@alvo",
+   "tipo": "impacto",
+   "ganho": 0.6
+  },
+  {
+   "em": "@todo",
+   "tipo": "varredura",
+   "ganho": 0.6
+  },
+  {
+   "em": "@isento",
+   "tipo": "brilho",
+   "ganho": 0.7
+  },
+  {
+   "em": "@equiv",
+   "tipo": "pop"
+  },
+  {
+   "em": "@se",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@seis",
+   "tipo": "contagem",
+   "ganho": 0.6
+  },
+  {
+   "em": "@tres",
+   "tipo": "contagem",
+   "ganho": 0.6
+  },
+  {
+   "em": "@agora",
+   "tipo": "bip",
+   "ganho": 0.6
+  },
+  {
+   "em": "@fgc",
+   "tipo": "tique"
+  },
+  {
+   "em": "@credito",
+   "tipo": "tique"
+  },
+  {
+   "em": "@depois",
+   "tipo": "pop"
+  },
+  {
+   "em": "@cta",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@resp+0.9",
+   "tipo": "pop"
+  }
+ ],
+ "ritmo": {
+  "final": 1.6
+ }
+}
