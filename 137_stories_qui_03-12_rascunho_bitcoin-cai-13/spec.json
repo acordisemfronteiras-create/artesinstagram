@@ -1,0 +1,14 @@
+{
+ "kicker": "Cripto · Agora",
+ "date": "03.12.2026",
+ "tag": "Urgente",
+ "headline_html": "Bitcoin desaba<br><em>mais de 13%</em>.",
+ "sub": "Agência de segurança dos EUA (NSA) pede migração acelerada para criptografia pós-quântica. Nota conjunta diz não haver ameaça imediata.",
+ "cells": [
+  {"label": "Bitcoin pela manhã", "value": "US$ 52 mil", "arrow": "↓", "note": "−13,3% em 24h, às 9h24"},
+  {"label": "Menor nível", "value": "desde 2024", "note": "mínima em mais de dois anos"},
+  {"label": "Liquidações", "value": "~US$ 2 bi", "note": "apostas alavancadas, em 24h"},
+  {"label": "Alerta da NSA", "value": "02/12", "note": "migração pós-quântica já"}
+ ],
+ "source": "Exame, InfoMoney, The Block, Euronews"
+}
