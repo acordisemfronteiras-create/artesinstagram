@@ -1,0 +1,9 @@
+{"kicker":"Atividade · Indústria","date":"03.12.2026","tag":"Urgente",
+"headline_html":"Indústria recua <em>0,2%</em> em outubro, 3ª queda seguida.",
+"sub":"A produção contrariou a expectativa de alta e reforça o quadro de desaceleração após o PIB negativo.",
+"cells":[
+ {"label":"Outubro","value":"−0,2%","arrow":"↓","note":"ante setembro"},
+ {"label":"Ante out. 2025","value":"−2,8%","arrow":"↓","note":"comparação anual"},
+ {"label":"Setembro","value":"−0,8%","note":"agosto também teve queda"},
+ {"label":"Copom e Fed","value":"8 e 9.12","note":"Selic hoje em 13,75%"}],
+"source":"IBGE, Reuters, Metrópoles"}
