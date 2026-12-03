@@ -1,0 +1,232 @@
+{
+ "titulo": "Caixa parado por poucos dias: CDB ou compromissada?",
+ "kicker": "Entenda em 1 minuto",
+ "formato": "personas",
+ "conceito": "Uma moeda dourada viaja do inquilino para a imobiliária e fica parada alguns dias antes de chegar ao dono; nesses dias, a linha do IOF (96% no dia 1, 0% no dia 30) come o rendimento do CDB, enquanto a compromissada com lastro de IOF zero não paga; as duas barras do exemplo (R$ 2 mi, 10 dias) mostram a diferença, e a conta vira no 23º dia.",
+ "voz": {
+  "motor": "kokoro",
+  "nome": "pm_alex",
+  "velocidade": 1.06
+ },
+ "exemplo": "Ilustrativo, com as premissas do vídeo de referência: R$ 2.000.000 por 10 dias corridos (8 dias úteis), CDI 13,65% a.a. (Selic 13,75% − 0,10), CDB a 104% do CDI com IOF de 66% (dia 10) e compromissada a 80% do CDI com lastro de IOF zero; IR de 22,5% (até 180 dias) sobre o rendimento menos o IOF, igual nos dois. CDB: bruto R$ 8.467, IOF R$ 5.588, IR R$ 648, líquido R$ 2.231. Compromissada: bruto R$ 6.510, IR R$ 1.465, líquido R$ 5.045. Ponto de virada: 1,04 × (1 − IOF) > 0,80 a partir do dia 23 (IOF 23%).",
+ "fontes": [
+  "Decreto 6.306/2007 (IOF), art. 32: 1% ao dia limitado ao rendimento, conforme a tabela do Anexo (dia 1: 96%; dia 10: 66%; dia 23: 23%; dia 30: 0%); §1º, I (renda fixa) e III (compromissadas com debêntures do mesmo grupo pagam a tabela); §2º, V e VI (alíquota zero para LCA, CRA, CDCA, debêntures, CRI e Letras Financeiras): https://planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/D6306compilado.htm",
+  "Tabela regressiva do IOF (mesmos valores do Anexo): https://valorfinal.com.br/tabela-iof-renda-fixa",
+  "IOF em compromissadas depende do lastro (alíquota zero para LF, LCA, debêntures, CRA, CRI; demais lastros pagam a tabela até 30 dias): Target Invest: https://targetinvest.com.br/empresas/o-que-e-uma-operacao-compromissada/ e Meelion: https://www.meelion.com/blog/educacao-financeira/operacoes-compromissadas-lastro-iof-e-por-que-nao-e-cdb/",
+  "IR regressivo 22,5% até 180 dias e IOF sobre compromissadas abaixo de 30 dias: TopInvest: https://www.topinvest.com.br/blog/operacoes-compromissadas/",
+  "Selic 13,75% (Copom, 4/11/2026): https://investnews.com.br/investimentos/copom-mantem-selic-em-1375-ano/",
+  "Exemplo (R$ 2 mi, 104% x 80% do CDI, imobiliária) a partir do vídeo de referência enviado pelo Tiago em 3/12/2026; contas refeitas por nós"
+ ],
+ "cenas": [
+  {
+   "id": "gancho",
+   "falas": [
+    {
+     "fala": "{dois} Dois milhões parados dez dias no caixa.",
+     "legenda": "R$ 2 milhões parados 10 dias no caixa."
+    },
+    {
+     "fala": "{cdb} No CDB, rendem dois mil e duzentos. {comp} Na compromissada, cinco mil.",
+     "legenda": "No CDB, rendem R$ 2,2 mil. Na compromissada, R$ 5 mil."
+    },
+    {
+     "fala": "{menor} Com taxa menor. {porque} Por quê?",
+     "legenda": "Com taxa menor. Por quê?"
+    }
+   ]
+  },
+  {
+   "id": "caixa",
+   "falas": [
+    {
+     "fala": "{imob} Pensa numa imobiliária. {inquilino} Recebe o aluguel do inquilino {repassa} e repassa ao dono dias depois.",
+     "legenda": "Pensa numa imobiliária. Recebe o aluguel do inquilino e repassa ao dono dias depois."
+    },
+    {
+     "fala": "{passagem} Dinheiro de passagem.",
+     "legenda": "Dinheiro de passagem."
+    }
+   ]
+  },
+  {
+   "id": "iof",
+   "falas": [
+    {
+     "fala": "{iof} No CDB, quem resgata antes de trinta dias paga IOF.",
+     "legenda": "No CDB, quem resgata antes de 30 dias paga IOF."
+    },
+    {
+     "fala": "{dia1} No primeiro dia, ele leva noventa e seis por cento do rendimento. {dez} No décimo, ainda sessenta e seis. {zero} Zera no dia trinta.",
+     "legenda": "No primeiro dia, ele leva 96% do rendimento. No décimo, ainda 66%. Zera no dia 30."
+    }
+   ]
+  },
+  {
+   "id": "lastro",
+   "falas": [
+    {
+     "fala": "{compro} Na compromissada, o banco vende um título {recompra} e promete recomprar.",
+     "legenda": "Na compromissada, o banco vende um título e promete recomprar."
+    },
+    {
+     "fala": "{zerolastro} Se esse título tem IOF zero, como letra financeira, {curto} o resgate curto não paga.",
+     "legenda": "Se esse título tem IOF zero, como letra financeira, o resgate curto não paga."
+    },
+    {
+     "fala": "{publico} Com título público, paga. {olha} Olha o lastro.",
+     "legenda": "Com título público, paga. Olha o lastro."
+    }
+   ]
+  },
+  {
+   "id": "conta",
+   "falas": [
+    {
+     "fala": "{taxas} Na conta: CDB a cento e quatro por cento do C D I, {oitenta} compromissada a oitenta.",
+     "legenda": "Na conta: CDB a 104% do CDI, compromissada a 80%."
+    },
+    {
+     "fala": "{cdbv} Líquido de IOF e imposto, {cdbn} o CDB entrega dois mil, duzentos e trinta e um. {compv} A compromissada, cinco mil e quarenta e cinco.",
+     "legenda": "Líquido de IOF e imposto, o CDB entrega R$ 2.231. A compromissada, R$ 5.045."
+    },
+    {
+     "fala": "{vira} Do dia vinte e três em diante, a conta vira.",
+     "legenda": "Do dia 23 em diante, a conta vira."
+    }
+   ]
+  },
+  {
+   "id": "virada",
+   "falas": [
+    {
+     "fala": "{ouseja} Ou seja: no caixa curto, quem decide não é só a taxa. {prazo} É o prazo.",
+     "legenda": "Ou seja: no caixa curto, quem decide não é só a taxa. É o prazo."
+    }
+   ],
+   "pausa_depois": 1.0
+  },
+  {
+   "id": "cta",
+   "falas": [
+    {
+     "fala": "{cta} Quantos dias o caixa {empresa} da sua empresa fica parado? Comenta.",
+     "legenda": "Quantos dias o caixa da sua empresa fica parado? Comenta."
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "em": "@dois-0.05",
+   "tipo": "riser",
+   "ganho": 0.5
+  },
+  {
+   "em": "@dois",
+   "tipo": "impacto",
+   "ganho": 0.7
+  },
+  {
+   "em": "@cdb",
+   "tipo": "pop"
+  },
+  {
+   "em": "@comp",
+   "tipo": "impacto",
+   "ganho": 0.6
+  },
+  {
+   "em": "@porque",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@imob",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@inquilino+0.3",
+   "tipo": "whoosh",
+   "ganho": 0.6
+  },
+  {
+   "em": "@repassa+0.3",
+   "tipo": "pop"
+  },
+  {
+   "em": "@passagem",
+   "tipo": "tique"
+  },
+  {
+   "em": "@iof",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@dia1",
+   "tipo": "impacto",
+   "ganho": 0.6
+  },
+  {
+   "em": "@dez",
+   "tipo": "pop"
+  },
+  {
+   "em": "@zero",
+   "tipo": "varredura",
+   "ganho": 0.6
+  },
+  {
+   "em": "@recompra",
+   "tipo": "pop"
+  },
+  {
+   "em": "@zerolastro",
+   "tipo": "brilho",
+   "ganho": 0.7
+  },
+  {
+   "em": "@olha",
+   "tipo": "bip",
+   "ganho": 0.6
+  },
+  {
+   "em": "@taxas",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@cdbn",
+   "tipo": "contagem",
+   "ganho": 0.6
+  },
+  {
+   "em": "@compv",
+   "tipo": "contagem",
+   "ganho": 0.6
+  },
+  {
+   "em": "@compv+1.0",
+   "tipo": "impacto",
+   "ganho": 0.6
+  },
+  {
+   "em": "@vira",
+   "tipo": "whoosh",
+   "ganho": 0.8
+  },
+  {
+   "em": "@prazo",
+   "tipo": "brilho",
+   "ganho": 0.8
+  },
+  {
+   "em": "@cta",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@empresa+1.6",
+   "tipo": "pop"
+  }
+ ],
+ "ritmo": {
+  "final": 1.6
+ }
+}

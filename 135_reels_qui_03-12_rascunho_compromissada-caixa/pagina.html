@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_kit_reels/base.css">
+<script src="../_kit_reels/personas.js"></script>
+<script src="../_kit_reels/base.js"></script>
+<style>
+/* Formato B (personas) a partir da referência 03 (palestra sobre caixa de curto prazo):
+   moeda que passa pela imobiliária → linha do IOF que come o rendimento → compromissada e o lastro → barras do exemplo → dia 23 */
+#cap p{font-size:44px;line-height:1.24}
+#cap{top:1345px}
+.lbl{font-size:24px;letter-spacing:.3em;text-transform:uppercase;color:#cfc6b6;font-weight:600}
+.num{font-family:"Fraunces",serif;font-weight:500;font-size:170px;line-height:1.02;letter-spacing:-.02em;color:#f6eedf}
+.say{font-family:"Fraunces",serif;font-weight:500;font-size:74px;line-height:1.08;color:#f6eedf}
+.hud{position:absolute;left:80px;right:80px;top:290px}
+.btn{display:inline-block;border-radius:24px;padding:22px 30px;font-family:"Fraunces",serif;font-size:44px}
+.cap2{font-family:Inter;font-size:26px;color:#a9a39a}
+</style></head>
+<body><div id="stage">
+
+<!-- 1. GANCHO: R$ 2 mi por 10 dias, CDB R$ 2,2 mil × compromissada R$ 5 mil -->
+<div class="scene" id="gancho">
+  <div class="hud" data-in="fade-up" data-at="@dois-0.2" data-dur=".4" data-out="@menor-0.3">
+    <div class="lbl">Caixa parado · 10 dias</div>
+    <div class="num" style="margin-top:10px"><span style="color:var(--gold2)">R$ 2</span> <span style="font-size:96px">milhões</span></div>
+  </div>
+  <div class="hud" style="top:360px" data-in="fade-up" data-at="@menor" data-dur=".35">
+    <div class="say">Com taxa <span class="gold">menor</span>.<br>Por quê?</div>
+  </div>
+  <div class="abs card" style="left:80px;right:80px;top:660px;height:560px" data-in="fade-up" data-at="@cdb-0.4">
+    <svg viewBox="0 0 920 560" style="width:100%;height:100%">
+      <text x="60" y="80" font-family="Inter" font-weight="600" font-size="24" letter-spacing="5" fill="#8f8a82">RENDIMENTO EM 10 DIAS</text>
+      <!-- CDB -->
+      <g data-in="fade" data-at="@cdb-0.1" data-dur=".3">
+        <text x="60" y="170" font-family="Inter" font-weight="700" font-size="40" fill="#f1e8d8">CDB</text>
+        <text x="60" y="210" font-family="Inter" font-size="26" fill="#8f8a82" data-in="fade" data-at="@menor">104% do CDI</text>
+        <rect x="60" y="232" width="800" height="70" rx="10" fill="#1e1c18"/>
+        <rect id="gb1" x="60" y="232" width="0" height="70" rx="10" fill="#8a7f6c"/>
+        <text id="gv1" x="860" y="182" text-anchor="end" font-family="Fraunces,serif" font-size="56" fill="#f1e8d8">R$ 0</text>
+      </g>
+      <!-- Compromissada -->
+      <g data-in="fade" data-at="@comp-0.1" data-dur=".3">
+        <text x="60" y="380" font-family="Inter" font-weight="700" font-size="40" fill="#e6c88a">Compromissada</text>
+        <text x="60" y="420" font-family="Inter" font-size="26" fill="#8f8a82" data-in="fade" data-at="@menor">80% do CDI</text>
+        <rect x="60" y="442" width="800" height="70" rx="10" fill="#1e1c18"/>
+        <rect id="gb2" x="60" y="442" width="0" height="70" rx="10" fill="#c9a45c"/>
+        <text id="gv2" x="860" y="392" text-anchor="end" font-family="Fraunces,serif" font-size="56" fill="#e6c88a">R$ 0</text>
+      </g>
+    </svg>
+  </div>
+</div>
+
+<!-- 2. CAIXA DE PASSAGEM: inquilino → imobiliária → dono do imóvel -->
+<div class="scene" id="caixa">
+  <div class="abs kick" style="left:80px;top:290px" data-in="fade-up" data-at="@imob-0.1">O caixa de passagem</div>
+  <div class="hud" style="top:355px" data-in="fade-up" data-at="@imob" data-dur=".35" data-out="@passagem-0.3">
+    <div class="say">Pensa numa <span class="gold">imobiliária</span>.</div>
+  </div>
+  <div class="hud" style="top:355px" data-in="fade-up" data-at="@passagem" data-dur=".35">
+    <div class="say">Dinheiro <span class="gold">de passagem</span>.</div>
+  </div>
+  <div class="abs card" style="left:80px;right:80px;top:640px;height:600px" data-in="fade-up" data-at="@imob+0.1">
+    <div class="abs" style="left:20px;top:110px;width:200px;height:310px" data-in="fade-up" data-at="@inquilino-0.2"><div style="width:100%;height:100%" data-float="5" data-persona='{"tipo":"executivo","terno":"#3d4a5c","pele":"#d1a882","cabelo":"#4a3322"}'></div></div>
+    <div class="abs" style="left:700px;top:110px;width:200px;height:310px" data-in="fade-up" data-at="@repassa-0.2"><div style="width:100%;height:100%" data-float="5" data-persona='{"tipo":"investidor","pele":"#c99a72","cabelo":"#3a2a1c","terno":"#2b3340"}'></div></div>
+    <svg class="abs" style="left:0;top:0;width:920px;height:600px" viewBox="0 0 920 600">
+      <!-- imobiliária -->
+      <g data-in="fade-up" data-at="@imob+0.2" data-dur=".5">
+        <path d="M370 420 V230 L460 170 L550 230 V420 Z" fill="#1e1c18" stroke="#c9a45c" stroke-width="4" stroke-linejoin="round"/>
+        <g fill="#c9a45c" fill-opacity=".55"><rect x="398" y="250" width="34" height="34" rx="4"/><rect x="488" y="250" width="34" height="34" rx="4"/><rect x="398" y="310" width="34" height="34" rx="4"/><rect x="488" y="310" width="34" height="34" rx="4"/></g>
+        <rect x="440" y="362" width="40" height="58" rx="4" fill="#c9a45c"/>
+      </g>
+      <g fill="none" stroke="#c9a45c" stroke-opacity=".45" stroke-width="4" stroke-dasharray="10 10" stroke-linecap="round">
+        <path d="M215 300 H360" data-in="draw" data-at="@inquilino" data-dur=".6"/>
+        <path d="M560 300 H705" data-in="draw" data-at="@repassa" data-dur=".6"/>
+      </g>
+      <g font-family="Inter" font-weight="700" font-size="28" text-anchor="middle" fill="#cfc6b6">
+        <text x="120" y="470" data-in="fade" data-at="@inquilino-0.1">inquilino</text>
+        <text x="460" y="470" fill="#e6c88a" data-in="fade" data-at="@imob+0.4">imobiliária</text>
+        <text x="800" y="470" data-in="fade" data-at="@repassa">dono do imóvel</text>
+      </g>
+      <!-- relógio de dias parado -->
+      <g id="dias" opacity="0">
+        <rect x="380" y="500" width="160" height="62" rx="31" fill="rgba(10,10,10,.7)" stroke="#c9a45c" stroke-width="2"/>
+        <text id="diasT" x="460" y="542" text-anchor="middle" font-family="Inter" font-weight="700" font-size="30" fill="#e6c88a">dia 1</text>
+      </g>
+      <!-- a moeda -->
+      <g id="moeda" opacity="0">
+        <circle r="34" fill="#c9a45c"/>
+        <text y="12" text-anchor="middle" font-family="Fraunces,serif" font-size="34" fill="#14120e">R$</text>
+      </g>
+    </svg>
+  </div>
+</div>
+
+<!-- 3. PEÇA 1 · O IOF DO CDB: 96% no dia 1, 66% no dia 10, 0% no dia 30 -->
+<div class="scene" id="iof">
+  <div class="abs kick" style="left:80px;top:290px" data-in="fade-up" data-at="@iof-0.1">Peça 1 · O IOF no resgate do CDB</div>
+  <div class="hud" style="top:355px" data-in="fade-up" data-at="@iof" data-dur=".35" data-out="@dia1-0.3">
+    <div class="say">resgate <span class="gold">antes de 30 dias</span> paga IOF</div>
+  </div>
+  <div class="hud" style="top:345px" data-in="fade-up" data-at="@dia1" data-dur=".35">
+    <div class="lbl"><span id="iofDia">dia 1</span> · o IOF leva</div>
+    <div class="num" style="margin-top:6px"><span id="iofPct" style="color:var(--gold2)">96%</span> <span style="font-size:52px;font-family:Inter;font-weight:600;color:#cfc6b6">do rendimento</span></div>
+  </div>
+  <div class="abs card" style="left:80px;right:80px;top:680px;height:560px" data-in="fade-up" data-at="@iof+0.1">
+    <svg viewBox="0 0 920 560" style="width:100%;height:100%">
+      <!-- eixo: x = 110 + (dia-1)*24.5 ; y = 460 - pct*3.8 -->
+      <g stroke="#c9a45c" stroke-opacity=".08" stroke-width="2"><line x1="110" y1="80" x2="850" y2="80"/><line x1="110" y1="175" x2="850" y2="175"/><line x1="110" y1="270" x2="850" y2="270"/><line x1="110" y1="365" x2="850" y2="365"/></g>
+      <line x1="110" y1="460" x2="850" y2="460" stroke="#cfc6b6" stroke-opacity=".5" stroke-width="3"/>
+      <g font-family="Inter" font-size="26" fill="#8f8a82" text-anchor="end"><text x="92" y="95">100%</text><text x="92" y="285">50%</text><text x="92" y="470">0%</text></g>
+      <g font-family="Inter" font-size="26" fill="#8f8a82" text-anchor="middle"><text x="110" y="505">dia 1</text><text x="330.5" y="505">dia 10</text><text x="820.5" y="505">dia 30</text></g>
+      <path id="area" d="" fill="#c9a45c" fill-opacity=".10"/>
+      <path id="linha" d="" fill="none" stroke="#e6c88a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <g id="pt"><circle r="16" fill="#f6eedf"/><circle r="28" fill="none" stroke="#f6eedf" stroke-opacity=".35" stroke-width="3"/></g>
+      <text x="460" y="545" text-anchor="middle" font-family="Inter" font-weight="600" font-size="22" letter-spacing="4" fill="#6f6a62">TABELA DO IOF · DECRETO 6.306/2007</text>
+    </svg>
+  </div>
+</div>
+
+<!-- 4. PEÇA 2 · A COMPROMISSADA E O LASTRO -->
+<div class="scene" id="lastro">
+  <div class="abs kick" style="left:80px;top:290px" data-in="fade-up" data-at="@compro-0.1">Peça 2 · A compromissada</div>
+  <div class="hud" style="top:355px" data-in="fade-up" data-at="@compro" data-dur=".35" data-out="@zerolastro-0.3">
+    <div class="say">vende um título e <span class="gold">promete recomprar</span></div>
+  </div>
+  <div class="hud" style="top:355px" data-in="fade-up" data-at="@zerolastro" data-dur=".35" data-out="@olha-0.3">
+    <div class="say">o IOF depende do título <span class="gold">por trás</span></div>
+  </div>
+  <div class="hud" style="top:355px" data-in="fade-up" data-at="@olha" data-dur=".35">
+    <div class="say">Olha o <span class="gold">lastro</span>.</div>
+  </div>
+  <div class="abs card" style="left:80px;right:80px;top:660px;height:580px" data-in="fade-up" data-at="@compro+0.1">
+    <div class="abs" style="left:690px;top:40px;width:190px;height:290px" data-in="fade-up" data-at="@compro+0.2"><div style="width:100%;height:100%" data-float="5" data-persona='{"tipo":"empresario","pele":"#c99a72","cabelo":"#3a2a1c"}'></div></div>
+    <svg class="abs" style="left:0;top:0;width:920px;height:580px" viewBox="0 0 920 580">
+      <!-- banco -->
+      <g data-in="fade-up" data-at="@compro+0.1" data-dur=".5">
+        <path d="M60 130 L150 80 L240 130 Z" fill="#1e1c18" stroke="#cfc6b6" stroke-width="4" stroke-linejoin="round"/>
+        <g fill="#cfc6b6" fill-opacity=".7"><rect x="78" y="142" width="18" height="120"/><rect x="118" y="142" width="18" height="120"/><rect x="162" y="142" width="18" height="120"/><rect x="202" y="142" width="18" height="120"/></g>
+        <rect x="55" y="266" width="190" height="20" rx="3" fill="#cfc6b6" fill-opacity=".8"/>
+        <text x="150" y="330" text-anchor="middle" font-family="Inter" font-weight="700" font-size="28" fill="#cfc6b6">banco</text>
+      </g>
+      <text x="785" y="365" text-anchor="middle" font-family="Inter" font-weight="700" font-size="28" fill="#cfc6b6" data-in="fade" data-at="@compro+0.4">empresa</text>
+      <!-- setas -->
+      <g data-in="fade" data-at="@compro+0.6" data-dur=".3">
+        <path d="M265 150 H650" fill="none" stroke="#cfc6b6" stroke-opacity=".55" stroke-width="4" stroke-dasharray="10 9"/>
+        <path d="M636 136 L652 150 L636 164" fill="none" stroke="#cfc6b6" stroke-opacity=".7" stroke-width="4"/>
+        <text x="458" y="132" text-anchor="middle" font-family="Inter" font-size="26" fill="#a9a39a">vende hoje</text>
+      </g>
+      <g data-in="fade" data-at="@recompra" data-dur=".3">
+        <path d="M650 260 H265" fill="none" stroke="#e6c88a" stroke-width="4" stroke-dasharray="10 9"/>
+        <path d="M279 246 L263 260 L279 274" fill="none" stroke="#e6c88a" stroke-width="4"/>
+        <text x="458" y="300" text-anchor="middle" font-family="Inter" font-weight="600" font-size="26" fill="#e6c88a">recompra depois</text>
+      </g>
+      <!-- o título (viaja do banco para a empresa) -->
+      <g id="titulo">
+        <rect x="-70" y="-46" width="140" height="92" rx="10" fill="#f1e8d8"/>
+        <rect x="-50" y="-26" width="100" height="10" rx="5" fill="#14120e" fill-opacity=".35"/>
+        <rect x="-50" y="-6" width="74" height="10" rx="5" fill="#14120e" fill-opacity=".25"/>
+        <rect x="-50" y="14" width="88" height="10" rx="5" fill="#14120e" fill-opacity=".25"/>
+      </g>
+      <!-- os dois lastros -->
+      <g data-in="fade-up" data-at="@zerolastro" data-dur=".4">
+        <rect x="60" y="400" width="390" height="150" rx="18" fill="#1e1c18" stroke="#c9a45c" stroke-width="3"/>
+        <text x="90" y="448" font-family="Inter" font-weight="600" font-size="22" letter-spacing="3" fill="#8f8a82">LASTRO</text>
+        <text x="90" y="492" font-family="Fraunces,serif" font-size="38" fill="#f1e8d8">letra financeira</text>
+        <g data-in="pop" data-at="@curto" data-dur=".4" class="tc"><rect x="90" y="508" width="200" height="34" rx="17" fill="#c9a45c"/><text x="190" y="533" text-anchor="middle" font-family="Inter" font-weight="800" font-size="22" fill="#14120e">IOF ZERO</text></g>
+      </g>
+      <g data-in="fade-up" data-at="@publico" data-dur=".4">
+        <rect x="470" y="400" width="390" height="150" rx="18" fill="#1e1c18" stroke="#5f5a52" stroke-width="3"/>
+        <text x="500" y="448" font-family="Inter" font-weight="600" font-size="22" letter-spacing="3" fill="#8f8a82">LASTRO</text>
+        <text x="500" y="492" font-family="Fraunces,serif" font-size="38" fill="#cfc6b6">título público</text>
+        <g data-in="pop" data-at="@publico+0.5" data-dur=".4" class="tc"><rect x="500" y="508" width="250" height="34" rx="17" fill="none" stroke="#cfc6b6" stroke-width="2"/><text x="625" y="533" text-anchor="middle" font-family="Inter" font-weight="800" font-size="22" fill="#cfc6b6">IOF PELA TABELA</text></g>
+      </g>
+      <rect id="lupa" x="56" y="396" width="398" height="158" rx="20" fill="none" stroke="#e6c88a" stroke-width="6" opacity="0"/>
+    </svg>
+  </div>
+</div>
+
+<!-- 5. A CONTA: R$ 2 mi, 10 dias corridos (8 úteis) -->
+<div class="scene" id="conta">
+  <div class="abs kick" style="left:80px;top:290px" data-in="fade-up" data-at="@taxas-0.1">A conta · R$ 2 milhões por 10 dias</div>
+  <div class="hud" style="top:355px" data-in="fade-up" data-at="@taxas" data-dur=".35" data-out="@cdbv-0.3">
+    <div class="say">104% <span class="mute" style="font-size:52px">×</span> <span class="gold">80%</span> <span style="font-size:48px;font-family:Inter;font-weight:600;color:#cfc6b6">do CDI</span></div>
+  </div>
+  <div class="hud" style="top:355px" data-in="fade-up" data-at="@cdbv" data-dur=".35" data-out="@vira-0.3">
+    <div class="say">líquido de <span class="gold">IOF e IR</span></div>
+  </div>
+  <div class="hud" style="top:355px" data-in="fade-up" data-at="@vira" data-dur=".35">
+    <div class="say">Do dia <span class="gold">23</span> em diante, a conta vira.</div>
+  </div>
+  <div class="abs card" style="left:80px;right:80px;top:660px;height:580px" data-in="fade-up" data-at="@taxas+0.1">
+    <svg viewBox="0 0 920 580" style="width:100%;height:100%">
+      <!-- escala: 0,0898 px por real (R$ 8.467 = 760 px), x0 = 80 -->
+      <text x="80" y="90" font-family="Inter" font-weight="700" font-size="36" fill="#f1e8d8">CDB · 104%</text>
+      <rect id="c1b" x="80" y="112" width="0" height="80" rx="8" fill="#8a7f6c"/>
+      <rect id="c1i" x="80" y="112" width="0" height="80" fill="#3a3630"/>
+      <rect id="c1r" x="80" y="112" width="0" height="80" fill="#5f5a52"/>
+      <text id="c1it" x="0" y="164" text-anchor="middle" font-family="Inter" font-weight="800" font-size="28" fill="#a9a39a" opacity="0">IOF 66%</text>
+      <text id="c1v" x="80" y="250" font-family="Fraunces,serif" font-size="50" fill="#f1e8d8" opacity="0">R$ 2.231</text>
+      <text id="c1s" x="300" y="250" font-family="Inter" font-size="28" fill="#8f8a82" opacity="0">de R$ 8.467 brutos</text>
+
+      <text x="80" y="340" font-family="Inter" font-weight="700" font-size="36" fill="#e6c88a">Compromissada · 80%</text>
+      <rect id="c2b" x="80" y="362" width="0" height="80" rx="8" fill="#c9a45c"/>
+      <rect id="c2r" x="80" y="362" width="0" height="80" fill="#5f5a52"/>
+      <text id="c2v" x="80" y="500" font-family="Fraunces,serif" font-size="50" fill="#e6c88a" opacity="0">R$ 5.045</text>
+      <text id="c2s" x="300" y="500" font-family="Inter" font-size="28" fill="#8f8a82" opacity="0">de R$ 6.510 brutos</text>
+      <text x="80" y="560" font-family="Inter" font-size="22" fill="#6f6a62">Exemplo ilustrativo · CDI 13,65% a.a. · 8 dias úteis · IR 22,5% nos dois</text>
+    </svg>
+  </div>
+</div>
+
+<!-- 6. OU SEJA: é o prazo (linha de 30 dias com a virada no dia 23) -->
+<div class="scene" id="virada">
+  <div class="abs kick" style="left:80px;top:290px" data-in="fade-up" data-at="@ouseja-0.1">Ou seja</div>
+  <div class="hud" style="top:355px" data-in="fade-up" data-at="@ouseja" data-dur=".35" data-out="@prazo-0.3">
+    <div class="say">não é <span class="mute">só</span> a taxa.</div>
+  </div>
+  <div class="hud" style="top:355px" data-in="zoom" data-at="@prazo" data-dur=".4">
+    <div class="say" style="font-size:110px">É o <span class="gold">prazo</span>.</div>
+  </div>
+  <div class="abs card" style="left:80px;right:80px;top:700px;height:500px" data-in="fade-up" data-at="@ouseja+0.1">
+    <svg viewBox="0 0 920 500" style="width:100%;height:100%">
+      <!-- x = 80 + (dia-1)*26.2 -->
+      <rect id="zA" x="80" y="190" width="0" height="90" fill="#c9a45c" fill-opacity=".85"/>
+      <rect id="zB" x="656" y="190" width="0" height="90" fill="#8a7f6c"/>
+      <line x1="80" y1="300" x2="840" y2="300" stroke="#cfc6b6" stroke-opacity=".5" stroke-width="3"/>
+      <g font-family="Inter" font-size="26" fill="#8f8a82" text-anchor="middle"><text x="80" y="340">dia 1</text><text x="840" y="340">dia 30</text></g>
+      <g data-in="fade" data-at="@ouseja+1.4" data-dur=".4">
+        <line x1="656" y1="150" x2="656" y2="320" stroke="#f6eedf" stroke-width="4"/>
+        <text x="656" y="135" text-anchor="middle" font-family="Fraunces,serif" font-size="44" fill="#f6eedf">dia 23</text>
+      </g>
+      <text x="90" y="400" font-family="Inter" font-weight="700" font-size="28" fill="#e6c88a" data-in="fade" data-at="@ouseja+0.9">até o dia 22: compromissada na frente</text>
+      <text x="840" y="450" text-anchor="end" font-family="Inter" font-weight="700" font-size="28" fill="#cfc6b6" data-in="fade" data-at="@ouseja+1.8">do dia 23: CDB na frente</text>
+    </svg>
+  </div>
+</div>
+
+<!-- 7. CTA -->
+<div class="scene" id="cta">
+  <div class="hud" style="text-align:center;top:310px">
+    <div class="lbl" style="color:var(--gold)" data-in="fade-up" data-at="@cta" data-dur=".35">No caixa da sua empresa</div>
+    <div class="say" style="margin-top:22px;font-size:66px" data-in="fade-up" data-at="@cta+0.3" data-dur=".4">quantos dias o dinheiro fica <span class="gold">parado</span>?</div>
+  </div>
+  <div class="abs" style="left:0;right:0;top:590px;display:flex;justify-content:center;gap:22px">
+    <div class="btn card" data-in="pop" data-at="@empresa+0.4" data-dur=".4"><span style="color:#f1e8d8">até 7</span></div>
+    <div class="btn card" data-in="pop" data-at="@empresa+0.7" data-dur=".4"><span class="gold">8 a 22</span></div>
+    <div class="btn card" data-in="pop" data-at="@empresa+1.0" data-dur=".4"><span style="color:#f1e8d8">23 ou mais</span></div>
+  </div>
+  <div class="abs" style="left:0;right:0;top:760px;text-align:center" data-in="pop" data-at="@empresa+1.6" data-dur=".45"><span class="chip" style="font-size:34px;padding:14px 36px">Comenta aí ↓</span></div>
+  <div class="abs" style="left:70px;right:70px;top:900px;text-align:center" data-in="fade-up" data-at="@empresa+2.0" data-dur=".5">
+    <div class="serif" style="font-size:50px">Tiago Acordi <span class="gold" style="font-size:36px;margin-left:14px">@tiagoassessorxp</span></div>
+    <div class="tagp" style="font-size:19px;margin-top:10px">Assessor Alta Renda da XP Investimentos</div>
+    <div class="mute" style="font-size:20px;line-height:1.45;margin-top:18px">Conteúdo informativo. Não é recomendação de investimento.<br>Exemplo ilustrativo, taxas hipotéticas: R$ 2 mi por 10 dias corridos (8 úteis),<br>CDI 13,65% a.a., CDB 104% e compromissada 80% do CDI com lastro de IOF zero,<br>IR 22,5%. Fonte: Decreto 6.306/2007 (IOF, art. 32 e Anexo).</div>
+  </div>
+</div>
+
+</div>
+<script>
+document.querySelectorAll('[data-persona]').forEach(el => { el.innerHTML = persona(JSON.parse(el.dataset.persona)); });
+(function () {
+  const lin = (t, t0, d) => Math.max(0, Math.min(1, (t - t0) / d));
+  const $ = id => document.getElementById(id);
+  const mix = (a, b, k) => a + (b - a) * k;
+  const brl = v => 'R$ ' + Math.round(v).toLocaleString('pt-BR');
+  const W = (el, x, w) => { el.setAttribute('x', x); el.setAttribute('width', Math.max(0, w)); };
+  // tabela do IOF (Decreto 6.306/2007, Anexo): % do rendimento por dia corrido
+  const IOF = [96,93,90,86,83,80,76,73,70,66,63,60,56,53,50,46,43,40,36,33,30,26,23,20,16,13,10,6,3,0];
+  const gx = d => 110 + (d - 1) * 24.5, gy = p => 460 - p * 3.8;
+  window.onSeek = function (t) {
+    // ---- gancho: as duas barras (escala: R$ 5.045 = 800 px)
+    const k1 = ease(lin(t, cue('cdb') + 0.1, 1.1)), k2 = ease(lin(t, cue('comp') + 0.1, 1.2));
+    W($('gb1'), 60, 800 * 2231 / 5045 * k1); W($('gb2'), 60, 800 * k2);
+    $('gv1').textContent = k1 > 0.98 ? 'R$ 2,2 mil' : brl(2231 * k1);
+    $('gv2').textContent = k2 > 0.98 ? 'R$ 5 mil' : brl(5045 * k2);
+    // ---- caixa: a moeda vai do inquilino à imobiliária, espera, e segue para o dono
+    const kA = ease(lin(t, cue('inquilino') + 0.2, 0.9)), kB = ease(lin(t, cue('passagem') + 0.3, 0.9));
+    const mx = kB > 0 ? mix(460, 800, kB) : mix(120, 460, kA);
+    const my = 300 - 40 * Math.sin(Math.PI * (kB > 0 ? kB : kA));
+    $('moeda').setAttribute('transform', `translate(${mx} ${my})`);
+    $('moeda').setAttribute('opacity', lin(t, cue('inquilino'), 0.25));
+    const kd = lin(t, cue('repassa') - 0.2, cue('passagem') + 0.2 - cue('repassa'));
+    $('dias').setAttribute('opacity', lin(t, cue('repassa') - 0.3, 0.3) * (1 - lin(t, cue('passagem') + 1.0, 0.3)));
+    $('diasT').textContent = 'dia ' + Math.max(1, Math.min(10, Math.round(1 + 9 * kd)));
+    // ---- IOF: a linha se desenha e o ponto percorre a tabela (dia 1 → 10 → 30)
+    let dia;
+    if (t < cue('dez')) dia = 1 + 9 * ease(lin(t, cue('dia1') + 2.6, cue('dez') - cue('dia1') - 2.5));
+    else dia = 10 + 20 * ease(lin(t, cue('zero') - 0.1, 1.0));
+    const kl = ease(lin(t, cue('iof') + 0.3, 1.6));
+    const nl = Math.max(1, Math.round(1 + 29 * kl));
+    let d = 'M' + gx(1) + ' ' + gy(96), a = 'M' + gx(1) + ' 460 L' + gx(1) + ' ' + gy(96);
+    for (let i = 2; i <= nl; i++) { d += ' L' + gx(i) + ' ' + gy(IOF[i - 1]); a += ' L' + gx(i) + ' ' + gy(IOF[i - 1]); }
+    a += ' L' + gx(nl) + ' 460 Z';
+    $('linha').setAttribute('d', d); $('area').setAttribute('d', a);
+    const di = Math.floor(dia), fr = dia - di, p = di >= 30 ? 0 : mix(IOF[di - 1], IOF[di], fr);
+    $('pt').setAttribute('transform', `translate(${gx(dia)} ${gy(p)})`);
+    $('pt').setAttribute('opacity', lin(t, cue('dia1') - 0.1, 0.3));
+    const dr = Math.round(dia);
+    $('iofDia').textContent = 'dia ' + dr; $('iofPct').textContent = IOF[Math.min(29, dr - 1)] + '%';
+    // ---- lastro: o título viaja do banco para a empresa e volta na recompra
+    const kv = ease(lin(t, cue('compro') + 0.6, 0.9)), kr = ease(lin(t, cue('recompra') + 0.2, 0.9));
+    const tx = kr > 0 ? mix(670, 150, kr) : mix(150, 670, kv), ty = kr > 0 ? 260 - 40 * Math.sin(Math.PI * kr) : 150 - 40 * Math.sin(Math.PI * kv);
+    $('titulo').setAttribute('transform', `translate(${tx} ${ty}) scale(.8)`);
+    $('titulo').setAttribute('opacity', lin(t, cue('compro') + 0.3, 0.3) * (1 - lin(t, cue('zerolastro') - 0.3, 0.3)));
+    const kl2 = lin(t, cue('olha'), 0.3);
+    $('lupa').setAttribute('opacity', kl2 * (0.6 + 0.4 * Math.sin((t - cue('olha')) * 6)));
+    // ---- conta: barras brutas, depois IOF e IR comem a parte de cada uma
+    const S = 0.0898;
+    const b1 = ease(lin(t, cue('taxas') + 0.4, 0.9)), b2 = ease(lin(t, cue('oitenta'), 0.9));
+    W($('c1b'), 80, 8467 * S * b1); W($('c2b'), 80, 6510 * S * b2);
+    const ki = ease(lin(t, cue('cdbv') + 0.2, 0.8)), kir = ease(lin(t, cue('cdbv') + 0.9, 0.6));
+    // CDB: líquido 2.231 | IR 648 | IOF 5.588 (da esquerda para a direita)
+    W($('c1i'), 80 + (2231 + 648) * S + 5588 * S * (1 - ki), 5588 * S * ki);
+    W($('c1r'), 80 + 2231 * S + 648 * S * (1 - kir), 648 * S * kir);
+    $('c1it').setAttribute('x', 80 + (2231 + 648 + 2794) * S); $('c1it').setAttribute('opacity', ki);
+    // compromissada: líquido 5.045 | IR 1.465
+    W($('c2r'), 80 + 5045 * S + 1465 * S * (1 - kir), 1465 * S * kir);
+    const kc1 = lin(t, cue('cdbn') + 0.3, 1.0), kc2 = lin(t, cue('compv') + 0.2, 1.0);
+    $('c1v').setAttribute('opacity', lin(t, cue('cdbn'), 0.3)); $('c1v').textContent = brl(2231 * ease(kc1));
+    $('c1s').setAttribute('opacity', lin(t, cue('cdbn') + 1.2, 0.3));
+    $('c2v').setAttribute('opacity', lin(t, cue('compv'), 0.3)); $('c2v').textContent = brl(5045 * ease(kc2));
+    $('c2s').setAttribute('opacity', lin(t, cue('compv') + 1.2, 0.3));
+    // ---- virada: régua de 30 dias, dourado até o 22, CDB a partir do 23
+    const za = ease(lin(t, cue('ouseja') + 0.3, 0.9)), zb = ease(lin(t, cue('ouseja') + 1.3, 0.7));
+    W($('zA'), 80, (656 - 80) * za); W($('zB'), 656, (840 - 656) * zb);
+  };
+})();
+</script>
+</body></html>

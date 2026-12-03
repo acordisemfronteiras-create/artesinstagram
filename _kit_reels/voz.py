@@ -13,6 +13,7 @@ roteiro.json:
   "voz": {"motor": "kokoro", "nome": "pm_alex", "velocidade": 1.1}    (padrão do estilo v2)
          {"motor": "piper"}                                            (voz do piloto de 12/11: pt_BR-faber-medium)
   "ritmo": {"pausa_fala": 0.16, "pausa_cena": 0.35, "intro": 0.45, "final": 2.6}   (opcional)
+  Na cena, "pausa_depois": 1.0 (opcional) segura a última tela antes da cena seguinte (padrão: pausa_cena).
   "cenas": [{"id": "...", "falas": [{"fala": "Esse quadradinho {voce} é você.", "legenda": "Esse quadradinho é você."}]}]
 
 Em "fala", números por extenso. {nome} marca uma deixa no início da palavra seguinte.
@@ -204,7 +205,8 @@ def main(pasta, alinhar=False):
             partes.append(a); t += dur
             if fi < len(cena["falas"]) - 1:
                 silencio(f.get("pausa", ritmo["pausa_fala"]))
-        silencio(ritmo["pausa_cena"] if ci < n_cenas - 1 else ritmo["final"])
+        pc = cena.get("pausa_depois", ritmo["pausa_cena"])   # "pausa_depois" na cena: segura a última tela antes da próxima
+        silencio(pc if ci < n_cenas - 1 else ritmo["final"])
         fim = t - (ritmo["pausa_cena"] / 2 if ci < n_cenas - 1 else 0)
         tl["cenas"].append({"id": cena["id"], "ini": round(cena_ini, 3), "fim": round(fim, 3)})
     tl["duracao"] = round(t, 3)

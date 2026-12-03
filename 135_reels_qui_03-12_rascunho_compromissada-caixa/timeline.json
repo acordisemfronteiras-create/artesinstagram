@@ -1,0 +1,163 @@
+{
+ "cenas": [
+  {
+   "id": "gancho",
+   "ini": 0.0,
+   "fim": 8.857
+  },
+  {
+   "id": "caixa",
+   "ini": 8.857,
+   "fim": 15.579
+  },
+  {
+   "id": "iof",
+   "ini": 15.579,
+   "fim": 26.181
+  },
+  {
+   "id": "lastro",
+   "ini": 26.181,
+   "fim": 37.38
+  },
+  {
+   "id": "conta",
+   "ini": 37.38,
+   "fim": 52.191
+  },
+  {
+   "id": "virada",
+   "ini": 52.191,
+   "fim": 56.856
+  },
+  {
+   "id": "cta",
+   "ini": 56.856,
+   "fim": 61.956
+  }
+ ],
+ "legendas": [
+  {
+   "cena": "gancho",
+   "ini": 0.45,
+   "fim": 2.914,
+   "texto": "R$ 2 milhões parados 10 dias no caixa."
+  },
+  {
+   "cena": "gancho",
+   "ini": 3.074,
+   "fim": 6.997,
+   "texto": "No CDB, rendem R$ 2,2 mil. Na compromissada, R$ 5 mil."
+  },
+  {
+   "cena": "gancho",
+   "ini": 7.157,
+   "fim": 8.682,
+   "texto": "Com taxa menor. Por quê?"
+  },
+  {
+   "cena": "caixa",
+   "ini": 9.032,
+   "fim": 13.829,
+   "texto": "Pensa numa imobiliária. Recebe o aluguel do inquilino e repassa ao dono dias depois."
+  },
+  {
+   "cena": "caixa",
+   "ini": 13.989,
+   "fim": 15.404,
+   "texto": "Dinheiro de passagem."
+  },
+  {
+   "cena": "iof",
+   "ini": 15.754,
+   "fim": 19.015,
+   "texto": "No CDB, quem resgata antes de 30 dias paga IOF."
+  },
+  {
+   "cena": "iof",
+   "ini": 19.175,
+   "fim": 26.006,
+   "texto": "No primeiro dia, ele leva 96% do rendimento. No décimo, ainda 66%. Zera no dia 30."
+  },
+  {
+   "cena": "lastro",
+   "ini": 26.356,
+   "fim": 29.86,
+   "texto": "Na compromissada, o banco vende um título e promete recomprar."
+  },
+  {
+   "cena": "lastro",
+   "ini": 30.02,
+   "fim": 34.601,
+   "texto": "Se esse título tem IOF zero, como letra financeira, o resgate curto não paga."
+  },
+  {
+   "cena": "lastro",
+   "ini": 34.761,
+   "fim": 37.205,
+   "texto": "Com título público, paga. Olha o lastro."
+  },
+  {
+   "cena": "conta",
+   "ini": 37.555,
+   "fim": 41.97,
+   "texto": "Na conta: CDB a 104% do CDI, compromissada a 80%."
+  },
+  {
+   "cena": "conta",
+   "ini": 42.13,
+   "fim": 49.093,
+   "texto": "Líquido de IOF e imposto, o CDB entrega R$ 2.231. A compromissada, R$ 5.045."
+  },
+  {
+   "cena": "conta",
+   "ini": 49.253,
+   "fim": 52.016,
+   "texto": "Do dia 23 em diante, a conta vira."
+  },
+  {
+   "cena": "virada",
+   "ini": 52.366,
+   "fim": 56.031,
+   "texto": "Ou seja: no caixa curto, quem decide não é só a taxa. É o prazo."
+  },
+  {
+   "cena": "cta",
+   "ini": 57.031,
+   "fim": 60.356,
+   "texto": "Quantos dias o caixa da sua empresa fica parado? Comenta."
+  }
+ ],
+ "cues": {
+  "dois": 0.45,
+  "cdb": 3.074,
+  "comp": 5.534,
+  "menor": 7.157,
+  "porque": 8.177,
+  "imob": 9.032,
+  "inquilino": 10.572,
+  "repassa": 11.972,
+  "passagem": 13.989,
+  "iof": 15.754,
+  "dia1": 19.175,
+  "dez": 22.995,
+  "zero": 24.895,
+  "compro": 26.356,
+  "recompra": 28.556,
+  "zerolastro": 30.02,
+  "curto": 33.14,
+  "publico": 34.761,
+  "olha": 36.481,
+  "taxas": 37.555,
+  "oitenta": 40.375,
+  "cdbv": 42.13,
+  "cdbn": 43.69,
+  "compv": 46.69,
+  "vira": 49.253,
+  "ouseja": 52.366,
+  "prazo": 55.446,
+  "cta": 57.031,
+  "empresa": 58.131
+ },
+ "duracao": 61.956
+}
