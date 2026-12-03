@@ -1,0 +1,13 @@
+{
+ "kicker": "Câmbio · Fiscal",
+ "date": "03.12.2026",
+ "headline_html": "Ruído fiscal leva o dólar a <em>R$ 5,68</em>.",
+ "sub": "Notícia de recuo sobre gastos com saúde e educação, negada pelo Planalto, pesa às vésperas do novo pacote.",
+ "cells": [
+  {"label": "Dólar", "value": "R$ 5,68", "arrow": "↑", "note": "maior nível desde 26.11"},
+  {"label": "Alta no dia", "value": "+1,8%", "note": "dólar comercial"},
+  {"label": "Ibovespa", "value": "170.703", "arrow": "↓", "note": "−1,11%, 3ª queda seguida"},
+  {"label": "Novo pacote fiscal", "value": "Sexta (4)", "note": "anúncio esperado"}
+ ],
+ "source": "B3, Reuters, Estadão Conteúdo"
+}
