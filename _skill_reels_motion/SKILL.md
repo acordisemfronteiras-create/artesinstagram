@@ -73,7 +73,7 @@ Descreva o que aconteceu e o efeito; não diga o que fazer. Fica de fora: sugeri
 2. Commit da pasta e push na `main`.
 3. HubPost: `get_upload_url` (video/mp4, tamanho exato) → `curl -X PUT --data-binary` → `confirm_upload` → `create_post` **sem** `scheduledAt`, conta Instagram @tiagoassessorxp, `{"kind":"REEL","aiGenerated":false,"shareToFeed":true}`. Se o HubPost falhar, diga o que falhou e pare; não use outro caminho.
 4. Envie o vídeo. Em seguida, uma mensagem que começa com "Legenda do Reels (pronta para aprovar):" e traz a legenda exata, com hashtags. Depois, curto: tema e motivo, duração, fontes com link, o que ficou de fora, e "Responda 'aprovado' (e o horário, se quiser) ou diga o que ajustar."
-5. Linha em `_kit_reels/historico.md`. Depois do OK: `edit_post` com `scheduledAt`, e atualize a linha.
+5. Linha em `_kit_reels/historico.md`. Depois do OK: `edit_post` com `scheduledAt`, e atualize a linha. Marque uma conferência para ~10 min depois do horário (`send_later`): o HubPost às vezes falha em vídeo sem avisar (status `FAILED`). Se falhou, reagende para agora + 3 min com a mesma mídia e legenda, confira até `PUBLISHED` e avise o Tiago.
 
 ## Quando o Tiago manda uma referência nova
 
