@@ -1,0 +1,13 @@
+{
+ "kicker": "Juros nos EUA · Payroll",
+ "date": "04.12.2026",
+ "headline_html": "Emprego nos EUA sai hoje; mercado vê Fed em <em>4%–4,25%</em>.",
+ "sub": "Último grande dado antes da decisão de 9.12, com o juro de 10 anos americano acima de 5%.",
+ "cells": [
+  {"label": "Juros do Fed", "value": "3,75%–4%", "note": "faixa atual, ao ano"},
+  {"label": "Alta precificada", "value": "+0,25 p.p.", "arrow": "↑", "note": "decisão em 9.12"},
+  {"label": "Treasury 10 anos", "value": "Acima de 5%", "note": "juro longo dos EUA"},
+  {"label": "Inflação PCE", "value": "3,8%", "note": "12 meses até outubro"}
+ ],
+ "source": "CME, Bloomberg, Forbes, BEA"
+}
