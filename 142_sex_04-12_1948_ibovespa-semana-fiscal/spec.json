@@ -1,0 +1,33 @@
+{
+ "kicker": "Mercados · Fechamento da semana",
+ "date": "04.12.2026",
+ "headline_html": "Ibovespa perde <em>3,56%</em> na semana à espera do ajuste fiscal.",
+ "sub": "Envio da segunda etapa do pacote ao Congresso fica para a próxima semana. Dólar sobe 3,5% no período.",
+ "cells": [
+  {
+   "label": "Ibovespa",
+   "value": "170.284 pts",
+   "arrow": "↓",
+   "note": "−0,25% hoje; 4ª queda seguida"
+  },
+  {
+   "label": "Na semana",
+   "value": "−3,56%",
+   "arrow": "↓",
+   "note": "Ibovespa, de segunda a sexta"
+  },
+  {
+   "label": "Dólar",
+   "value": "R$ 5,708",
+   "arrow": "↑",
+   "note": "+0,4% hoje"
+  },
+  {
+   "label": "Dólar na semana",
+   "value": "+3,5%",
+   "arrow": "↑",
+   "note": "após a maior queda semanal desde 2008"
+  }
+ ],
+ "source": "B3, Seu Dinheiro, BPMoney, Estadão"
+}
