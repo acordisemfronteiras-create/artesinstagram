@@ -1,0 +1,14 @@
+{
+ "kicker": "EUA · Emprego",
+ "date": "04.12.2026",
+ "tag": "Urgente",
+ "headline_html": "EUA fecham<br><em>6 mil vagas</em>.",
+ "sub": "Payroll de novembro surpreende: mercado esperava criação de 86 mil a 92 mil vagas. Fed decide os juros na quarta (9).",
+ "cells": [
+  {"label": "Payroll de novembro", "value": "−6 mil", "arrow": "↓", "note": "esperado: +86 mil a +92 mil"},
+  {"label": "Desemprego", "value": "4,0%", "note": "era 4,1% em outubro"},
+  {"label": "Outubro revisado", "value": "144 mil", "note": "antes: 165 mil vagas"},
+  {"label": "Salário por hora", "value": "+0,2%", "note": "no mês; 3,0% em 12 meses"}
+ ],
+ "source": "InfoMoney, Times Brasil/CNBC, TradeMap"
+}
