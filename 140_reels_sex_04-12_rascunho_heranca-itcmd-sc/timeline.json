@@ -1,0 +1,127 @@
+{
+ "cenas": [
+  {
+   "id": "pilha",
+   "ini": 0.0,
+   "fim": 50.576
+  },
+  {
+   "id": "cta",
+   "ini": 50.576,
+   "fim": 57.144
+  }
+ ],
+ "legendas": [
+  {
+   "cena": "pilha",
+   "ini": 0.45,
+   "fim": 5.05,
+   "texto": "Essas 100 moedas são a herança de um filho: R$ 1 milhão, em Santa Catarina."
+  },
+  {
+   "cena": "pilha",
+   "ini": 5.21,
+   "fim": 8.719,
+   "texto": "Cada moeda, R$ 10 mil. E o imposto aqui é cobrado em degraus."
+  },
+  {
+   "cena": "pilha",
+   "ini": 8.879,
+   "fim": 12.095,
+   "texto": "Presta atenção. As 2 primeiras pagam 1%."
+  },
+  {
+   "cena": "pilha",
+   "ini": 12.255,
+   "fim": 15.649,
+   "texto": "As 3 seguintes, 3%. Mais 10 moedas, 5%."
+  },
+  {
+   "cena": "pilha",
+   "ini": 15.809,
+   "fim": 18.577,
+   "texto": "E as 85 que sobram, 7%."
+  },
+  {
+   "cena": "pilha",
+   "ini": 18.737,
+   "fim": 21.807,
+   "texto": "Total: R$ 65.600 de imposto."
+  },
+  {
+   "cena": "pilha",
+   "ini": 21.967,
+   "fim": 25.681,
+   "texto": "Agora, a regra que mudou este ano: o cálculo é pelo valor de mercado."
+  },
+  {
+   "cena": "pilha",
+   "ini": 25.841,
+   "fim": 30.041,
+   "texto": "E isso pesa na holding, que muitas vezes guarda imóvel pelo valor de compra."
+  },
+  {
+   "cena": "pilha",
+   "ini": 30.201,
+   "fim": 33.835,
+   "texto": "Pela lei, a quota vale, no mínimo, o patrimônio ajustado a mercado."
+  },
+  {
+   "cena": "pilha",
+   "ini": 33.995,
+   "fim": 37.552,
+   "texto": "Se o imóvel hoje vale o dobro, a pilha vira 200 moedas."
+  },
+  {
+   "cena": "pilha",
+   "ini": 37.712,
+   "fim": 41.0,
+   "texto": "E o imposto vai a R$ 135.600."
+  },
+  {
+   "cena": "pilha",
+   "ini": 41.16,
+   "fim": 45.841,
+   "texto": "Já o benefício de previdência complementar e o seguro ficam fora desse imposto."
+  },
+  {
+   "cena": "pilha",
+   "ini": 46.001,
+   "fim": 50.401,
+   "texto": "Ou seja: na sucessão, não pesa só quanto você tem. Pesa como está organizado."
+  },
+  {
+   "cena": "cta",
+   "ini": 50.751,
+   "fim": 54.144,
+   "texto": "Na sua família, essa conta já foi feita? Comenta sim ou não."
+  }
+ ],
+ "cues": {
+  "cem": 0.45,
+  "milhao": 2.81,
+  "cada": 5.21,
+  "degraus": 6.39,
+  "atencao": 8.879,
+  "verde": 9.999,
+  "azul": 12.255,
+  "roxo": 13.695,
+  "dourado": 15.809,
+  "total": 18.737,
+  "regra": 21.967,
+  "mercado": 23.927,
+  "holding": 25.841,
+  "balanco": 27.281,
+  "minimo": 30.201,
+  "dobro": 33.995,
+  "duzentas": 35.795,
+  "novo": 37.712,
+  "fora": 41.16,
+  "seguro": 43.52,
+  "ouseja": 46.001,
+  "como": 48.981,
+  "cta": 50.751,
+  "comenta": 53.111
+ },
+ "duracao": 57.144
+}

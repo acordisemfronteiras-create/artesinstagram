@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_kit_reels/base.css">
+<script src="../_kit_reels/personas.js"></script>
+<script src="../_kit_reels/base.js"></script>
+<style>
+/* Herança em SC: 100 moedas de R$ 10 mil acendem faixa por faixa (1%, 3%, 5%, 7%); o imposto sai da pilha para a bandeja.
+   Regra nova (LC 227/2026, valor de mercado): a pilha vira 200 moedas e a bandeja enche de novo. */
+#cap p{font-size:44px;line-height:1.24}
+#cap{top:1345px}
+.lbl{font-size:28px;letter-spacing:.22em;text-transform:uppercase;color:#cfc6b6;font-weight:600}
+.num{font-family:"Fraunces",serif;font-weight:500;font-size:150px;line-height:1.02;letter-spacing:-.02em;color:#f6eedf}
+.say{font-family:"Fraunces",serif;font-weight:500;font-size:72px;line-height:1.08;color:#f6eedf}
+.ln{font-family:"Fraunces",serif;font-weight:500;font-size:44px;line-height:1.16;color:#f6eedf}
+.note{font-size:22px;color:#8f8a82;letter-spacing:.02em}
+.hud{position:absolute;left:80px;right:80px;top:290px}
+.verm{color:#e07a6c}
+.btn{display:inline-block;border-radius:28px;padding:30px 64px;font-family:"Fraunces",serif;font-size:62px}
+.stamp{position:absolute;border:5px solid #c9a45c;color:#e6c88a;border-radius:14px;padding:10px 26px;font-size:40px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:rgba(10,10,10,.9)}
+.painel{position:absolute;left:80px;right:80px;top:640px;height:600px}
+.item{position:absolute;left:50px;right:50px;height:150px;border-radius:20px;border:2px solid #c9a45c;background:#1a1812;display:flex;align-items:center;padding:0 40px;font-family:"Fraunces",serif;font-size:54px;color:#f1e8d8}
+.item b{font-family:Inter;font-weight:800;font-size:26px;letter-spacing:.2em;color:#c9a45c;margin-right:30px}
+</style></head>
+<body><div id="stage">
+
+<div class="scene" id="pilha">
+  <!-- HUD 1: a herança -->
+  <div class="hud" data-in="fade-up" data-at="@cem-0.1" data-dur=".4" data-out="@atencao-0.3">
+    <div class="lbl">Herança de 1 filho · Santa Catarina</div>
+    <div class="num" style="margin-top:6px;font-size:132px"><span class="gold">R$</span> 1 milhão</div>
+    <div class="ln mute" style="margin-top:8px" data-in="fade-up" data-at="@cada" data-dur=".35">1 moeda = R$ 10 mil</div>
+    <div style="margin-top:18px" data-in="pop" data-at="@degraus" data-dur=".4"><span class="chip" style="font-size:32px">imposto cobrado em degraus</span></div>
+  </div>
+  <!-- HUD 2: contador do imposto em SC -->
+  <div class="hud" data-in="fade-up" data-at="@atencao" data-dur=".35" data-out="@regra-0.3">
+    <div class="lbl">ITCMD em SC · imposto da herança</div>
+    <div class="num" style="margin-top:6px;font-size:132px" id="impA">R$ 0</div>
+    <div class="ln" style="margin-top:4px" data-in="fade-up" data-at="@total+0.9" data-dur=".35"><span class="gold">6,56%</span> da herança</div>
+    <div class="note" style="margin-top:10px" data-in="fade" data-at="@total+1.2" data-dur=".4">Exemplo: 1 herdeiro. Faixas da Lei SC 13.136/2004, art. 9º.</div>
+  </div>
+  <!-- HUD 3: a regra nova -->
+  <div class="hud" data-in="fade-up" data-at="@regra" data-dur=".35" data-out="@dobro-0.3">
+    <div class="lbl" style="color:var(--gold)">Regra nova · LC 227/2026</div>
+    <div class="say" style="margin-top:16px" data-in="fade-up" data-at="@mercado" data-dur=".35">Base de cálculo: <span class="gold">valor de mercado</span></div>
+    <div class="ln" style="margin-top:16px;font-size:38px" data-in="fade-up" data-at="@minimo" data-dur=".35">Quota de empresa: no mínimo, o <span class="gold">patrimônio líquido ajustado a mercado</span></div>
+  </div>
+  <!-- HUD 4: o imposto com o valor de mercado -->
+  <div class="hud" data-in="fade-up" data-at="@dobro" data-dur=".35" data-out="@fora-0.3">
+    <div class="lbl">Exemplo · o imóvel vale o dobro</div>
+    <div class="num" style="margin-top:6px;font-size:132px" id="impB">R$ 65.600</div>
+    <div class="ln" style="margin-top:4px" data-in="fade-up" data-at="@novo+0.9" data-dur=".35">Quota de <span class="gold">R$ 2 milhões</span> · 6,78%</div>
+  </div>
+  <!-- HUD 5: fora do imposto -->
+  <div class="hud" data-in="fade-up" data-at="@fora" data-dur=".35" data-out="@ouseja-0.3">
+    <div class="lbl">Fora do ITCMD · LC 227/2026</div>
+    <div class="say" style="margin-top:16px">Previdência complementar e <span class="gold">seguro</span></div>
+  </div>
+  <!-- HUD 6: fecho -->
+  <div class="hud" data-in="fade-up" data-at="@ouseja" data-dur=".35">
+    <div class="lbl">Ou seja</div>
+    <div class="say" style="margin-top:16px">Na sucessão, pesa <span class="gold">como</span> o patrimônio está organizado</div>
+  </div>
+
+  <!-- painel 1: a pilha de moedas -->
+  <div class="painel card" data-in="fade-up" data-at="@cem+0.1" data-dur=".45" data-out="@fora-0.3">
+    <svg viewBox="0 0 920 600" style="width:100%;height:100%">
+      <defs><clipPath id="clipA"><rect id="clipAr" x="-20" y="-20" width="40" height="40"/></clipPath>
+            <clipPath id="clipB"><rect id="clipBr" x="-20" y="-20" width="40" height="40"/></clipPath></defs>
+      <line x1="30" y1="505" x2="890" y2="505" stroke="#3a3328" stroke-width="2"/>
+      <text x="40" y="558" font-family="Inter" font-weight="700" font-size="22" letter-spacing="3" fill="#e07a6c" id="trayLbl" opacity="0">IMPOSTO →</text>
+      <g id="legenda"></g>
+      <g id="casa" opacity="0">
+        <path d="M640 150 L740 80 L840 150 L840 250 L640 250 Z" fill="#1a1812" stroke="#c9a45c" stroke-width="4" stroke-linejoin="round"/>
+        <rect x="715" y="185" width="50" height="65" fill="#2a251c" stroke="#c9a45c" stroke-width="3"/>
+        <text x="740" y="300" text-anchor="middle" font-family="Inter" font-weight="700" font-size="22" letter-spacing="2" fill="#cfc6b6">IMÓVEL NA HOLDING</text>
+        <text x="740" y="352" text-anchor="middle" font-family="Fraunces,serif" font-size="32" fill="#f1e8d8">balanço: R$ 1 mi</text>
+        <text id="casaMerc" x="740" y="400" text-anchor="middle" font-family="Fraunces,serif" font-size="32" fill="#e6c88a" opacity="0">mercado: R$ 2 mi</text>
+      </g>
+      <g id="moedas"></g>
+      <text id="premB" x="460" y="592" text-anchor="middle" font-family="Inter" font-size="18" fill="#8f8a82" opacity="0">Exemplo ilustrativo: holding só com imóveis, sem dívidas, 1 herdeiro.</text>
+    </svg>
+  </div>
+
+  <!-- painel 2: fora do imposto -->
+  <div class="painel card" data-in="fade-up" data-at="@fora+0.1" data-out="@ouseja-0.3">
+    <div class="item" style="top:60px" data-in="left" data-at="@fora+0.4" data-dur=".45"><b>01</b>Previdência complementar</div>
+    <div class="item" style="top:240px" data-in="left" data-at="@seguro" data-dur=".45"><b>02</b>Seguro</div>
+    <div class="stamp" style="left:300px;top:418px;transform:rotate(-4deg)" data-in="zoom" data-at="@seguro+0.7" data-dur=".35">Fora do ITCMD</div>
+    <div class="abs note" style="left:40px;right:40px;bottom:20px;text-align:center;font-size:19px">Benefício de previdência complementar, aberta ou fechada, seguro e pecúlio (LC 227/2026, art. 150, III)</div>
+  </div>
+
+  <!-- painel 3: quanto tem x como está organizado -->
+  <div class="painel card" data-in="fade-up" data-at="@ouseja+0.1">
+    <svg viewBox="0 0 920 600" style="width:100%;height:100%">
+      <g id="monte"></g><g id="pilhas"></g>
+      <text id="tQuanto" x="230" y="560" text-anchor="middle" font-family="Inter" font-weight="700" font-size="26" letter-spacing="2" fill="#8f8a82">QUANTO TEM</text>
+      <text id="tComo" x="690" y="560" text-anchor="middle" font-family="Inter" font-weight="700" font-size="26" letter-spacing="2" fill="#e6c88a" opacity="0">COMO ESTÁ ORGANIZADO</text>
+    </svg>
+  </div>
+</div>
+
+<!-- CTA -->
+<div class="scene" id="cta">
+  <div class="hud" style="text-align:center;top:320px">
+    <div class="lbl" style="color:var(--gold)" data-in="fade-up" data-at="@cta" data-dur=".35">Na sua família</div>
+    <div class="say" style="margin-top:26px;font-size:64px" data-in="pop" data-at="@cta+0.4" data-dur=".45">Essa conta <span class="gold">já foi feita?</span></div>
+  </div>
+  <div class="abs" style="left:0;right:0;top:600px;display:flex;justify-content:center;gap:40px">
+    <div class="btn card" data-in="pop" data-at="@comenta-0.6" data-dur=".4"><span class="gold">Sim</span></div>
+    <div class="btn card" data-in="pop" data-at="@comenta-0.3" data-dur=".4">Não</div>
+  </div>
+  <div class="abs" style="left:0;right:0;top:790px;text-align:center" data-in="pop" data-at="@comenta+0.3" data-dur=".45"><span class="chip" style="font-size:34px;padding:14px 36px">Comenta aí ↓</span></div>
+  <div class="abs" style="left:80px;right:80px;top:920px;text-align:center" data-in="fade-up" data-at="@cta+1.2" data-dur=".5">
+    <div class="serif" style="font-size:50px">Tiago Acordi <span class="gold" style="font-size:36px;margin-left:14px">@tiagoassessorxp</span></div>
+    <div class="tagp" style="font-size:19px;margin-top:10px">Assessor Alta Renda da XP Investimentos</div>
+    <div class="mute" style="font-size:21px;line-height:1.45;margin-top:18px">Conteúdo informativo. Não é recomendação de investimento.<br>Fontes: Lei SC 13.136/2004 (art. 9º); Lei Complementar 227/2026 (arts. 150, 152 e 154).<br>Exemplo ilustrativo: 1 herdeiro; holding só com imóveis, sem dívidas.<br>Regras vigentes em dez/2026.</div>
+  </div>
+</div>
+
+</div>
+<script>
+(function () {
+  const NS = 'http://www.w3.org/2000/svg';
+  const lin = (t, t0, d) => Math.max(0, Math.min(1, (t - t0) / d));
+  const $ = id => document.getElementById(id);
+  const mk = (tag, at, parent) => { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); parent.appendChild(e); return e; };
+  const brl = v => 'R$ ' + Math.round(v).toLocaleString('pt-BR');
+  const mix = (a, b, k) => a + (b - a) * k;
+  const hex = h => [1, 3, 5].map(i => parseInt(h.substr(i, 2), 16));
+  const cor = (a, b, k) => { const A = hex(a), B = hex(b); return `rgb(${A.map((v, i) => Math.round(mix(v, B[i], k))).join(',')})`; };
+
+  // faixas: cor, alíquota, faixa, imposto da faixa, deixa, moedas [ini, fim)
+  const F = [
+    ['#7fbf8e', '1%', 'até R$ 20 mil', 200, 'verde', 0, 2],
+    ['#7fa8dc', '3%', 'de R$ 20 mil a R$ 50 mil', 900, 'azul', 2, 5],
+    ['#b79be0', '5%', 'de R$ 50 mil a R$ 150 mil', 5000, 'roxo', 5, 15],
+    ['#d9b467', '7%', 'acima de R$ 150 mil', 59500, 'dourado', 15, 100],
+  ];
+  const faixa = i => i >= 100 ? 3 : F.findIndex(f => i >= f[5] && i < f[6]);
+  const NEUTRO = '#2c2820';
+
+  // legenda das faixas (lado direito, fase A)
+  const LG = $('legenda');
+  const linhasLeg = F.map((f, k) => {
+    const y = 70 + k * 100;
+    const g = mk('g', { opacity: 0 }, LG);
+    mk('circle', { cx: 592, cy: y - 12, r: 12, fill: f[0] }, g);
+    const p = mk('text', { x: 616, y, 'font-family': 'Fraunces,serif', 'font-size': 44, fill: f[0] }, g); p.textContent = f[1];
+    const v = mk('text', { x: 895, y, 'text-anchor': 'end', 'font-family': 'Fraunces,serif', 'font-size': 32, fill: '#f1e8d8' }, g); v.textContent = brl(f[3]);
+    const r = mk('text', { x: 616, y: y + 32, 'font-family': 'Inter', 'font-size': 20, fill: '#8f8a82' }, g); r.textContent = f[2];
+    return g;
+  });
+
+  // moedas
+  const M = $('moedas');
+  const moeda = (i) => {
+    const g = mk('g', {}, M);
+    const c = mk('circle', { r: 20, 'stroke-width': 2.5 }, g);
+    const anel = mk('circle', { r: 13, fill: 'none', 'stroke-width': 1.5, opacity: .55 }, g);
+    return { g, c, anel, i };
+  };
+  const C = []; for (let i = 0; i < 200; i++) C.push(moeda(i));
+  C[93].g.setAttribute('clip-path', 'url(#clipA)');
+  C[193].g.setAttribute('clip-path', 'url(#clipB)');
+  // posições: fase A (10x10) e fase B (20x10)
+  const posA = i => { const col = i % 10, row = Math.floor(i / 10); return [64 + col * 48, 471 - row * 48, 21]; };
+  const posB = i => { const j = i % 100, col = (i >= 100 ? 10 : 0) + j % 10, row = Math.floor(j / 10); return [61 + col * 42, 465 - row * 42, 18]; };
+  const slot = s => [222 + s * 44, 552, 18];
+  // quem voa para a bandeja do imposto
+  const voaA = [99, 98, 97, 96, 95, 94, 93];          // 6,56 moedas
+  const voaB = [199, 198, 197, 196, 195, 194, 193];   // +7 moedas: 13,56
+  const destino = {}; voaA.forEach((i, s) => destino[i] = [s, 'total', s]); voaB.forEach((i, s) => destino[i] = [s + 7, 'novo', s]);
+
+  // painel 3: monte x pilhas arrumadas
+  const MO = $('monte'), PI = $('pilhas');
+  const rnd = (a => () => (a = (a * 9301 + 49297) % 233280) / 233280)(11);
+  const monte = [], pilhas = [];
+  for (let k = 0; k < 30; k++) {
+    const x = 230 + (rnd() - .5) * 300 * (1 - k / 45), y = 470 - Math.pow(rnd(), .7) * 250 * (k / 30 + .2);
+    const g = mk('g', { transform: `translate(${x} ${y})` }, MO);
+    mk('ellipse', { rx: 34, ry: 12, fill: '#5a4a2c', stroke: '#8f7240', 'stroke-width': 2 }, g);
+    monte.push(g);
+  }
+  for (let s = 0; s < 3; s++) for (let k = 0; k < 10; k++) {
+    const g = mk('g', { opacity: 0 }, PI);
+    mk('ellipse', { cx: 0, cy: 0, rx: 38, ry: 13, fill: '#c9a45c', stroke: '#8f7240', 'stroke-width': 2 }, g);
+    pilhas.push({ g, x: 590 + s * 100, y: 480 - k * 26, d: s * 0.15 + k * 0.05 });
+  }
+
+  window.onSeek = function (t) {
+    // legenda das faixas
+    F.forEach((f, k) => linhasLeg[k].setAttribute('opacity', lin(t, cue(f[4]), 0.35) * (1 - lin(t, cue('regra') - 0.2, 0.4))));
+    // casa da holding
+    $('casa').setAttribute('opacity', lin(t, cue('holding'), 0.4) * (1 - lin(t, cue('duzentas') + 0.1, 0.3)));
+    $('casaMerc').setAttribute('opacity', lin(t, cue('dobro') - 0.1, 0.3));
+    $('premB').setAttribute('opacity', lin(t, cue('duzentas') + 0.8, 0.4));
+    $('trayLbl').setAttribute('opacity', lin(t, cue('total'), 0.3));
+
+    const kB = ease(lin(t, cue('duzentas') - 0.2, 0.9));
+    C.forEach(m => {
+      const i = m.i;
+      // entrada
+      let op, sc = 1, dy = 0;
+      if (i < 100) { const k = lin(t, cue('cem') + 0.3 + i * 0.012, 0.35); op = k; dy = (1 - ease(k)) * -60; }
+      else { const k = lin(t, cue('duzentas') + (i - 100) * 0.008, 0.3); op = k; sc = 0.4 + 0.6 * ease(k); }
+      // cor da faixa
+      const f = faixa(i), fx = F[f];
+      const j = i < 100 ? i - fx[5] : 0;
+      const kc = i < 100 ? lin(t, cue(fx[4]) + j * 0.018, 0.25) : 1;
+      const fill = cor(NEUTRO, fx[0], kc);
+      m.c.setAttribute('fill', fill); m.c.setAttribute('stroke', cor('#6a5a3a', '#14120e', kc * .6));
+      m.anel.setAttribute('stroke', cor('#8f7240', '#14120e', kc));
+      // posição na pilha
+      const a = posA(i), b = posB(i);
+      let x = mix(a[0], b[0], kB), y = mix(a[1], b[1], kB), r = mix(a[2], b[2], kB);
+      if (i >= 100) [x, y, r] = b;
+      // voo para a bandeja
+      const d = destino[i];
+      if (d) {
+        const kv = ease(lin(t, cue(d[1]) + 0.25 + d[2] * 0.11, 0.55));
+        if (kv > 0) {
+          const s = slot(d[0]);
+          const xs = mix(x, s[0], kv), ys = mix(y, s[1], kv) - Math.sin(kv * Math.PI) * 120;
+          x = xs; y = ys; r = mix(r, s[2], kv);
+          m.c.setAttribute('fill', kv > .5 ? '#c4574b' : fill);
+        }
+      }
+      m.g.setAttribute('transform', `translate(${x} ${y + dy}) scale(${sc * r / 20})`);
+      m.g.setAttribute('opacity', op);
+    });
+    // fração de moeda: 0,56 na fase A; vira inteira quando a fase B começa a encher a bandeja
+    const voo = (c, s) => lin(t, cue(c) + 0.25 + s * 0.11 + 0.3, 0.2);
+    const fa = 1 - 0.44 * voo('total', 6) + 0.44 * lin(t, cue('novo') + 0.25, 0.4);
+    $('clipAr').setAttribute('width', 40 * fa);
+    $('clipBr').setAttribute('width', 40 * (1 - 0.44 * voo('novo', 6)));
+
+    // contadores
+    let soma = 0;
+    F.forEach(f => soma += f[3] * ease(lin(t, cue(f[4]) + 0.2, 0.9)));
+    $('impA').textContent = brl(soma);
+    $('impB').textContent = brl(65600 + 70000 * ease(lin(t, cue('novo') + 0.1, 1.3)));
+
+    // painel 3
+    const kc = ease(lin(t, cue('como') - 0.2, 0.6));
+    monte.forEach(g => g.setAttribute('opacity', 1 - 0.55 * kc));
+    pilhas.forEach(p => { const k = ease(lin(t, cue('como') - 0.2 + p.d, 0.35)); p.g.setAttribute('opacity', k); p.g.setAttribute('transform', `translate(${p.x} ${p.y - (1 - k) * 40})`); });
+    $('tComo').setAttribute('opacity', kc);
+    $('tQuanto').setAttribute('opacity', 1 - 0.5 * kc);
+  };
+})();
+</script>
+</body></html>
