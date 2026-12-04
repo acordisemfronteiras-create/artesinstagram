@@ -108,41 +108,52 @@
   <div class="abs" style="left:80px;right:80px;top:1222px;text-align:center;font-size:22px;color:#8f8a82" data-in="fade" data-at="@se+0.5">Exemplo ilustrativo · CDI 13,65% a.a. · 63 dias úteis · CDB: 120% até R$ 5 mil, 100% no resto</div>
 </div>
 
-<!-- 5. OS CUIDADOS -->
-<div class="scene" id="cuidados">
-  <div class="abs kick" style="left:80px;top:290px" data-in="fade-up" data-at="@agora-0.1">Os cuidados</div>
-  <div class="hud" style="top:355px" data-in="fade-up" data-at="@agora" data-dur=".35">
-    <div class="say">antes de olhar <span class="gold">a taxa</span></div>
+<!-- 5. A OFERTA: só para clientes novos, por tempo limitado -->
+<div class="scene" id="oferta">
+  <div class="abs kick" style="left:80px;top:290px" data-in="fade-up" data-at="@novos-0.1">Oferta exclusiva</div>
+  <div class="hud" style="top:355px" data-in="fade-up" data-at="@novos" data-dur=".35" data-out="@marco-0.3">
+    <div class="say">só para <span class="gold">clientes novos</span></div>
   </div>
-  <div class="abs card" style="left:80px;right:80px;top:600px;height:640px;padding:30px 50px">
-    <div class="item" data-in="fade-up" data-at="@garantia" data-dur=".35"><i>1</i>Retorno-alvo não é garantia</div>
-    <div class="item" data-in="fade-up" data-at="@fgc" data-dur=".35"><i>2</i>Fundo não tem FGC</div>
-    <div class="item" data-in="fade-up" data-at="@credito" data-dur=".35"><i>3</i>Risco de crédito e de liquidez</div>
-    <div class="item" data-in="fade-up" data-at="@marco" data-dur=".35"><i>4</i>Alvo de 140% até 01/03/2027</div>
-    <div class="item" style="border:none" data-in="fade-up" data-at="@depois" data-dur=".35"><i>5</i><span>Mínimo R$ 50 mil · máximo R$ 150 mil</span></div>
+  <div class="hud" style="top:355px" data-in="fade-up" data-at="@marco" data-dur=".35">
+    <div class="say">por <span class="gold">tempo limitado</span></div>
+  </div>
+  <div class="abs card" style="left:80px;right:80px;top:620px;height:600px" data-in="fade-up" data-at="@novos+0.1">
+    <div class="abs" style="left:60px;top:70px;width:230px;height:360px" data-in="fade-up" data-at="@novos+0.3"><div style="width:100%;height:100%" data-float="5" data-persona='{"tipo":"investidor","pele":"#d1a882","cabelo":"#4a3322","terno":"#2b3340"}'></div></div>
+    <div class="abs" style="left:340px;top:90px;right:50px" data-in="fade-up" data-at="@conta" data-dur=".4">
+      <div class="lbl" style="font-size:22px;color:var(--gold)">nova conta XP</div>
+      <div class="serif" style="font-size:58px;line-height:1.1;margin-top:12px">Abriu conta,<br>entra na <span class="gold">oferta</span></div>
+      <div style="margin-top:26px;font-size:30px;color:#cfc6b6">aplicação de R$ 50 mil a R$ 150 mil</div>
+    </div>
+    <div class="abs" style="left:340px;top:390px;right:50px;height:150px;border-radius:18px;border:2px solid #c9a45c;background:#1e1c18;display:flex;align-items:center;gap:26px;padding:0 30px" data-in="pop" data-at="@marco+0.4" data-dur=".45">
+      <div style="flex:0 0 96px;height:110px;border-radius:12px;overflow:hidden;background:#13120f;border:1.5px solid #3a3328;text-align:center">
+        <div style="background:#c9a45c;color:#14120e;font-weight:800;font-size:22px;letter-spacing:.15em;line-height:34px">MAR</div>
+        <div class="serif" style="font-size:58px;line-height:72px;color:#f6eedf">1</div>
+      </div>
+      <div><div class="lbl" style="font-size:20px">alvo de 140% do CDI</div><div class="serif" style="font-size:46px;color:#e6c88a;margin-top:6px">até 01/03/2027</div></div>
+    </div>
   </div>
 </div>
 
-<!-- 6. CTA -->
+<!-- 6. CTA: chama no link da bio, abre a conta e começa a investir -->
 <div class="scene" id="cta">
-  <div class="hud" style="text-align:center;top:310px">
-    <div class="lbl" style="color:var(--gold)" data-in="fade-up" data-at="@cta" data-dur=".35">Você sabia</div>
-    <div class="say" style="margin-top:22px;font-size:62px" data-in="fade-up" data-at="@cta+0.3" data-dur=".4">que a taxa turbinada só vale até <span class="gold">R$ 5 mil</span>?</div>
+  <div class="hud" style="text-align:center;top:320px">
+    <div class="say" style="font-size:96px" data-in="zoom" data-at="@cta" data-dur=".4">Quer <span class="gold">aproveitar</span>?</div>
   </div>
-  <div class="abs" style="left:0;right:0;top:580px;display:flex;justify-content:center;gap:40px">
-    <div class="btn card" data-in="pop" data-at="@resp+0.2" data-dur=".4"><span class="gold">sim</span></div>
-    <div class="btn card" data-in="pop" data-at="@resp+0.5" data-dur=".4"><span style="color:#f1e8d8">não</span></div>
+  <div class="abs" style="left:0;right:0;top:500px;text-align:center" data-in="pop" data-at="@chama" data-dur=".45"><span class="chip" style="font-size:40px;padding:18px 44px;background:#c9a45c;color:#14120e;border-color:#c9a45c">Me chama pelo link da bio</span></div>
+  <div class="abs" style="left:0;right:0;top:650px;display:flex;justify-content:center;gap:22px">
+    <div class="btn card" style="font-size:40px;padding:22px 34px" data-in="pop" data-at="@abre" data-dur=".4"><span style="color:#f1e8d8">abre a conta</span></div>
+    <div class="btn card" style="font-size:40px;padding:22px 34px" data-in="pop" data-at="@abre+0.9" data-dur=".4"><span class="gold">começa a investir</span></div>
   </div>
-  <div class="abs" style="left:0;right:0;top:760px;text-align:center" data-in="pop" data-at="@resp+0.9" data-dur=".45"><span class="chip" style="font-size:34px;padding:14px 36px">Comenta aí ↓</span></div>
-  <div class="abs" style="left:60px;right:60px;top:880px;text-align:center" data-in="fade-up" data-at="@resp+1.2" data-dur=".5">
+  <div class="abs" style="left:60px;right:60px;top:850px;text-align:center" data-in="fade-up" data-at="@abre+1.5" data-dur=".5">
     <div class="serif" style="font-size:50px">Tiago Acordi <span class="gold" style="font-size:36px;margin-left:14px">@tiagoassessorxp</span></div>
     <div class="tagp" style="font-size:19px;margin-top:10px">Assessor Alta Renda da XP Investimentos</div>
-    <div class="mute" style="font-size:19px;line-height:1.45;margin-top:16px">Conteúdo informativo. Não é recomendação de investimento. Retorno-alvo não representa<br>promessa ou garantia de rentabilidade. Fundos não contam com garantia do FGC.<br>Leia o regulamento antes de investir. Isenção de IR para PF conforme a Lei 12.431/2011.<br>Exemplo ilustrativo: R$ 150 mil, 63 dias úteis, CDI 13,65% a.a.; CDB hipotético com 120% do CDI<br>até R$ 5 mil e 100% no restante. Campanha para novos clientes ou inativos, sujeita a alteração.</div>
+    <div class="mute" style="font-size:19px;line-height:1.45;margin-top:16px">Retorno-alvo não representa promessa ou garantia de rentabilidade. Fundos não contam<br>com garantia do FGC. Leia o regulamento antes de investir. Isenção de IR para PF conforme a<br>Lei 12.431/2011. Exemplo ilustrativo: R$ 150 mil, 63 dias úteis, CDI 13,65% a.a.; CDB hipotético<br>com 120% do CDI até R$ 5 mil e 100% no restante. Campanha para novos clientes ou inativos,<br>sujeita a alteração. Conteúdo informativo. Não é recomendação de investimento.</div>
   </div>
 </div>
 
 </div>
 <script>
+document.querySelectorAll('[data-persona]').forEach(el => { el.innerHTML = persona(JSON.parse(el.dataset.persona)); });
 (function () {
   const lin = (t, t0, d) => Math.max(0, Math.min(1, (t - t0) / d));
   const $ = id => document.getElementById(id);

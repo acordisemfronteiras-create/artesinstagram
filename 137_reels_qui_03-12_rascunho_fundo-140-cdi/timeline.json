@@ -21,14 +21,14 @@
    "fim": 45.794
   },
   {
-   "id": "cuidados",
+   "id": "oferta",
    "ini": 45.794,
-   "fim": 55.973
+   "fim": 54.473
   },
   {
    "id": "cta",
-   "ini": 55.973,
-   "fim": 62.118
+   "ini": 54.473,
+   "fim": 61.773
   }
  ],
  "legendas": [
@@ -93,22 +93,22 @@
    "texto": "Se o alvo for atingido, o fundo entrega R$ 6.870. O CDB, R$ 3.804."
   },
   {
-   "cena": "cuidados",
+   "cena": "oferta",
    "ini": 45.969,
-   "fim": 51.47,
-   "texto": "Agora, os cuidados: retorno-alvo não é garantia, fundo não tem FGC e tem risco de crédito."
+   "fim": 49.619,
+   "texto": "É exclusivo para clientes novos, quem abre conta na XP agora."
   },
   {
-   "cena": "cuidados",
-   "ini": 51.63,
-   "fim": 55.798,
-   "texto": "E o alvo de 140% vale até 1º de março. Depois, cai."
+   "cena": "oferta",
+   "ini": 49.779,
+   "fim": 54.298,
+   "texto": "E é por tempo limitado: o alvo de 140% vale até 1º de março."
   },
   {
    "cena": "cta",
-   "ini": 56.148,
-   "fim": 60.518,
-   "texto": "Você sabia que a taxa turbinada só vale até R$ 5 mil? Comenta sim ou não."
+   "ini": 54.648,
+   "fim": 60.173,
+   "texto": "Quer aproveitar? Me chama pelo link da bio. A gente abre a sua conta e começa a investir na XP."
   }
  ],
  "cues": {
@@ -129,14 +129,12 @@
   "se": 38.962,
   "seis": 40.242,
   "tres": 43.202,
-  "agora": 45.969,
-  "garantia": 47.229,
-  "fgc": 48.929,
-  "credito": 50.109,
-  "marco": 51.63,
-  "depois": 54.91,
-  "cta": 56.148,
-  "resp": 59.408
+  "novos": 45.969,
+  "conta": 47.949,
+  "marco": 49.779,
+  "cta": 54.648,
+  "chama": 55.548,
+  "abre": 57.268
  },
- "duracao": 62.118
+ "duracao": 61.773
 }

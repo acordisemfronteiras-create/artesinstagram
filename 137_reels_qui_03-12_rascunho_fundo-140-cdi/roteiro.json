@@ -78,15 +78,15 @@
    ]
   },
   {
-   "id": "cuidados",
+   "id": "oferta",
    "falas": [
     {
-     "fala": "{agora} Agora, os cuidados: {garantia} retorno-alvo não é garantia, {fgc} fundo não tem FGC {credito} e tem risco de crédito.",
-     "legenda": "Agora, os cuidados: retorno-alvo não é garantia, fundo não tem FGC e tem risco de crédito."
+     "fala": "{novos} É exclusivo para clientes novos, {conta} quem abre conta na XP agora.",
+     "legenda": "É exclusivo para clientes novos, quem abre conta na XP agora."
     },
     {
-     "fala": "{marco} E o alvo de cento e quarenta vale até primeiro de março. {depois} Depois, cai.",
-     "legenda": "E o alvo de 140% vale até 1º de março. Depois, cai."
+     "fala": "{marco} E é por tempo limitado: o alvo de cento e quarenta vale até primeiro de março.",
+     "legenda": "E é por tempo limitado: o alvo de 140% vale até 1º de março."
     }
    ]
   },
@@ -94,8 +94,8 @@
    "id": "cta",
    "falas": [
     {
-     "fala": "{cta} Você sabia que a taxa turbinada só vale até cinco mil? {resp} Comenta sim ou não.",
-     "legenda": "Você sabia que a taxa turbinada só vale até R$ 5 mil? Comenta sim ou não."
+     "fala": "{cta} Quer aproveitar? {chama} Me chama pelo link da bio. {abre} A gente abre a sua conta e começa a investir na XP.",
+     "legenda": "Quer aproveitar? Me chama pelo link da bio. A gente abre a sua conta e começa a investir na XP."
     }
    ]
   }
@@ -178,29 +178,30 @@
    "ganho": 0.6
   },
   {
-   "em": "@agora",
+   "em": "@novos",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@conta",
+   "tipo": "pop"
+  },
+  {
+   "em": "@marco",
    "tipo": "bip",
    "ganho": 0.6
   },
   {
-   "em": "@fgc",
-   "tipo": "tique"
-  },
-  {
-   "em": "@credito",
-   "tipo": "tique"
-  },
-  {
-   "em": "@depois",
+   "em": "@chama",
    "tipo": "pop"
+  },
+  {
+   "em": "@abre",
+   "tipo": "brilho",
+   "ganho": 0.7
   },
   {
    "em": "@cta",
    "tipo": "whoosh"
-  },
-  {
-   "em": "@resp+0.9",
-   "tipo": "pop"
   }
  ],
  "ritmo": {
