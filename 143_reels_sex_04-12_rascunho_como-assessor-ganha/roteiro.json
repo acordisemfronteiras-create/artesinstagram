@@ -1,0 +1,70 @@
+{
+ "titulo": "Como o seu assessor ganha dinheiro",
+ "kicker": "Entenda em 1 minuto",
+ "formato": "C (texto cinético com etapas e barra de status): 3 modelos de remuneração, cada um com uma mini-interface (operações com a remuneração embutida, anel do patrimônio na XP com a fatia anual, dois círculos dentro e fora da XP que viram um só)",
+ "conceito": "Pedido do Tiago (roteiro dele, ajustado às regras da skill). Três modelos de remuneração na XP: transacional (remuneração embutida nos produtos e nas operações, sem mensalidade), fee fixo (percentual ao ano sobre o patrimônio na XP, acompanha o tamanho da carteira, não o número de operações) e consultoria (olhar sobre o patrimônio total, dentro e fora da XP, cobrança em percentual sobre o total). Fecho: entender o modelo é entender o incentivo.",
+ "legenda_na_tela": false,
+ "voz": {"motor": "kokoro", "nome": "pm_alex", "velocidade": 1.06},
+ "ritmo": {"pausa_fala": 0.12, "pausa_cena": 0.3, "intro": 0.4, "final": 4.0},
+ "fontes": [
+  "XP com os três caminhos (comissão, taxa fixa e consultoria); fee based = percentual anual sobre o patrimônio; 21% da custódia em fee fixo: InfoMoney, 'Remuneração por taxa fixa ou por comissão? Para a XP, o melhor modelo é ter todos' (03/12/2025) https://www.infomoney.com.br/mercados/remuneracao-por-taxa-fixa-ou-por-comissao-para-a-xp-o-melhor-modelo-e-ter-todos/",
+  "No comissionado o valor vem embutido no produto; no fee há débito direto na conta; 'muitos investidores acreditam que a assessoria é gratuita, porque a comissão está embutida nos produtos': InfoMoney Advisor (28/08/2025) https://www.infomoney.com.br/advisor/assessores-sugerem-taxa-fixa-como-caminho-mais-transparente-na-relacao-com-investidor/ ; IstoÉ Dinheiro (20/04/2026) https://istoedinheiro.com.br/assessoria-investimentos-fee-fixo",
+  "Consultoria de valores mobiliários 100% fee based na plataforma XP e consolidação da carteira fora do ambiente XP: Valor Econômico (27/05/2025) https://www.montebravo.com.br/wp-content/uploads/2025/05/Modelo-de-taxa-fixa-em-assessoris-ganha-mais-adeptos-_-Financas-_-Valor-Economico.pdf",
+  "'Modelo mais próximo de um family office': caracterização do próprio Tiago (sem fonte externa)"
+ ],
+ "cenas": [
+  {"id": "abre", "falas": [
+   {"fala": "Você sabe como o seu {assessor}assessor ganha dinheiro?", "legenda": "Você sabe como o seu assessor ganha dinheiro?"},
+   {"fala": "Isso muda a conversa sobre o seu {patrimonio}patrimônio.", "legenda": "Isso muda a conversa sobre o seu patrimônio."},
+   {"fala": "Na XP, são {tres}três modelos. {presta}Presta atenção.", "legenda": "Na XP, são 3 modelos. Presta atenção."}
+  ]},
+  {"id": "m1", "falas": [
+   {"fala": "{e1}Modelo um: o {trans}transacional.", "legenda": "Modelo 1: o transacional."},
+   {"fala": "Não tem {mens}mensalidade.", "legenda": "Não tem mensalidade."},
+   {"fala": "A remuneração vem {embutida}embutida nos produtos e nas operações.", "legenda": "A remuneração vem embutida nos produtos e nas operações."},
+   {"fala": "Por isso, muita gente acha que a assessoria é {gratis}de graça.", "legenda": "Por isso, muita gente acha que a assessoria é de graça."}
+  ]},
+  {"id": "m2", "falas": [
+   {"fala": "{e2}Modelo dois: a {fee}taxa fixa.", "legenda": "Modelo 2: o fee fixo."},
+   {"fala": "Um {pct}percentual ao ano sobre o patrimônio investido na XP.", "legenda": "Um percentual ao ano sobre o patrimônio investido na XP."},
+   {"fala": "A remuneração acompanha o {tamanho}tamanho da carteira,", "legenda": "A remuneração acompanha o tamanho da carteira,"},
+   {"fala": "não a {quantidade}quantidade de operações.", "legenda": "não a quantidade de operações."}
+  ]},
+  {"id": "m3", "falas": [
+   {"fala": "{e3}Modelo três: a {cons}consultoria.", "legenda": "Modelo 3: a consultoria."},
+   {"fala": "O olhar é sobre o patrimônio {total}total,", "legenda": "O olhar é sobre o patrimônio total,"},
+   {"fala": "{dentro}dentro e {fora}fora da XP,", "legenda": "dentro e fora da XP,"},
+   {"fala": "com cobrança em {sobre}percentual sobre esse total.", "legenda": "com cobrança em percentual sobre esse total."},
+   {"fala": "É o modelo mais próximo de um {family}fâmili ófis.", "legenda": "É o modelo mais próximo de um family office."}
+  ]},
+  {"id": "virada", "falas": [
+   {"fala": "{ouseja}Ou seja: entender o modelo", "legenda": "Ou seja: entender o modelo"},
+   {"fala": "é entender o {incentivo}incentivo.", "legenda": "é entender o incentivo."},
+   {"fala": "E investir bem também é entender o {custo}custo.", "legenda": "E investir bem também é entender o custo."}
+  ]},
+  {"id": "cta", "falas": [
+   {"fala": "{cta}Quer saber qual modelo faz sentido pro seu momento?", "legenda": "Quer saber qual modelo faz sentido pro seu momento?"},
+   {"fala": "{msg}Me manda uma mensagem.", "legenda": "Me manda uma mensagem."}
+  ]}
+ ],
+ "sfx": [
+  {"em": "@assessor-0.8", "tipo": "riser", "ganho": 0.5},
+  {"em": "@assessor", "tipo": "impacto", "ganho": 0.6},
+  {"em": "@tres", "tipo": "impacto", "ganho": 0.8},
+  {"em": "@presta", "tipo": "bip"},
+  {"em": "@e1-0.15", "tipo": "whoosh"},
+  {"em": "@embutida", "tipo": "pop"},
+  {"em": "@gratis", "tipo": "tique"},
+  {"em": "@e2-0.15", "tipo": "whoosh"},
+  {"em": "@pct", "tipo": "pop"},
+  {"em": "@tamanho", "tipo": "varredura", "ganho": 0.5},
+  {"em": "@e3-0.15", "tipo": "whoosh"},
+  {"em": "@dentro", "tipo": "pop"},
+  {"em": "@fora", "tipo": "pop"},
+  {"em": "@sobre", "tipo": "impacto", "ganho": 0.6},
+  {"em": "@ouseja-0.1", "tipo": "whoosh", "ganho": 0.7},
+  {"em": "@incentivo", "tipo": "impacto", "ganho": 0.6},
+  {"em": "@custo", "tipo": "brilho"},
+  {"em": "@cta", "tipo": "pop"}
+ ]
+}

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_kit_reels/base.css">
+<script src="../_kit_reels/base.js"></script>
+<style>
+/* Conta na tela — por que a 2ª parcela do 13º vem menor.
+   Conceito: uma barra de R$ 3.000 (o 13º inteiro) perde a 1ª parcela, o INSS e o IR (zero); o que sobra é a 2ª parcela. */
+#cap p{font-size:44px;line-height:1.24}
+#cap{top:1345px}
+.lbl{font-size:28px;letter-spacing:.22em;text-transform:uppercase;color:#cfc6b6;font-weight:600}
+.num{font-family:"Fraunces",serif;font-weight:500;font-size:140px;line-height:1.02;letter-spacing:-.02em;color:#f6eedf}
+.say{font-family:"Fraunces",serif;font-weight:500;font-size:72px;line-height:1.08;color:#f6eedf}
+.ln{font-family:"Fraunces",serif;font-weight:500;font-size:46px;line-height:1.15;color:#f6eedf}
+.hud{position:absolute;left:80px;right:80px;top:290px}
+.painel{position:absolute;left:80px;right:80px;top:640px;height:600px}
+.pill{display:inline-block;border-radius:999px;padding:12px 30px;font-size:34px;font-weight:600}
+.pill.r{background:rgba(192,83,63,.16);color:#e59a86;border:1.5px solid rgba(192,83,63,.6)}
+.btn{display:inline-block;border-radius:28px;padding:30px 64px;font-family:"Fraunces",serif;font-size:62px}
+.passo{position:absolute;left:50px;right:50px;height:140px;border-radius:22px;border:2px solid #3a3328;background:#16140f;display:flex;align-items:center;gap:34px;padding:0 40px}
+.passo b{font-family:"Fraunces",serif;font-weight:500;font-size:90px;color:var(--gold);line-height:1;width:60px}
+.passo span{font-family:"Fraunces",serif;font-size:50px;color:#f1e8d8}
+</style></head>
+<body><div id="stage">
+
+<div class="scene" id="conta">
+  <!-- HUD 1: a data -->
+  <div class="hud" data-in="fade-up" data-at="@sexta-0.1" data-dur=".4" data-out="@conta-0.3">
+    <div class="lbl">2ª parcela do 13º · até</div>
+    <div class="num" style="margin-top:6px">sexta, <span class="gold">18/12</span></div>
+    <div style="margin-top:18px" data-in="pop" data-at="@menor" data-dur=".4"><span class="pill r">quase sempre menor que a 1ª</span></div>
+  </div>
+  <!-- HUD 2: a conta -->
+  <div class="hud" data-in="fade-up" data-at="@conta" data-dur=".35">
+    <div class="lbl">Exemplo · salário de R$ 3.000 · 12 meses</div>
+    <div class="num" id="valor" style="margin-top:6px" data-in="fade" data-at="@tres" data-dur=".3">R$ 3.000</div>
+    <div class="ln mute" id="valorLbl" style="margin-top:4px" data-in="fade" data-at="@tres" data-dur=".3">13º inteiro</div>
+  </div>
+
+  <!-- painel 1: calendário -->
+  <div class="painel card" data-in="fade-up" data-at="@sexta+0.2" data-dur=".45" data-out="@conta-0.3">
+    <svg viewBox="0 0 920 600" style="width:100%;height:100%">
+      <text x="460" y="70" text-anchor="middle" font-family="Fraunces,serif" font-size="42" fill="#f1e8d8">dezembro de 2026</text>
+      <g id="cal"></g>
+      <path id="seta" d="M850 380 C 820 480, 610 480, 590 390" fill="none" stroke="#e6c88a" stroke-width="6" stroke-linecap="round" stroke-dasharray="400" stroke-dashoffset="400"/>
+      <path id="setaP" d="M576 404 L590 384 L606 402" fill="none" stroke="#e6c88a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0"/>
+      <text id="tPrazo" x="900" y="520" text-anchor="end" font-family="Inter" font-weight="700" font-size="24" letter-spacing="2" fill="#e59a86" opacity="0">PRAZO DA LEI</text>
+      <text id="tPaga" x="590" y="520" text-anchor="middle" font-family="Inter" font-weight="700" font-size="24" letter-spacing="2" fill="#e6c88a" opacity="0">PAGAMENTO</text>
+    </svg>
+  </div>
+
+  <!-- painel 2: a barra de R$ 3.000 -->
+  <div class="painel card" data-in="fade-up" data-at="@conta+0.1" data-dur=".45">
+    <svg viewBox="0 0 920 600" style="width:100%;height:100%">
+      <defs><pattern id="hach" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="#2a2620"/><rect width="5" height="14" fill="#4a443a"/></pattern></defs>
+      <g id="chave" opacity="0">
+        <path d="M40 120 v-18 h840 v18" fill="none" stroke="#cfc6b6" stroke-width="3"/>
+        <text x="460" y="84" text-anchor="middle" font-family="Inter" font-weight="700" font-size="24" letter-spacing="2" fill="#cfc6b6">DESCONTOS SOBRE OS R$ 3.000</text>
+      </g>
+      <rect id="barra" x="40" y="140" width="840" height="120" rx="12" fill="#c9a45c" opacity="0"/>
+      <rect id="sPri" x="40" y="140" width="0" height="120" rx="12" fill="url(#hach)"/>
+      <rect id="sInss" x="460" y="140" width="0" height="120" fill="#c4574b"/>
+      <text id="tPri" x="250" y="212" text-anchor="middle" font-family="Inter" font-weight="800" font-size="28" fill="#cfc6b6" opacity="0">1ª parcela · R$ 1.500</text>
+      <g id="lInss" opacity="0">
+        <line x1="495" y1="262" x2="495" y2="306" stroke="#e59a86" stroke-width="3"/>
+        <text x="495" y="340" text-anchor="middle" font-family="Inter" font-weight="800" font-size="28" fill="#e59a86">INSS · R$ 248,60</text>
+      </g>
+      <g id="lIr" opacity="0">
+        <rect x="635" y="300" width="250" height="70" rx="35" fill="#16140f" stroke="#c9a45c" stroke-width="2"/>
+        <text x="760" y="345" text-anchor="middle" font-family="Inter" font-weight="800" font-size="28" fill="#e6c88a">IR · R$ 0</text>
+        <text x="760" y="400" text-anchor="middle" font-family="Inter" font-size="22" fill="#8f8a82">13º de até R$ 5 mil, em 2026</text>
+      </g>
+      <text id="tSob" x="705" y="212" text-anchor="middle" font-family="Inter" font-weight="800" font-size="28" fill="#14120e" opacity="0">2ª · R$ 1.251,40</text>
+      <!-- comparação -->
+      <g id="comp" opacity="0">
+        <text x="40" y="468" font-family="Inter" font-weight="700" font-size="24" fill="#8f8a82">1ª</text>
+        <rect x="90" y="444" width="420" height="34" rx="8" fill="url(#hach)"/>
+        <text x="530" y="470" font-family="Fraunces,serif" font-size="30" fill="#cfc6b6">R$ 1.500,00</text>
+        <text x="40" y="528" font-family="Inter" font-weight="700" font-size="24" fill="#e6c88a">2ª</text>
+        <rect x="90" y="504" width="350" height="34" rx="8" fill="#c9a45c"/>
+        <text x="460" y="530" font-family="Fraunces,serif" font-size="30" fill="#e6c88a">R$ 1.251,40</text>
+      </g>
+      <g id="carimbo" opacity="0" transform="translate(760 388) rotate(-6)">
+        <rect x="-130" y="-42" width="260" height="70" rx="12" fill="#16140f" stroke="#c9a45c" stroke-width="4"/>
+        <text y="6" text-anchor="middle" font-family="Inter" font-weight="800" font-size="26" letter-spacing="2" fill="#e6c88a">ACERTO DO ANO</text>
+      </g>
+    </svg>
+  </div>
+</div>
+
+<div class="scene" id="ordem">
+  <div class="hud" data-in="fade-up" data-at="@antes" data-dur=".35">
+    <div class="lbl">Antes de gastar</div>
+    <div class="say" style="margin-top:16px">uma <span class="gold">ordem</span> simples</div>
+  </div>
+  <div class="painel" style="top:600px">
+    <div class="passo" style="top:20px" data-in="left" data-at="@p1" data-dur=".4"><b>1</b><span>A dívida mais cara</span></div>
+    <div class="passo" style="top:200px" data-in="left" data-at="@p2" data-dur=".4"><b>2</b><span>Recompor a reserva</span></div>
+    <div class="passo" style="top:380px" data-in="left" data-at="@p3" data-dur=".4"><b>3</b><span>Objetivos de prazo longo</span></div>
+  </div>
+</div>
+
+<div class="scene" id="cta">
+  <div class="hud" style="text-align:center;top:320px">
+    <div class="lbl" style="color:var(--gold)" data-in="fade-up" data-at="@cta" data-dur=".35">Com calma</div>
+    <div class="say" style="margin-top:26px;font-size:62px" data-in="pop" data-at="@cta+0.4" data-dur=".45">Quer organizar <span class="gold">esse valor?</span></div>
+  </div>
+  <div class="abs" style="left:0;right:0;top:620px;text-align:center" data-in="pop" data-at="@msg" data-dur=".45"><span class="btn card"><span class="gold">Me chama no direct</span></span></div>
+  <div class="abs" style="left:80px;right:80px;top:860px;text-align:center" data-in="fade-up" data-at="@msg+0.4" data-dur=".5">
+    <div class="serif" style="font-size:50px">Tiago Acordi <span class="gold" style="font-size:36px;margin-left:14px">@tiagoassessorxp</span></div>
+    <div class="tagp" style="font-size:19px;margin-top:10px">Assessor Alta Renda da XP Investimentos</div>
+    <div class="mute" style="font-size:21px;line-height:1.45;margin-top:18px">Conteúdo informativo. Não é recomendação de investimento.<br>Fontes: Lei 4.749/1965 (prazos); Portaria Interministerial MPS/MF nº 13/2026 (INSS);<br>Lei 15.270/2025 (IR). Exemplo: salário de R$ 3.000, 12 meses, sem outros descontos.</div>
+  </div>
+</div>
+
+</div>
+<script>
+(function () {
+  const NS = 'http://www.w3.org/2000/svg';
+  const lin = (t, t0, d) => Math.max(0, Math.min(1, (t - t0) / d));
+  const $ = id => document.getElementById(id);
+  const mk = (tag, at, parent) => { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); parent.appendChild(e); return e; };
+  const brl = v => 'R$ ' + v.toLocaleString('pt-BR', { minimumFractionDigits: v % 1 ? 2 : 0, maximumFractionDigits: 2 });
+
+  // calendário: semana de 14 a 20 de dezembro de 2026 (seg a dom), e o dia 21
+  const CAL = $('cal'), DIAS = ['seg', 'ter', 'qua', 'qui', 'sex', 'sáb', 'dom'];
+  const cel = {};
+  DIAS.forEach((d, i) => {
+    const x = 70 + i * 130;
+    const t = mk('text', { x, y: 160, 'text-anchor': 'middle', 'font-family': 'Inter', 'font-weight': 700, 'font-size': 24, 'letter-spacing': 2, fill: i >= 5 ? '#8f6a5a' : '#8f8a82' }, CAL); t.textContent = d.toUpperCase();
+    const g = mk('g', { transform: `translate(${x} 290)` }, CAL);
+    const r = mk('circle', { r: 54, fill: '#16140f', stroke: '#3a3328', 'stroke-width': 3 }, g);
+    const n = mk('text', { y: 16, 'text-anchor': 'middle', 'font-family': 'Fraunces,serif', 'font-size': 48, fill: i >= 5 ? '#8f8a82' : '#f1e8d8' }, g); n.textContent = 14 + i;
+    cel[14 + i] = { g, r, n };
+  });
+  const risco = mk('line', { x1: 850 - 40, y1: 290 + 40, x2: 850 + 40, y2: 290 - 40, stroke: '#c4574b', 'stroke-width': 8, 'stroke-linecap': 'round', opacity: 0 }, CAL);
+
+  window.onSeek = function (t) {
+    // calendário
+    const k18 = lin(t, cue('sexta') + 0.3, 0.35), k20 = lin(t, cue('vinte'), 0.3), kd = lin(t, cue('domingo'), 0.3);
+    cel[18].r.setAttribute('stroke', k18 > 0.5 ? '#e6c88a' : '#3a3328'); cel[18].r.setAttribute('fill', k18 > 0.5 ? '#2a2316' : '#16140f');
+    cel[18].g.setAttribute('transform', `translate(590 290) scale(${1 + 0.12 * k18})`);
+    cel[20].r.setAttribute('stroke', k20 > 0.5 ? '#c4574b' : '#3a3328');
+    risco.setAttribute('opacity', kd);
+    $('tPrazo').setAttribute('opacity', k20);
+    const ks = ease(lin(t, cue('domingo') + 0.3, 0.7));
+    $('seta').setAttribute('stroke-dashoffset', 400 * (1 - ks));
+    $('setaP').setAttribute('opacity', lin(t, cue('domingo') + 0.9, 0.2));
+    $('tPaga').setAttribute('opacity', lin(t, cue('domingo') + 0.9, 0.3));
+
+    // barra
+    $('barra').setAttribute('opacity', lin(t, cue('tres'), 0.35));
+    const kp = ease(lin(t, cue('primeira') + 0.2, 0.7));
+    $('sPri').setAttribute('width', 420 * kp);
+    $('tPri').setAttribute('opacity', lin(t, cue('primeira') + 0.8, 0.3));
+    $('chave').setAttribute('opacity', lin(t, cue('inteiro'), 0.3) * (1 - lin(t, cue('inss') - 0.2, 0.3)));
+    const ki = ease(lin(t, cue('inss') + 0.1, 0.6));
+    $('sInss').setAttribute('width', 69.6 * ki);
+    $('lInss').setAttribute('opacity', lin(t, cue('inss') + 0.5, 0.3));
+    $('lIr').setAttribute('opacity', lin(t, cue('ir') + 0.2, 0.3) * (1 - lin(t, cue('erro') - 0.3, 0.3)));
+    $('tSob').setAttribute('opacity', lin(t, cue('sobra') + 0.8, 0.3));
+    $('comp').setAttribute('opacity', lin(t, cue('erro') - 0.1, 0.4));
+    $('carimbo').setAttribute('opacity', lin(t, cue('acerto') + 0.1, 0.25));
+
+    // número do alto: o que sobra para a 2ª parcela
+    const v = 3000 - 1500 * kp - 248.6 * ki;
+    $('valor').textContent = brl(Math.round(v * 100) / 100);
+    $('valor').style.color = t >= cue('sobra') ? '#e6c88a' : '#f6eedf';
+    $('valorLbl').textContent = t >= cue('sobra') ? '2ª parcela líquida' : (t >= cue('primeira') + 0.2 ? 'o que sobra para a 2ª parcela' : '13º inteiro');
+  };
+})();
+</script>
+</body></html>

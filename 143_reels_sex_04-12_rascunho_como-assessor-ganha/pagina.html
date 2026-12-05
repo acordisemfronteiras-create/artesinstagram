@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_kit_reels/base.css">
+<script src="../_kit_reels/base.js"></script>
+<style>
+/* Formato C — como o seu assessor ganha dinheiro: 3 modelos de remuneração.
+   Conceito: cada modelo mostra ONDE está a remuneração: embutida nas operações (1), uma fatia do anel do patrimônio na XP (2),
+   uma fatia do anel do patrimônio total, que junta o que está dentro e fora da XP (3). */
+.claro-bg{position:absolute;inset:0;background:radial-gradient(ellipse 900px 800px at 50% 35%,#f6f1e6 0%,#ebe3d3 70%,#e2d8c5 100%)}
+.cin{top:880px;font-size:72px}
+.ctr{position:absolute;left:60px;right:60px;text-align:center}
+.num-etapa{position:absolute;left:0;right:0;top:250px;text-align:center;font-family:"Fraunces",serif;font-weight:500;font-size:560px;line-height:1;color:var(--gold);letter-spacing:-.04em}
+.claro .num-etapa{color:#a47c2f}
+.etq{position:absolute;left:80px;top:262px;display:flex;align-items:baseline;gap:22px}
+.etq b{font-family:"Fraunces",serif;font-weight:500;font-size:64px;color:var(--gold);line-height:1}
+.etq span{font-size:28px;letter-spacing:.3em;text-transform:uppercase;color:#8f8a82;font-weight:600}
+.claro .etq b{color:#a47c2f}.claro .etq span{color:#6d665b}
+.mega{font-family:"Fraunces",serif;font-weight:500;font-size:210px;line-height:1;letter-spacing:-.03em;color:#f6eedf}
+.pill{display:inline-block;border-radius:999px;padding:12px 30px;font-size:34px;font-weight:600}
+.pill.g{background:rgba(201,164,92,.16);color:#e6c88a;border:1.5px solid rgba(201,164,92,.6)}
+.pill.c{background:#f3ecdf;color:#8f6a1f;border:1.5px solid #c9bfa9}
+.pill.r{background:rgba(192,83,63,.16);color:#e59a86;border:1.5px solid rgba(192,83,63,.6)}
+.lbl{font-size:26px;letter-spacing:.3em;text-transform:uppercase;color:#8f8a82;font-weight:600}
+.claro .lbl{color:#6d665b}
+.op{position:absolute;left:110px;right:110px;height:92px;border-radius:20px;background:#f3ecdf;border:1.5px solid #c9bfa9;display:flex;align-items:center;padding:0 28px;gap:22px}
+.op .ic{width:52px;height:52px;border-radius:14px;background:#e2d6bf;display:flex;align-items:center;justify-content:center;font-family:Fraunces,serif;font-size:30px;color:#8f6a1f;flex:none}
+.op .tx{font-size:32px;color:#17140f;font-weight:600;flex:1}
+.op .tag{font-size:24px;font-weight:700;color:#8f6a1f;border:2px dashed #a47c2f;border-radius:12px;padding:6px 14px;letter-spacing:.02em}
+.stamp{position:absolute;border:6px solid #a8402e;color:#a8402e;border-radius:16px;padding:10px 30px;font-family:"Fraunces",serif;font-size:64px;background:rgba(246,241,230,.92)}
+.resumo{position:absolute;left:90px;right:90px;top:330px;display:flex;flex-direction:column;gap:22px}
+.resumo div{display:flex;align-items:center;gap:26px;border:1.5px solid #3a3328;border-radius:20px;padding:20px 28px;background:#14120f}
+.resumo b{font-family:"Fraunces",serif;font-size:58px;color:var(--gold);font-weight:500;width:46px;line-height:1}
+.resumo span{font-size:30px;color:#efe6d6;font-weight:600;line-height:1.25}
+.resumo i{font-style:normal;color:#8f8a82;font-weight:500;display:block;font-size:24px;letter-spacing:.14em;text-transform:uppercase}
+/* barra de status */
+#status{position:absolute;left:150px;right:150px;top:1215px;height:96px;border-radius:999px;background:rgba(16,15,13,.92);border:1.5px solid #3a3328;box-shadow:0 20px 60px rgba(0,0,0,.45);opacity:0}
+#glow{position:absolute;left:250px;right:250px;top:1170px;height:190px;border-radius:50%;filter:blur(60px);opacity:0}
+.st{position:absolute;inset:0;display:flex;align-items:center;gap:24px;padding:0 34px 0 18px;opacity:0}
+.st .ic{width:62px;height:62px;border-radius:50%;background:#1d1a14;border:1.5px solid var(--gold);display:flex;align-items:center;justify-content:center;flex:none}
+.st .ic svg{width:40px;height:40px}
+.st .tx{font-size:29px;color:#efe6d6;font-weight:500;flex:1}
+.st .tx i{font-style:normal;color:#8f8a82}
+.st .dots{display:flex;gap:10px}
+.st .dots s{width:14px;height:14px;border-radius:50%;background:#3a352c;display:block}
+.st .dots s.on{background:var(--gold)}
+.fim{position:absolute;left:90px;right:90px;top:640px;text-align:center}
+.fim .nm{font-family:"Fraunces",serif;font-size:66px;color:#f1e8d8}
+.fim .rl{font-size:24px;letter-spacing:.26em;color:#8f8a82;text-transform:uppercase;margin-top:10px}
+.fim .hd{font-family:"Fraunces",serif;font-size:46px;color:var(--gold);margin-top:22px}
+.fim .bio{font-size:30px;color:#cfc6b6;margin-top:16px}
+.fim .disc{font-size:24px;color:#8f8a82;margin-top:34px;line-height:1.45}
+</style></head>
+<body><div id="stage">
+
+<!-- ABERTURA -->
+<div class="scene" id="abre">
+  <div class="ctr" style="top:330px" data-in="fade-up" data-at="@assessor-0.1" data-dur=".4" data-out="@tres-0.3">
+    <div class="lbl">O seu assessor ganha com…</div>
+    <div class="mega" style="margin-top:20px;color:#e6c88a">R$ ?</div>
+  </div>
+  <div class="num-etapa" style="top:290px;font-size:440px" data-in="zoom" data-at="@tres-0.1" data-dur=".4">3</div>
+  <div class="ctr" style="top:760px" data-in="fade" data-at="@tres+0.3" data-dur=".3"><span class="lbl">modelos de remuneração</span></div>
+  <div class="cin" data-cin="L1" data-cin-hold="auto">Você sabe como o seu assessor <em>ganha dinheiro?</em></div>
+  <div class="cin" data-cin="L2" data-cin-hold="auto">Isso muda a conversa sobre o seu <em>patrimônio.</em></div>
+  <div class="cin" data-cin="L3" data-cin-hold="0.4">Na XP, são <em>3 modelos.</em> Presta atenção.</div>
+</div>
+
+<!-- MODELO 1: TRANSACIONAL (claro) -->
+<div class="scene claro" id="m1">
+  <div class="claro-bg" data-in="fade" data-at="0" data-dur=".12"></div>
+  <div class="num-etapa" data-in="zoom" data-at="@e1-0.05" data-dur=".35" data-out="@mens-0.3">1</div>
+  <div class="etq" data-in="left" data-at="@mens-0.25" data-dur=".4"><b>1</b><span>Transacional</span></div>
+  <div class="ctr" style="top:360px" data-in="pop" data-at="@mens" data-dur=".4"><span class="pill c">mensalidade: <b>R$ 0</b></span></div>
+  <div class="op" style="top:470px" data-in="right" data-at="@embutida-0.4" data-dur=".4"><div class="ic">1</div><div class="tx">Aplicação</div><div class="tag" data-in="pop" data-at="@embutida+0.3" data-dur=".35">remuneração embutida</div></div>
+  <div class="op" style="top:580px" data-in="right" data-at="@embutida-0.2" data-dur=".4"><div class="ic">2</div><div class="tx">Produto</div><div class="tag" data-in="pop" data-at="@embutida+0.6" data-dur=".35">remuneração embutida</div></div>
+  <div class="op" style="top:690px" data-in="right" data-at="@embutida+0.0" data-dur=".4"><div class="ic">3</div><div class="tx">Operação</div><div class="tag" data-in="pop" data-at="@embutida+0.9" data-dur=".35">remuneração embutida</div></div>
+  <div class="stamp" style="left:330px;top:560px;transform:rotate(-6deg)" data-in="zoom" data-at="@gratis+0.2" data-dur=".35">de graça?</div>
+  <div class="cin claro" data-cin="L1" data-cin-hold="auto">Modelo 1: o <em>transacional.</em></div>
+  <div class="cin claro" data-cin="L2" data-cin-hold="auto">Não tem <em>mensalidade.</em></div>
+  <div class="cin claro" data-cin="L3" data-cin-hold="auto">A remuneração vem <em>embutida</em> nos produtos e nas operações.</div>
+  <div class="cin claro" data-cin="L4" data-cin-hold="0.4">Por isso, muita gente acha que a assessoria é <em>de graça.</em></div>
+</div>
+
+<!-- MODELO 2: FEE FIXO (escuro) -->
+<div class="scene" id="m2">
+  <div class="num-etapa" data-in="zoom" data-at="@e2-0.05" data-dur=".35" data-out="@pct-0.3">2</div>
+  <div class="etq" data-in="left" data-at="@pct-0.25" data-dur=".4"><b>2</b><span>Fee fixo</span></div>
+  <svg class="abs" style="left:240px;top:330px;width:600px;height:470px" viewBox="0 0 600 470" data-in="fade" data-at="@pct-0.2" data-dur=".35">
+    <g id="anel2" transform="translate(300 235)">
+      <circle r="170" fill="none" stroke="#2c2820" stroke-width="46"/>
+      <circle id="base2" r="170" fill="none" stroke="#5a4a2c" stroke-width="46"/>
+      <circle id="fatia2" r="170" fill="none" stroke="#e6c88a" stroke-width="46" stroke-dasharray="0 1069" transform="rotate(-90)"/>
+      <text y="-6" text-anchor="middle" font-family="Fraunces,serif" font-size="40" fill="#f1e8d8">patrimônio</text>
+      <text y="44" text-anchor="middle" font-family="Fraunces,serif" font-style="italic" font-size="40" fill="#e6c88a">na XP</text>
+    </g>
+  </svg>
+  <div class="abs" style="left:700px;top:360px" data-in="pop" data-at="@pct+0.8" data-dur=".35"><span class="pill g">% ao ano</span></div>
+  <div class="ctr" style="top:790px" data-in="pop" data-at="@quantidade+0.2" data-dur=".35"><span class="pill r">nº de operações não muda a conta</span></div>
+  <div class="cin" data-cin="L1" data-cin-hold="auto">Modelo 2: o <em>fee fixo.</em></div>
+  <div class="cin" data-cin="L2" data-cin-hold="auto">Um <em>percentual ao ano</em> sobre o patrimônio investido na XP.</div>
+  <div class="cin" data-cin="L3" data-cin-hold="auto">A remuneração acompanha o <em>tamanho da carteira,</em></div>
+  <div class="cin" data-cin="L4" data-cin-hold="0.4">não a <em>quantidade</em> de operações.</div>
+</div>
+
+<!-- MODELO 3: CONSULTORIA (claro) -->
+<div class="scene claro" id="m3">
+  <div class="claro-bg" data-in="fade" data-at="0" data-dur=".12"></div>
+  <div class="num-etapa" data-in="zoom" data-at="@e3-0.05" data-dur=".35" data-out="@total-0.3">3</div>
+  <div class="etq" data-in="left" data-at="@total-0.25" data-dur=".4"><b>3</b><span>Consultoria</span></div>
+  <svg class="abs" style="left:0;top:330px;width:1080px;height:470px" viewBox="0 0 1080 470">
+    <g id="cDentro" opacity="0"><circle r="120" fill="#f3ecdf" stroke="#a47c2f" stroke-width="5"/>
+      <text y="-4" text-anchor="middle" font-family="Fraunces,serif" font-size="38" fill="#17140f">dentro</text>
+      <text y="40" text-anchor="middle" font-family="Inter" font-weight="700" font-size="24" letter-spacing="2" fill="#6d665b">DA XP</text></g>
+    <g id="cFora" opacity="0"><circle r="120" fill="#f3ecdf" stroke="#6d665b" stroke-width="5" stroke-dasharray="14 10"/>
+      <text y="-4" text-anchor="middle" font-family="Fraunces,serif" font-size="38" fill="#17140f">fora</text>
+      <text y="40" text-anchor="middle" font-family="Inter" font-weight="700" font-size="24" letter-spacing="2" fill="#6d665b">DA XP</text></g>
+    <g id="cTotal" transform="translate(540 235)" opacity="0">
+      <circle r="190" fill="none" stroke="#d8ccb4" stroke-width="50"/>
+      <circle id="fatia3" r="190" fill="none" stroke="#a47c2f" stroke-width="50" stroke-dasharray="0 1194" transform="rotate(-90)"/>
+      <text y="-6" text-anchor="middle" font-family="Fraunces,serif" font-size="42" fill="#17140f">patrimônio</text>
+      <text y="46" text-anchor="middle" font-family="Fraunces,serif" font-style="italic" font-size="42" fill="#8f6a1f">total</text>
+    </g>
+  </svg>
+  <div class="abs" style="left:700px;top:340px;white-space:nowrap" data-in="pop" data-at="@sobre+0.7" data-dur=".35"><span class="pill c">% sobre o total</span></div>
+  <div class="ctr" style="top:790px" data-in="pop" data-at="@family+0.2" data-dur=".35"><span class="pill c">olhar de family office</span></div>
+  <div class="cin claro" data-cin="L1" data-cin-hold="auto">Modelo 3: a <em>consultoria.</em></div>
+  <div class="cin claro" data-cin="L2" data-cin-hold="auto">O olhar é sobre o <em>patrimônio total,</em></div>
+  <div class="cin claro" data-cin="L3" data-cin-hold="auto"><em>dentro e fora</em> da XP,</div>
+  <div class="cin claro" data-cin="L4" data-cin-hold="auto">com cobrança em <em>percentual</em> sobre esse total.</div>
+  <div class="cin claro" data-cin="L5" data-cin-hold="0.4">É o modelo mais próximo de um <em>family office.</em></div>
+</div>
+
+<!-- barra de status: só durante os 3 modelos -->
+<div id="glow"></div>
+<div id="status">
+  <div class="st"><div class="ic"><svg viewBox="0 0 100 100"><path d="M18 70l20-20 16 12 28-32" fill="none" stroke="#c9a45c" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/></svg></div><div class="tx">Transacional <i>· modelo 1 de 3</i></div><div class="dots"><s class="on"></s><s></s><s></s></div></div>
+  <div class="st"><div class="ic"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="30" fill="none" stroke="#5a4a2c" stroke-width="12"/><path d="M50 20a30 30 0 0 1 21 9" fill="none" stroke="#e6c88a" stroke-width="12"/></svg></div><div class="tx">Fee fixo <i>· modelo 2 de 3</i></div><div class="dots"><s class="on"></s><s class="on"></s><s></s></div></div>
+  <div class="st"><div class="ic"><svg viewBox="0 0 100 100"><circle cx="38" cy="50" r="20" fill="none" stroke="#c9a45c" stroke-width="7"/><circle cx="62" cy="50" r="20" fill="none" stroke="#8f8a82" stroke-width="7" stroke-dasharray="7 5"/></svg></div><div class="tx">Consultoria <i>· modelo 3 de 3</i></div><div class="dots"><s class="on"></s><s class="on"></s><s class="on"></s></div></div>
+</div>
+
+<!-- VIRADA -->
+<div class="scene" id="virada">
+  <div class="ctr" style="top:270px" data-in="fade" data-at="@ouseja" data-dur=".3"><span class="lbl">Onde está a remuneração</span></div>
+  <div class="resumo" style="top:340px">
+    <div data-in="left" data-at="@ouseja+0.2" data-dur=".4"><b>1</b><span><i>Transacional</i>nos produtos e nas operações</span></div>
+    <div data-in="left" data-at="@ouseja+0.45" data-dur=".4"><b>2</b><span><i>Fee fixo</i>% ao ano do patrimônio na XP</span></div>
+    <div data-in="left" data-at="@ouseja+0.7" data-dur=".4"><b>3</b><span><i>Consultoria</i>% do patrimônio total</span></div>
+  </div>
+  <div class="cin" data-cin="L1" data-cin-hold="auto">Ou seja: entender o modelo</div>
+  <div class="cin" data-cin="L2" data-cin-hold="auto">é entender o <em>incentivo.</em></div>
+  <div class="cin" data-cin="L3" data-cin-hold="0.4">E investir bem também é entender o <em>custo.</em></div>
+</div>
+
+<!-- CTA + cartão final -->
+<div class="scene" id="cta">
+  <div class="cin" style="top:330px" data-cin="L1" data-cin-hold="auto">Quer saber qual modelo faz sentido pro seu <em>momento?</em></div>
+  <div class="cin" style="top:330px" data-cin="L2" data-cin-out="L2+60">Me manda uma <em>mensagem.</em></div>
+  <div class="fim" data-in="fade-up" data-at="@msg+0.5" data-dur=".5">
+    <div class="nm">Tiago Acordi</div>
+    <div class="rl">Assessor Alta Renda da XP Investimentos</div>
+    <div class="hd">@tiagoassessorxp</div>
+    <div class="bio">Me chama no direct</div>
+    <div class="disc">Conteúdo informativo. Não é recomendação de investimento.<br>Condições de cada modelo conforme contrato vigente.<br>Fontes: InfoMoney (03/12/2025 e 28/08/2025); Valor Econômico (27/05/2025).</div>
+  </div>
+</div>
+
+</div>
+<script>
+const ETAPAS = [['m1', '#c9a45c'], ['m2', '#e6c88a'], ['m3', '#a47c2f']];
+const lin = (t, t0, d) => Math.max(0, Math.min(1, (t - t0) / d));
+window.onSeek = function (t) {
+  const cen = id => TL.cenas.find(c => c.id === id);
+  // barra de status
+  const ini = cen('m1').ini + 0.2, fim = cen('m3').fim - 0.1;
+  const vis = Math.max(0, Math.min(1, (t - ini) / 0.3, (fim - t) / 0.3));
+  const st = document.getElementById('status'), gl = document.getElementById('glow');
+  st.style.opacity = vis; gl.style.opacity = 0.5 * vis;
+  st.style.transform = `translateY(${(1 - ease(vis)) * 40}px)`;
+  let k = 0; ETAPAS.forEach(([id], i) => { if (t >= cen(id).ini) k = i; });
+  document.querySelectorAll('#status .st').forEach((el, i) => {
+    const c = cen(ETAPAS[i][0]);
+    el.style.opacity = Math.max(0, Math.min(1, (t - c.ini) / 0.25, (c.fim + 0.1 - t) / 0.2));
+  });
+  gl.style.background = ETAPAS[k][1];
+
+  // modelo 2: a fatia aparece no "percentual"; no "tamanho", o anel cresce e a fatia cresce junto
+  const f2 = ease(lin(t, cue('pct', 0.2), 0.8));
+  const g2 = 1 + 0.22 * ease(lin(t, cue('tamanho'), 0.9));
+  document.getElementById('fatia2').setAttribute('stroke-dasharray', `${f2 * 64} 1069`);
+  document.getElementById('anel2').setAttribute('transform', `translate(300 235) scale(${g2})`);
+  document.getElementById('base2').style.opacity = 0.35 + 0.65 * ease(lin(t, cue('tamanho'), 0.9));
+
+  // modelo 3: dois círculos (dentro e fora) que se juntam no patrimônio total
+  const kd = ease(lin(t, cue('dentro', -0.1), 0.4)), kf = ease(lin(t, cue('fora', -0.1), 0.4));
+  const km = ease(lin(t, cue('sobre', -0.6), 0.8));
+  const dx = 380 + (540 - 380) * km, fx = 700 + (540 - 700) * km;
+  const cD = document.getElementById('cDentro'), cF = document.getElementById('cFora'), cT = document.getElementById('cTotal');
+  cD.setAttribute('transform', `translate(${dx} 235) scale(${0.5 + 0.5 * kd})`); cD.setAttribute('opacity', kd * (1 - km));
+  cF.setAttribute('transform', `translate(${fx} 235) scale(${0.5 + 0.5 * kf})`); cF.setAttribute('opacity', kf * (1 - km));
+  cT.setAttribute('opacity', km);
+  document.getElementById('fatia3').setAttribute('stroke-dasharray', `${ease(lin(t, cue('sobre', 0.2), 0.8)) * 72} 1194`);
+};
+</script>
+</body></html>

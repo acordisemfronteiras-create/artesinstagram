@@ -1,0 +1,56 @@
+{
+ "titulo": "Por que a 2ª parcela do 13º vem menor",
+ "kicker": "Entenda em 1 minuto",
+ "formato": "E (conta na tela, candidato): calendário de dezembro (20 cai no domingo → sexta 18) e uma barra de R$ 3.000 que perde a 1ª parcela, o INSS e o IR (zero), até sobrar a 2ª parcela; depois a ordem de uso em 3 passos",
+ "conceito": "Pedido do Tiago (roteiro dele, ajustado às regras da skill). Prazo legal 20/12 (Lei 4.749/1965) cai num domingo em 2026 → pagamento até sexta 18/12. 1ª parcela = metade, sem desconto. 2ª = 13º inteiro − adiantamento − INSS e IR calculados sobre o total. Exemplo: salário R$ 3.000, 12 meses: INSS R$ 248,60 (tabela 2026), IR zero (até R$ 5 mil, Lei 15.270/2025, vale para o 13º), 2ª parcela R$ 1.251,40. Ordem do Tiago: dívida mais cara, reserva, objetivos de prazo longo.",
+ "voz": {"motor": "kokoro", "nome": "pm_alex", "velocidade": 1.06},
+ "fontes": [
+  "Prazos: 1ª parcela até 30/11 sem descontos; 2ª até 20/12 (Lei 4.749/1965), que em 2026 cai num domingo, então o pagamento vai para sexta 18/12: InvestNews (30/11/2026) https://investnews.com.br/economia/segunda-parcela-do-13o-salario-2026/amp/ ; Diário do Comércio (01/10/2026) https://diariodocomercio.com.br/economia/segunda-parcela-13-salario-antecipada ; Folha PE / Agência O Globo (30/09/2026) https://www.folhape.com.br/noticias/segunda-parcela-do-decimo-terceiro-sera-adiantada-neste-ano/515753/",
+  "Tabela do INSS 2026 (Portaria Interministerial MPS/MF nº 13, de 9/01/2026): 7,5% até R$ 1.621,00; 9% até R$ 2.902,84; 12% até R$ 4.354,27; 14% até R$ 8.475,55 — Senior https://documentacao.senior.com.br/exigenciaslegais/noticias/trabalhista-previdenciaria/2026/2026-01-12-trabalhista-portaria-interministerial-mps-mf-n-13-nova-tabela-de-contribuicao-do-inss-para-2026/ e AASP https://www.aasp.org.br/produtos-servicos/indices-economicos/mensal/inss/",
+  "IR zero no 13º até R$ 5 mil (Lei 15.270/2025; 13º tem tributação exclusiva na fonte): InvestNews (21/10/2026) https://investnews.com.br/financas/imposto-de-renda-no-13o-salario/ e InvestNews (30/11/2026, exemplo com R$ 3.000: INSS R$ 248,60, IR zero, 2ª parcela R$ 1.251,40)",
+  "Conta: INSS sobre R$ 3.000 = 1.621×7,5% + 1.281,84×9% + 97,16×12% = 121,58 + 115,37 + 11,66 = R$ 248,60; 2ª parcela = 3.000 − 1.500 − 248,60 = R$ 1.251,40"
+ ],
+ "cenas": [
+  {"id": "conta", "falas": [
+   {"fala": "A segunda parcela do décimo terceiro cai até {sexta}sexta, dia dezoito.", "legenda": "A 2ª parcela do 13º cai até sexta, dia 18."},
+   {"fala": "E ela quase sempre vem {menor}menor que a primeira.", "legenda": "E ela quase sempre vem menor que a primeira."},
+   {"fala": "O prazo da lei é {vinte}dia vinte. {domingo}Como cai num domingo, o pagamento vem antes.", "legenda": "O prazo da lei é dia 20. Como cai num domingo, o pagamento vem antes."},
+   {"fala": "{conta}Agora, a conta. Salário de {tres}três mil reais.", "legenda": "Agora, a conta. Salário de R$ 3.000."},
+   {"fala": "{primeira}A primeira parcela foi a metade, mil e quinhentos, sem desconto.", "legenda": "A 1ª parcela foi a metade, R$ 1.500, sem desconto."},
+   {"fala": "Na segunda, os descontos vêm sobre o {inteiro}décimo terceiro inteiro.", "legenda": "Na 2ª, os descontos vêm sobre o 13º inteiro."},
+   {"fala": "{inss}A previdência leva duzentos e quarenta e oito reais e sessenta.", "legenda": "O INSS leva R$ 248,60."},
+   {"fala": "{ir}Imposto de renda, zero: neste ano, décimo terceiro de até cinco mil não paga.", "legenda": "Imposto de renda, zero: neste ano, 13º de até R$ 5 mil não paga."},
+   {"fala": "{sobra}Sobram mil duzentos e cinquenta e um reais e quarenta.", "legenda": "Sobram R$ 1.251,40."},
+   {"fala": "Não é {erro}erro no pagamento. {acerto}É o acerto do ano.", "legenda": "Não é erro no pagamento. É o acerto do ano."}
+  ]},
+  {"id": "ordem", "falas": [
+   {"fala": "{antes}Antes de gastar, uma ordem simples.", "legenda": "Antes de gastar, uma ordem simples."},
+   {"fala": "{p1}Primeiro, a dívida mais cara. {p2}Depois, recompor a reserva.", "legenda": "Primeiro, a dívida mais cara. Depois, recompor a reserva."},
+   {"fala": "{p3}Só então, os objetivos de prazo mais longo.", "legenda": "Só então, os objetivos de prazo mais longo."}
+  ]},
+  {"id": "cta", "falas": [
+   {"fala": "{cta}Quer organizar esse valor com calma? {msg}Me manda uma mensagem.", "legenda": "Quer organizar esse valor com calma? Me manda uma mensagem."}
+  ]}
+ ],
+ "sfx": [
+  {"em": "@sexta-0.7", "tipo": "riser", "ganho": 0.4},
+  {"em": "@sexta", "tipo": "impacto", "ganho": 0.6},
+  {"em": "@menor", "tipo": "tique"},
+  {"em": "@domingo", "tipo": "whoosh", "ganho": 0.7},
+  {"em": "@conta", "tipo": "bip", "ganho": 0.7},
+  {"em": "@tres", "tipo": "pop"},
+  {"em": "@primeira", "tipo": "whoosh", "ganho": 0.7},
+  {"em": "@inss", "tipo": "impacto", "ganho": 0.5},
+  {"em": "@ir", "tipo": "pop"},
+  {"em": "@sobra-0.1", "tipo": "contagem", "ganho": 0.5},
+  {"em": "@sobra+1.0", "tipo": "impacto", "ganho": 0.6},
+  {"em": "@acerto", "tipo": "brilho"},
+  {"em": "@antes", "tipo": "whoosh"},
+  {"em": "@p1", "tipo": "pop"},
+  {"em": "@p2", "tipo": "pop"},
+  {"em": "@p3", "tipo": "pop"},
+  {"em": "@cta", "tipo": "whoosh"},
+  {"em": "@msg+0.4", "tipo": "pop"}
+ ],
+ "ritmo": {"final": 3.0}
+}

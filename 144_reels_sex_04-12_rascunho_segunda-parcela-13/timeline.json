@@ -1,0 +1,127 @@
+{
+ "cenas": [
+  {
+   "id": "conta",
+   "ini": 0.0,
+   "fim": 35.744
+  },
+  {
+   "id": "ordem",
+   "ini": 35.744,
+   "fim": 44.696
+  },
+  {
+   "id": "cta",
+   "ini": 44.696,
+   "fim": 51.162
+  }
+ ],
+ "legendas": [
+  {
+   "cena": "conta",
+   "ini": 0.45,
+   "fim": 4.32,
+   "texto": "A 2ª parcela do 13º cai até sexta, dia 18."
+  },
+  {
+   "cena": "conta",
+   "ini": 4.48,
+   "fim": 6.984,
+   "texto": "E ela quase sempre vem menor que a primeira."
+  },
+  {
+   "cena": "conta",
+   "ini": 7.144,
+   "fim": 11.307,
+   "texto": "O prazo da lei é dia 20. Como cai num domingo, o pagamento vem antes."
+  },
+  {
+   "cena": "conta",
+   "ini": 11.467,
+   "fim": 14.025,
+   "texto": "Agora, a conta. Salário de R$ 3.000."
+  },
+  {
+   "cena": "conta",
+   "ini": 14.185,
+   "fim": 17.584,
+   "texto": "A 1ª parcela foi a metade, R$ 1.500, sem desconto."
+  },
+  {
+   "cena": "conta",
+   "ini": 17.744,
+   "fim": 21.226,
+   "texto": "Na 2ª, os descontos vêm sobre o 13º inteiro."
+  },
+  {
+   "cena": "conta",
+   "ini": 21.386,
+   "fim": 25.145,
+   "texto": "O INSS leva R$ 248,60."
+  },
+  {
+   "cena": "conta",
+   "ini": 25.305,
+   "fim": 29.766,
+   "texto": "Imposto de renda, zero: neste ano, 13º de até R$ 5 mil não paga."
+  },
+  {
+   "cena": "conta",
+   "ini": 29.926,
+   "fim": 33.014,
+   "texto": "Sobram R$ 1.251,40."
+  },
+  {
+   "cena": "conta",
+   "ini": 33.174,
+   "fim": 35.569,
+   "texto": "Não é erro no pagamento. É o acerto do ano."
+  },
+  {
+   "cena": "ordem",
+   "ini": 35.919,
+   "fim": 38.176,
+   "texto": "Antes de gastar, uma ordem simples."
+  },
+  {
+   "cena": "ordem",
+   "ini": 38.336,
+   "fim": 41.716,
+   "texto": "Primeiro, a dívida mais cara. Depois, recompor a reserva."
+  },
+  {
+   "cena": "ordem",
+   "ini": 41.876,
+   "fim": 44.521,
+   "texto": "Só então, os objetivos de prazo mais longo."
+  },
+  {
+   "cena": "cta",
+   "ini": 44.871,
+   "fim": 48.162,
+   "texto": "Quer organizar esse valor com calma? Me manda uma mensagem."
+  }
+ ],
+ "cues": {
+  "sexta": 2.89,
+  "menor": 5.78,
+  "vinte": 7.944,
+  "domingo": 8.744,
+  "conta": 11.467,
+  "tres": 12.967,
+  "primeira": 14.185,
+  "inteiro": 19.764,
+  "inss": 21.386,
+  "ir": 25.305,
+  "sobra": 29.926,
+  "erro": 33.454,
+  "acerto": 34.614,
+  "antes": 35.919,
+  "p1": 38.336,
+  "p2": 40.136,
+  "p3": 41.876,
+  "cta": 44.871,
+  "msg": 46.951
+ },
+ "duracao": 51.162
+}

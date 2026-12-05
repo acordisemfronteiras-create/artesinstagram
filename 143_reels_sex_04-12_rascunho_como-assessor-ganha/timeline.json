@@ -1,0 +1,191 @@
+{
+ "cenas": [
+  {
+   "id": "abre",
+   "ini": 0.0,
+   "fim": 8.305
+  },
+  {
+   "id": "m1",
+   "ini": 8.305,
+   "fim": 18.359
+  },
+  {
+   "id": "m2",
+   "ini": 18.359,
+   "fim": 28.643
+  },
+  {
+   "id": "m3",
+   "ini": 28.643,
+   "fim": 40.058
+  },
+  {
+   "id": "virada",
+   "ini": 40.058,
+   "fim": 46.337
+  },
+  {
+   "id": "cta",
+   "ini": 46.337,
+   "fim": 54.935
+  }
+ ],
+ "legendas": [
+  {
+   "cena": "abre",
+   "ini": 0.4,
+   "fim": 2.806,
+   "texto": "Você sabe como o seu assessor ganha dinheiro?"
+  },
+  {
+   "cena": "abre",
+   "ini": 2.926,
+   "fim": 5.397,
+   "texto": "Isso muda a conversa sobre o seu patrimônio."
+  },
+  {
+   "cena": "abre",
+   "ini": 5.517,
+   "fim": 8.155,
+   "texto": "Na XP, são 3 modelos. Presta atenção."
+  },
+  {
+   "cena": "m1",
+   "ini": 8.455,
+   "fim": 10.041,
+   "texto": "Modelo 1: o transacional."
+  },
+  {
+   "cena": "m1",
+   "ini": 10.161,
+   "fim": 11.662,
+   "texto": "Não tem mensalidade."
+  },
+  {
+   "cena": "m1",
+   "ini": 11.782,
+   "fim": 15.135,
+   "texto": "A remuneração vem embutida nos produtos e nas operações."
+  },
+  {
+   "cena": "m1",
+   "ini": 15.255,
+   "fim": 18.209,
+   "texto": "Por isso, muita gente acha que a assessoria é de graça."
+  },
+  {
+   "cena": "m2",
+   "ini": 18.509,
+   "fim": 20.247,
+   "texto": "Modelo 2: o fee fixo."
+  },
+  {
+   "cena": "m2",
+   "ini": 20.367,
+   "fim": 23.743,
+   "texto": "Um percentual ao ano sobre o patrimônio investido na XP."
+  },
+  {
+   "cena": "m2",
+   "ini": 23.863,
+   "fim": 26.367,
+   "texto": "A remuneração acompanha o tamanho da carteira,"
+  },
+  {
+   "cena": "m2",
+   "ini": 26.487,
+   "fim": 28.493,
+   "texto": "não a quantidade de operações."
+  },
+  {
+   "cena": "m3",
+   "ini": 28.793,
+   "fim": 30.549,
+   "texto": "Modelo 3: a consultoria."
+  },
+  {
+   "cena": "m3",
+   "ini": 30.669,
+   "fim": 32.707,
+   "texto": "O olhar é sobre o patrimônio total,"
+  },
+  {
+   "cena": "m3",
+   "ini": 32.827,
+   "fim": 34.368,
+   "texto": "dentro e fora da XP,"
+  },
+  {
+   "cena": "m3",
+   "ini": 34.488,
+   "fim": 37.228,
+   "texto": "com cobrança em percentual sobre esse total."
+  },
+  {
+   "cena": "m3",
+   "ini": 37.348,
+   "fim": 39.908,
+   "texto": "É o modelo mais próximo de um family office."
+  },
+  {
+   "cena": "virada",
+   "ini": 40.208,
+   "fim": 41.828,
+   "texto": "Ou seja: entender o modelo"
+  },
+  {
+   "cena": "virada",
+   "ini": 41.948,
+   "fim": 43.542,
+   "texto": "é entender o incentivo."
+  },
+  {
+   "cena": "virada",
+   "ini": 43.662,
+   "fim": 46.187,
+   "texto": "E investir bem também é entender o custo."
+  },
+  {
+   "cena": "cta",
+   "ini": 46.487,
+   "fim": 49.36,
+   "texto": "Quer saber qual modelo faz sentido pro seu momento?"
+  },
+  {
+   "cena": "cta",
+   "ini": 49.48,
+   "fim": 50.935,
+   "texto": "Me manda uma mensagem."
+  }
+ ],
+ "cues": {
+  "assessor": 1.46,
+  "patrimonio": 4.646,
+  "tres": 6.217,
+  "presta": 7.277,
+  "e1": 8.455,
+  "trans": 9.215,
+  "mens": 10.521,
+  "embutida": 12.682,
+  "gratis": 17.595,
+  "e2": 18.509,
+  "fee": 19.389,
+  "pct": 20.447,
+  "tamanho": 25.323,
+  "quantidade": 26.727,
+  "e3": 28.793,
+  "cons": 29.713,
+  "total": 32.209,
+  "dentro": 32.827,
+  "fora": 33.307,
+  "sobre": 35.488,
+  "family": 38.928,
+  "ouseja": 40.208,
+  "incentivo": 42.748,
+  "custo": 45.762,
+  "cta": 46.487,
+  "msg": 49.48
+ },
+ "duracao": 54.935
+}
