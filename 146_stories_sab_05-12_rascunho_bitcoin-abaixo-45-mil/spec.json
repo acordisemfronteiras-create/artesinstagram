@@ -1,0 +1,14 @@
+{
+ "kicker": "Cripto · Agora",
+ "date": "05.12.2026",
+ "tag": "Urgente",
+ "headline_html": "Bitcoin cai abaixo<br>de <em>US$ 45 mil</em>.",
+ "sub": "Moeda perde mais de 15% em 24 horas, com o temor de que a computação quântica ameace a criptografia, após alerta de agências dos EUA.",
+ "cells": [
+  {"label": "Sábado de manhã", "value": "US$ 43 mil", "arrow": "↓", "note": "queda de mais de 15% em 24h"},
+  {"label": "Liquidações", "value": "US$ 4 bi", "note": "mais de US$ 4 bi em futuros, 24h"},
+  {"label": "Recorde histórico", "value": "US$ 126 mil", "note": "out/2025; hoje cerca de 66% abaixo"},
+  {"label": "Saída de ETFs", "value": "US$ 716 mi", "note": "ETFs de bitcoin nos EUA, em 3/12"}
+ ],
+ "source": "Seu Dinheiro, BPMoney, Investing.com, TV Sim"
+}
