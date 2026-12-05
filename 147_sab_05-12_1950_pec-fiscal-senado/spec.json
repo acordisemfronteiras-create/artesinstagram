@@ -1,0 +1,29 @@
+{
+ "kicker": "Contas públicas · Ajuste fiscal",
+ "date": "05.12.2026",
+ "headline_html": "PEC do ajuste fiscal deve chegar ao Senado na <em>segunda (7)</em>.",
+ "sub": "Lula deu aval ao texto neste sábado, segundo a imprensa. Pisos de saúde e educação ficam de fora.",
+ "cells": [
+  {
+   "label": "Protocolo previsto",
+   "value": "Segunda, 7.12",
+   "note": "tramitação começa pelo Senado"
+  },
+  {
+   "label": "Para aprovar",
+   "value": "3/5 dos votos",
+   "note": "em 2 turnos, no Senado e na Câmara"
+  },
+  {
+   "label": "Em discussão",
+   "value": "Emendas",
+   "note": "corte e travas de gasto se a dívida subir"
+  },
+  {
+   "label": "Fora do texto",
+   "value": "Saúde e educação",
+   "note": "pisos e benefícios sociais mantidos"
+  }
+ ],
+ "source": "CNN Brasil, Estadão, O Globo, Planalto"
+}
