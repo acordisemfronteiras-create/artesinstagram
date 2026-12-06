@@ -1,0 +1,127 @@
+{
+ "cenas": [
+  {
+   "id": "mundo",
+   "ini": 0.0,
+   "fim": 55.345
+  },
+  {
+   "id": "cta",
+   "ini": 55.345,
+   "fim": 61.69
+  }
+ ],
+ "legendas": [
+  {
+   "cena": "mundo",
+   "ini": 0.45,
+   "fim": 6.245,
+   "texto": "Essas 100 caixas são todo o frango congelado que a Arábia Saudita importou em 2025."
+  },
+  {
+   "cena": "mundo",
+   "ini": 6.405,
+   "fim": 7.58,
+   "texto": "Presta atenção."
+  },
+  {
+   "cena": "mundo",
+   "ini": 7.74,
+   "fim": 11.747,
+   "texto": "As verdes vieram do Brasil. 65,7%."
+  },
+  {
+   "cena": "mundo",
+   "ini": 11.907,
+   "fim": 17.163,
+   "texto": "A Rússia, 13,6%. A França, 10,6%. A Ucrânia, 8,6%."
+  },
+  {
+   "cena": "mundo",
+   "ini": 17.323,
+   "fim": 22.33,
+   "texto": "No dia 1º, os sauditas abriram uma investigação antidumping contra esses quatro."
+  },
+  {
+   "cena": "mundo",
+   "ini": 22.49,
+   "fim": 25.525,
+   "texto": "Dumping é vender lá fora mais barato do que em casa."
+  },
+  {
+   "cena": "mundo",
+   "ini": 25.685,
+   "fim": 30.33,
+   "texto": "A queixa fala em margem de pelo menos 2%. O setor brasileiro nega."
+  },
+  {
+   "cena": "mundo",
+   "ini": 30.49,
+   "fim": 34.319,
+   "texto": "Pode levar 12 meses, até 18. Tarifa, nenhuma por enquanto."
+  },
+  {
+   "cena": "mundo",
+   "ini": 34.479,
+   "fim": 38.509,
+   "texto": "Do lado de cá, eles foram o 3º maior destino do frango brasileiro."
+  },
+  {
+   "cena": "mundo",
+   "ini": 38.669,
+   "fim": 43.825,
+   "texto": "E aqui no Oeste isso tem endereço: Santa Catarina é o 2º maior exportador do país."
+  },
+  {
+   "cena": "mundo",
+   "ini": 43.985,
+   "fim": 47.857,
+   "texto": "Ou seja: quem é dois terços das compras de alguém vira o primeiro assunto."
+  },
+  {
+   "cena": "mundo",
+   "ini": 48.017,
+   "fim": 54.62,
+   "texto": "Pra quem tem patrimônio ligado ao agro, a pergunta muda: quanto depende de um cliente só, de um produto, de uma moeda?"
+  },
+  {
+   "cena": "cta",
+   "ini": 55.52,
+   "fim": 59.09,
+   "texto": "Você sabia que o Brasil era dois terços desse frango? Sim ou não?"
+  }
+ ],
+ "cues": {
+  "cem": 0.73,
+  "arabia": 3.29,
+  "atencao": 6.405,
+  "verdes": 7.74,
+  "c657": 8.74,
+  "azuis": 11.907,
+  "lilas": 13.647,
+  "coral": 15.367,
+  "lupa": 17.323,
+  "antidumping": 20.543,
+  "dumping": 22.49,
+  "barato": 23.91,
+  "margem": 25.685,
+  "nega": 28.945,
+  "prazo": 30.49,
+  "dezoito": 31.63,
+  "tarifa": 32.75,
+  "cala": 34.479,
+  "terceiro": 36.079,
+  "oeste": 38.669,
+  "sc": 40.909,
+  "ouseja": 43.985,
+  "assunto": 46.585,
+  "patrimonio": 48.017,
+  "cliente": 51.317,
+  "produto": 53.217,
+  "moeda": 53.917,
+  "cta": 55.52,
+  "sabia": 56.84,
+  "simnao": 58.3
+ },
+ "duracao": 61.69
+}

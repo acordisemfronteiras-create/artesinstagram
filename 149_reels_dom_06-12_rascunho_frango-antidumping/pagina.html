@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_kit_reels/base.css">
+<script src="../_kit_reels/base.js"></script>
+<style>
+/* Formato A, variação "100 caixas no armazém": cada caixa = ~1% do frango congelado importado pela Arábia Saudita em 2025.
+   As caixas se empilham em blocos por origem; uma lupa varre os 4 países investigados; a câmera mergulha no bloco verde. */
+#cap p{font-size:42px;line-height:1.24}
+#cap{top:1345px}
+#luz{position:absolute;left:0;right:0;top:420px;height:1000px;background:radial-gradient(ellipse 640px 500px at 50% 50%,rgba(120,190,220,.10),transparent 70%)}
+#persp{position:absolute;inset:0;perspective:1500px;perspective-origin:50% 48%}
+#world{position:absolute;left:540px;top:930px;width:0;height:0;transform-origin:0 0;transform-style:preserve-3d;will-change:transform}
+#veu-topo{position:absolute;left:0;right:0;top:0;height:720px;background:linear-gradient(180deg,rgba(11,11,10,.97) 0,rgba(11,11,10,.93) 560px,rgba(11,11,10,0) 720px)}
+#veu-base{position:absolute;left:0;right:0;top:1200px;bottom:0;background:linear-gradient(180deg,rgba(10,10,10,0) 0,rgba(10,10,10,.94) 130px,#0a0a0a 220px)}
+.bx{position:absolute;width:78px;height:78px;border-radius:9px}
+.bx:before{content:"";position:absolute;left:0;right:0;top:22%;height:3px;background:rgba(0,0,0,.22)}
+.bx:after{content:"";position:absolute;left:46%;width:8%;top:0;height:22%;background:rgba(255,255,255,.28);border-radius:0 0 2px 2px}
+.hud{position:absolute;left:60px;right:60px;top:285px;text-align:center}
+.tagc{font-size:27px;letter-spacing:.3em;text-transform:uppercase;color:#cfc6b6;font-weight:600}
+.tagc i{display:inline-block;width:22px;height:22px;border-radius:5px;margin-right:16px;vertical-align:-2px}
+.num{font-family:"Fraunces",serif;font-weight:500;font-size:176px;line-height:1.02;letter-spacing:-.02em;color:#f6eedf}
+.num.m{font-size:128px;line-height:1.1}
+.sub{font-size:33px;color:#cfc6b6;margin-top:6px;line-height:1.3}
+.say{font-family:"Fraunces",serif;font-weight:500;font-size:104px;line-height:1.05;color:#f6eedf;margin-top:34px}
+.say.s{font-size:68px;line-height:1.12;margin-top:20px}
+.pre{font-size:30px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-top:10px}
+.trio{display:flex;justify-content:center;gap:26px;margin-top:6px}
+.trio div{text-align:center;width:290px}
+.trio b{display:block;font-family:"Fraunces",serif;font-weight:500;font-size:78px;line-height:1.05;color:#f6eedf}
+.trio span{font-size:26px;letter-spacing:.2em;text-transform:uppercase;color:#cfc6b6;font-weight:600}
+.trio i{display:block;width:40px;height:8px;border-radius:4px;margin:0 auto 12px}
+/* dumping: dois preços */
+.precos{margin:26px auto 0;width:820px;text-align:left}
+.lin{display:flex;align-items:center;margin-top:22px}
+.lin .r{width:230px;font-size:28px;color:#cfc6b6;letter-spacing:.06em}
+.lin .b{height:58px;border-radius:12px;transform-origin:0 50%}
+.lin .v{font-family:"Fraunces",serif;font-size:36px;margin-left:18px;color:#f6eedf}
+/* prazo */
+.regua{position:relative;width:860px;height:70px;margin:40px auto 0}
+.regua .fundo{position:absolute;left:0;right:0;top:26px;height:18px;border-radius:9px;background:#24211c}
+.regua .doze{position:absolute;left:0;width:66.7%;top:26px;height:18px;border-radius:9px;background:linear-gradient(90deg,#8f7240,var(--gold2));transform-origin:0 50%}
+.regua .mais{position:absolute;left:66.7%;width:33.3%;top:26px;height:18px;border-radius:0 9px 9px 0;background:repeating-linear-gradient(90deg,#e8876a 0 16px,transparent 16px 26px);transform-origin:0 50%}
+.regua .tk{position:absolute;top:0;width:3px;height:70px;background:#5d564b}
+.mes{display:flex;justify-content:space-between;width:860px;margin:8px auto 0;font-size:26px;color:#a9a39a}
+#lupa{position:absolute;left:0;top:0;width:300px;height:300px;opacity:0;will-change:transform,opacity}
+.pin{display:inline-block;width:64px;height:64px;vertical-align:-8px;margin-right:14px}
+.btn{display:inline-block;min-width:250px;border-radius:26px;padding:26px 30px;font-family:"Fraunces",serif;font-size:72px;font-weight:500}
+</style></head>
+<body><div id="stage">
+
+<div class="scene" id="mundo">
+  <div id="luz"></div>
+  <div id="persp"><div id="world"></div></div>
+  <svg id="lupa" viewBox="0 0 300 300"><circle cx="125" cy="125" r="92" fill="rgba(255,255,255,.06)" stroke="#f6eedf" stroke-width="14"/><circle cx="125" cy="125" r="92" fill="none" stroke="rgba(232,135,106,.7)" stroke-width="4" stroke-dasharray="10 14"/><path d="M193 193 L272 272" stroke="#f6eedf" stroke-width="30" stroke-linecap="round"/></svg>
+  <div id="veu-topo"></div><div id="veu-base"></div>
+
+  <!-- abertura -->
+  <div class="hud" data-in="fade-up" data-at="@cem" data-dur=".3" data-out="@arabia-0.3">
+    <div class="num" data-count="100" data-from="1" data-at="@cem+0.05" data-dur="0.9">100</div>
+    <div class="sub">caixas de frango congelado</div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@arabia" data-dur=".35" data-out="@atencao-0.3">
+    <div class="pre">tudo o que a</div>
+    <div class="say s" style="margin-top:14px"><span class="gold">Arábia Saudita</span><br>importou em 2025</div>
+    <div class="sub" style="margin-top:14px;font-size:27px;color:#8f8a82">cada caixa ≈ 1% do volume</div>
+  </div>
+  <div class="hud" data-in="pop" data-at="@atencao" data-dur=".4" data-out="@verdes-0.3"><div class="say" style="margin-top:70px">presta <span class="gold">atenção.</span></div></div>
+
+  <!-- as cores -->
+  <div class="hud" data-in="fade-up" data-at="@verdes" data-dur=".35" data-out="@azuis-0.3">
+    <div class="tagc"><i style="background:#3fd9a0"></i>Verdes · Brasil</div>
+    <div class="num" data-count="65.7" data-from="0" data-dec="1" data-suf="%" data-at="@verdes+0.2" data-dur="1.6">65,7%</div>
+    <div class="sub gold" style="font-weight:600" data-in="pop" data-at="@c657+0.6" data-dur=".4">quase 2 de cada 3 caixas</div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@azuis" data-dur=".35" data-out="@lupa-0.3">
+    <div class="tagc" style="margin-bottom:26px">os outros três</div>
+    <div class="trio">
+      <div data-in="pop" data-at="@azuis" data-dur=".4"><i style="background:#4f8df0"></i><b>13,6%</b><span>Rússia</span></div>
+      <div data-in="pop" data-at="@lilas" data-dur=".4"><i style="background:#b48cf0"></i><b>10,6%</b><span>França</span></div>
+      <div data-in="pop" data-at="@coral" data-dur=".4"><i style="background:#e8876a"></i><b>8,6%</b><span>Ucrânia</span></div>
+    </div>
+  </div>
+
+  <!-- investigação -->
+  <div class="hud" data-in="fade-up" data-at="@lupa" data-dur=".35" data-out="@dumping-0.3">
+    <div class="pre">1º de dezembro</div>
+    <div class="say s" style="margin-top:16px">investigação<br><span class="gold" data-in="pop" data-at="@antidumping" data-dur=".4" style="display:inline-block">antidumping</span></div>
+    <div class="sub" style="margin-top:12px">contra os 4 países</div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@dumping" data-dur=".35" data-out="@margem-0.3">
+    <div class="tagc">o que é dumping</div>
+    <div class="precos">
+      <div class="lin"><div class="r">preço em casa</div><div class="b" style="width:520px;background:linear-gradient(90deg,#8f7240,var(--gold2))" data-in="grow-x" data-at="@dumping+0.2" data-dur=".6"></div></div>
+      <div class="lin"><div class="r">preço lá fora</div><div class="b" style="width:340px;background:linear-gradient(90deg,#b85f45,#e8876a)" data-in="grow-x" data-at="@barato" data-dur=".6"></div><div class="v" data-in="fade" data-at="@barato+0.4" data-dur=".4">mais barato</div></div>
+    </div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@margem" data-dur=".35" data-out="@prazo-0.3">
+    <div class="pre">margem alegada na queixa</div>
+    <div class="num" data-count="2" data-from="0" data-pre="≥ " data-suf="%" data-at="@margem+0.2" data-dur="0.8">≥ 2%</div>
+    <div style="margin-top:12px" data-in="pop" data-at="@nega" data-dur=".4"><span class="chip">o setor brasileiro nega</span></div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@prazo" data-dur=".35" data-out="@cala-0.3">
+    <div class="pre">prazo da investigação</div>
+    <div class="say s" style="margin-top:16px">12 meses<span data-in="fade" data-at="@dezoito" data-dur=".35" style="display:inline-block">, <span style="color:#e8876a">até 18</span></span></div>
+    <div class="regua">
+      <div class="fundo"></div>
+      <div class="doze" data-in="grow-x" data-at="@prazo+0.1" data-dur="1.1"></div>
+      <div class="mais" data-in="grow-x" data-at="@dezoito" data-dur=".7"></div>
+      <div class="tk" style="left:0"></div><div class="tk" style="left:66.7%"></div><div class="tk" style="right:0"></div>
+    </div>
+    <div class="mes"><span>0</span><span style="margin-left:300px">12</span><span>18 meses</span></div>
+    <div style="margin-top:26px" data-in="pop" data-at="@tarifa" data-dur=".4"><span class="chip">tarifa: nenhuma por enquanto</span></div>
+  </div>
+
+  <!-- do lado de cá -->
+  <div class="hud" data-in="fade-up" data-at="@cala" data-dur=".35" data-out="@oeste-0.3">
+    <div class="pre">do lado de cá</div>
+    <div class="num" data-in="pop" data-at="@terceiro" data-dur=".45">3º</div>
+    <div class="sub">maior destino do frango brasileiro em 2025</div>
+    <div class="sub gold" style="font-weight:600" data-in="fade" data-at="@terceiro+0.6" data-dur=".4">397,2 mil toneladas</div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@oeste" data-dur=".35" data-out="@ouseja-0.3">
+    <div class="pre">aqui no Oeste</div>
+    <div class="say s" style="margin-top:18px"><svg class="pin" viewBox="0 0 64 64"><path d="M32 4C20 4 11 13 11 25c0 15 21 35 21 35s21-20 21-35C53 13 44 4 32 4z" fill="#c9a45c"/><circle cx="32" cy="25" r="8" fill="#0a0a0a"/></svg><span class="gold">Santa Catarina</span></div>
+    <div class="sub" data-in="fade" data-at="@sc" data-dur=".4">2º maior exportador de frango do Brasil</div>
+    <div style="margin-top:18px" data-in="pop" data-at="@sc+1.0" data-dur=".4"><span class="chip" style="font-size:26px">sauditas entre os principais destinos</span></div>
+  </div>
+
+  <!-- virada -->
+  <div class="hud" data-in="fade-up" data-at="@ouseja" data-dur=".35" data-out="@patrimonio-0.12">
+    <div class="pre">ou seja</div>
+    <div class="say s" style="margin-top:14px">quem é <span class="gold">2 de cada 3</span><br>compras de alguém</div>
+    <div class="sub" style="font-size:40px;margin-top:16px" data-in="pop" data-at="@assunto" data-dur=".4">vira o <b style="color:#f6eedf">primeiro assunto.</b></div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@patrimonio" data-dur=".35" data-out="@cta-0.3">
+    <div class="pre">patrimônio ligado ao agro</div>
+    <div class="say s" style="font-size:56px;margin-top:12px">quanto depende de</div>
+    <div class="trio" style="margin-top:22px">
+      <div data-in="pop" data-at="@cliente" data-dur=".4"><b style="font-size:46px">1 cliente só</b></div>
+      <div data-in="pop" data-at="@produto" data-dur=".4"><b style="font-size:46px">1 produto só</b></div>
+      <div data-in="pop" data-at="@moeda" data-dur=".4"><b style="font-size:46px">1 moeda só</b></div>
+    </div>
+  </div>
+</div>
+
+<div class="scene" id="cta">
+  <div class="hud">
+    <div class="pre" data-in="fade-up" data-at="@cta" data-dur=".35">Comenta aí</div>
+    <div class="say s" data-in="pop" data-at="@cta+0.3" data-dur=".45">Você sabia que o Brasil<br>era <span class="gold">2/3</span> desse frango?</div>
+  </div>
+  <div class="abs" style="left:0;right:0;top:700px;text-align:center" data-in="pop" data-at="@simnao" data-dur=".45">
+    <span class="btn" style="background:rgba(63,217,160,.12);border:2px solid #3fd9a0;color:#9af0cf;margin-right:40px">Sim</span>
+    <span class="btn" style="background:rgba(232,135,106,.12);border:2px solid #e8876a;color:#f3b5a1">Não</span>
+  </div>
+  <div class="abs" style="left:0;right:0;top:900px;text-align:center" data-in="fade" data-at="@simnao+0.6" data-dur=".45"><span class="chip" style="font-size:32px;padding:14px 34px">Comenta ↓</span></div>
+  <div class="abs" style="left:70px;right:70px;top:1035px;text-align:center" data-in="fade-up" data-at="@simnao+1.0" data-dur=".5">
+    <div class="serif" style="font-size:50px">Tiago Acordi <span class="gold" style="font-size:36px;margin-left:14px">@tiagoassessorxp</span></div>
+    <div class="tagp" style="font-size:19px;margin-top:10px">Assessor Alta Renda da XP Investimentos</div>
+    <div class="mute" style="font-size:20px;line-height:1.45;margin-top:18px">Conteúdo informativo. Não é recomendação de investimento.<br>Fontes: GAFT (anúncio nº 17, AD-26-4), via Times Brasil e BrasilAgro (02/12/2026);<br>ABPA, via Reuters/Forbes e Canal Rural (jan/2026); MDIC/Epagri-Cepa, via NSC (jan/2026).<br>Participações de 2025 no volume importado; caixas arredondadas.</div>
+  </div>
+</div>
+
+</div>
+<script>
+(function () {
+  const N = 10, P = 90, S = 78;
+  const CREME = [226, 220, 208], BRANCO = [255, 255, 255], CINZA = [70, 70, 74], VERDE = [63, 217, 160], AZUL = [79, 141, 240], LILAS = [180, 140, 240], CORAL = [232, 135, 106];
+  const world = document.getElementById('world'), lupa = document.getElementById('lupa');
+  const cells = [];
+  for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) {
+    const el = document.createElement('div'); el.className = 'bx';
+    el.style.left = (c * P + (P - S) / 2) + 'px'; el.style.top = (r * P + (P - S) / 2) + 'px';
+    world.appendChild(el);
+    const i = r * N + c;   // blocos em ordem de leitura: 66 Brasil, 14 Rússia, 10 França, 9 Ucrânia, 1 outros
+    const g = i < 66 ? 'br' : i < 80 ? 'ru' : i < 90 ? 'fr' : i < 99 ? 'ua' : 'ou';
+    const base = { br: 0, ru: 66, fr: 80, ua: 90, ou: 99 }[g], tam = { br: 66, ru: 14, fr: 10, ua: 9, ou: 1 }[g];
+    cells.push({ el, r, c, i, g, k: (i - base) / tam });
+  }
+  const mix = (a, b, k) => a.map((v, j) => v + (b[j] - v) * k);
+  const lin = (t, t0, d) => Math.max(0, Math.min(1, (t - t0) / d));
+  const C = n => cue(n);
+
+  // câmera: [instante, duração, foco x, foco y, zoom, inclinação, giro]
+  const cam = [
+    [0, 0.01, 450, 450, 0.55, 50, -14],
+    [C('cem') - 0.2, 2.2, 450, 450, 0.82, 42, -8],
+    [C('atencao') - 0.1, 1.2, 450, 450, 0.86, 34, 2],
+    [C('verdes') - 0.15, 1.4, 450, 300, 1.05, 40, -8],
+    [C('azuis') - 0.15, 1.0, 540, 500, 1.12, 44, 6],
+    [C('lilas') - 0.15, 0.9, 450, 540, 1.14, 44, -4],
+    [C('coral') - 0.15, 0.9, 440, 580, 1.16, 44, 5],
+    [C('lupa') - 0.15, 1.6, 450, 450, 0.84, 40, -4],
+    [C('dumping') - 0.1, 1.4, 450, 450, 0.78, 50, 4],
+    [C('cala') - 0.15, 1.6, 450, 230, 1.0, 42, -8],
+    [C('oeste') - 0.1, 1.6, 420, 220, 1.1, 40, 6],
+    [C('ouseja') - 0.15, 1.6, 450, 450, 0.84, 42, -5],
+    [C('patrimonio') - 0.15, 1.6, 450, 280, 0.98, 42, 7],
+  ];
+  function pose(t) {
+    let i = 0; while (i + 1 < cam.length && t >= cam[i + 1][0]) i++;
+    if (i === 0) return cam[0].slice(2);
+    const a = cam[i - 1].slice(2), b = cam[i].slice(2), k = ease((t - cam[i][0]) / cam[i][1]);
+    return a.map((v, j) => v + (b[j] - v) * k);
+  }
+  // foco: quem fica aceso em cada trecho
+  const focos = [
+    [C('verdes'), C('azuis'), ['br']], [C('azuis'), C('lilas'), ['ru']], [C('lilas'), C('coral'), ['fr']], [C('coral'), C('lupa'), ['ua']],
+    [C('lupa'), C('dumping'), ['br', 'ru', 'fr', 'ua']], [C('dumping'), C('cala'), []],
+    [C('cala'), C('ouseja'), ['br']], [C('ouseja'), 1e9, ['br']],
+  ];
+  const alvo = (q, t) => { const f = focos.find(f => t >= f[0] && t < f[1]); return !f ? [1, 0] : f[2].includes(q.g) ? [1, 1] : [f[2].length ? 0.28 : 0.38, 0]; };
+  const COR = { br: VERDE, ru: AZUL, fr: LILAS, ua: CORAL, ou: CINZA };
+  const T0 = { br: 'verdes', ru: 'azuis', fr: 'lilas', ua: 'coral', ou: 'verdes' };
+  const DUR = { br: 1.4, ru: 0.6, fr: 0.5, ua: 0.5, ou: 0.3 };
+
+  // lupa: varre os 4 blocos em tela
+  const caminho = [[330, 760], [720, 820], [380, 1000], [700, 1060], [520, 900]];
+  window.onSeek = function (t) {
+    const [fx, fy, s, rx, rz] = pose(t);
+    const dz = 1 + 0.012 * Math.sin(t * 0.6);
+    world.style.transform = `rotateX(${rx + Math.sin(t * 0.37)}deg) rotateZ(${rz + 1.5 * Math.sin(t * 0.5)}deg) scale(${s * dz}) translate(${-fx}px,${-fy}px)`;
+    for (const q of cells) {
+      const ka = ease(lin(t, C('cem') + 0.05 + (q.r * 0.09 + q.c * 0.02), 0.35));
+      const drop = (1 - ka) * -60;
+      let col = CREME;
+      col = mix(col, COR[q.g], lin(t, C(T0[q.g]) + 0.15 + q.k * DUR[q.g], 0.3));
+      let op = 0, fo = 0; for (let j = 0; j < 5; j++) { const a = alvo(q, t - j * 0.1); op += a[0] / 5; fo += a[1] / 5; }
+      const pulso = 1 + fo * 0.045 * Math.sin(2 * Math.PI * (t * 1.1 - q.i * 0.05));
+      const luz = q.g === 'ou' ? 0.1 : 0.3 + 0.45 * fo;
+      const c2 = mix(col, BRANCO, 0.3);
+      q.el.style.opacity = ka * op;
+      q.el.style.transform = `translateY(${drop}px) scale(${(0.4 + 0.6 * ka) * pulso})`;
+      q.el.style.background = `linear-gradient(160deg, rgb(${c2.map(Math.round)}), rgb(${col.map(Math.round)}))`;
+      q.el.style.boxShadow = `0 0 ${Math.round(14 + 30 * luz)}px rgba(${col.map(Math.round)},${Math.min(.85, luz).toFixed(2)})`;
+    }
+    // lupa
+    const a = C('lupa') - 0.1, b = C('dumping') - 0.2;
+    const vis = lin(t, a, 0.4) * (1 - lin(t, b, 0.3));
+    const p = Math.max(0, Math.min(0.9999, (t - a) / (b - a))) * (caminho.length - 1);
+    const i0 = Math.floor(p), kk = ease(p - i0), A = caminho[i0], B = caminho[Math.min(i0 + 1, caminho.length - 1)];
+    const x = A[0] + (B[0] - A[0]) * kk, y = A[1] + (B[1] - A[1]) * kk;
+    lupa.style.opacity = vis;
+    lupa.style.transform = `translate(${x - 125}px,${y - 125}px) rotate(${-8 + 6 * Math.sin(t * 2)}deg) scale(${0.8 + 0.2 * vis})`;
+  };
+})();
+</script>
+</body></html>

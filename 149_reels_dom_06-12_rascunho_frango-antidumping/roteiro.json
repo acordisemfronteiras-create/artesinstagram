@@ -1,0 +1,229 @@
+{
+ "titulo": "De cada 100 caixas de frango que os sauditas importam, quantas são do Brasil?",
+ "kicker": "O frango em 100 caixas",
+ "formato": "metafora-unica",
+ "voz": {
+  "motor": "kokoro",
+  "nome": "pm_alex",
+  "velocidade": 1.06
+ },
+ "fontes": [
+  "Times Brasil (02/12/2026), investigação antidumping AD-26-4 da GAFT, participação de 2025 e embarques jan-out/2026: https://timesbrasil.com.br/brasil/frango-brasileiro-vira-alvo-de-investigacao-na-arabia-saudita-exportacoes-ao-pais-somam-cerca-de-r-5-bilhoes-no-ano/",
+  "BrasilAgro (02/12/2026), mesmas participações (65,7% / 13,6% / 10,6% / 8,6%), margem alegada de pelo menos 2%, prazo de 12 meses prorrogável até 18: https://brasilagro.com.br/conteudo/arabia-saudita-inicia-investigacao-antidumping-sobre-frango-do-brasil.html",
+  "Canal Rural (02/12/2026), ABPA nega dumping; 65,7%; 374,9 mil t jan-out/2026: https://www.canalrural.com.br/aves-e-suinos/abpa-rebate-suspeita-de-dumping-nas-exportacoes-de-frango-a-arabia-saudita/",
+  "Times Brasil (02/12/2026), Turra/ABPA, defesa das empresas: https://timesbrasil.com.br/empresas-e-negocios/agro/arabia-saudita-investigacao-antidumping-frango-brasileiro/",
+  "Forbes Brasil/Reuters (06/01/2026), ABPA: destinos de 2025, Arábia Saudita 3ª com 397,2 mil t: https://forbes.com.br/forbes-agro/2026/01/avicultura-brasileira-encerra-2025-com-volume-recorde-e-faturamento-de-us-98-bilhoes/",
+  "Canal Rural (07/01/2026), ABPA: mesmos destinos de 2025: https://www.canalrural.com.br/aves-e-suinos/exportacoes-de-frango-do-brasil-batem-recorde-historico-em-2025/",
+  "NSC Total (13/01/2026), MDIC/Epagri-Cepa: SC segundo maior exportador de frango do Brasil; Arábia Saudita principal destino da carne catarinense em 2025: https://www.nsctotal.com.br/economia/sc-bate-recorde-com-2-milhoes-de-toneladas-de-carnes-exportadas-em-2025",
+  "Notícias Agrícolas/ACAV (23/12/2025): SC mantém a 2ª posição; Arábia Saudita entre os principais destinos: https://www.noticiasagricolas.com.br/noticias/granjeiros/413010-avicultura-de-sc-mantem-lideranca-em-2025.amp.html"
+ ],
+ "cenas": [
+  {
+   "id": "mundo",
+   "falas": [
+    {
+     "fala": "Essas {cem} cem caixas são todo o frango congelado que a {arabia} Arábia Saudita importou em dois mil e vinte e cinco.",
+     "legenda": "Essas 100 caixas são todo o frango congelado que a Arábia Saudita importou em 2025."
+    },
+    {
+     "fala": "{atencao} Presta atenção.",
+     "legenda": "Presta atenção."
+    },
+    {
+     "fala": "{verdes} As verdes vieram do Brasil. {c657} Sessenta e cinco vírgula sete por cento.",
+     "legenda": "As verdes vieram do Brasil. 65,7%."
+    },
+    {
+     "fala": "{azuis} A Rússia, treze vírgula seis. {lilas} A França, dez vírgula seis. {coral} A Ucrânia, oito vírgula seis.",
+     "legenda": "A Rússia, 13,6%. A França, 10,6%. A Ucrânia, 8,6%."
+    },
+    {
+     "fala": "{lupa} No dia primeiro, os sauditas abriram uma investigação {antidumping} antidumping contra esses quatro.",
+     "legenda": "No dia 1º, os sauditas abriram uma investigação antidumping contra esses quatro."
+    },
+    {
+     "fala": "{dumping} Dumping é vender lá fora {barato} mais barato do que em casa.",
+     "legenda": "Dumping é vender lá fora mais barato do que em casa."
+    },
+    {
+     "fala": "{margem} A queixa fala em margem de pelo menos dois por cento. {nega} O setor brasileiro nega.",
+     "legenda": "A queixa fala em margem de pelo menos 2%. O setor brasileiro nega."
+    },
+    {
+     "fala": "{prazo} Pode levar doze meses, {dezoito} até dezoito. {tarifa} Tarifa, nenhuma por enquanto.",
+     "legenda": "Pode levar 12 meses, até 18. Tarifa, nenhuma por enquanto."
+    },
+    {
+     "fala": "{cala} Do lado de cá, eles foram o {terceiro} terceiro maior destino do frango brasileiro.",
+     "legenda": "Do lado de cá, eles foram o 3º maior destino do frango brasileiro."
+    },
+    {
+     "fala": "{oeste} E aqui no Oeste isso tem endereço: {sc} Santa Catarina é o segundo maior exportador do país.",
+     "legenda": "E aqui no Oeste isso tem endereço: Santa Catarina é o 2º maior exportador do país."
+    },
+    {
+     "fala": "{ouseja} Ou seja: quem é dois terços das compras de alguém {assunto} vira o primeiro assunto.",
+     "legenda": "Ou seja: quem é dois terços das compras de alguém vira o primeiro assunto."
+    },
+    {
+     "fala": "{patrimonio} Pra quem tem patrimônio ligado ao agro, a pergunta muda: {cliente} quanto depende de um cliente só, {produto} de um produto, {moeda} de uma moeda?",
+     "legenda": "Pra quem tem patrimônio ligado ao agro, a pergunta muda: quanto depende de um cliente só, de um produto, de uma moeda?"
+    }
+   ],
+   "pausa_depois": 0.9
+  },
+  {
+   "id": "cta",
+   "falas": [
+    {
+     "fala": "{cta} Você sabia que o Brasil era {sabia} dois terços desse frango? {simnao} Sim ou não?",
+     "legenda": "Você sabia que o Brasil era dois terços desse frango? Sim ou não?"
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "em": "@cem",
+   "tipo": "riser",
+   "ganho": 0.7
+  },
+  {
+   "em": "@cem+0.05",
+   "tipo": "varredura",
+   "ganho": 0.8
+  },
+  {
+   "em": "@arabia",
+   "tipo": "impacto",
+   "ganho": 0.8
+  },
+  {
+   "em": "@atencao",
+   "tipo": "bip"
+  },
+  {
+   "em": "@verdes",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@verdes+0.1",
+   "tipo": "varredura"
+  },
+  {
+   "em": "@c657",
+   "tipo": "impacto"
+  },
+  {
+   "em": "@azuis",
+   "tipo": "pop"
+  },
+  {
+   "em": "@lilas",
+   "tipo": "pop"
+  },
+  {
+   "em": "@coral",
+   "tipo": "pop"
+  },
+  {
+   "em": "@lupa",
+   "tipo": "whoosh",
+   "ganho": 1.2
+  },
+  {
+   "em": "@antidumping",
+   "tipo": "impacto"
+  },
+  {
+   "em": "@dumping",
+   "tipo": "tique"
+  },
+  {
+   "em": "@barato",
+   "tipo": "pop"
+  },
+  {
+   "em": "@margem",
+   "tipo": "pop"
+  },
+  {
+   "em": "@nega",
+   "tipo": "tique"
+  },
+  {
+   "em": "@prazo",
+   "tipo": "contagem"
+  },
+  {
+   "em": "@dezoito",
+   "tipo": "pop"
+  },
+  {
+   "em": "@tarifa",
+   "tipo": "tique"
+  },
+  {
+   "em": "@cala",
+   "tipo": "whoosh",
+   "ganho": 1.2
+  },
+  {
+   "em": "@terceiro",
+   "tipo": "impacto",
+   "ganho": 0.8
+  },
+  {
+   "em": "@oeste",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@sc",
+   "tipo": "pop"
+  },
+  {
+   "em": "@ouseja",
+   "tipo": "whoosh",
+   "ganho": 1.2
+  },
+  {
+   "em": "@assunto",
+   "tipo": "impacto",
+   "ganho": 0.8
+  },
+  {
+   "em": "@patrimonio",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@cliente",
+   "tipo": "tique"
+  },
+  {
+   "em": "@produto",
+   "tipo": "tique"
+  },
+  {
+   "em": "@moeda",
+   "tipo": "tique"
+  },
+  {
+   "em": "@moeda+0.5",
+   "tipo": "brilho",
+   "ganho": 0.8
+  },
+  {
+   "em": "@cta",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@simnao",
+   "tipo": "pop"
+  },
+  {
+   "em": "@simnao+2.0",
+   "tipo": "brilho",
+   "ganho": 0.7
+  }
+ ]
+}
