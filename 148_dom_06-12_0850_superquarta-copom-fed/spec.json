@@ -1,0 +1,13 @@
+{
+ "kicker": "Juros · Superquarta",
+ "date": "06.12.2026",
+ "headline_html": "Fed deve subir juros e Copom, manter a Selic em <em>13,75%</em>.",
+ "sub": "Brasil e EUA decidem na mesma quarta (9). É a última reunião do ano dos dois bancos centrais.",
+ "cells": [
+  {"label": "Copom · Selic", "value": "13,75%", "arrow": "→", "note": "manutenção esperada"},
+  {"label": "Fed · EUA", "value": "3,75%–4%", "arrow": "↑", "note": "alta esperada para 4%–4,25%"},
+  {"label": "Chance de alta", "value": "Mais de 90%", "note": "de 0,25 p.p. no Fed (CME FedWatch)"},
+  {"label": "Diferencial", "value": "9,75 p.p.", "arrow": "↓", "note": "cai a 9,5 p.p. se o Fed subir"}
+ ],
+ "source": "Forbes, TV Sim, Melhor Investimento"
+}
