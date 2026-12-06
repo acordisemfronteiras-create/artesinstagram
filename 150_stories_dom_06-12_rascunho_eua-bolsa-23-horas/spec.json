@@ -1,0 +1,14 @@
+{
+ "kicker": "Bolsas · EUA",
+ "date": "06.12.2026",
+ "tag": "Começa hoje",
+ "headline_html": "Bolsas dos EUA<br>operam <em>23 horas</em>.",
+ "sub": "A partir das 23h (de Brasília) deste domingo, a Nasdaq e outras quatro bolsas americanas abrem uma sessão noturna. O pregão regular não muda.",
+ "cells": [
+  {"label": "Início", "value": "23h", "note": "domingo, de Brasília (21h em NY)"},
+  {"label": "Bolsas", "value": "5", "note": "Nasdaq, NYSE Arca e mais três"},
+  {"label": "Pausa diária", "value": "22h–23h", "note": "de segunda a quinta, de Brasília"},
+  {"label": "Pregão regular", "value": "11h30–18h", "note": "de Brasília, sem mudança"}
+ ],
+ "source": "Sidley Austin, Yahoo Finance, Massive"
+}
