@@ -1,0 +1,30 @@
+{
+ "kicker": "Câmbio · Hoje",
+ "date": "07.12.2026",
+ "headline_html": "Dólar chega a cair <em>mais de 1%</em>.",
+ "sub": "Pela manhã, a moeda foi a cerca de R$ 5,63, com o mercado à espera da nova etapa do ajuste fiscal, que o governo apresenta nesta segunda.",
+ "cells": [
+  {
+   "label": "Dólar às 11h29",
+   "value": "R$ 5,6363",
+   "arrow": "↓",
+   "note": "queda de 1,26% no dia"
+  },
+  {
+   "label": "Fechamento de sexta",
+   "value": "R$ 5,708",
+   "note": "subiu 3,5% na semana passada"
+  },
+  {
+   "label": "Focus · fim de 2026",
+   "value": "R$ 5,60",
+   "note": "projeção do mercado mantida"
+  },
+  {
+   "label": "Superquarta",
+   "value": "9/12",
+   "note": "Copom e Fed; Selic em 13,75%"
+  }
+ ],
+ "source": "Reuters, G1, InfoMoney, Focus (BC)"
+}
