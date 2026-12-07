@@ -1,0 +1,280 @@
+{
+ "titulo": "O que o Lula falou, o que o pacote traz e como o mercado reagiu",
+ "kicker": "Pacote fiscal em 1 minuto",
+ "formato": "C (texto cinético com barra de status 'parte N de 4'): o que o Lula disse (escudos), o pacote (barra 78,4 + 22 e régua 2,5% → 1,8%), o mercado (linha do dia que sobe e vira), o que olhar (lista com o que depende do Congresso e o que mexe com o investidor)",
+ "conceito": "Pedido do Tiago em 07/12/2026: Reels sobre o pronunciamento do Lula, tudo o que foi falado, a reação do mercado e a nossa leitura. Lula falou na live de domingo (6/12); o pacote foi apresentado na segunda (7/12) por Durigan, Moretti e Trabuco. A 'leitura' fica como 'o que olhar', sem opinião política nem projeção.",
+ "legenda_na_tela": false,
+ "voz": {
+  "motor": "kokoro",
+  "nome": "pm_alex",
+  "velocidade": 1.06
+ },
+ "ritmo": {
+  "pausa_fala": 0.12,
+  "pausa_cena": 0.3,
+  "intro": 0.4,
+  "final": 3.0
+ },
+ "fontes": [
+  "Live de 6/12: 'Não haverá corte na educação, não haverá corte na saúde', benefícios, 'fiscalização mais rígida' — Estadão Conteúdo via O Liberal https://www.oliberal.com/politica/lula-sobre-ajuste-fiscal-nao-cortaremos-de-educacao-saude-nem-beneficios-1.1201826 e DGABC https://www.dgabc.com.br/Noticia/4372725/lula-sobre-ajuste-fiscal-nao-cortaremos-de-educacao-saude-nem-beneficios",
+  "Pacote de 7/12 (R$ 100,4 bi em 2027; R$ 78,4 bi de corte; ~R$ 22 bi de receita; gasto real abaixo de 1,8% quando a dívida bruta/PIB sobe; 30% em emendas e custeio; CSLL de bancos 20%→25%; Cide de big techs; IOF em LCI/LCA/CRI/CRA novas, já emitidas fora; renda rural no IR mínimo) — GCMais https://gcmais.com.br/noticias/2026/12/07/ao-vivo-goverrno-lula-anuncia-novo-pacote-fiscal ; Portal Único/Agência Brasil https://portalunico.com/governo-apresenta-pacote-para-limitar-gastos-cortar-emendas-e-aumentar-impostos-entenda/ ; InfoMoney https://www.infomoney.com.br/mercados/ibovespa-07122026-mercado-atento-medidas-novo-pacote-fiscal/ ; Brasil em Folhas https://brasilemfolhas.com.br/2026/12/bolsa-vira-para-baixa-apos-anuncio-de-ajuste-fiscal/",
+  "Mercado em 7/12: Ibovespa sobe de manhã e vira após o anúncio, abaixo de 170 mil pontos à tarde; bancos em bloco; dólar fecha a R$ 5,69 (−0,30%); analistas citam peso de receita e cortes de implementação difícil — InfoMoney (link acima); Money Times https://www.moneytimes.com.br/ibovespa-intradia-7-12-26-lils/ e https://moneytimes.com.br/dolar-7-12-26-lils ; Gazeta do Povo https://www.gazetadopovo.com.br/economia/dolar-desacelera-queda-apos-anuncio-de-novo-ajuste-fiscal-de-lula/ ; O Tempo https://www.otempo.com.br/economia/2026/12/7/ibovespa-opera-em-queda-apos-anuncio-do-pacote-fiscal-do-governo-lula",
+  "Trabuco: 'não devem ser recebidas como uma bala de prata' — Gazeta do Povo https://www.gazetadopovo.com.br/economia/trabuco-afirma-que-medidas-de-ajuste-nao-sao-bala-de-prata-mas-fortalecem-arcabouco-fiscal-de-lula/ e Money Times",
+  "PEC: 3/5 dos votos, em dois turnos, nas duas Casas (Constituição, art. 60, §2º)"
+ ],
+ "cenas": [
+  {
+   "id": "abre",
+   "falas": [
+    {
+     "fala": "Domingo, o {lula}Lula falou. Hoje, veio o {pacote}pacote.",
+     "legenda": "Domingo, o Lula falou. Hoje, veio o pacote."
+    },
+    {
+     "fala": "E a bolsa {virou}virou no meio do dia.",
+     "legenda": "E a bolsa virou no meio do dia."
+    },
+    {
+     "fala": "São {quatro}quatro pontos. {presta}Presta atenção.",
+     "legenda": "São 4 pontos. Presta atenção."
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "falas": [
+    {
+     "fala": "{e1}Um: o que o Lula {disse}disse.",
+     "legenda": "1: o que o Lula disse."
+    },
+    {
+     "fala": "Sem corte em {saude}saúde, em {educ}educação",
+     "legenda": "Sem corte em saúde, em educação"
+    },
+    {
+     "fala": "e nos {benef}benefícios.",
+     "legenda": "e nos benefícios."
+    },
+    {
+     "fala": "Mas com {fisc}fiscalização mais rígida.",
+     "legenda": "Mas com fiscalização mais rígida."
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "falas": [
+    {
+     "fala": "{e2}Dois: o {traz}pacote.",
+     "legenda": "2: o pacote."
+    },
+    {
+     "fala": "{cem}Cem vírgula quatro bilhões em dois mil e vinte e sete.",
+     "legenda": "R$ 100,4 bilhões em 2027."
+    },
+    {
+     "fala": "{corte}Setenta e oito em corte, {receita}vinte e dois em receita.",
+     "legenda": "78 em corte, 22 em receita."
+    },
+    {
+     "fala": "Se a dívida {subir}subir, o gasto cresce {limite}abaixo de um vírgula oito acima da inflação.",
+     "legenda": "Se a dívida subir, o gasto cresce abaixo de 1,8% acima da inflação."
+    },
+    {
+     "fala": "E {emendas}trinta por cento a menos em emendas.",
+     "legenda": "E 30% a menos em emendas."
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "falas": [
+    {
+     "fala": "{e3}Três: o {merc}mercado.",
+     "legenda": "3: o mercado."
+    },
+    {
+     "fala": "A bolsa {subia}subia de manhã.",
+     "legenda": "A bolsa subia de manhã."
+    },
+    {
+     "fala": "Depois do anúncio, {caiu}virou e ficou abaixo dos {mil}cento e setenta mil pontos.",
+     "legenda": "Depois do anúncio, virou e ficou abaixo dos 170 mil pontos."
+    },
+    {
+     "fala": "Os {bancos}bancos caíram em bloco.",
+     "legenda": "Os bancos caíram em bloco."
+    },
+    {
+     "fala": "O dólar fechou a {dolar}cinco e sessenta e nove.",
+     "legenda": "O dólar fechou a R$ 5,69."
+    },
+    {
+     "fala": "Os analistas citaram {porque}mais imposto e cortes difíceis de aprovar.",
+     "legenda": "Os analistas citaram mais imposto e cortes difíceis de aprovar."
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "falas": [
+    {
+     "fala": "{e4}Quatro: o que {olhar}olhar.",
+     "legenda": "4: o que olhar."
+    },
+    {
+     "fala": "A emenda constitucional precisa de {tres5}três quintos, em dois turnos.",
+     "legenda": "A PEC precisa de 3/5 do Congresso, em dois turnos."
+    },
+    {
+     "fala": "Para quem investe: {iof}IOF nos títulos isentos novos.",
+     "legenda": "Para quem investe: IOF nos títulos isentos novos."
+    },
+    {
+     "fala": "E a {rural}renda rural alta entra no imposto mínimo.",
+     "legenda": "E a renda rural alta entra no imposto mínimo."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "falas": [
+    {
+     "fala": "{cta}Qual mexe mais com você: {opc}o IOF ou o imposto de renda?",
+     "legenda": "Qual mexe mais com você: o IOF ou o IR?"
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "em": "@lula-0.8",
+   "tipo": "riser",
+   "ganho": 0.5
+  },
+  {
+   "em": "@lula",
+   "tipo": "impacto",
+   "ganho": 0.6
+  },
+  {
+   "em": "@pacote",
+   "tipo": "pop"
+  },
+  {
+   "em": "@virou",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@quatro",
+   "tipo": "impacto",
+   "ganho": 0.8
+  },
+  {
+   "em": "@presta",
+   "tipo": "bip"
+  },
+  {
+   "em": "@e1-0.15",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@saude",
+   "tipo": "pop"
+  },
+  {
+   "em": "@educ",
+   "tipo": "pop"
+  },
+  {
+   "em": "@benef",
+   "tipo": "pop"
+  },
+  {
+   "em": "@fisc",
+   "tipo": "tique"
+  },
+  {
+   "em": "@e2-0.15",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@cem",
+   "tipo": "impacto",
+   "ganho": 0.8
+  },
+  {
+   "em": "@corte",
+   "tipo": "varredura",
+   "ganho": 0.5
+  },
+  {
+   "em": "@receita",
+   "tipo": "pop"
+  },
+  {
+   "em": "@limite",
+   "tipo": "tique"
+  },
+  {
+   "em": "@emendas",
+   "tipo": "pop"
+  },
+  {
+   "em": "@e3-0.15",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@subia",
+   "tipo": "contagem",
+   "ganho": 0.6
+  },
+  {
+   "em": "@caiu",
+   "tipo": "whoosh",
+   "ganho": 1.1
+  },
+  {
+   "em": "@mil",
+   "tipo": "impacto",
+   "ganho": 0.7
+  },
+  {
+   "em": "@bancos",
+   "tipo": "pop"
+  },
+  {
+   "em": "@dolar",
+   "tipo": "pop"
+  },
+  {
+   "em": "@e4-0.15",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@tres5",
+   "tipo": "pop"
+  },
+  {
+   "em": "@iof",
+   "tipo": "pop"
+  },
+  {
+   "em": "@rural",
+   "tipo": "pop"
+  },
+  {
+   "em": "@cta",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@opc",
+   "tipo": "pop"
+  },
+  {
+   "em": "@opc+2.2",
+   "tipo": "brilho",
+   "ganho": 0.7
+  }
+ ]
+}

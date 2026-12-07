@@ -1,0 +1,211 @@
+{
+ "cenas": [
+  {
+   "id": "abre",
+   "ini": 0.0,
+   "fim": 7.173
+  },
+  {
+   "id": "p1",
+   "ini": 7.173,
+   "fim": 14.537
+  },
+  {
+   "id": "p2",
+   "ini": 14.537,
+   "fim": 29.222
+  },
+  {
+   "id": "p3",
+   "ini": 29.222,
+   "fim": 44.425
+  },
+  {
+   "id": "p4",
+   "ini": 44.425,
+   "fim": 55.831
+  },
+  {
+   "id": "cta",
+   "ini": 55.831,
+   "fim": 62.251
+  }
+ ],
+ "legendas": [
+  {
+   "cena": "abre",
+   "ini": 0.4,
+   "fim": 2.875,
+   "texto": "Domingo, o Lula falou. Hoje, veio o pacote."
+  },
+  {
+   "cena": "abre",
+   "ini": 2.995,
+   "fim": 4.885,
+   "texto": "E a bolsa virou no meio do dia."
+  },
+  {
+   "cena": "abre",
+   "ini": 5.005,
+   "fim": 7.023,
+   "texto": "São 4 pontos. Presta atenção."
+  },
+  {
+   "cena": "p1",
+   "ini": 7.323,
+   "fim": 8.606,
+   "texto": "1: o que o Lula disse."
+  },
+  {
+   "cena": "p1",
+   "ini": 8.726,
+   "fim": 10.77,
+   "texto": "Sem corte em saúde, em educação"
+  },
+  {
+   "cena": "p1",
+   "ini": 10.89,
+   "fim": 12.06,
+   "texto": "e nos benefícios."
+  },
+  {
+   "cena": "p1",
+   "ini": 12.18,
+   "fim": 14.387,
+   "texto": "Mas com fiscalização mais rígida."
+  },
+  {
+   "cena": "p2",
+   "ini": 14.687,
+   "fim": 15.856,
+   "texto": "2: o pacote."
+  },
+  {
+   "cena": "p2",
+   "ini": 15.976,
+   "fim": 19.103,
+   "texto": "R$ 100,4 bilhões em 2027."
+  },
+  {
+   "cena": "p2",
+   "ini": 19.223,
+   "fim": 22.055,
+   "texto": "78 em corte, 22 em receita."
+  },
+  {
+   "cena": "p2",
+   "ini": 22.175,
+   "fim": 26.611,
+   "texto": "Se a dívida subir, o gasto cresce abaixo de 1,8% acima da inflação."
+  },
+  {
+   "cena": "p2",
+   "ini": 26.731,
+   "fim": 29.072,
+   "texto": "E 30% a menos em emendas."
+  },
+  {
+   "cena": "p3",
+   "ini": 29.372,
+   "fim": 30.444,
+   "texto": "3: o mercado."
+  },
+  {
+   "cena": "p3",
+   "ini": 30.564,
+   "fim": 32.126,
+   "texto": "A bolsa subia de manhã."
+  },
+  {
+   "cena": "p3",
+   "ini": 32.246,
+   "fim": 36.179,
+   "texto": "Depois do anúncio, virou e ficou abaixo dos 170 mil pontos."
+  },
+  {
+   "cena": "p3",
+   "ini": 36.299,
+   "fim": 37.949,
+   "texto": "Os bancos caíram em bloco."
+  },
+  {
+   "cena": "p3",
+   "ini": 38.069,
+   "fim": 40.361,
+   "texto": "O dólar fechou a R$ 5,69."
+  },
+  {
+   "cena": "p3",
+   "ini": 40.481,
+   "fim": 44.275,
+   "texto": "Os analistas citaram mais imposto e cortes difíceis de aprovar."
+  },
+  {
+   "cena": "p4",
+   "ini": 44.575,
+   "fim": 45.829,
+   "texto": "4: o que olhar."
+  },
+  {
+   "cena": "p4",
+   "ini": 45.949,
+   "fim": 49.581,
+   "texto": "A PEC precisa de 3/5 do Congresso, em dois turnos."
+  },
+  {
+   "cena": "p4",
+   "ini": 49.701,
+   "fim": 52.96,
+   "texto": "Para quem investe: IOF nos títulos isentos novos."
+  },
+  {
+   "cena": "p4",
+   "ini": 53.08,
+   "fim": 55.681,
+   "texto": "E a renda rural alta entra no imposto mínimo."
+  },
+  {
+   "cena": "cta",
+   "ini": 55.981,
+   "fim": 59.251,
+   "texto": "Qual mexe mais com você: o IOF ou o IR?"
+  }
+ ],
+ "cues": {
+  "lula": 0.86,
+  "pacote": 2.32,
+  "virou": 3.595,
+  "quatro": 5.145,
+  "presta": 6.125,
+  "e1": 7.323,
+  "disse": 7.983,
+  "saude": 9.406,
+  "educ": 10.166,
+  "benef": 11.15,
+  "fisc": 12.5,
+  "e2": 14.687,
+  "traz": 15.147,
+  "cem": 15.976,
+  "corte": 19.223,
+  "receita": 20.723,
+  "subir": 22.675,
+  "limite": 24.155,
+  "emendas": 26.851,
+  "e3": 29.372,
+  "merc": 29.812,
+  "subia": 31.064,
+  "caiu": 33.306,
+  "mil": 34.546,
+  "bancos": 36.439,
+  "dolar": 38.949,
+  "porque": 41.461,
+  "e4": 44.575,
+  "olhar": 45.275,
+  "tres5": 47.829,
+  "iof": 50.901,
+  "rural": 53.22,
+  "cta": 55.981,
+  "opc": 57.521
+ },
+ "duracao": 62.251
+}
