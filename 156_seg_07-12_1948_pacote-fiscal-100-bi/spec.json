@@ -1,0 +1,31 @@
+{
+ "kicker": "Contas públicas · Ajuste fiscal",
+ "date": "07.12.2026",
+ "tag": "Urgente",
+ "headline_html": "Pacote fiscal soma <em>R$ 100,4 bi</em> em 2027.",
+ "sub": "Governo detalhou a 2ª etapa do ajuste; Ibovespa caiu 0,83% e fechou no 5º pregão seguido de queda.",
+ "cells": [
+  {
+   "label": "Corte de gastos",
+   "value": "R$ 78,4 bi",
+   "note": "mais R$ 22 bi em receitas"
+  },
+  {
+   "label": "Teto do gasto",
+   "value": "1,8% real",
+   "note": "quando a dívida/PIB sobe"
+  },
+  {
+   "label": "CSLL dos bancos",
+   "value": "20% → 25%",
+   "note": "depende do Congresso"
+  },
+  {
+   "label": "Ibovespa",
+   "value": "168.866",
+   "arrow": "↓",
+   "note": "−0,83%; dólar a R$ 5,69"
+  }
+ ],
+ "source": "JOTA, Gazeta do Povo, BPMoney"
+}
