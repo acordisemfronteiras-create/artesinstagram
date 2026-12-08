@@ -25,7 +25,7 @@ Pautas que cabem na estratégia do Tiago (alta renda, empreendedores, produtores
 - [ ] O que é curva de juros, e o que ela diz sobre o que o mercado espera
 - [ ] Holding familiar: o que é, o que resolve e o que não resolve (sem recomendar)
 - [x] Por que juros nos EUA mexem com o seu dinheiro aqui (dólar, Selic, crédito) — 14/11/2026
-- [ ] Hedge cambial para quem exporta: o conceito, sem produto
+- [x] Hedge cambial para quem exporta: o conceito, sem produto — 08/12/2026 (dólar R$ 6 → R$ 5,51 → R$ 5,71, travas ilustrativas)
 
 ## Formato C (texto cinético com etapas)
 
