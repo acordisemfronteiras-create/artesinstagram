@@ -1,0 +1,31 @@
+{
+ "kicker": "Câmbio · Hoje",
+ "date": "08.12.2026",
+ "headline_html": "Dólar sobe <em>mais de 1%</em> após pacote.",
+ "sub": "A moeda passou de R$ 5,77 no fim da manhã, com dúvidas sobre a aprovação do ajuste fiscal no Congresso. Copom e Fed decidem os juros amanhã.",
+ "cells": [
+  {
+   "label": "Dólar às 9h55",
+   "value": "R$ 5,756",
+   "arrow": "↑",
+   "note": "alta de 1,13% no dia"
+  },
+  {
+   "label": "Fechamento de segunda",
+   "value": "R$ 5,69",
+   "note": "antes da reação ao pacote"
+  },
+  {
+   "label": "Ibovespa · fim da manhã",
+   "value": "166,9 mil",
+   "arrow": "↓",
+   "note": "queda de mais de 1%"
+  },
+  {
+   "label": "Pacote fiscal",
+   "value": "R$ 100,4 bi",
+   "note": "impacto estimado em 2027"
+  }
+ ],
+ "source": "Reuters, BPMoney, SBT News, CNN Brasil"
+}
