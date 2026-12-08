@@ -1,0 +1,13 @@
+{
+ "kicker": "Agro · Ajuste fiscal",
+ "date": "08.12.2026",
+ "headline_html": "Pacote fiscal pode atingir <em>537 mil</em> produtores rurais.",
+ "sub": "Estimativa da CNA: são 55% dos produtores que declaram Imposto de Renda. Ibovespa teve a 6ª queda seguida.",
+ "cells": [
+  {"label": "Imposto mínimo", "value": "até 10%", "note": "renda acima de R$ 600 mil/ano"},
+  {"label": "Novas LCAs e LCIs", "value": "IOF", "note": "equivale a 5% de IR, por decreto"},
+  {"label": "Ibovespa", "value": "167.726", "arrow": "↓", "note": "−0,68% no dia"},
+  {"label": "Dólar", "value": "R$ 5,72", "arrow": "↑", "note": "+0,57%; Copom e Fed amanhã"}
+ ],
+ "source": "CNA, CNN, Canal Rural, BPMoney"
+}
