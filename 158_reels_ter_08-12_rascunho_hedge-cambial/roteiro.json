@@ -1,0 +1,224 @@
+{
+ "titulo": "Hedge cambial: o dólar caiu 7% numa semana. E quem exporta?",
+ "kicker": "Entenda em 1 minuto",
+ "formato": "personas",
+ "conceito": "Uma linha só: o dólar de verdade de 23/11 a 4/12. Um ponto dourado anda nela; a queda vira dinheiro a menos para quem exporta; depois uma trava dourada atravessa o gráfico e a área entre a trava e o dólar vira 'o contrato cobre' (na queda) e 'abre mão' (na alta).",
+ "voz": {
+  "motor": "kokoro",
+  "nome": "pm_alex",
+  "velocidade": 1.06
+ },
+ "fontes": [
+  "Dólar toca R$ 6 na máxima do pregão de 23/11/2026 (1ª vez desde abr/2025) e fecha a R$ 5,93 (R$ 5,9262) — Times Brasil/CNBC: https://timesbrasil.com.br/brasil/dolar-cai-7-na-semana-apos-escolha-de-trabuco-para-a-fazenda/ ('a cotação chegou a R$ 6 na máxima intradiária') e BPMoney: https://bpmoney.com.br/mercado/cambio/dolar-cai-55156-efeito-trabuco-fazenda-queda-semana/ ('chegou ao patamar de R$ 6,00'); post 96 do perfil (23/11)",
+  "Dólar fecha 27/11/2026 a R$ 5,51 (R$ 5,5156 BPMoney; R$ 5,5146 Times Brasil), queda de 7,07% na semana, a maior desde outubro de 2008 — BPMoney (link acima), Times Brasil (link acima), Diário do Comércio: https://diariodocomercio.com.br/financas/dolar-recua-e-tem-maior-queda-semanal/ e Correio do Estado: https://correiodoestado.com.br/economia/2026/11/27/dolar-recua-a-r-551-e-tem-maior-queda-semanal-desde-2008.html (Forbes cita 7,03%; por isso a tela não traz o percentual exato da semana)",
+  "Dólar fecha 4/12/2026 a R$ 5,71 (R$ 5,7081, +0,51% no dia) e sobe 3,50% na semana — Forbes Brasil: https://forbes.com.br/forbes-money/2026/12/dolar-supera-r-570-e-acumula-alta-de-350-na-semana-em-meio-a-cautela-com-politica-fiscal/ e BPMoney: https://bpmoney.com.br/mercado/cambio/dolar-sobe-r-5-70-alta-3-5-semana-pacote-fiscal/",
+  "Hedge cambial: 'estratégia financeira utilizada contra oscilações na taxa de câmbio'; 'protege contra perdas'; 'impede que o investidor aproveite integralmente a valorização da moeda'; usado por exportadores, importadores e empresas com dívida em moeda estrangeira — B3, Bora Investir: https://borainvestir.b3.com.br/glossario/hedge-cambial/",
+  "Termo de moeda (NDF): acordo para compra ou venda de moeda em data futura a uma taxa combinada; 'liquidação financeira, pela diferença entre o preço no fixing e o preço acordado' — B3: https://www.b3.com.br/data/files/39/D5/99/53/740477108F39C077AC094EA8/B3_NDF%20de%20Moeda_v2.pdf",
+  "Conta do exemplo: US$ 1 milhão × (R$ 5,93 − R$ 5,51) = R$ 420 mil (fechamentos de 23/11 e 27/11); na fala, 'mais de R$ 400 mil'. Travas de segunda e de sexta são ilustrativas (sem taxa a termo na tela)."
+ ],
+ "cenas": [
+  {
+   "id": "gancho",
+   "falas": [
+    {
+     "fala": "{seis} Segunda-feira, vinte e três de novembro. O dólar {toca} tocou seis reais.",
+     "legenda": "Segunda, 23 de novembro. O dólar tocou R$ 6."
+    },
+    {
+     "fala": "{sexta} Na sexta, fechou a cinco e cinquenta e um. {desde} A maior queda numa semana desde dois mil e oito.",
+     "legenda": "Na sexta, fechou a R$ 5,51. A maior queda numa semana desde 2008."
+    },
+    {
+     "fala": "{milhao} Pra quem tinha um milhão de dólares pra receber, {menos} foram mais de quatrocentos mil reais a menos.",
+     "legenda": "Pra quem tinha US$ 1 milhão pra receber, foram mais de R$ 400 mil a menos."
+    },
+    {
+     "fala": "{tem} Dá pra tirar essa gangorra da conta? {nome} Tem nome: rédji cambial.",
+     "legenda": "Dá pra tirar essa gangorra da conta? Tem nome: hedge cambial."
+    }
+   ]
+  },
+  {
+   "id": "problema",
+   "falas": [
+    {
+     "fala": "{vende} O exportador vende hoje, em dólar, {recebe} e recebe lá na frente.",
+     "legenda": "O exportador vende hoje, em dólar, e recebe lá na frente."
+    },
+    {
+     "fala": "{custo} Só que o custo dele é em real: {folha} folha, insumo, frete.",
+     "legenda": "Só que o custo dele é em real: folha, insumo, frete."
+    },
+    {
+     "fala": "{meio} No meio do caminho, quem decide a margem é o câmbio.",
+     "legenda": "No meio do caminho, quem decide a margem é o câmbio."
+    }
+   ]
+  },
+  {
+   "id": "trava",
+   "falas": [
+    {
+     "fala": "{trava} O rédji trava hoje a taxa de uma data futura.",
+     "legenda": "O hedge trava hoje a taxa de uma data futura."
+    },
+    {
+     "fala": "{seg} Se tivesse travado na segunda, {cobre} o contrato cobriria essa queda.",
+     "legenda": "Se tivesse travado na segunda, o contrato cobriria essa queda."
+    }
+   ]
+  },
+  {
+   "id": "lados",
+   "falas": [
+    {
+     "fala": "{mas} Mas a trava vale pros dois lados.",
+     "legenda": "Mas a trava vale pros dois lados."
+    },
+    {
+     "fala": "{sex} Quem travou na sexta {subiu} viu o dólar subir três e meio por cento na semana seguinte, {cinco} a cinco e setenta e um.",
+     "legenda": "Quem travou na sexta viu o dólar subir 3,5% na semana seguinte, a R$ 5,71."
+    },
+    {
+     "fala": "{abre} E abriu mão dessa alta. {prev} Rédji não é lucro. É previsibilidade.",
+     "legenda": "E abriu mão dessa alta. Hedge não é lucro. É previsibilidade."
+    }
+   ],
+   "pausa_depois": 0.5
+  },
+  {
+   "id": "pratica",
+   "falas": [
+    {
+     "fala": "{quem} Usa quem exporta, {imp} quem importa {div} e quem tem dívida em dólar.",
+     "legenda": "Usa quem exporta, quem importa e quem tem dívida em dólar."
+    },
+    {
+     "fala": "{patri} No patrimônio, a pergunta é parecida: {quanto} quanto do seu resultado depende do câmbio?",
+     "legenda": "No patrimônio, a pergunta é parecida: quanto do seu resultado depende do câmbio?"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "falas": [
+    {
+     "fala": "{cta} E no seu negócio, o câmbio é {risco} risco {aposta} ou aposta? Comenta.",
+     "legenda": "E no seu negócio, o câmbio é risco ou aposta? Comenta."
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "em": "@seis-0.05",
+   "tipo": "riser",
+   "ganho": 0.5
+  },
+  {
+   "em": "@toca",
+   "tipo": "impacto",
+   "ganho": 0.7
+  },
+  {
+   "em": "@sexta",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@desde",
+   "tipo": "impacto",
+   "ganho": 0.55
+  },
+  {
+   "em": "@milhao",
+   "tipo": "pop"
+  },
+  {
+   "em": "@menos",
+   "tipo": "contagem",
+   "ganho": 0.7
+  },
+  {
+   "em": "@nome",
+   "tipo": "brilho",
+   "ganho": 0.8
+  },
+  {
+   "em": "@vende",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@recebe",
+   "tipo": "pop"
+  },
+  {
+   "em": "@folha",
+   "tipo": "tique"
+  },
+  {
+   "em": "@meio",
+   "tipo": "varredura",
+   "ganho": 0.5
+  },
+  {
+   "em": "@trava",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@trava+0.6",
+   "tipo": "impacto",
+   "ganho": 0.5
+  },
+  {
+   "em": "@cobre",
+   "tipo": "brilho",
+   "ganho": 0.7
+  },
+  {
+   "em": "@mas",
+   "tipo": "bip",
+   "ganho": 0.6
+  },
+  {
+   "em": "@subiu",
+   "tipo": "riser",
+   "ganho": 0.4
+  },
+  {
+   "em": "@cinco",
+   "tipo": "pop"
+  },
+  {
+   "em": "@prev",
+   "tipo": "brilho",
+   "ganho": 0.8
+  },
+  {
+   "em": "@quem",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@imp",
+   "tipo": "pop"
+  },
+  {
+   "em": "@div",
+   "tipo": "pop"
+  },
+  {
+   "em": "@patri",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@cta",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@aposta+1.0",
+   "tipo": "pop"
+  }
+ ],
+ "ritmo": {
+  "final": 2.4
+ }
+}

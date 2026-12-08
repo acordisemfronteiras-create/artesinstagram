@@ -1,0 +1,159 @@
+{
+ "cenas": [
+  {
+   "id": "gancho",
+   "ini": 0.0,
+   "fim": 18.865
+  },
+  {
+   "id": "problema",
+   "ini": 18.865,
+   "fim": 28.247
+  },
+  {
+   "id": "trava",
+   "ini": 28.247,
+   "fim": 35.225
+  },
+  {
+   "id": "lados",
+   "ini": 35.225,
+   "fim": 47.307
+  },
+  {
+   "id": "pratica",
+   "ini": 47.307,
+   "fim": 55.655
+  },
+  {
+   "id": "cta",
+   "ini": 55.655,
+   "fim": 61.198
+  }
+ ],
+ "legendas": [
+  {
+   "cena": "gancho",
+   "ini": 0.45,
+   "fim": 4.456,
+   "texto": "Segunda, 23 de novembro. O dólar tocou R$ 6."
+  },
+  {
+   "cena": "gancho",
+   "ini": 4.616,
+   "fim": 9.769,
+   "texto": "Na sexta, fechou a R$ 5,51. A maior queda numa semana desde 2008."
+  },
+  {
+   "cena": "gancho",
+   "ini": 9.929,
+   "fim": 15.185,
+   "texto": "Pra quem tinha US$ 1 milhão pra receber, foram mais de R$ 400 mil a menos."
+  },
+  {
+   "cena": "gancho",
+   "ini": 15.345,
+   "fim": 18.69,
+   "texto": "Dá pra tirar essa gangorra da conta? Tem nome: hedge cambial."
+  },
+  {
+   "cena": "problema",
+   "ini": 19.04,
+   "fim": 22.221,
+   "texto": "O exportador vende hoje, em dólar, e recebe lá na frente."
+  },
+  {
+   "cena": "problema",
+   "ini": 22.381,
+   "fim": 25.213,
+   "texto": "Só que o custo dele é em real: folha, insumo, frete."
+  },
+  {
+   "cena": "problema",
+   "ini": 25.373,
+   "fim": 28.072,
+   "texto": "No meio do caminho, quem decide a margem é o câmbio."
+  },
+  {
+   "cena": "trava",
+   "ini": 28.422,
+   "fim": 31.186,
+   "texto": "O hedge trava hoje a taxa de uma data futura."
+  },
+  {
+   "cena": "trava",
+   "ini": 31.346,
+   "fim": 35.05,
+   "texto": "Se tivesse travado na segunda, o contrato cobriria essa queda."
+  },
+  {
+   "cena": "lados",
+   "ini": 35.4,
+   "fim": 37.533,
+   "texto": "Mas a trava vale pros dois lados."
+  },
+  {
+   "cena": "lados",
+   "ini": 37.693,
+   "fim": 43.359,
+   "texto": "Quem travou na sexta viu o dólar subir 3,5% na semana seguinte, a R$ 5,71."
+  },
+  {
+   "cena": "lados",
+   "ini": 43.519,
+   "fim": 46.982,
+   "texto": "E abriu mão dessa alta. Hedge não é lucro. É previsibilidade."
+  },
+  {
+   "cena": "pratica",
+   "ini": 47.482,
+   "fim": 50.821,
+   "texto": "Usa quem exporta, quem importa e quem tem dívida em dólar."
+  },
+  {
+   "cena": "pratica",
+   "ini": 50.981,
+   "fim": 55.48,
+   "texto": "No patrimônio, a pergunta é parecida: quanto do seu resultado depende do câmbio?"
+  },
+  {
+   "cena": "cta",
+   "ini": 55.83,
+   "fim": 58.798,
+   "texto": "E no seu negócio, o câmbio é risco ou aposta? Comenta."
+  }
+ ],
+ "cues": {
+  "seis": 0.45,
+  "toca": 2.93,
+  "sexta": 4.616,
+  "desde": 7.136,
+  "milhao": 9.929,
+  "menos": 12.589,
+  "tem": 15.345,
+  "nome": 17.285,
+  "vende": 19.04,
+  "recebe": 20.94,
+  "custo": 22.381,
+  "folha": 23.921,
+  "meio": 25.373,
+  "trava": 28.422,
+  "seg": 31.346,
+  "cobre": 33.246,
+  "mas": 35.4,
+  "sex": 37.693,
+  "subiu": 38.713,
+  "cinco": 42.173,
+  "abre": 43.519,
+  "prev": 44.879,
+  "quem": 47.482,
+  "imp": 48.542,
+  "div": 49.062,
+  "patri": 50.981,
+  "quanto": 52.941,
+  "cta": 55.83,
+  "risco": 57.17,
+  "aposta": 57.55
+ },
+ "duracao": 61.198
+}

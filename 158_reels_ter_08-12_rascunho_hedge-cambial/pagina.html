@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_kit_reels/base.css">
+<script src="../_kit_reels/personas.js"></script>
+<script src="../_kit_reels/base.js"></script>
+<style>
+/* Formato B (personas) com uma linha só como fio condutor:
+   o dólar de verdade (23/11 → 27/11 → 4/12). Um ponto dourado anda na linha; depois uma trava dourada atravessa
+   o gráfico e a área entre a trava e o dólar vira "o contrato cobre" (queda) e "abre mão" (alta). */
+#cap p{font-size:44px;line-height:1.24}
+#cap{top:1345px}
+.lbl{font-size:24px;letter-spacing:.3em;text-transform:uppercase;color:#cfc6b6;font-weight:600}
+.num{font-family:"Fraunces",serif;font-weight:500;font-size:160px;line-height:1.02;letter-spacing:-.02em;color:#f6eedf}
+.say{font-family:"Fraunces",serif;font-weight:500;font-size:72px;line-height:1.1;color:#f6eedf}
+.hud{position:absolute;left:80px;right:80px;top:290px}
+.btn{display:inline-block;border-radius:28px;padding:30px 54px;font-family:"Fraunces",serif;font-size:62px}
+#mundo{position:absolute;left:80px;top:640px;width:920px;height:620px}
+.pl{font-family:Inter;font-weight:600;font-size:26px;fill:#8f8a82}
+</style></head>
+<body><div id="stage">
+
+<!-- MUNDO: o gráfico do dólar, do gancho até "abre mão". Tudo controlado em onSeek. -->
+<svg id="mundo" viewBox="0 0 920 620" style="overflow:visible">
+  <!-- grade de preço: y = 560 − (v − 5,40) × 800 -->
+  <g id="grade">
+    <g stroke="#c9a45c" stroke-opacity=".10" stroke-width="2">
+      <line x1="0" y1="80" x2="920" y2="80"/><line x1="0" y1="280" x2="920" y2="280"/><line x1="0" y1="480" x2="920" y2="480"/>
+    </g>
+    <line x1="0" y1="560" x2="920" y2="560" stroke="#cfc6b6" stroke-opacity=".3" stroke-width="2"/>
+    <text class="pl" x="0" y="70">R$ 6,00</text><text class="pl" x="0" y="270">R$ 5,75</text><text class="pl" x="0" y="470">R$ 5,50</text>
+    <g font-family="Inter" font-weight="600" font-size="28" fill="#a9a39a" text-anchor="middle">
+      <text id="d0" x="150" y="606">23/11</text><text id="d1" x="450" y="606">27/11</text><text id="d2" x="820" y="606">4/12</text>
+    </g>
+  </g>
+  <!-- áreas: o que o contrato cobre (trava de segunda) e o que se abre mão (trava de sexta) -->
+  <polygon id="areaA" points="193,136 450,136 450,472" fill="#c9a45c" fill-opacity=".32" opacity="0"/>
+  <text id="areaAt" x="478" y="300" text-anchor="start" font-family="Fraunces,serif" font-size="40" fill="#e6c88a" opacity="0">o contrato cobre</text>
+  <polygon id="areaB" points="450,472 820,472 820,312" fill="#8a9bb0" fill-opacity=".35" opacity="0"/>
+  <text id="areaBt" x="790" y="450" text-anchor="end" font-family="Fraunces,serif" font-size="40" fill="#c4d0de" opacity="0">abre mão</text>
+  <!-- travas -->
+  <g id="trava1" opacity="0">
+    <line id="t1L" x1="150" y1="136" x2="150" y2="136" stroke="#e6c88a" stroke-width="6" stroke-linecap="round"/>
+    <text x="470" y="146" font-family="Inter" font-weight="700" font-size="26" fill="#e6c88a">trava de segunda</text>
+  </g>
+  <g id="trava2" opacity="0">
+    <line id="t2L" x1="450" y1="472" x2="450" y2="472" stroke="#e6c88a" stroke-width="6" stroke-linecap="round"/>
+    <text x="640" y="516" text-anchor="middle" font-family="Inter" font-weight="700" font-size="26" fill="#e6c88a">trava de sexta</text>
+  </g>
+  <!-- referência do fechamento de 23/11 (R$ 5,93) e régua da perda -->
+  <g id="ref" opacity="0">
+    <line x1="150" y1="136" x2="450" y2="136" stroke="#cfc6b6" stroke-width="3" stroke-dasharray="10 8" stroke-opacity=".7"/>
+    <path d="M478 140 H490 V468 H478" fill="none" stroke="#e6c88a" stroke-width="3"/>
+    <text x="508" y="290" font-family="Fraunces,serif" font-size="44" fill="#e6c88a">− R$ 0,42</text>
+    <text x="510" y="330" font-family="Inter" font-size="26" fill="#cfc6b6">por dólar, de fechamento</text>
+    <text x="510" y="362" font-family="Inter" font-size="26" fill="#cfc6b6">a fechamento (5,93 → 5,51)</text>
+  </g>
+  <!-- a linha do dólar -->
+  <path id="L1" d="M150 80 L450 472" fill="none" stroke="#f1e8d8" stroke-width="6" stroke-linecap="round"/>
+  <path id="L2" d="M450 472 L820 312" fill="none" stroke="#f1e8d8" stroke-width="6" stroke-linecap="round"/>
+  <!-- rótulos dos pontos -->
+  <g id="p0" opacity="0"><rect x="196" y="40" width="250" height="56" rx="28" fill="rgba(10,10,10,.75)" stroke="#c9a45c" stroke-width="2"/><text x="321" y="78" text-anchor="middle" font-family="Inter" font-weight="700" font-size="28" fill="#e6c88a">tocou R$ 6,00</text></g>
+  <g id="p1" opacity="0"><rect x="300" y="500" width="190" height="56" rx="28" fill="rgba(10,10,10,.75)" stroke="#c9a45c" stroke-width="2"/><text x="395" y="538" text-anchor="middle" font-family="Inter" font-weight="700" font-size="28" fill="#e6c88a">R$ 5,51</text></g>
+  <g id="p2" opacity="0"><rect x="650" y="228" width="190" height="56" rx="28" fill="rgba(10,10,10,.75)" stroke="#c9a45c" stroke-width="2"/><text x="745" y="266" text-anchor="middle" font-family="Inter" font-weight="700" font-size="28" fill="#e6c88a">R$ 5,71</text></g>
+  <!-- o ponto dourado -->
+  <circle id="halo" cx="150" cy="80" r="30" fill="#c9a45c" opacity="0"/>
+  <circle id="dot" cx="150" cy="80" r="15" fill="#e6c88a" opacity="0"/>
+</svg>
+
+<!-- 1. GANCHO -->
+<div class="scene" id="gancho">
+  <div class="hud" data-in="fade-up" data-at="@seis-0.2" data-dur=".4" data-out="@sexta-0.3">
+    <div class="lbl">Dólar · segunda, 23/11</div>
+    <div class="num" style="margin-top:10px"><span data-count="6.00" data-from="5.80" data-dec="2" data-pre="R$ " data-at="@toca-0.4" data-dur=".8" style="color:var(--gold2)">R$ 5,80</span></div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@sexta" data-dur=".35" data-out="@milhao-0.3">
+    <div class="lbl">Dólar · sexta, 27/11 · fechamento</div>
+    <div class="num" style="margin-top:10px"><span data-count="5.51" data-from="6.00" data-dec="2" data-pre="R$ " data-at="@sexta+0.1" data-dur="1.4" style="color:var(--gold2)">R$ 6,00</span></div>
+    <div data-in="pop" data-at="@desde" data-dur=".4" style="margin-top:6px"><span class="chip">maior queda semanal desde 2008</span></div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@milhao" data-dur=".35" data-out="@tem-0.3">
+    <div class="lbl">US$ 1 milhão a receber</div>
+    <div class="say" style="margin-top:16px;font-size:64px">mais de</div>
+    <div class="num" style="margin-top:0"><span data-count="400" data-from="0" data-dec="0" data-pre="−R$ " data-suf=" mil" data-at="@menos" data-dur="1.0" style="color:var(--gold2)">−R$ 0 mil</span></div>
+  </div>
+  <div class="hud" style="top:330px" data-in="fade-up" data-at="@tem" data-dur=".35" data-out="@nome-0.3">
+    <div class="say">Dá pra tirar essa <span class="gold">gangorra</span> da conta?</div>
+  </div>
+  <div class="hud" style="top:310px" data-in="fade-up" data-at="@nome" data-dur=".4">
+    <div class="lbl">Tem nome</div>
+    <div class="num" style="font-size:150px;margin-top:10px;font-style:italic;color:var(--gold2)">hedge <span style="font-style:normal;color:#f6eedf;font-size:110px">cambial</span></div>
+  </div>
+</div>
+
+<!-- 2. PEÇA 1 · O PROBLEMA: vende em dólar, recebe depois, paga em real -->
+<div class="scene" id="problema">
+  <div class="abs kick" style="left:80px;top:290px" data-in="fade-up" data-at="@vende-0.1" data-out="@meio-0.3">Peça 1 · O problema</div>
+  <div class="hud" style="top:350px" data-in="fade-up" data-at="@vende" data-dur=".35" data-out="@custo-0.3">
+    <div class="say">vende <span class="gold">hoje</span>, em dólar,<br>recebe <span class="gold">lá na frente</span></div>
+  </div>
+  <div class="hud" style="top:350px" data-in="fade-up" data-at="@custo" data-dur=".35" data-out="@meio-0.3">
+    <div class="say">mas o custo<br>é em <span class="gold">real</span></div>
+  </div>
+  <div class="hud" style="top:330px" data-in="fade-up" data-at="@meio" data-dur=".35">
+    <div class="say">quem decide a margem<br>é o <span class="gold">câmbio</span></div>
+  </div>
+  <div class="abs card" style="left:80px;right:80px;top:640px;height:600px" data-in="fade-up" data-at="@vende-0.1" data-out="@meio+0.2">
+    <div class="abs" style="left:40px;top:70px;width:190px;height:310px" data-in="fade-up" data-at="@vende"><div style="width:100%;height:100%" data-float="5" data-persona='{"tipo":"produtor","pele":"#d1a882","cabelo":"#4a3322"}'></div></div>
+    <svg class="abs" style="left:0;top:0;width:920px;height:600px" viewBox="0 0 920 600">
+      <!-- linha do tempo: hoje → lá na frente -->
+      <line x1="350" y1="200" x2="830" y2="200" stroke="#cfc6b6" stroke-opacity=".5" stroke-width="4" stroke-dasharray="12 10" data-in="draw" data-at="@vende+0.3" data-dur="1.2"/>
+      <g data-in="pop" data-at="@vende+0.2" data-dur=".4" class="tc">
+        <circle cx="370" cy="200" r="16" fill="#e6c88a"/>
+        <text x="370" y="150" text-anchor="middle" font-family="Inter" font-weight="700" font-size="28" fill="#e6c88a">HOJE</text>
+        <text x="370" y="262" text-anchor="middle" font-family="Fraunces,serif" font-size="40" fill="#f1e8d8">vende US$</text>
+      </g>
+      <g data-in="pop" data-at="@recebe" data-dur=".4" class="tc">
+        <circle cx="800" cy="200" r="16" fill="#f1e8d8"/>
+        <text x="800" y="150" text-anchor="middle" font-family="Inter" font-weight="700" font-size="28" fill="#cfc6b6">LÁ NA FRENTE</text>
+        <text x="800" y="262" text-anchor="middle" font-family="Fraunces,serif" font-size="40" fill="#f1e8d8">recebe</text>
+      </g>
+      <path id="onda" d="" fill="none" stroke="#e6c88a" stroke-width="4" opacity="0"/>
+      <text x="600" y="330" text-anchor="middle" font-family="Inter" font-weight="600" font-size="26" letter-spacing="4" fill="#8f8a82" data-in="fade" data-at="@custo">CUSTOS EM R$</text>
+    </svg>
+    <div class="abs" style="left:320px;right:30px;top:370px;display:flex;gap:22px;justify-content:center">
+      <span class="chip" style="font-size:34px;color:#f1e8d8;border-color:#cfc6b6" data-in="pop" data-at="@folha" data-dur=".35">folha</span>
+      <span class="chip" style="font-size:34px;color:#f1e8d8;border-color:#cfc6b6" data-in="pop" data-at="@folha+0.45" data-dur=".35">insumo</span>
+      <span class="chip" style="font-size:34px;color:#f1e8d8;border-color:#cfc6b6" data-in="pop" data-at="@folha+0.9" data-dur=".35">frete</span>
+    </div>
+  </div>
+</div>
+
+<!-- 3. PEÇA 2 · A TRAVA -->
+<div class="scene" id="trava">
+  <div class="abs kick" style="left:80px;top:290px" data-in="fade-up" data-at="@trava-0.1">Peça 2 · A trava</div>
+  <div class="hud" style="top:350px" data-in="fade-up" data-at="@trava" data-dur=".35" data-out="@seg-0.3">
+    <div class="say">trava <span class="gold">hoje</span> a taxa<br>de uma data futura</div>
+  </div>
+  <div class="hud" style="top:350px" data-in="fade-up" data-at="@seg" data-dur=".35">
+    <div class="say">travou na segunda?<br>a queda, <span class="gold">o contrato cobre</span></div>
+  </div>
+</div>
+
+<!-- 4. PEÇA 3 · OS DOIS LADOS -->
+<div class="scene" id="lados">
+  <div class="abs kick" style="left:80px;top:290px" data-in="fade-up" data-at="@mas-0.1">Peça 3 · Os dois lados</div>
+  <div class="hud" style="top:350px" data-in="fade-up" data-at="@mas" data-dur=".35" data-out="@sex-0.3">
+    <div class="say">a trava vale<br>pros <span class="gold">dois lados</span></div>
+  </div>
+  <div class="hud" style="top:360px" data-in="fade-up" data-at="@sex" data-dur=".35" data-out="@prev-0.3">
+    <div class="lbl">Semana seguinte · até 4/12</div>
+    <div class="num" style="margin-top:6px"><span data-count="3.5" data-from="0" data-dec="1" data-pre="+" data-suf="%" data-at="@subiu" data-dur="1.2" style="color:#c4d0de">+0,0%</span></div>
+  </div>
+  <div class="hud" style="top:350px" data-in="fade-up" data-at="@prev" data-dur=".35">
+    <div class="say">não é lucro.<br>é <span class="gold">previsibilidade</span>.</div>
+  </div>
+</div>
+
+<!-- 5. NA PRÁTICA -->
+<div class="scene" id="pratica">
+  <div class="abs kick" style="left:80px;top:290px" data-in="fade-up" data-at="@quem-0.1" data-out="@patri-0.3">Na prática</div>
+  <div class="hud" style="top:350px" data-in="fade-up" data-at="@quem" data-dur=".35" data-out="@patri-0.3">
+    <div class="say">quem usa <span class="gold">hedge</span></div>
+  </div>
+  <div class="abs card" style="left:80px;right:80px;top:640px;height:600px" data-in="fade-up" data-at="@quem-0.1" data-out="@patri-0.1">
+    <div class="abs" style="left:45px;top:60px;width:200px;height:330px" data-in="fade-up" data-at="@quem"><div style="width:100%;height:100%" data-float="5" data-persona='{"tipo":"produtor","pele":"#d1a882","cabelo":"#4a3322"}'></div></div>
+    <div class="abs" style="left:360px;top:60px;width:200px;height:330px" data-in="fade-up" data-at="@imp-0.05"><div style="width:100%;height:100%" data-float="5" data-persona='{"tipo":"empresario","pele":"#c99a72","cabelo":"#3a2a1c"}'></div></div>
+    <div class="abs" style="left:675px;top:60px;width:200px;height:330px" data-in="fade-up" data-at="@div-0.05"><div style="width:100%;height:100%" data-float="5" data-persona='{"tipo":"executivo","pele":"#d8b08a","cabelo":"#5a3a22","terno":"#2b3340"}'></div></div>
+    <div class="abs" style="left:10px;width:270px;top:430px;text-align:center" data-in="pop" data-at="@quem+0.2" data-dur=".35"><span class="chip" style="font-size:30px">exporta</span></div>
+    <div class="abs" style="left:325px;width:270px;top:430px;text-align:center" data-in="pop" data-at="@imp" data-dur=".35"><span class="chip" style="font-size:30px">importa</span></div>
+    <div class="abs" style="left:620px;width:310px;top:430px;text-align:center" data-in="pop" data-at="@div" data-dur=".35"><span class="chip" style="font-size:30px">dívida em US$</span></div>
+  </div>
+  <div class="hud" style="top:330px" data-in="fade-up" data-at="@patri" data-dur=".35">
+    <div class="lbl" style="color:var(--gold)">No patrimônio</div>
+    <div class="say" style="margin-top:18px">quanto do seu resultado depende do <span class="gold">câmbio</span>?</div>
+  </div>
+  <div class="abs" style="left:290px;top:720px;width:500px;height:500px" data-in="zoom" data-at="@quanto-0.2" data-dur=".6">
+    <svg viewBox="0 0 500 500" style="width:100%;height:100%">
+      <circle cx="250" cy="250" r="180" fill="none" stroke="#2a2824" stroke-width="70"/>
+      <circle id="fatia" cx="250" cy="250" r="180" fill="none" stroke="#c9a45c" stroke-width="70" stroke-dasharray="0 1131" transform="rotate(-90 250 250)"/>
+      <text x="250" y="292" text-anchor="middle" font-family="Fraunces,serif" font-size="150" fill="#e6c88a">?</text>
+      <text x="250" y="485" text-anchor="middle" font-family="Inter" font-weight="600" font-size="26" letter-spacing="4" fill="#8f8a82">SEU RESULTADO</text>
+    </svg>
+  </div>
+</div>
+
+<!-- 6. CTA -->
+<div class="scene" id="cta">
+  <div class="hud" style="text-align:center;top:320px">
+    <div class="lbl" style="color:var(--gold)" data-in="fade-up" data-at="@cta" data-dur=".35">No seu negócio</div>
+    <div class="say" style="margin-top:22px;font-size:70px" data-in="fade-up" data-at="@cta+0.4" data-dur=".4">o câmbio é…</div>
+  </div>
+  <div class="abs" style="left:0;right:0;top:560px;display:flex;justify-content:center;gap:40px">
+    <div class="btn card" data-in="pop" data-at="@risco" data-dur=".4"><span style="color:#f1e8d8">risco</span></div>
+    <div class="btn card" data-in="pop" data-at="@aposta+0.2" data-dur=".4"><span class="gold">aposta</span></div>
+  </div>
+  <div class="abs" style="left:0;right:0;top:770px;text-align:center" data-in="pop" data-at="@aposta+1.0" data-dur=".45"><span class="chip" style="font-size:34px;padding:14px 36px">Comenta aí ↓</span></div>
+  <div class="abs" style="left:80px;right:80px;top:910px;text-align:center" data-in="fade-up" data-at="@aposta+1.4" data-dur=".5">
+    <div class="serif" style="font-size:50px">Tiago Acordi <span class="gold" style="font-size:36px;margin-left:14px">@tiagoassessorxp</span></div>
+    <div class="tagp" style="font-size:19px;margin-top:10px">Assessor Alta Renda da XP Investimentos</div>
+    <div class="mute" style="font-size:21px;line-height:1.45;margin-top:18px">Conteúdo informativo. Não é recomendação de investimento.<br>Dólar comercial: máxima de R$ 6 em 23/11; fechamentos de R$ 5,93 (23/11),<br>R$ 5,51 (27/11) e R$ 5,71 (4/12) (Times Brasil, BPMoney, Forbes).<br>Hedge e termo de moeda: B3. Travas ilustrativas.</div>
+  </div>
+</div>
+
+</div>
+<script>
+document.querySelectorAll('[data-persona]').forEach(el => { el.innerHTML = persona(JSON.parse(el.dataset.persona)); });
+(function () {
+  const lin = (t, t0, d) => Math.max(0, Math.min(1, (t - t0) / d));
+  const $ = id => document.getElementById(id);
+  const mix = (a, b, k) => a + (b - a) * k;
+  const P = [[150, 80], [450, 472], [820, 312]];      // 23/11 (máx. R$ 6), 27/11 (R$ 5,51), 4/12 (R$ 5,71)
+  const L1 = $('L1'), L2 = $('L2'), n1 = L1.getTotalLength(), n2 = L2.getTotalLength();
+  L1.style.strokeDasharray = n1; L2.style.strokeDasharray = n2;
+  // onda do câmbio na linha do tempo da peça 1
+  let od = ''; for (let x = 370; x <= 800; x += 10) od += (x === 370 ? 'M' : 'L') + x + ' ' + 200;
+  $('onda').setAttribute('d', od);
+  window.onSeek = function (t) {
+    // ---- linha 1: aparece em 23/11, desce até 27/11
+    const k1 = ease(lin(t, cue('sexta') + 0.1, 1.4));
+    L1.style.strokeDashoffset = n1 * (1 - k1);
+    const k2 = ease(lin(t, cue('subiu'), 3.2));
+    L2.style.strokeDashoffset = n2 * (1 - k2);
+    let dx, dy;
+    if (k2 > 0) { dx = mix(P[1][0], P[2][0], k2); dy = mix(P[1][1], P[2][1], k2); }
+    else { dx = mix(P[0][0], P[1][0], k1); dy = mix(P[0][1], P[1][1], k1); }
+    const kDot = lin(t, cue('toca') - 0.5, 0.4);
+    const pul = 1 + 0.25 * Math.max(0, 1 - Math.abs(t - cue('toca')) / 0.4);
+    $('dot').setAttribute('cx', dx); $('dot').setAttribute('cy', dy); $('dot').setAttribute('opacity', kDot);
+    $('halo').setAttribute('cx', dx); $('halo').setAttribute('cy', dy); $('halo').setAttribute('r', 30 * pul);
+    $('halo').setAttribute('opacity', kDot * (0.22 + 0.12 * Math.sin(t * 5)));
+    $('p0').setAttribute('opacity', lin(t, cue('toca'), 0.3));
+    $('p1').setAttribute('opacity', lin(t, cue('sexta') + 1.4, 0.3));
+    $('p2').setAttribute('opacity', lin(t, cue('cinco') - 0.1, 0.3));
+    $('grade').setAttribute('opacity', lin(t, cue('seis'), 0.6));
+    // ---- régua da perda (5,93 → 5,51): só no trecho do milhão
+    $('ref').setAttribute('opacity', lin(t, cue('milhao') + 0.2, 0.4) * (1 - lin(t, cue('tem') - 0.1, 0.3)));
+    // ---- mundo some durante a peça 1 e volta em "o câmbio decide a margem"
+    const fora = lin(t, cue('vende') - 0.45, 0.35) * (1 - lin(t, cue('meio') + 0.1, 0.5));
+    const fim = lin(t, cue('quem') - 0.45, 0.35);
+    $('mundo').style.opacity = (1 - fora) * (1 - fim);
+    // ---- trava de segunda (no nível do fechamento de 23/11) e área que o contrato cobre
+    const kT1 = ease(lin(t, cue('seg') - 0.1, 0.8));
+    $('t1L').setAttribute('x2', mix(150, 450, kT1));
+    const kA = lin(t, cue('cobre'), 0.5), apaga = 1 - 0.7 * lin(t, cue('sex') - 0.2, 0.4);
+    $('areaA').setAttribute('opacity', kA * apaga); $('areaAt').setAttribute('opacity', kA * (1 - lin(t, cue('sex') - 0.3, 0.3)));
+    $('trava1').setAttribute('opacity', lin(t, cue('seg') - 0.1, 0.2) * apaga);
+    // ---- trava de sexta e área de que se abre mão
+    const kT2 = ease(lin(t, cue('sex') - 0.1, 0.8));
+    $('trava2').setAttribute('opacity', lin(t, cue('sex') - 0.1, 0.2));
+    $('t2L').setAttribute('x2', mix(450, 820, kT2));
+    // a área cresce junto com a linha que sobe
+    const bx = mix(450, 820, k2), by = mix(472, 312, k2);
+    $('areaB').setAttribute('points', `450,472 ${bx},472 ${bx},${by}`);
+    $('areaB').setAttribute('opacity', k2 > 0 ? 1 : 0);
+    $('areaBt').setAttribute('opacity', lin(t, cue('abre'), 0.35));
+    // ---- peça 1: o câmbio balança na linha do tempo
+    const kO = lin(t, cue('meio') - 0.2, 0.3);
+    if (kO > 0) {
+      let d = ''; for (let x = 370; x <= 800; x += 10) { const y = 200 + 34 * Math.sin((x / 38) + t * 6) * Math.sin((x - 370) / 430 * Math.PI); d += (x === 370 ? 'M' : 'L') + x + ' ' + y.toFixed(1); }
+      $('onda').setAttribute('d', d);
+    }
+    $('onda').setAttribute('opacity', kO);
+    // ---- anel do patrimônio: a fatia "câmbio" oscila (sem número)
+    const kF = lin(t, cue('quanto') + 0.2, 0.6);
+    const fr = kF * (0.22 + 0.12 * Math.sin((t - cue('quanto')) * 2.2));
+    $('fatia').setAttribute('stroke-dasharray', `${(1131 * fr).toFixed(1)} 1131`);
+  };
+})();
+</script>
+</body></html>
