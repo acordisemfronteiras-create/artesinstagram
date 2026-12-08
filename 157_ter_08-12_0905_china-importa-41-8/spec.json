@@ -1,0 +1,32 @@
+{
+ "kicker": "Cenário global · China",
+ "date": "08.12.2026",
+ "tag": "",
+ "headline_html": "Importações da China saltam <em>41,8%</em> em novembro.",
+ "sub": "Exportações sobem 30,2% e o saldo do ano chega a US$ 1,16 tri, a caminho de superar o recorde de 2025.",
+ "cells": [
+  {
+   "label": "Exportações",
+   "value": "+30,2%",
+   "arrow": "↑",
+   "note": "ante nov/2025; out.: +35,2%"
+  },
+  {
+   "label": "Importações",
+   "value": "+41,8%",
+   "arrow": "↑",
+   "note": "ante nov/2025"
+  },
+  {
+   "label": "Saldo de novembro",
+   "value": "US$ 117,5 bi",
+   "note": "superávit no mês"
+  },
+  {
+   "label": "Saldo jan–nov",
+   "value": "US$ 1,16 tri",
+   "note": "rumo ao recorde de 2025"
+  }
+ ],
+ "source": "Alfândega da China, via Reuters e AP"
+}
