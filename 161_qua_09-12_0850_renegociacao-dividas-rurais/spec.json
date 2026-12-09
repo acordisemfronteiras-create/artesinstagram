@@ -1,0 +1,29 @@
+{
+ "kicker": "Agro · Crédito rural",
+ "date": "09.12.2026",
+ "headline_html": "Renegociação de dívida rural de até <em>R$&nbsp;8&nbsp;milhões</em> vira lei.",
+ "sub": "A Lei 15.577 saiu no Diário Oficial na terça (8), com três vetos. Contratação depende do CMN.",
+ "cells": [
+  {
+   "label": "Juros",
+   "value": "5% a 12%",
+   "note": "ao ano, conforme a linha"
+  },
+  {
+   "label": "Prazo",
+   "value": "até 10 anos",
+   "note": "com 2 anos de carência"
+  },
+  {
+   "label": "Quem pode",
+   "value": "perda ≥ 30%",
+   "note": "em ao menos 2 safras, de 2019 a 2025"
+  },
+  {
+   "label": "Janela",
+   "value": "120 dias",
+   "note": "após a regulamentação"
+  }
+ ],
+ "source": "Agência Senado, Canal Rural"
+}
