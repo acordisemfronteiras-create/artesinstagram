@@ -1,0 +1,14 @@
+{
+ "kicker": "Juros no Brasil · Copom",
+ "date": "09.12.2026",
+ "tag": "Urgente",
+ "headline_html": "Copom mantém a Selic em <em>13,75%</em> ao ano.",
+ "sub": "Última decisão de 2026 e segunda pausa seguida, no mesmo dia em que o Fed subiu os juros nos EUA.",
+ "cells": [
+  {"label": "Taxa Selic", "value": "13,75%", "arrow": "→", "note": "ao ano, mantida"},
+  {"label": "Sequência", "value": "2ª pausa", "note": "após 5 cortes, de março a setembro"},
+  {"label": "Fed hoje", "value": "4% a 4,25%", "arrow": "↑", "note": "+0,25 p.p. nos EUA"},
+  {"label": "Diferencial", "value": "9,5 p.p.", "note": "Selic x teto dos juros nos EUA"}
+ ],
+ "source": "ND Mais, InfoMoney, Forbes"
+}
