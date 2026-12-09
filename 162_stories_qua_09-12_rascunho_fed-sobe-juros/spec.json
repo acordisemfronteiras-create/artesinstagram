@@ -1,0 +1,32 @@
+{
+ "kicker": "Juros · Superquarta",
+ "date": "09.12.2026",
+ "tag": "Urgente",
+ "headline_html": "Fed eleva juros a <em>4%–4,25%</em>.",
+ "sub": "É a segunda alta do ano nos EUA, em linha com o esperado. No Brasil, o Copom anuncia a Selic às 18h30, com manutenção em 13,75% esperada.",
+ "cells": [
+  {
+   "label": "Juros nos EUA",
+   "value": "4,00–4,25%",
+   "arrow": "↑",
+   "note": "alta de 0,25 ponto"
+  },
+  {
+   "label": "Faixa anterior",
+   "value": "3,75–4,00%",
+   "note": "desde setembro"
+  },
+  {
+   "label": "Selic · Copom 18h30",
+   "value": "13,75%",
+   "note": "manutenção esperada"
+  },
+  {
+   "label": "Dólar PTAX",
+   "value": "R$ 5,6853",
+   "arrow": "↓",
+   "note": "−1,51% ante terça"
+  }
+ ],
+ "source": "InfoMoney, Fox Business, IstoÉ, Banco Central"
+}
