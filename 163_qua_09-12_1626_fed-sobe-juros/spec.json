@@ -1,0 +1,31 @@
+{
+ "kicker": "Juros nos EUA · Fed",
+ "date": "09.12.2026",
+ "tag": "Urgente",
+ "headline_html": "Fed eleva os juros para <em>4%&nbsp;a&nbsp;4,25%</em> ao ano.",
+ "sub": "Segunda alta de 2026, por unanimidade, e sinal de mais duas em 2027. Decisão contraria a pressão de Trump por cortes.",
+ "cells": [
+  {
+   "label": "Juros nos EUA",
+   "value": "4% a 4,25%",
+   "arrow": "↑",
+   "note": "antes 3,75% a 4% (+0,25 p.p.)"
+  },
+  {
+   "label": "Votação",
+   "value": "12 a 0",
+   "note": "2ª alta do ano; a 1ª foi em setembro"
+  },
+  {
+   "label": "Sinal para 2027",
+   "value": "+2 altas",
+   "note": "projeções do comitê"
+  },
+  {
+   "label": "Inflação (PCE)",
+   "value": "3,8%",
+   "note": "em 12 meses até outubro; meta 2%"
+  }
+ ],
+ "source": "Forbes, InvestNews, CNBC"
+}
