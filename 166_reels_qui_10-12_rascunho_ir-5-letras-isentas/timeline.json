@@ -1,0 +1,120 @@
+{
+ "cenas": [
+  {
+   "id": "moedas",
+   "ini": 0.0,
+   "fim": 53.065
+  },
+  {
+   "id": "cta",
+   "ini": 53.065,
+   "fim": 61.446
+  }
+ ],
+ "legendas": [
+  {
+   "cena": "moedas",
+   "ini": 0.45,
+   "fim": 5.29,
+   "texto": "Essas 100 moedas são o rendimento de uma letra de crédito do agro ou imobiliária."
+  },
+  {
+   "cena": "moedas",
+   "ini": 5.45,
+   "fim": 8.933,
+   "texto": "Hoje, pra pessoa física, o Imposto de Renda não leva nenhuma."
+  },
+  {
+   "cena": "moedas",
+   "ini": 9.093,
+   "fim": 12.795,
+   "texto": "Na quarta, a Câmara aprovou 5% de imposto na fonte."
+  },
+  {
+   "cena": "moedas",
+   "ini": 12.955,
+   "fim": 15.655,
+   "texto": "Presta atenção: são 5 moedas de cada 100."
+  },
+  {
+   "cena": "moedas",
+   "ini": 15.815,
+   "fim": 19.385,
+   "texto": "Vale para as letras e os certificados do agro e do imobiliário."
+  },
+  {
+   "cena": "moedas",
+   "ini": 19.545,
+   "fim": 25.842,
+   "texto": "E o que já está aplicado? Título emitido até 31 de dezembro de 2026 continua isento."
+  },
+  {
+   "cena": "moedas",
+   "ini": 26.002,
+   "fim": 29.955,
+   "texto": "A cobrança vale para os emitidos a partir de 2027."
+  },
+  {
+   "cena": "moedas",
+   "ini": 30.115,
+   "fim": 34.755,
+   "texto": "Num CDB, o imposto vai de 22,5% a 15%, conforme o prazo."
+  },
+  {
+   "cena": "moedas",
+   "ini": 34.915,
+   "fim": 42.246,
+   "texto": "Em 2025, uma medida provisória tentou tributar essas letras e caiu na Câmara. Agora passou. Falta o Senado."
+  },
+  {
+   "cena": "moedas",
+   "ini": 42.406,
+   "fim": 47.481,
+   "texto": "Ou seja: se passar assim, o que você já tem não muda. Muda a conta de cada aplicação nova."
+  },
+  {
+   "cena": "moedas",
+   "ini": 47.641,
+   "fim": 52.89,
+   "texto": "Pra quem tem patrimônio, a pergunta não é só quanto rende. É quanto fica depois do imposto."
+  },
+  {
+   "cena": "cta",
+   "ini": 53.24,
+   "fim": 58.446,
+   "texto": "E num CDB de mais de 2 anos, quantas dessas 100 moedas ficam com você? Comenta o número."
+  }
+ ],
+ "cues": {
+  "cem": 0.45,
+  "letra": 2.51,
+  "hoje": 5.45,
+  "nenhuma": 6.91,
+  "quarta": 9.093,
+  "cinco": 10.573,
+  "atencao": 12.955,
+  "cincom": 13.955,
+  "lista": 15.815,
+  "cri": 16.855,
+  "lig": 17.795,
+  "data": 19.545,
+  "ate": 21.085,
+  "isento": 24.745,
+  "depois": 26.002,
+  "regua": 30.115,
+  "quinze": 32.195,
+  "tentativa": 34.915,
+  "caiu": 39.275,
+  "agora": 40.455,
+  "senado": 41.415,
+  "ouseja": 42.406,
+  "estoque": 43.946,
+  "nova": 45.466,
+  "patrimonio": 47.641,
+  "fica": 51.121,
+  "cta": 53.24,
+  "quantas": 55.24,
+  "comenta": 57.54
+ },
+ "duracao": 61.446
+}

@@ -1,0 +1,185 @@
+{
+ "titulo": "IR de 5% nas letras isentas: o que muda (e o que não muda)",
+ "kicker": "A regra que mudou",
+ "formato": "A (metáfora única com dados), variação 'rendimento em 100 moedas': a grade de 100 moedas é o rendimento de uma letra isenta; o carimbo vira 5% e 5 moedas voam para a bandeja; a data de corte separa o que já está aplicado do que é novo; régua do imposto 0 · 5 · 15–22,5; trilho Câmara → Senado → sanção",
+ "conceito": "O rendimento de uma LCI ou LCA como 100 moedas. Hoje nenhuma vai para o IR (pessoa física). A Câmara aprovou em 9/12/2026, por 361 a 122, 5% retido na fonte sobre LCI, LCA, CRI, CRA e LIG: 5 moedas de cada 100 voam para a bandeja. O que foi emitido e integralizado até 31/12/2026 segue isento; a cobrança vale para emissões a partir de 2027. Régua: 0% (letras de hoje), 5% (letras novas), 15% a 22,5% (CDB, pelo prazo). Em 2025 a MP 1.303 tentou tributar essas letras e caiu na Câmara; agora passou e falta o Senado. Fecho: o que já está aplicado não muda; muda a conta da aplicação nova; a pergunta é quanto fica depois do imposto.",
+ "voz": {
+  "motor": "kokoro",
+  "nome": "pm_alex",
+  "velocidade": 1.06
+ },
+ "fontes": [
+  "Agência Câmara, 'Câmara aprova projeto do ajuste fiscal que taxa big techs e rejeita liberação de cigarros eletrônicos' (9/12/2026): https://www.camara.leg.br/noticias/1328054-camara-aprova-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-rejeita-liberacao-de-cigarros-eletronicos",
+  "Canal Rural, 'Câmara aprova pacote fiscal com IR sobre LCA e CRA' (361 a 122; 5% na fonte; a partir de 1º/1/2027; emitidos até 31/12/2026 seguem isentos, inclusive no secundário): https://canalrural.com.br/economia/camara-aprova-pacote-fiscal-com-ir-sobre-lca-e-cra",
+  "Midiamax, 'Câmara aprova PL que taxa big techs e avança com ajuste fiscal de Lula' (361 × 122 × 2; LCI, LCA, CRI, CRA e LIG; segue ao Senado): https://midiamax.com.br/politica/2026/camara-aprova-pl-taxa-big-techs-avanca-ajuste-fiscal-lula/",
+  "Energia Limpa, 'Câmara fixa taxa de LCI e LCA...' (a partir de 1º/1/2027, novos papéis; emitidos e integralizados até o fim de 2026 preservados): https://energialimpa.live/camara-fixa-taxa-de-lci-e-lca-poupando-debentures-incentivadas-no-ajuste-fiscal/",
+  "Reuters via Antena 1 (regra não se aplica aos títulos emitidos até 31/12/2026; PL segue ao Senado): https://www.antena1.com.br/noticias/camara-aprova-projeto-de-lei-do-ajuste-fiscal-senado-adia-votacao-de-pec-para-esta-5",
+  "Agência Senado, MP 1.303/2025 retirada de pauta em 8/10/2025 (251 × 193) e perde a validade: https://www12.senado.leg.br/noticias/materias/2025/10/08/camara-retira-mp-do-iof-de-pauta-e-enterra-proposta-texto-perde-validade",
+  "Agência Brasil, MP 1.303 previa tributar LCA, LCI e LCD; texto caduca: https://agenciabrasil.ebc.com.br/politica/noticia/2025-10/camara-aprova-retirada-da-mp-do-iof-da-pauta-texto-caduca",
+  "Tabela regressiva do IR na renda fixa (22,5% até 180 dias; 15% acima de 720 dias), vigente em 2026 (Lei 11.033/2004, art. 1º): https://renovainvest.com.br/blog/imposto-de-renda-cdb/ e https://www.meelion.com/blog/educacao-financeira/tabela-regressiva-ir-renda-fixa-prazos-e-2026/"
+ ],
+ "cenas": [
+  {
+   "id": "moedas",
+   "falas": [
+    {
+     "fala": "{cem}Essas cem moedas são o rendimento {letra}de uma letra de crédito do agro ou imobiliária.",
+     "legenda": "Essas 100 moedas são o rendimento de uma letra de crédito do agro ou imobiliária."
+    },
+    {
+     "fala": "{hoje}Hoje, pra pessoa física, {nenhuma}o Imposto de Renda não leva nenhuma.",
+     "legenda": "Hoje, pra pessoa física, o Imposto de Renda não leva nenhuma."
+    },
+    {
+     "fala": "{quarta}Na quarta, a Câmara aprovou {cinco}cinco por cento de imposto na fonte.",
+     "legenda": "Na quarta, a Câmara aprovou 5% de imposto na fonte."
+    },
+    {
+     "fala": "{atencao}Presta atenção: {cincom}são cinco moedas de cada cem.",
+     "legenda": "Presta atenção: são 5 moedas de cada 100."
+    },
+    {
+     "fala": "{lista}Vale para as letras {cri}e os certificados {lig}do agro e do imobiliário.",
+     "legenda": "Vale para as letras e os certificados do agro e do imobiliário."
+    },
+    {
+     "fala": "{data}E o que já está aplicado? {ate}Título emitido até trinta e um de dezembro de dois mil e vinte e seis {isento}continua isento.",
+     "legenda": "E o que já está aplicado? Título emitido até 31 de dezembro de 2026 continua isento."
+    },
+    {
+     "fala": "{depois}A cobrança vale para os emitidos a partir de dois mil e vinte e sete.",
+     "legenda": "A cobrança vale para os emitidos a partir de 2027."
+    },
+    {
+     "fala": "{regua}Num CDB, o imposto vai de vinte e dois e meio {quinze}a quinze por cento, conforme o prazo.",
+     "legenda": "Num CDB, o imposto vai de 22,5% a 15%, conforme o prazo."
+    },
+    {
+     "fala": "{tentativa}Em dois mil e vinte e cinco, uma medida provisória tentou tributar essas letras {caiu}e caiu na Câmara. {agora}Agora passou. {senado}Falta o Senado.",
+     "legenda": "Em 2025, uma medida provisória tentou tributar essas letras e caiu na Câmara. Agora passou. Falta o Senado."
+    },
+    {
+     "fala": "{ouseja}Ou seja: se passar assim, {estoque}o que você já tem não muda. {nova}Muda a conta de cada aplicação nova.",
+     "legenda": "Ou seja: se passar assim, o que você já tem não muda. Muda a conta de cada aplicação nova."
+    },
+    {
+     "fala": "{patrimonio}Pra quem tem patrimônio, a pergunta não é só quanto rende. {fica}É quanto fica depois do imposto.",
+     "legenda": "Pra quem tem patrimônio, a pergunta não é só quanto rende. É quanto fica depois do imposto."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "falas": [
+    {
+     "fala": "{cta}E num CDB de mais de dois anos, {quantas}quantas dessas cem moedas ficam com você? {comenta}Comenta o número.",
+     "legenda": "E num CDB de mais de 2 anos, quantas dessas 100 moedas ficam com você? Comenta o número."
+    }
+   ]
+  }
+ ],
+ "ritmo": {
+  "final": 3.0
+ },
+ "sfx": [
+  {
+   "em": "@cem-0.6",
+   "tipo": "riser",
+   "ganho": 0.4
+  },
+  {
+   "em": "@cem",
+   "tipo": "impacto",
+   "ganho": 0.6
+  },
+  {
+   "em": "@nenhuma",
+   "tipo": "pop"
+  },
+  {
+   "em": "@cinco",
+   "tipo": "impacto",
+   "ganho": 0.7
+  },
+  {
+   "em": "@atencao",
+   "tipo": "bip",
+   "ganho": 0.7
+  },
+  {
+   "em": "@cincom",
+   "tipo": "whoosh",
+   "ganho": 0.7
+  },
+  {
+   "em": "@lista",
+   "tipo": "pop"
+  },
+  {
+   "em": "@cri",
+   "tipo": "pop"
+  },
+  {
+   "em": "@lig",
+   "tipo": "pop"
+  },
+  {
+   "em": "@data",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@isento",
+   "tipo": "brilho",
+   "ganho": 0.6
+  },
+  {
+   "em": "@depois",
+   "tipo": "tique"
+  },
+  {
+   "em": "@regua",
+   "tipo": "whoosh",
+   "ganho": 0.8
+  },
+  {
+   "em": "@regua+0.4",
+   "tipo": "contagem",
+   "ganho": 0.5
+  },
+  {
+   "em": "@tentativa",
+   "tipo": "whoosh",
+   "ganho": 0.8
+  },
+  {
+   "em": "@caiu",
+   "tipo": "impacto",
+   "ganho": 0.5
+  },
+  {
+   "em": "@agora",
+   "tipo": "pop"
+  },
+  {
+   "em": "@senado",
+   "tipo": "bip",
+   "ganho": 0.6
+  },
+  {
+   "em": "@ouseja",
+   "tipo": "tique"
+  },
+  {
+   "em": "@fica",
+   "tipo": "brilho"
+  },
+  {
+   "em": "@cta",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@comenta+0.6",
+   "tipo": "pop"
+  }
+ ]
+}

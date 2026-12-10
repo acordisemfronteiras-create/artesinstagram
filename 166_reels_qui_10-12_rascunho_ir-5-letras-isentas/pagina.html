@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_kit_reels/base.css">
+<script src="../_kit_reels/personas.js"></script>
+<script src="../_kit_reels/base.js"></script>
+<style>
+/* IR de 5% nas letras isentas: o rendimento como 100 moedas; carimbo ISENTO vira 5% e 5 moedas voam para a bandeja;
+   a data de corte separa o que já está aplicado (100 ficam) do que é novo (95 ficam); régua do imposto; trilho Câmara → Senado → sanção. */
+#cap p{font-size:44px;line-height:1.24}
+#cap{top:1345px}
+.lbl{font-size:28px;letter-spacing:.22em;text-transform:uppercase;color:#cfc6b6;font-weight:600}
+.num{font-family:"Fraunces",serif;font-weight:500;font-size:150px;line-height:1.02;letter-spacing:-.02em;color:#f6eedf}
+.say{font-family:"Fraunces",serif;font-weight:500;font-size:68px;line-height:1.1;color:#f6eedf}
+.ln{font-family:"Fraunces",serif;font-weight:500;font-size:44px;line-height:1.16;color:#f6eedf}
+.note{font-size:22px;color:#8f8a82;letter-spacing:.02em}
+.hud{position:absolute;left:80px;right:80px;top:290px}
+.verm{color:#e07a6c}
+.verde{color:#8fcf9c}
+.btn{display:inline-block;border-radius:28px;padding:30px 64px;font-family:"Fraunces",serif;font-size:62px}
+.painel{position:absolute;left:80px;right:80px;top:640px;height:600px}
+.sig{display:inline-block;border:2px solid #c9a45c;border-radius:16px;padding:12px 26px;margin-right:16px;font-family:"Fraunces",serif;font-size:54px;color:#f1e8d8;background:#1a1812}
+</style></head>
+<body><div id="stage">
+
+<div class="scene" id="moedas">
+  <!-- HUD 1: o rendimento -->
+  <div class="hud" data-in="fade-up" data-at="@cem-0.1" data-dur=".4" data-out="@quarta-0.3">
+    <div class="lbl">Rendimento de uma LCI ou LCA</div>
+    <div class="num" style="margin-top:6px;font-size:140px">100 <span class="gold" style="font-size:84px">moedas</span></div>
+    <div class="ln" style="margin-top:10px" data-in="fade-up" data-at="@hoje" data-dur=".35">Pessoa física, hoje: <span class="verde" data-in="pop" data-at="@nenhuma" data-dur=".35" style="display:inline-block">0 para o IR</span></div>
+  </div>
+  <!-- HUD 2: a votação -->
+  <div class="hud" data-in="fade-up" data-at="@quarta" data-dur=".35" data-out="@lista-0.3">
+    <div class="lbl">Câmara · 9/12/2026 · 361 × 122</div>
+    <div class="num" style="margin-top:6px"><span id="pct">0%</span> <span class="gold" style="font-size:64px">de IR na fonte</span></div>
+    <div class="ln" style="margin-top:8px" data-in="fade-up" data-at="@cincom" data-dur=".35"><span class="verm">5 moedas</span> de cada 100</div>
+  </div>
+  <!-- HUD 3: o que entra -->
+  <div class="hud" data-in="fade-up" data-at="@lista" data-dur=".35" data-out="@data-0.3">
+    <div class="lbl">Quem entra na regra</div>
+    <div style="margin-top:26px">
+      <span class="sig" data-in="pop" data-at="@lista+0.1" data-dur=".35">LCI</span><span class="sig" data-in="pop" data-at="@lista+0.3" data-dur=".35">LCA</span><span class="sig" data-in="pop" data-at="@cri" data-dur=".35">CRI</span><span class="sig" data-in="pop" data-at="@cri+0.2" data-dur=".35">CRA</span><span class="sig" data-in="pop" data-at="@lig" data-dur=".35" style="margin-right:0">LIG</span>
+    </div>
+    <div class="note" style="margin-top:22px;font-size:24px" data-in="fade" data-at="@lig+0.3" data-dur=".4">Letras e certificados do agro e do imobiliário · rendimento de pessoa física</div>
+  </div>
+  <!-- HUD 4: a data de corte -->
+  <div class="hud" data-in="fade-up" data-at="@data" data-dur=".35" data-out="@regua-0.3">
+    <div class="lbl">E o que já está aplicado?</div>
+    <div class="say" style="margin-top:14px" data-in="fade-up" data-at="@ate" data-dur=".35">Emitido até <span class="gold">31/12/2026</span>: <span class="verde">continua isento</span></div>
+    <div class="ln" style="margin-top:14px" data-in="fade-up" data-at="@depois" data-dur=".35">Emitido a partir de 2027: <span class="verm">5%</span></div>
+  </div>
+  <!-- HUD 5: a régua -->
+  <div class="hud" data-in="fade-up" data-at="@regua" data-dur=".35" data-out="@tentativa-0.3">
+    <div class="lbl">Para comparar · IR sobre o rendimento</div>
+    <div class="say" style="margin-top:14px">CDB: de <span class="gold">22,5%</span> a <span class="gold" data-in="pop" data-at="@quinze" data-dur=".35" style="display:inline-block">15%</span></div>
+    <div class="ln mute" style="margin-top:10px;font-size:38px">conforme o prazo da aplicação</div>
+  </div>
+  <!-- HUD 6: não é a primeira vez -->
+  <div class="hud" data-in="fade-up" data-at="@tentativa" data-dur=".35" data-out="@ouseja+0.25">
+    <div class="lbl">Não é a primeira vez</div>
+    <div class="say" style="margin-top:14px">Em 2025, a medida provisória <span class="verm" data-in="pop" data-at="@caiu" data-dur=".35" style="display:inline-block">caiu</span></div>
+    <div class="ln" style="margin-top:14px" data-in="fade-up" data-at="@agora" data-dur=".35">Agora passou na Câmara. <span class="gold" data-in="fade" data-at="@senado" data-dur=".3">Falta o Senado.</span></div>
+  </div>
+  <!-- HUD 7: ou seja -->
+  <div class="hud" data-in="fade-up" data-at="@ouseja+0.5" data-dur=".35" data-out="@patrimonio-0.3">
+    <div class="lbl">Ou seja · se passar assim</div>
+    <div class="say" style="margin-top:14px" data-in="fade-up" data-at="@estoque" data-dur=".35">O que você já tem <span class="verde">não muda</span></div>
+    <div class="ln" style="margin-top:14px" data-in="fade-up" data-at="@nova" data-dur=".35">Muda a conta da <span class="gold">aplicação nova</span></div>
+  </div>
+  <!-- HUD 8: fecho -->
+  <div class="hud" data-in="fade-up" data-at="@patrimonio" data-dur=".35">
+    <div class="lbl">Para quem tem patrimônio</div>
+    <div class="say" style="margin-top:14px">Não é só quanto rende.</div>
+    <div class="say" style="margin-top:6px" data-in="fade-up" data-at="@fica" data-dur=".35">É quanto <span class="gold">fica</span>.</div>
+  </div>
+
+  <!-- PAINEL: um SVG só, com grupos que entram e saem pelo onSeek -->
+  <div class="painel card" data-in="fade-up" data-at="@cem+0.1" data-dur=".45">
+    <svg viewBox="0 0 920 600" style="width:100%;height:100%">
+      <!-- P1: grade de 100 moedas + bandeja do imposto -->
+      <g id="P1">
+        <g id="grade"></g>
+        <line x1="40" y1="520" x2="880" y2="520" stroke="#3a3328" stroke-width="2"/>
+        <text id="trayLbl" x="60" y="566" font-family="Inter" font-weight="700" font-size="22" letter-spacing="3" fill="#e07a6c" opacity="0">IMPOSTO →</text>
+        <g id="selo" transform="translate(800 110) rotate(-9)" opacity="0">
+          <rect id="seloR" x="-95" y="-36" width="190" height="72" rx="12" fill="rgba(10,10,10,.92)" stroke="#8fcf9c" stroke-width="5"/>
+          <text id="seloT" x="0" y="13" text-anchor="middle" font-family="Inter" font-weight="800" font-size="34" letter-spacing="3" fill="#8fcf9c">ISENTO</text>
+          <text id="seloT2" x="0" y="34" text-anchor="middle" font-family="Inter" font-weight="800" font-size="20" letter-spacing="3" fill="#e07a6c" opacity="0">NA FONTE</text>
+        </g>
+      </g>
+      <!-- P2: a data de corte -->
+      <g id="P2" opacity="0">
+        <line x1="460" y1="40" x2="460" y2="520" stroke="#c9a45c" stroke-width="2.5" stroke-dasharray="8 10"/>
+        <rect x="370" y="528" width="180" height="50" rx="25" fill="#0f0e0c" stroke="#c9a45c" stroke-width="2"/>
+        <text x="460" y="562" text-anchor="middle" font-family="Inter" font-weight="700" font-size="24" fill="#e6c88a">31/12/2026</text>
+        <g id="ladoA" opacity="0">
+          <text x="230" y="62" text-anchor="middle" font-family="Inter" font-weight="700" font-size="22" letter-spacing="2" fill="#cfc6b6">EMITIDO ATÉ 2026</text>
+          <g id="gradeA"></g>
+          <text x="230" y="436" text-anchor="middle" font-family="Fraunces,serif" font-size="46" fill="#8fcf9c">100 ficam</text>
+          <text id="ladoAt" x="230" y="476" text-anchor="middle" font-family="Inter" font-size="22" fill="#8f8a82">continua isento</text>
+        </g>
+        <g id="ladoB" opacity="0">
+          <text x="690" y="62" text-anchor="middle" font-family="Inter" font-weight="700" font-size="22" letter-spacing="2" fill="#cfc6b6">EMITIDO A PARTIR DE 2027</text>
+          <g id="gradeB"></g>
+          <text x="690" y="436" text-anchor="middle" font-family="Fraunces,serif" font-size="46" fill="#f1e8d8">95 ficam</text>
+          <text id="ladoBt" x="690" y="476" text-anchor="middle" font-family="Inter" font-size="22" fill="#8f8a82">5% na fonte</text>
+        </g>
+      </g>
+      <!-- P3: régua do imposto -->
+      <g id="P3" opacity="0"></g>
+      <!-- P4: trilho do projeto -->
+      <g id="P4" opacity="0">
+        <g id="mp">
+          <rect x="60" y="40" width="800" height="150" rx="18" fill="#1a1812" stroke="#3a3328" stroke-width="2"/>
+          <text x="100" y="98" font-family="Inter" font-weight="700" font-size="22" letter-spacing="2" fill="#cfc6b6">2025 · MEDIDA PROVISÓRIA 1.303</text>
+          <text x="100" y="152" font-family="Fraunces,serif" font-size="38" fill="#f1e8d8">tributava as letras isentas</text>
+          <g id="caiuSelo" transform="translate(735 115) rotate(-8)" opacity="0">
+            <rect x="-85" y="-34" width="170" height="68" rx="12" fill="rgba(10,10,10,.92)" stroke="#e07a6c" stroke-width="5"/>
+            <text x="0" y="12" text-anchor="middle" font-family="Inter" font-weight="800" font-size="34" letter-spacing="3" fill="#e07a6c">CAIU</text>
+          </g>
+          <text id="caiuNota" x="100" y="226" font-family="Inter" font-size="20" fill="#8f8a82" opacity="0">Retirada de pauta na Câmara em 8/10/2025 (251 × 193) e perdeu a validade</text>
+        </g>
+        <line id="trilho" x1="150" y1="370" x2="770" y2="370" stroke="#3a3328" stroke-width="6" stroke-linecap="round"/>
+        <line id="trilhoOn" x1="150" y1="370" x2="150" y2="370" stroke="#c9a45c" stroke-width="6" stroke-linecap="round"/>
+        <g id="n1" opacity="0"><circle cx="150" cy="370" r="30" fill="#c9a45c"/><path d="M137 371 l9 9 l17 -19" fill="none" stroke="#14120e" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="150" y="440" text-anchor="middle" font-family="Inter" font-weight="700" font-size="24" letter-spacing="2" fill="#f1e8d8">CÂMARA</text>
+          <text x="150" y="474" text-anchor="middle" font-family="Inter" font-size="21" fill="#8f8a82">9/12 · 361 × 122</text></g>
+        <g id="n2" opacity="0"><circle id="pulso" cx="460" cy="370" r="30" fill="none" stroke="#e6c88a" stroke-width="3"/><circle cx="460" cy="370" r="22" fill="#0f0e0c" stroke="#e6c88a" stroke-width="5"/>
+          <text x="460" y="440" text-anchor="middle" font-family="Inter" font-weight="700" font-size="24" letter-spacing="2" fill="#e6c88a">SENADO</text>
+          <text x="460" y="474" text-anchor="middle" font-family="Inter" font-size="21" fill="#8f8a82">falta votar</text></g>
+        <g id="n3" opacity="0"><circle cx="770" cy="370" r="22" fill="#0f0e0c" stroke="#4a443a" stroke-width="4"/>
+          <text x="770" y="440" text-anchor="middle" font-family="Inter" font-weight="700" font-size="24" letter-spacing="2" fill="#8f8a82">SANÇÃO</text></g>
+      </g>
+      <!-- P5: rende × fica -->
+      <g id="P5" opacity="0">
+        <rect x="60" y="80" width="360" height="380" rx="20" fill="#1a1812" stroke="#3a3328" stroke-width="2"/>
+        <rect x="500" y="80" width="360" height="380" rx="20" fill="#1a1812" stroke="#c9a45c" stroke-width="2.5"/>
+        <text x="240" y="150" text-anchor="middle" font-family="Inter" font-weight="700" font-size="24" letter-spacing="3" fill="#cfc6b6">QUANTO RENDE</text>
+        <text x="680" y="150" text-anchor="middle" font-family="Inter" font-weight="700" font-size="24" letter-spacing="3" fill="#e6c88a">QUANTO FICA</text>
+        <text x="240" y="330" text-anchor="middle" font-family="Fraunces,serif" font-size="150" fill="#f1e8d8">100</text>
+        <text id="interroga" x="680" y="330" text-anchor="middle" font-family="Fraunces,serif" font-size="170" fill="#c9a45c" opacity="0">?</text>
+        <text x="240" y="400" text-anchor="middle" font-family="Inter" font-size="22" fill="#8f8a82">moedas de rendimento</text>
+        <text id="ficaT" x="680" y="400" text-anchor="middle" font-family="Inter" font-size="22" fill="#8f8a82" opacity="0">depende do imposto</text>
+        <path d="M432 270 L488 270 M472 254 L488 270 L472 286" fill="none" stroke="#c9a45c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </svg>
+  </div>
+</div>
+
+<!-- CTA -->
+<div class="scene" id="cta">
+  <div class="hud" style="text-align:center;top:300px">
+    <div class="lbl" style="color:var(--gold)" data-in="fade-up" data-at="@cta" data-dur=".35">Num CDB de mais de 2 anos</div>
+    <div class="say" style="margin-top:24px;font-size:64px" data-in="pop" data-at="@quantas" data-dur=".45">Quantas das 100 moedas <span class="gold">ficam com você?</span></div>
+  </div>
+  <div class="abs" style="left:0;right:0;top:640px;text-align:center" data-in="pop" data-at="@comenta" data-dur=".45"><span class="chip" style="font-size:38px;padding:16px 40px">Comenta o número ↓</span></div>
+  <div class="abs" style="left:80px;right:80px;top:800px;text-align:center" data-in="fade-up" data-at="@cta+1.0" data-dur=".5">
+    <div class="serif" style="font-size:50px">Tiago Acordi <span class="gold" style="font-size:36px;margin-left:14px">@tiagoassessorxp</span></div>
+    <div class="tagp" style="font-size:19px;margin-top:10px">Assessor Alta Renda da XP Investimentos</div>
+    <div class="mute" style="font-size:21px;line-height:1.45;margin-top:18px">Conteúdo informativo. Não é recomendação de investimento.<br>Fontes: Agência Câmara e Canal Rural (9/12/2026); Agência Senado (MP 1.303, 8/10/2025);<br>tabela regressiva do IR na renda fixa (Lei 11.033/2004).<br>Projeto aprovado na Câmara; depende do Senado e de sanção.<br>IR de 5% retido na fonte sobre rendimentos de pessoa física.</div>
+  </div>
+</div>
+
+</div>
+<script>
+(function () {
+  const NS = 'http://www.w3.org/2000/svg';
+  const lin = (t, t0, d) => Math.max(0, Math.min(1, (t - t0) / d));
+  const $ = id => document.getElementById(id);
+  const mk = (tag, at, parent) => { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); parent.appendChild(e); return e; };
+  const mix = (a, b, k) => a + (b - a) * k;
+  const OURO = '#d9b467', VERM = '#c4574b';
+
+  // P1: 100 moedas
+  const G = $('grade');
+  const moeda = (parent, r) => { const g = mk('g', {}, parent); const c = mk('circle', { r, fill: OURO, stroke: '#8f7240', 'stroke-width': 2 }, g); const a = mk('circle', { r: r * .62, fill: 'none', stroke: '#8f7240', 'stroke-width': 1.5, opacity: .6 }, g); return { g, c, a }; };
+  const C = []; for (let i = 0; i < 100; i++) C.push(moeda(G, 19));
+  const pos = i => [253 + (i % 10) * 46, 476 - Math.floor(i / 10) * 46];
+  const voa = [99, 98, 97, 96, 95];
+  const slot = s => [250 + s * 50, 556];
+
+  // P2: duas grades pequenas
+  const mini = (id, cx) => { const g = $(id), arr = []; for (let i = 0; i < 100; i++) { const m = moeda(g, 10.5); const x = cx - 117 + (i % 10) * 26, y = 360 - Math.floor(i / 10) * 26; m.g.setAttribute('transform', `translate(${x} ${y})`); arr.push(m); } return arr; };
+  const A = mini('gradeA', 230), B = mini('gradeB', 690);
+  [99, 98, 97, 96, 95].forEach(i => { B[i].c.setAttribute('fill', VERM); B[i].c.setAttribute('stroke', '#7a2f27'); B[i].a.setAttribute('stroke', '#7a2f27'); });
+
+  // P3: barras do imposto
+  const P3 = $('P3');
+  const R = [
+    ['Letras emitidas até 2026', 0, '0%', '#8fcf9c', 'regua', 0.15],
+    ['Letras emitidas a partir de 2027', 5, '5%', '#e07a6c', 'regua', 0.45],
+    ['CDB até 6 meses', 22.5, '22,5%', '#d9b467', 'regua', 1.1],
+    ['CDB acima de 2 anos', 15, '15%', '#d9b467', 'quinze', 0.0],
+  ];
+  const ESC = 560 / 22.5;
+  const barras = R.map((r, k) => {
+    const y = 62 + k * 122;
+    const g = mk('g', { opacity: 0 }, P3);
+    const l = mk('text', { x: 60, y, 'font-family': 'Inter', 'font-weight': 700, 'font-size': 24, 'letter-spacing': 1.5, fill: '#cfc6b6' }, g); l.textContent = r[0].toUpperCase();
+    mk('rect', { x: 60, y: y + 18, width: 560, height: 46, rx: 8, fill: '#1f1c16' }, g);
+    const b = mk('rect', { x: 60, y: y + 18, width: 0, height: 46, rx: 8, fill: r[3] }, g);
+    const v = mk('text', { x: 640, y: y + 56, 'font-family': 'Fraunces,serif', 'font-size': 46, fill: r[3] }, g); v.textContent = r[2];
+    return { g, b, v, r };
+  });
+  const nota3 = mk('text', { x: 60, y: 572, 'font-family': 'Inter', 'font-size': 20, fill: '#8f8a82', opacity: 0 }, P3);
+  nota3.textContent = 'IR sobre o rendimento, pessoa física. 5% das letras novas: se o Senado aprovar.';
+
+  // janelas de cada painel [ini, fim]
+  const janela = (t, a, b) => lin(t, a, 0.35) * (1 - lin(t, b, 0.3));
+
+  window.onSeek = function (t) {
+    const fimP1 = cue('data') - 0.3;
+    $('P1').setAttribute('opacity', 1 - lin(t, fimP1, 0.3));
+    $('P2').setAttribute('opacity', Math.max(janela(t, cue('data'), cue('regua') - 0.3), janela(t, cue('ouseja') + 0.5, cue('patrimonio') - 0.3)));
+    $('P3').setAttribute('opacity', janela(t, cue('regua'), cue('tentativa') - 0.3));
+    $('P4').setAttribute('opacity', janela(t, cue('tentativa'), cue('ouseja') + 0.2));
+    $('P5').setAttribute('opacity', lin(t, cue('patrimonio'), 0.35));
+
+    // P1: moedas entram, selo, 5 voam
+    const kSelo = lin(t, cue('nenhuma'), 0.3);
+    const vermelho = lin(t, cue('cinco'), 0.25);
+    $('selo').setAttribute('opacity', kSelo);
+    $('selo').setAttribute('transform', `translate(800 110) rotate(-9) scale(${1 + 0.35 * (1 - ease(kSelo)) + 0.25 * Math.sin(Math.PI * vermelho)})`);
+    $('seloR').setAttribute('stroke', vermelho > .5 ? '#e07a6c' : '#8fcf9c');
+    $('seloT').setAttribute('fill', vermelho > .5 ? '#e07a6c' : '#8fcf9c');
+    const vm = vermelho > .5;
+    $('seloT').textContent = vm ? '5%' : 'ISENTO';
+    $('seloT').setAttribute('font-size', vm ? 46 : 34); $('seloT').setAttribute('y', vm ? 4 : 13);
+    $('seloT2').setAttribute('opacity', vm ? 1 : 0);
+    $('seloR').setAttribute('y', vm ? -48 : -36); $('seloR').setAttribute('height', vm ? 100 : 72);
+    $('trayLbl').setAttribute('opacity', lin(t, cue('cincom'), 0.3));
+    C.forEach((m, i) => {
+      const k = lin(t, cue('cem') + 0.25 + i * 0.012, 0.35);
+      let [x, y] = pos(i), r = 1;
+      const s = voa.indexOf(i);
+      let fill = OURO;
+      if (s >= 0) {
+        const kr = lin(t, cue('cinco') + s * 0.06, 0.25);
+        if (kr > 0) fill = VERM;
+        const kv = ease(lin(t, cue('cincom') + 0.1 + s * 0.12, 0.55));
+        const [sx, sy] = slot(s);
+        x = mix(x, sx, kv); y = mix(y, sy, kv) - Math.sin(kv * Math.PI) * 110; r = mix(1, 0.85, kv);
+      }
+      m.c.setAttribute('fill', fill); m.c.setAttribute('stroke', fill === VERM ? '#7a2f27' : '#8f7240'); m.a.setAttribute('stroke', fill === VERM ? '#7a2f27' : '#8f7240');
+      m.g.setAttribute('transform', `translate(${x} ${y - (1 - ease(k)) * 50}) scale(${r})`);
+      m.g.setAttribute('opacity', k);
+    });
+    $('pct').textContent = Math.round(5 * ease(lin(t, cue('cinco') - 0.1, 0.6))) + '%';
+
+    // P2
+    const segunda = t >= cue('ouseja') - 0.3;
+    $('ladoA').setAttribute('opacity', segunda ? 1 : lin(t, cue('ate'), 0.35));
+    $('ladoB').setAttribute('opacity', segunda ? 1 : lin(t, cue('depois'), 0.35));
+    $('ladoAt').textContent = segunda ? 'não muda' : 'continua isento';
+    $('ladoBt').textContent = segunda ? 'muda a conta' : '5% na fonte';
+    A.forEach((m, i) => m.g.setAttribute('opacity', segunda ? 1 : lin(t, cue('ate') + i * 0.006, 0.2)));
+    B.forEach((m, i) => m.g.setAttribute('opacity', segunda ? 1 : lin(t, cue('depois') + i * 0.006, 0.2)));
+
+    // P3
+    barras.forEach(o => {
+      const t0 = cue(o.r[4]) + o.r[5];
+      o.g.setAttribute('opacity', lin(t, t0, 0.3));
+      const w = Math.max(o.r[1] === 0 ? 6 : 0, ESC * o.r[1] * ease(lin(t, t0 + 0.1, 0.7)));
+      o.b.setAttribute('width', w);
+    });
+    nota3.setAttribute('opacity', lin(t, cue('quinze') + 0.6, 0.4));
+
+    // P4
+    const kc = lin(t, cue('caiu'), 0.3);
+    $('caiuSelo').setAttribute('opacity', kc);
+    $('caiuSelo').setAttribute('transform', `translate(735 115) rotate(-8) scale(${1 + 0.4 * (1 - ease(kc))})`);
+    $('caiuNota').setAttribute('opacity', lin(t, cue('caiu') + 0.5, 0.4));
+    $('n1').setAttribute('opacity', lin(t, cue('agora'), 0.3));
+    $('n3').setAttribute('opacity', lin(t, cue('agora') + 0.2, 0.3));
+    $('trilhoOn').setAttribute('x2', 150 + 310 * ease(lin(t, cue('agora') + 0.3, 0.7)));
+    $('n2').setAttribute('opacity', lin(t, cue('senado'), 0.3));
+    const ph = ((t - cue('senado')) % 1.2) / 1.2;
+    $('pulso').setAttribute('r', 22 + 22 * Math.max(0, ph)); $('pulso').setAttribute('opacity', t > cue('senado') ? 1 - ph : 0);
+
+    // P5
+    $('interroga').setAttribute('opacity', lin(t, cue('fica'), 0.35));
+    $('ficaT').setAttribute('opacity', lin(t, cue('fica') + 0.3, 0.35));
+  };
+})();
+</script>
+</body></html>
