@@ -1,0 +1,32 @@
+{
+ "kicker": "Bolsa e câmbio · Fechamento",
+ "date": "10.12.2026",
+ "headline_html": "Ibovespa cai <em>1,51%</em> e dólar vai a R$ 5,78.",
+ "sub": "Desconforto com o ajuste fiscal e forte queda em Wall Street pesaram no pregão.",
+ "cells": [
+  {
+   "label": "Ibovespa",
+   "value": "165.566",
+   "arrow": "↓",
+   "note": "queda de 1,51% no dia"
+  },
+  {
+   "label": "Dólar",
+   "value": "R$ 5,78",
+   "arrow": "↑",
+   "note": "alta de 1,69% no dia"
+  },
+  {
+   "label": "S&P 500",
+   "value": "2,91%",
+   "arrow": "↓",
+   "note": "queda no dia em Nova York"
+  },
+  {
+   "label": "PEC no Senado",
+   "value": "66 a 8",
+   "note": "texto segue para a Câmara"
+  }
+ ],
+ "source": "BPMoney, Jovem Pan, TV Senado"
+}
