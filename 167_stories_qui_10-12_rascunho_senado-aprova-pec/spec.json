@@ -1,0 +1,14 @@
+{
+ "kicker": "Fiscal · Senado",
+ "date": "10.12.2026",
+ "tag": "Urgente",
+ "headline_html": "Senado aprova PEC do ajuste por <em>66 a 8</em>.",
+ "sub": "Texto passou em dois turnos nesta quinta e agora vai à Câmara. No mercado, o dólar sobe mais de 1% no dia.",
+ "cells": [
+  {"label": "1º turno", "value": "68 a 7", "note": "2º turno: 66 a 8"},
+  {"label": "Teto do gasto", "value": "1,8%", "note": "alta real, se a dívida subir"},
+  {"label": "Corte nas emendas", "value": "10%", "note": "proposta inicial era 30%"},
+  {"label": "Dólar no início da tarde", "value": "R$ 5,74", "arrow": "↑", "note": "alta de mais de 1%"}
+ ],
+ "source": "Agência Senado, Exame, Band, InvestNews"
+}
