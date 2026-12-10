@@ -1,0 +1,14 @@
+{
+ "kicker": "Fiscal · Câmara",
+ "date": "10.12.2026",
+ "tag": "",
+ "headline_html": "Câmara aprova IR de <em>5%</em> em novas LCI e LCA.",
+ "sub": "Renda rural sai do imposto mínimo; bancos e big techs pagam mais. Texto segue ao Senado.",
+ "cells": [
+  {"label": "Placar", "value": "361 x 122", "note": "texto-base, 2 abstenções"},
+  {"label": "LCI, LCA, CRI, CRA", "value": "5% de IR", "arrow": "↑", "note": "emitidos até 31/12/2026 seguem isentos"},
+  {"label": "CSLL dos bancos", "value": "20% → 25%", "note": "alta de 5 p.p."},
+  {"label": "Big techs", "value": "5%", "note": "Cide Digital sobre a receita"}
+ ],
+ "source": "PL 6.155/2026 · O Tempo, Gazeta do Povo, Brasil de Fato"
+}
