@@ -44,7 +44,7 @@ Pautas que cabem na estratégia do Tiago (alta renda, empreendedores, produtores
 
 - [ ] Linha do tempo: a Selic de 2020 até hoje, em 60 s
 - [ ] Mito ou verdade: "dólar alto é bom para o agro" (o lado da receita e o lado do custo)
-- [ ] Antes e depois: o que muda com a regra nova da semana (quando houver)
+- [x] Antes e depois: o que muda com a regra nova da semana (quando houver) — 10/12/2026 (IR de 5% nas letras isentas, Reels 166)
 
 ## Como o Tiago pediu os temas
 
