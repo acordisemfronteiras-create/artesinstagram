@@ -1,0 +1,14 @@
+{
+ "kicker": "Fiscal · Câmara",
+ "date": "11.12.2026",
+ "tag": "Urgente",
+ "headline_html": "Câmara aprova o ajuste por <em>362 a 121</em>.",
+ "sub": "PEC passou em 2º turno nesta sexta e o Congresso promulga a emenda às 17h, sem sanção presidencial.",
+ "cells": [
+  {"label": "1º turno", "value": "356 a 116", "note": "quinta à noite"},
+  {"label": "Mínimo exigido", "value": "308", "note": "3/5 dos 513 deputados"},
+  {"label": "Teto do gasto", "value": "1,8%", "note": "alta real, se a dívida subir"},
+  {"label": "Promulgação", "value": "17h", "note": "nesta sexta-feira"}
+ ],
+ "source": "Agência Câmara, Agência Senado, Metrópoles"
+}
