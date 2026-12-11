@@ -1,0 +1,14 @@
+{
+ "kicker": "Inflação · IPCA de novembro",
+ "date": "11.12.2026",
+ "tag": "Urgente",
+ "headline_html": "IPCA acelera a <em>0,36%</em> em novembro.",
+ "sub": "Alimentos sobem 1,70% e a inflação em 12 meses vai a 4,82%, acima do teto da meta.",
+ "cells": [
+  {"label": "IPCA de novembro", "value": "0,36%", "arrow": "↑", "note": "outubro: 0,14%"},
+  {"label": "Em 12 meses", "value": "4,82%", "arrow": "↑", "note": "teto da meta: 4,5%"},
+  {"label": "Alimentação e bebidas", "value": "1,70%", "arrow": "↑", "note": "outubro: 1,04%"},
+  {"label": "Transportes", "value": "−0,37%", "note": "outubro: −0,59%"}
+ ],
+ "source": "IBGE, Money Times, SBT News"
+}
