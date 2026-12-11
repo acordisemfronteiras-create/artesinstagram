@@ -1,0 +1,9 @@
+{"kicker": "Renda fixa · Congresso", "date": "11.12.2026", "tag": "Urgente",
+ "headline_html": "IR de <em>5%</em> em LCI e LCA vai à sanção.",
+ "sub": "O Congresso concluiu a votação na madrugada desta sexta. A regra vale para títulos emitidos a partir de 2027; quem já tem segue isento.",
+ "cells": [
+  {"label": "Alíquota", "value": "5%", "note": "retido na fonte, pessoa física"},
+  {"label": "Vale para", "value": "Emissão 2027+", "note": "LCI, LCA, CRI, CRA e LIG"},
+  {"label": "Estoque", "value": "Isento", "note": "emitido até 31/12/2026"},
+  {"label": "Falta", "value": "Sanção", "arrow": "→", "note": "até 15 dias úteis"}],
+ "source": "InfoMoney, Seu Dinheiro"}
