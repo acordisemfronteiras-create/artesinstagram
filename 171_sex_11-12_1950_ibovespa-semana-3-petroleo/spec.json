@@ -1,0 +1,30 @@
+{
+ "kicker": "Bolsa · Fechamento da semana",
+ "date": "11.12.2026",
+ "headline_html": "Ibovespa perde <em>3%</em> na semana.",
+ "sub": "Petróleo despenca 6% e o ajuste fiscal é promulgado; em dezembro, a queda já chega a 7,39%.",
+ "cells": [
+  {
+   "label": "Ibovespa",
+   "value": "165.174 pts",
+   "arrow": "↓",
+   "note": "−0,24% nesta sexta"
+  },
+  {
+   "label": "Na semana",
+   "value": "−3%",
+   "note": "4 quedas em 5 pregões"
+  },
+  {
+   "label": "Em dezembro",
+   "value": "−7,39%",
+   "note": "cerca de 13 mil pontos"
+  },
+  {
+   "label": "Petróleo Brent",
+   "value": "−6%",
+   "note": "US$ 84,77 o barril"
+  }
+ ],
+ "source": "Estadão Conteúdo, Suno, Reuters"
+}
