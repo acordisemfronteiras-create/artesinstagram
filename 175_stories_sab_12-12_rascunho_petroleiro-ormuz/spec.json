@@ -1,0 +1,31 @@
+{
+ "kicker": "Petróleo · Ormuz",
+ "date": "12.12.2026",
+ "tag": "Urgente",
+ "headline_html": "Petroleiro explode em <em>Ormuz</em>, diz Irã.",
+ "sub": "Guarda Revolucionária afirma que o navio bateu numa mina no sul do estreito. Não há confirmação independente.",
+ "cells": [
+  {
+   "label": "Carga a bordo",
+   "value": "2 mi+",
+   "note": "barris de petróleo bruto"
+  },
+  {
+   "label": "Causa citada",
+   "value": "Mina",
+   "note": "navio foi abandonado"
+  },
+  {
+   "label": "Novo veto do Irã",
+   "value": "24 meses",
+   "note": "navios com escala em Israel"
+  },
+  {
+   "label": "Brent na sexta",
+   "value": "US$ 84,77",
+   "arrow": "↓",
+   "note": "queda de 6% no dia"
+  }
+ ],
+ "source": "Estadão Conteúdo, Dawn, Agência Brasil"
+}
