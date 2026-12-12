@@ -1,0 +1,174 @@
+{
+ "cenas": [
+  {
+   "id": "gancho",
+   "ini": 0.0,
+   "fim": 8.12
+  },
+  {
+   "id": "corredor",
+   "ini": 8.12,
+   "fim": 15.02
+  },
+  {
+   "id": "regra",
+   "ini": 15.02,
+   "fim": 23.533
+  },
+  {
+   "id": "carta",
+   "ini": 23.533,
+   "fim": 30.127
+  },
+  {
+   "id": "antes",
+   "ini": 30.127,
+   "fim": 40.049
+  },
+  {
+   "id": "agora",
+   "ini": 40.049,
+   "fim": 45.338
+  },
+  {
+   "id": "pratica",
+   "ini": 45.338,
+   "fim": 54.205
+  },
+  {
+   "id": "cta",
+   "ini": 54.205,
+   "fim": 60.032
+  }
+ ],
+ "legendas": [
+  {
+   "cena": "gancho",
+   "ini": 0.45,
+   "fim": 4.974,
+   "texto": "4,82%: a inflação de 12 meses até novembro."
+  },
+  {
+   "cena": "gancho",
+   "ini": 5.134,
+   "fim": 7.945,
+   "texto": "E ela passou de uma linha que o Banco Central vigia."
+  },
+  {
+   "cena": "corredor",
+   "ini": 8.295,
+   "fim": 11.435,
+   "texto": "Presta atenção nesse corredor. A meta é 3%."
+  },
+  {
+   "cena": "corredor",
+   "ini": 11.595,
+   "fim": 14.845,
+   "texto": "Com a folga de 1,5 ponto, o teto fica em 4,5%."
+  },
+  {
+   "cena": "regra",
+   "ini": 15.195,
+   "fim": 19.45,
+   "texto": "Desde 2025, conta a inflação de 12 meses, todo mês."
+  },
+  {
+   "cena": "regra",
+   "ini": 19.61,
+   "fim": 23.358,
+   "texto": "Ficou fora do corredor 6 meses seguidos? A meta foi descumprida."
+  },
+  {
+   "cena": "carta",
+   "ini": 23.708,
+   "fim": 26.882,
+   "texto": "Aí o BC escreve uma carta aberta ao ministro da Fazenda."
+  },
+  {
+   "cena": "carta",
+   "ini": 27.042,
+   "fim": 29.802,
+   "texto": "Com as causas, as medidas e o prazo pra voltar."
+  },
+  {
+   "cena": "antes",
+   "ini": 30.302,
+   "fim": 36.658,
+   "texto": "Isso já aconteceu. Em julho de 2025, com 5,35%, saiu a carta."
+  },
+  {
+   "cena": "antes",
+   "ini": 36.818,
+   "fim": 39.874,
+   "texto": "Em novembro daquele ano, a inflação voltou pra dentro."
+  },
+  {
+   "cena": "agora",
+   "ini": 40.224,
+   "fim": 42.398,
+   "texto": "E agora: setembro, outubro, novembro."
+  },
+  {
+   "cena": "agora",
+   "ini": 42.558,
+   "fim": 45.013,
+   "texto": "Três luzes acesas. A regra pede seis."
+  },
+  {
+   "cena": "pratica",
+   "ini": 45.513,
+   "fim": 49.287,
+   "texto": "A ferramenta pra isso é o juro: Selic em 13,75%."
+  },
+  {
+   "cena": "pratica",
+   "ini": 49.447,
+   "fim": 54.03,
+   "texto": "No patrimônio, a pergunta é: quanto da carteira acompanha a inflação quando ela acelera?"
+  },
+  {
+   "cena": "cta",
+   "ini": 54.38,
+   "fim": 57.432,
+   "texto": "E aí, a sexta luz acende ou não acende? Comenta."
+  }
+ ],
+ "cues": {
+  "num": 0.45,
+  "doze": 3.35,
+  "linha": 5.134,
+  "vigia": 6.354,
+  "presta": 8.295,
+  "meta": 9.255,
+  "folga": 11.595,
+  "teto": 13.235,
+  "desde": 15.195,
+  "janela": 16.975,
+  "mes": 18.515,
+  "seis": 19.61,
+  "desc": 22.11,
+  "carta": 23.708,
+  "min": 25.608,
+  "causas": 27.042,
+  "medidas": 28.002,
+  "prazo": 28.842,
+  "ja": 30.302,
+  "jul": 31.702,
+  "cinco": 33.542,
+  "nov25": 36.818,
+  "agora": 40.224,
+  "set": 40.724,
+  "out": 41.364,
+  "nov": 41.844,
+  "tres": 42.558,
+  "pede": 43.858,
+  "selic": 45.513,
+  "hoje": 47.253,
+  "patri": 49.447,
+  "quanto": 51.007,
+  "cta": 54.38,
+  "acende": 55.24,
+  "nao": 55.8
+ },
+ "duracao": 60.032
+}

@@ -1,0 +1,239 @@
+{
+ "titulo": "Inflação acima do teto: quando o Banco Central tem que escrever uma carta",
+ "kicker": "Entenda em 1 minuto",
+ "formato": "personas",
+ "conceito": "Um corredor só (a banda da meta, 1,5% a 4,5%) com o tempo correndo de jan/2025 a nov/2026, e um painel de seis luzes embaixo: cada mês seguido fora do corredor acende uma. Seis acesas = meta descumprida = carta aberta. Em 2025 as seis acenderam e saiu a carta; agora há três acesas (set, out, nov).",
+ "voz": {
+  "motor": "kokoro",
+  "nome": "pm_alex",
+  "velocidade": 1.06
+ },
+ "fontes": [
+  "IPCA nov/2026: 0,36% no mês e 4,82% em 12 meses, acima do teto de 4,5% (meta 3%, tolerância 1,5 p.p.) — Money Times: https://www.moneytimes.com.br/ipca-acelera-em-novembro-11-12-2026-jcav/ ; BlockTrends: https://blocktrends.com.br/ipca-novembro-2026-acima-teto-meta-inflacao-selic-juros-2027/ ; AVNews: https://www.ativovirtual.com.br/avnews/artigos/ipca-sobe-036-em-novembro-e-supera-teto-da-meta ; Atlas Público: https://atlaspublico.com.br/bcb/noticias/ipca-sobe-0-36pct-em-novembro-e-inflacao-em-12-meses-110008 (4,63% em out, 4,58% em set, 'pelo terceiro mês consecutivo')",
+  "IPCA set/2026: 4,58% em 12 meses, volta a superar o teto — Money Times: https://www.moneytimes.com.br/ipca-dispara-em-setembro-e-fica-acima-do-teto-da-meta/ ; Jornal do Comércio: https://www.jornaldocomercio.com/economia/2026/10/1266395-ipca-sobe-mais-do-que-o-esperado-em-setembro-e-fica-acima-da-meta-de-inflacao.html ; SpaceMoney: https://www.spacemoney.com.br/economia/indicadores-economicos/ipca-setembro-supera-teto-meta/ ('volta a superar o teto')",
+  "IPCA out/2026: 4,63% em 12 meses — Atlas Público (link acima) e Reels 132 do perfil (IBGE, 12 meses até outubro)",
+  "Regra (Decreto 12.079/2024, a partir de 1º/1/2025): meta em variações acumuladas em 12 meses, apuradas mês a mês; descumprimento quando a inflação 'desviar-se por seis meses consecutivos' do intervalo; carta aberta ao Ministro da Fazenda com causas, medidas e prazo; nova carta se não voltar no prazo — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/d12079.htm",
+  "Carta aberta de 10/7/2025 (Galípolo a Haddad): IPCA de 12 meses em 5,35% até junho de 2025, acima do teto pelo sexto mês consecutivo — https://www.bcb.gov.br/content/controleinflacao/controleinflacao_docs/carta_aberta/OF_CIO_17431_2025_BCB_SECRE_01.pdf",
+  "Volta ao intervalo: 'Em novembro de 2025, a inflação acumulada em doze meses atingiu 4,46% e retornou para dentro da faixa' — BC, RPM dez/2025, nota sobre o descumprimento: https://www.bcb.gov.br/content/ri/relatorioinflacao/202512/rpm202512b7p.pdf",
+  "Selic 13,75% mantida pelo Copom em 9/12/2026 — post 164 do perfil e histórico de notícias (11/12)",
+  "Painel de seis luzes: ilustra a regra dos seis meses seguidos; as três apagadas não são projeção."
+ ],
+ "cenas": [
+  {
+   "id": "gancho",
+   "falas": [
+    {
+     "fala": "{num} Quatro vírgula oitenta e dois por cento: {doze} a inflação de doze meses até novembro.",
+     "legenda": "4,82%: a inflação de 12 meses até novembro."
+    },
+    {
+     "fala": "{linha} E ela passou de uma linha {vigia} que o Banco Central vigia.",
+     "legenda": "E ela passou de uma linha que o Banco Central vigia."
+    }
+   ]
+  },
+  {
+   "id": "corredor",
+   "falas": [
+    {
+     "fala": "{presta} Presta atenção nesse corredor. {meta} A meta é três por cento.",
+     "legenda": "Presta atenção nesse corredor. A meta é 3%."
+    },
+    {
+     "fala": "{folga} Com a folga de um ponto e meio, {teto} o teto fica em quatro e meio.",
+     "legenda": "Com a folga de 1,5 ponto, o teto fica em 4,5%."
+    }
+   ]
+  },
+  {
+   "id": "regra",
+   "falas": [
+    {
+     "fala": "{desde} Desde dois mil e vinte e cinco, {janela} conta a inflação de doze meses, {mes} todo mês.",
+     "legenda": "Desde 2025, conta a inflação de 12 meses, todo mês."
+    },
+    {
+     "fala": "{seis} Ficou fora do corredor seis meses seguidos? {desc} A meta foi descumprida.",
+     "legenda": "Ficou fora do corredor 6 meses seguidos? A meta foi descumprida."
+    }
+   ]
+  },
+  {
+   "id": "carta",
+   "falas": [
+    {
+     "fala": "{carta} Aí o BC escreve uma carta aberta {min} ao ministro da Fazenda.",
+     "legenda": "Aí o BC escreve uma carta aberta ao ministro da Fazenda."
+    },
+    {
+     "fala": "{causas} Com as causas, {medidas} as medidas {prazo} e o prazo pra voltar.",
+     "legenda": "Com as causas, as medidas e o prazo pra voltar."
+    }
+   ],
+   "pausa_depois": 0.5
+  },
+  {
+   "id": "antes",
+   "falas": [
+    {
+     "fala": "{ja} Isso já aconteceu. {jul} Em julho de dois mil e vinte e cinco, {cinco} com cinco vírgula trinta e cinco por cento, saiu a carta.",
+     "legenda": "Isso já aconteceu. Em julho de 2025, com 5,35%, saiu a carta."
+    },
+    {
+     "fala": "{nov25} Em novembro daquele ano, a inflação voltou pra dentro.",
+     "legenda": "Em novembro daquele ano, a inflação voltou pra dentro."
+    }
+   ]
+  },
+  {
+   "id": "agora",
+   "falas": [
+    {
+     "fala": "{agora} E agora: {set} setembro, {out} outubro, {nov} novembro.",
+     "legenda": "E agora: setembro, outubro, novembro."
+    },
+    {
+     "fala": "{tres} Três luzes acesas. {pede} A regra pede seis.",
+     "legenda": "Três luzes acesas. A regra pede seis."
+    }
+   ],
+   "pausa_depois": 0.5
+  },
+  {
+   "id": "pratica",
+   "falas": [
+    {
+     "fala": "{selic} A ferramenta pra isso é o juro: {hoje} Selic em treze e setenta e cinco.",
+     "legenda": "A ferramenta pra isso é o juro: Selic em 13,75%."
+    },
+    {
+     "fala": "{patri} No patrimônio, a pergunta é: {quanto} quanto da carteira acompanha a inflação quando ela acelera?",
+     "legenda": "No patrimônio, a pergunta é: quanto da carteira acompanha a inflação quando ela acelera?"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "falas": [
+    {
+     "fala": "{cta} E aí, a sexta luz {acende} acende {nao} ou não acende? Comenta.",
+     "legenda": "E aí, a sexta luz acende ou não acende? Comenta."
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "em": "@num-0.05",
+   "tipo": "riser",
+   "ganho": 0.5
+  },
+  {
+   "em": "@num+0.1",
+   "tipo": "contagem",
+   "ganho": 0.6
+  },
+  {
+   "em": "@linha",
+   "tipo": "impacto",
+   "ganho": 0.6
+  },
+  {
+   "em": "@presta",
+   "tipo": "bip",
+   "ganho": 0.6
+  },
+  {
+   "em": "@meta",
+   "tipo": "pop"
+  },
+  {
+   "em": "@teto",
+   "tipo": "pop"
+  },
+  {
+   "em": "@desde",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@mes",
+   "tipo": "tique"
+  },
+  {
+   "em": "@seis",
+   "tipo": "contagem",
+   "ganho": 0.7
+  },
+  {
+   "em": "@desc",
+   "tipo": "impacto",
+   "ganho": 0.65
+  },
+  {
+   "em": "@carta",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@causas",
+   "tipo": "pop"
+  },
+  {
+   "em": "@medidas",
+   "tipo": "pop"
+  },
+  {
+   "em": "@prazo",
+   "tipo": "pop"
+  },
+  {
+   "em": "@ja",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@cinco",
+   "tipo": "impacto",
+   "ganho": 0.55
+  },
+  {
+   "em": "@nov25",
+   "tipo": "brilho",
+   "ganho": 0.6
+  },
+  {
+   "em": "@set",
+   "tipo": "pop"
+  },
+  {
+   "em": "@out",
+   "tipo": "pop"
+  },
+  {
+   "em": "@nov",
+   "tipo": "pop"
+  },
+  {
+   "em": "@pede",
+   "tipo": "impacto",
+   "ganho": 0.55
+  },
+  {
+   "em": "@selic",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@patri",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@cta",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@nao+1.0",
+   "tipo": "pop"
+  }
+ ],
+ "ritmo": {
+  "final": 2.6
+ }
+}

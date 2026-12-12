@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_kit_reels/base.css">
+<script src="../_kit_reels/base.js"></script>
+<style>
+/* Um corredor só (a banda da meta, 1,5% a 4,5%) com o tempo de jan/2025 a nov/2026,
+   e um painel de seis luzes: cada mês seguido fora do corredor acende uma. Seis = carta aberta. */
+#cap p{font-size:44px;line-height:1.24}
+#cap{top:1345px}
+.lbl{font-size:24px;letter-spacing:.3em;text-transform:uppercase;color:#cfc6b6;font-weight:600}
+.num{font-family:"Fraunces",serif;font-weight:500;font-size:160px;line-height:1.02;letter-spacing:-.02em;color:#f6eedf}
+.say{font-family:"Fraunces",serif;font-weight:500;font-size:72px;line-height:1.1;color:#f6eedf}
+.hud{position:absolute;left:80px;right:80px;top:290px}
+.btn{display:inline-block;border-radius:28px;padding:30px 54px;font-family:"Fraunces",serif;font-size:62px}
+#mundo{position:absolute;left:80px;top:650px;width:920px;height:460px}
+#luzes{position:absolute;left:80px;top:1135px;width:920px;height:180px}
+.ax{font-family:Inter;font-weight:600;font-size:24px;fill:#8f8a82}
+.pl{font-family:Inter;font-weight:700;font-size:26px}
+</style></head>
+<body><div id="stage">
+
+<!-- MUNDO: o corredor da meta. y = 430 − (v − 1,2) × 95 ; x = 60 + 37 × mês (0 = jan/2025, 22 = nov/2026) -->
+<svg id="mundo" viewBox="0 0 920 460" style="overflow:visible">
+  <!-- corredor: 1,5% (y 401,5) a 4,5% (y 116,5) -->
+  <rect id="corr" x="40" y="116.5" width="870" height="285" fill="#c9a45c" fill-opacity=".09" opacity="0"/>
+  <line id="piso" x1="40" y1="401.5" x2="910" y2="401.5" stroke="#cfc6b6" stroke-opacity=".45" stroke-width="3" opacity="0"/>
+  <line id="meta" x1="40" y1="259" x2="910" y2="259" stroke="#c9a45c" stroke-width="3" stroke-dasharray="14 10" opacity="0"/>
+  <text id="metaT" class="ax" x="52" y="247" fill="#c9a45c" opacity="0">meta 3%</text>
+  <text id="pisoT" class="ax" x="52" y="389" opacity="0">piso 1,5%</text>
+  <!-- faixas de meses acima do teto -->
+  <rect id="f25" x="41.5" y="10" width="370" height="106.5" fill="#c9a45c" fill-opacity=".18" opacity="0"/>
+  <text id="f25t" x="226" y="96" text-anchor="middle" font-family="Inter" font-weight="600" font-size="22" letter-spacing="2" fill="#e6c88a" opacity="0">ACIMA DO TETO · JAN A OUT</text>
+  <rect id="f26" x="781.5" y="10" width="111" height="106.5" fill="#c9a45c" fill-opacity=".22" opacity="0"/>
+  <!-- teto -->
+  <line id="teto" x1="40" y1="116.5" x2="910" y2="116.5" stroke="#e6c88a" stroke-width="5" stroke-linecap="round"/>
+  <text id="tetoT" class="pl" x="52" y="150" fill="#e6c88a" opacity="0">teto 4,5%</text>
+  <!-- eixo do tempo -->
+  <g id="eixo" opacity="0">
+    <line x1="40" y1="430" x2="910" y2="430" stroke="#cfc6b6" stroke-opacity=".3" stroke-width="2"/>
+    <line x1="485.5" y1="420" x2="485.5" y2="440" stroke="#cfc6b6" stroke-opacity=".5" stroke-width="2"/>
+    <text class="ax" x="263" y="468" text-anchor="middle">2025</text>
+    <text class="ax" x="689" y="468" text-anchor="middle">2026</text>
+  </g>
+  <!-- janela de 12 meses que anda -->
+  <g id="jan" opacity="0">
+    <path d="M0 0 V-16 H444 V0" fill="none" stroke="#e6c88a" stroke-width="4" transform="translate(0,422)"/>
+    <text x="222" y="394" text-anchor="middle" font-family="Inter" font-weight="700" font-size="26" fill="#e6c88a">12 meses</text>
+  </g>
+  <!-- pontos -->
+  <g id="pJun" opacity="0">
+    <circle cx="245" cy="35.75" r="14" fill="#e6c88a"/>
+    <rect x="96" y="-66" width="300" height="56" rx="28" fill="rgba(10,10,10,.8)" stroke="#c9a45c" stroke-width="2"/>
+    <text x="246" y="-28" text-anchor="middle" class="pl" fill="#e6c88a">jun/25 · 5,35% · carta</text>
+  </g>
+  <g id="pNov25" opacity="0">
+    <circle cx="430" cy="120.3" r="14" fill="#f1e8d8"/>
+    <rect x="356" y="160" width="300" height="56" rx="28" fill="rgba(10,10,10,.8)" stroke="#cfc6b6" stroke-width="2"/>
+    <text x="506" y="198" text-anchor="middle" class="pl" fill="#f1e8d8">nov/25 · 4,46% · voltou</text>
+  </g>
+  <g id="pSet" opacity="0"><circle cx="800" cy="109" r="12" fill="#e6c88a"/></g>
+  <g id="pOut" opacity="0"><circle cx="837" cy="104.2" r="12" fill="#e6c88a"/></g>
+  <circle id="halo" cx="874" cy="86.1" r="30" fill="#c9a45c" opacity="0"/>
+  <g id="pNov"><circle cx="874" cy="86.1" r="15" fill="#e6c88a"/></g>
+  <g id="pNovT" opacity="0">
+    <rect x="610" y="16" width="230" height="56" rx="28" fill="rgba(10,10,10,.8)" stroke="#c9a45c" stroke-width="2"/>
+    <text x="725" y="54" text-anchor="middle" class="pl" fill="#e6c88a">nov/26 · 4,82%</text>
+  </g>
+</svg>
+
+<!-- PAINEL DE SEIS LUZES -->
+<svg id="luzes" viewBox="0 0 920 180" style="overflow:visible;opacity:0">
+  <g id="lamps"></g>
+  <g id="carimbo" opacity="0" transform="translate(460 70) rotate(-6)">
+    <rect x="-300" y="-46" width="600" height="92" rx="12" fill="rgba(10,10,10,.85)" stroke="#e6c88a" stroke-width="5"/>
+    <text x="0" y="18" text-anchor="middle" font-family="Inter" font-weight="800" font-size="46" letter-spacing="6" fill="#e6c88a">META DESCUMPRIDA</text>
+  </g>
+</svg>
+
+<!-- 1. GANCHO -->
+<div class="scene" id="gancho">
+  <div class="hud" data-in="fade-up" data-at="@num-0.2" data-dur=".4" data-out="@linha-0.3">
+    <div class="lbl">IPCA · 12 meses até novembro</div>
+    <div class="num" style="margin-top:10px"><span data-count="4.82" data-from="0" data-dec="2" data-suf="%" data-at="@num+0.1" data-dur="1.6" style="color:var(--gold2)">0,00%</span></div>
+  </div>
+  <div class="hud" style="top:330px" data-in="fade-up" data-at="@linha" data-dur=".35" data-out="@presta-0.3">
+    <div class="say">passou de uma <span class="gold">linha</span><br>que o BC vigia</div>
+  </div>
+</div>
+
+<!-- 2. O CORREDOR -->
+<div class="scene" id="corredor">
+  <div class="hud" data-in="fade-up" data-at="@presta" data-dur=".35" data-out="@folga-0.3">
+    <div class="lbl">O corredor da meta</div>
+    <div class="num" style="margin-top:10px;font-size:150px"><span style="font-size:80px;color:#cfc6b6">meta </span><span style="color:var(--gold2)" data-in="pop" data-at="@meta" data-dur=".4">3%</span></div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@folga" data-dur=".35">
+    <div class="lbl">Folga de 1,5 ponto · pra cima e pra baixo</div>
+    <div class="num" style="margin-top:10px;font-size:150px"><span style="font-size:80px;color:#cfc6b6">teto </span><span style="color:var(--gold2)" data-in="pop" data-at="@teto" data-dur=".4">4,5%</span></div>
+  </div>
+</div>
+
+<!-- 3. A REGRA -->
+<div class="scene" id="regra">
+  <div class="hud" style="top:300px" data-in="fade-up" data-at="@desde" data-dur=".35" data-out="@seis-0.3">
+    <div class="lbl" style="color:var(--gold)">Desde 2025 · meta contínua</div>
+    <div class="say" style="margin-top:18px">conta a inflação de <span class="gold">12 meses</span>,<br>todo mês</div>
+  </div>
+  <div class="hud" style="top:300px" data-in="fade-up" data-at="@seis" data-dur=".35">
+    <div class="lbl">Fora do corredor</div>
+    <div class="num" style="margin-top:6px;font-size:150px"><span data-count="6" data-from="0" data-dec="0" data-at="@seis+0.1" data-dur="1.5" style="color:var(--gold2)">0</span><span style="font-size:72px"> meses seguidos</span></div>
+  </div>
+</div>
+
+<!-- 4. A CARTA -->
+<div class="scene" id="carta">
+  <div class="hud" style="top:300px" data-in="fade-up" data-at="@carta" data-dur=".35">
+    <div class="lbl">Decreto 12.079/2024</div>
+    <div class="say" style="margin-top:18px">carta aberta ao<br>ministro da <span class="gold">Fazenda</span></div>
+  </div>
+  <div class="abs card" style="left:170px;right:170px;top:660px;height:560px;background:linear-gradient(180deg,#f3ead8,#e4d7bd);border-color:#c9a45c" data-in="fade-up" data-at="@carta+0.1" data-dur=".6">
+    <div class="abs" style="left:56px;right:56px;top:48px">
+      <div style="font-family:Inter;font-weight:800;font-size:26px;letter-spacing:.3em;color:#8f6a1f">CARTA ABERTA</div>
+      <div style="font-family:Fraunces,serif;font-size:42px;color:#17140f;margin-top:14px" data-in="fade" data-at="@min" data-dur=".4">Ao Ministro da Fazenda</div>
+      <div style="height:2px;background:#c9a45c;margin:26px 0 30px"></div>
+      <div style="display:flex;flex-direction:column;gap:30px;font-family:Fraunces,serif;font-size:50px;color:#17140f">
+        <div data-in="left" data-at="@causas" data-dur=".4"><span style="color:#8f6a1f">✓</span> as causas</div>
+        <div data-in="left" data-at="@medidas" data-dur=".4"><span style="color:#8f6a1f">✓</span> as medidas</div>
+        <div data-in="left" data-at="@prazo" data-dur=".4"><span style="color:#8f6a1f">✓</span> o prazo pra voltar</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 5. JÁ ACONTECEU (2025) -->
+<div class="scene" id="antes">
+  <div class="hud" style="top:300px" data-in="fade-up" data-at="@ja" data-dur=".35" data-out="@nov25-0.3">
+    <div class="lbl">Julho de 2025 · saiu a carta</div>
+    <div class="num" style="margin-top:6px"><span data-count="5.35" data-from="4.5" data-dec="2" data-suf="%" data-at="@cinco-0.2" data-dur="1.0" style="color:var(--gold2)">4,50%</span></div>
+  </div>
+  <div class="hud" style="top:300px" data-in="fade-up" data-at="@nov25" data-dur=".35">
+    <div class="lbl">Novembro de 2025 · 4,46%</div>
+    <div class="say" style="margin-top:18px">voltou pra<br><span class="gold">dentro</span></div>
+  </div>
+</div>
+
+<!-- 6. AGORA -->
+<div class="scene" id="agora">
+  <div class="hud" style="top:300px" data-in="fade-up" data-at="@agora" data-dur=".35" data-out="@tres-0.3">
+    <div class="lbl">2026 · acima do teto</div>
+    <div class="say" style="margin-top:18px">setembro, outubro,<br><span class="gold">novembro</span></div>
+  </div>
+  <div class="hud" style="top:300px" data-in="fade-up" data-at="@tres" data-dur=".35">
+    <div class="lbl">Luzes acesas</div>
+    <div class="num" style="margin-top:6px"><span style="color:var(--gold2)">3</span> <span style="font-size:90px;color:#cfc6b6">de 6</span></div>
+  </div>
+</div>
+
+<!-- 7. NA PRÁTICA -->
+<div class="scene" id="pratica">
+  <div class="hud" style="top:300px" data-in="fade-up" data-at="@selic" data-dur=".35" data-out="@patri-0.3">
+    <div class="lbl">A ferramenta · Selic (Copom, 9/12)</div>
+    <div class="num" style="margin-top:6px"><span data-count="13.75" data-from="12" data-dec="2" data-suf="%" data-at="@hoje-0.1" data-dur="1.0" style="color:var(--gold2)">12,00%</span></div>
+  </div>
+  <div class="abs" style="left:240px;top:700px;width:600px;height:500px" data-in="zoom" data-at="@selic+0.1" data-dur=".6" data-out="@patri-0.2">
+    <svg viewBox="0 0 600 500" style="width:100%;height:100%">
+      <!-- alavanca do juro -->
+      <rect x="80" y="380" width="440" height="20" rx="10" fill="#2a2824"/>
+      <rect id="lev" x="292" y="120" width="16" height="270" rx="8" fill="#cfc6b6"/>
+      <text x="110" y="350" font-family="Inter" font-weight="600" font-size="26" fill="#8f8a82">baixo</text><text x="490" y="350" text-anchor="end" font-family="Inter" font-weight="600" font-size="26" fill="#e6c88a">alto</text>
+      <circle id="levK" cx="300" cy="120" r="44" fill="#c9a45c"/>
+      <text x="300" y="460" text-anchor="middle" font-family="Inter" font-weight="600" font-size="26" letter-spacing="4" fill="#8f8a82">JURO</text>
+    </svg>
+  </div>
+  <div class="hud" style="top:300px" data-in="fade-up" data-at="@patri" data-dur=".35">
+    <div class="lbl" style="color:var(--gold)">No patrimônio</div>
+    <div class="say" style="margin-top:18px">quanto da carteira acompanha a <span class="gold">inflação</span>?</div>
+  </div>
+  <div class="abs" style="left:290px;top:720px;width:500px;height:500px" data-in="zoom" data-at="@quanto-0.2" data-dur=".6">
+    <svg viewBox="0 0 500 500" style="width:100%;height:100%">
+      <circle cx="250" cy="250" r="180" fill="none" stroke="#2a2824" stroke-width="70"/>
+      <circle id="fatia" cx="250" cy="250" r="180" fill="none" stroke="#c9a45c" stroke-width="70" stroke-dasharray="0 1131" transform="rotate(-90 250 250)"/>
+      <text x="250" y="292" text-anchor="middle" font-family="Fraunces,serif" font-size="150" fill="#e6c88a">?</text>
+      <text x="250" y="485" text-anchor="middle" font-family="Inter" font-weight="600" font-size="26" letter-spacing="4" fill="#8f8a82">SUA CARTEIRA</text>
+    </svg>
+  </div>
+</div>
+
+<!-- 8. CTA -->
+<div class="scene" id="cta">
+  <div class="hud" style="text-align:center;top:320px">
+    <div class="lbl" style="color:var(--gold)" data-in="fade-up" data-at="@cta" data-dur=".35">E aí</div>
+    <div class="say" style="margin-top:22px;font-size:70px" data-in="fade-up" data-at="@cta+0.3" data-dur=".4">a sexta luz…</div>
+  </div>
+  <div class="abs" style="left:0;right:0;top:560px;display:flex;justify-content:center;gap:40px">
+    <div class="btn card" data-in="pop" data-at="@acende" data-dur=".4"><span class="gold">acende</span></div>
+    <div class="btn card" data-in="pop" data-at="@nao" data-dur=".4"><span style="color:#f1e8d8">não acende</span></div>
+  </div>
+  <div class="abs" style="left:0;right:0;top:770px;text-align:center" data-in="pop" data-at="@nao+1.0" data-dur=".45"><span class="chip" style="font-size:34px;padding:14px 36px">Comenta aí ↓</span></div>
+  <div class="abs" style="left:80px;right:80px;top:910px;text-align:center" data-in="fade-up" data-at="@nao+1.4" data-dur=".5">
+    <div class="serif" style="font-size:50px">Tiago Acordi <span class="gold" style="font-size:36px;margin-left:14px">@tiagoassessorxp</span></div>
+    <div class="tagp" style="font-size:19px;margin-top:10px">Assessor Alta Renda da XP Investimentos</div>
+    <div class="mute" style="font-size:21px;line-height:1.45;margin-top:18px">Conteúdo informativo. Não é recomendação de investimento.<br>IPCA 12 meses: 4,58% (set), 4,63% (out), 4,82% (nov/2026) — IBGE, via Money Times,<br>Jornal do Comércio e Atlas Público. Regra: Decreto 12.079/2024. Carta de 10/7/2025<br>e 4,46% em nov/2025: Banco Central. Luzes apagadas não são projeção.</div>
+  </div>
+</div>
+
+</div>
+<script>
+(function () {
+  const lin = (t, t0, d) => Math.max(0, Math.min(1, (t - t0) / d));
+  const $ = id => document.getElementById(id);
+  const NS = 'http://www.w3.org/2000/svg';
+  // seis luzes
+  const LX = i => 110 + i * 140, nomes = ['set', 'out', 'nov', '?', '?', '?'];
+  const L = [];
+  for (let i = 0; i < 6; i++) {
+    const g = document.createElementNS(NS, 'g');
+    g.innerHTML = `<circle cx="${LX(i)}" cy="70" r="60" fill="#c9a45c" opacity="0"/>
+      <circle cx="${LX(i)}" cy="70" r="40" fill="#1a1814" stroke="#5a5244" stroke-width="4"/>
+      <circle cx="${LX(i)}" cy="70" r="40" fill="#e6c88a" opacity="0"/>
+      <text x="${LX(i)}" y="160" text-anchor="middle" font-family="Inter" font-weight="700" font-size="28" fill="#cfc6b6" opacity="0">${nomes[i]}</text>`;
+    $('lamps').appendChild(g);
+    const c = g.querySelectorAll('circle');
+    L.push({ glow: c[0], ring: c[1], on: c[2], txt: g.querySelector('text') });
+  }
+  const teto = $('teto'), nT = teto.getTotalLength();
+  teto.style.strokeDasharray = nT;
+  window.onSeek = function (t) {
+    // ---- mundo: aparece no gancho, some na carta, volta em 2025 e em 2026, sai em "a ferramenta"
+    const vis = lin(t, cue('num') + 0.2, 0.4) * (1 - lin(t, cue('carta') - 0.4, 0.35))
+      + lin(t, cue('ja') - 0.2, 0.4) * (1 - lin(t, cue('selic') - 0.4, 0.35));
+    const dim = 1 - 0.65 * lin(t, cue('seis') - 0.2, 0.4) * (1 - lin(t, cue('ja') - 0.2, 0.4));
+    $('mundo').style.opacity = Math.min(1, vis) * dim;
+    teto.style.strokeDashoffset = nT * (1 - ease(lin(t, cue('linha'), 0.9)));
+    $('tetoT').setAttribute('opacity', lin(t, cue('teto'), 0.3));
+    $('eixo').setAttribute('opacity', lin(t, cue('linha') + 0.4, 0.5));
+    // ponto de nov/26
+    const kN = lin(t, cue('num') + 0.2, 0.3);
+    const sobe = (1 - ease(lin(t, cue('num') + 0.1, 1.6))) * 330;
+    $('pNov').setAttribute('transform', `translate(0,${sobe})`); $('halo').setAttribute('cy', 86.1 + sobe);
+    const foco26 = 1 - 0.7 * lin(t, cue('ja'), 0.4) * (1 - lin(t, cue('agora') - 0.2, 0.3));
+    $('pNov').setAttribute('opacity', kN * foco26);
+    $('pNovT').setAttribute('opacity', lin(t, cue('linha') + 0.6, 0.3) * (1 - lin(t, cue('presta'), 0.3)) + lin(t, cue('nov'), 0.3));
+    const pul = 1 + 0.25 * Math.max(0, 1 - Math.abs(t - cue('linha') - 0.8) / 0.4);
+    $('halo').setAttribute('r', 30 * pul);
+    $('halo').setAttribute('opacity', kN * foco26 * (0.22 + 0.12 * Math.sin(t * 5)));
+    // corredor
+    $('corr').setAttribute('opacity', lin(t, cue('presta'), 0.5));
+    $('meta').setAttribute('opacity', lin(t, cue('meta'), 0.3)); $('metaT').setAttribute('opacity', lin(t, cue('meta'), 0.3));
+    $('piso').setAttribute('opacity', lin(t, cue('folga') + 0.3, 0.4)); $('pisoT').setAttribute('opacity', lin(t, cue('folga') + 0.3, 0.4));
+    // janela de 12 meses que anda (até nov/26: m 11..22)
+    const kJ = lin(t, cue('janela'), 0.3) * (1 - lin(t, cue('seis') - 0.3, 0.3));
+    $('jan').setAttribute('opacity', kJ);
+    let passo = 0;
+    for (let i = 0; i < 4; i++) passo += ease(lin(t, cue('mes') - 0.6 + i * 0.45, 0.3));
+    const x0 = 60 + 37 * 7 - 18.5 + 37 * passo;
+    $('jan').setAttribute('transform', `translate(${x0},0)`);
+    // 2025
+    $('f25').setAttribute('opacity', lin(t, cue('jul'), 0.4)); $('f25t').setAttribute('opacity', lin(t, cue('jul'), 0.4) * (1 - lin(t, cue('agora') - 0.2, 0.3)));
+    $('pJun').setAttribute('opacity', lin(t, cue('cinco'), 0.3) * (1 - 0.6 * lin(t, cue('agora') - 0.2, 0.3)));
+    $('pNov25').setAttribute('opacity', lin(t, cue('nov25'), 0.3) * (1 - 0.6 * lin(t, cue('agora') - 0.2, 0.3)));
+    // 2026
+    $('pSet').setAttribute('opacity', lin(t, cue('set'), 0.25));
+    $('pOut').setAttribute('opacity', lin(t, cue('out'), 0.25));
+    $('f26').setAttribute('opacity', lin(t, cue('tres'), 0.4));
+    // ---- luzes
+    const lzA = lin(t, cue('seis') - 0.3, 0.3) * (1 - lin(t, cue('carta') - 0.4, 0.3));
+    const lzB = lin(t, cue('agora') - 0.3, 0.3) * (1 - lin(t, cue('selic') - 0.4, 0.3));
+    $('luzes').style.opacity = Math.max(lzA, lzB);
+    const fase2 = t > cue('agora') - 0.35;
+    const acende = fase2 ? [cue('set'), cue('out'), cue('nov')] : [0, 1, 2, 3, 4, 5].map(i => cue('seis') + 0.15 + i * 0.25);
+    for (let i = 0; i < 6; i++) {
+      const k = i < acende.length ? lin(t, acende[i], 0.15) : 0;
+      L[i].on.setAttribute('opacity', k);
+      L[i].glow.setAttribute('opacity', k * (0.22 + 0.08 * Math.sin(t * 4 + i)));
+      L[i].txt.setAttribute('opacity', fase2 ? lin(t, cue('agora') - 0.2, 0.3) : 0);
+      // as três apagadas pulsam o contorno em "a regra pede seis"
+      const pede = fase2 && i >= 3 ? lin(t, cue('pede'), 0.3) : 0;
+      L[i].ring.setAttribute('stroke', pede > 0 ? `rgba(230,200,138,${0.35 + 0.45 * pede * (0.5 + 0.5 * Math.sin(t * 6))})` : '#5a5244');
+    }
+    const kC = lin(t, cue('desc'), 0.2) * (1 - lin(t, cue('carta') - 0.4, 0.3));
+    $('carimbo').setAttribute('opacity', kC);
+    $('carimbo').setAttribute('transform', `translate(460 70) rotate(-6) scale(${1.4 - 0.4 * ease(lin(t, cue('desc'), 0.25))})`);
+    // ---- alavanca do juro
+    const kL = ease(lin(t, cue('hoje') - 0.1, 0.9));
+    const ang = -50 + 50 * kL;   // de deitada à esquerda até em pé... inclina para a direita (juro alto)
+    const a = (ang + 25) * Math.PI / 180;
+    $('lev').setAttribute('transform', `rotate(${ang + 25} 300 390)`);
+    $('levK').setAttribute('cx', 300 + 270 * Math.sin(a)); $('levK').setAttribute('cy', 390 - 270 * Math.cos(a));
+    // ---- anel da carteira
+    const kF = lin(t, cue('quanto') + 0.2, 0.6);
+    const fr = kF * (0.3 + 0.12 * Math.sin((t - cue('quanto')) * 2.2));
+    $('fatia').setAttribute('stroke-dasharray', `${(1131 * fr).toFixed(1)} 1131`);
+  };
+})();
+</script>
+</body></html>
