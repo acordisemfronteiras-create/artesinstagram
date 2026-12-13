@@ -1,0 +1,14 @@
+{
+ "kicker": "Petróleo · Ormuz",
+ "date": "13.12.2026",
+ "tag": "Urgente",
+ "headline_html": "<em>5 petroleiros</em> batem em minas, diz Irã.",
+ "sub": "Guarda Revolucionária afirma que os navios pegaram fogo, mesmo com escolta aérea dos EUA em parte deles. Não há confirmação independente.",
+ "cells": [
+  {"label": "Navios citados", "value": "5", "note": "em dois comunicados do Irã"},
+  {"label": "Escolta dos EUA", "value": "Aérea", "note": "em parte dos navios, diz o Irã"},
+  {"label": "Confirmação", "value": "Nenhuma", "note": "Reuters e EFE não verificaram"},
+  {"label": "Brent na sexta", "value": "US$ 84,77", "arrow": "↓", "note": "queda de 6% no dia"}
+ ],
+ "source": "Reuters, EFE, Estadão Conteúdo, SpaceMoney"
+}
