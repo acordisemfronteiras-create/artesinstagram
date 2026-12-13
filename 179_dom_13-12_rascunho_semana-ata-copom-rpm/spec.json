@@ -1,0 +1,13 @@
+{
+ "kicker": "Juros no Brasil · Agenda",
+ "date": "13.12.2026",
+ "headline_html": "Ata e relatório do BC detalham a Selic em <em>13,75%</em>.",
+ "sub": "Banco Central publica a ata do Copom na terça e o Relatório de Política Monetária na quinta.",
+ "cells": [
+  {"label": "Ata do Copom", "value": "Terça, 15.12", "note": "às 8h"},
+  {"label": "Relatório do BC", "value": "Quinta, 17.12", "note": "às 8h, com projeções atualizadas"},
+  {"label": "Taxa Selic", "value": "13,75%", "arrow": "→", "note": "ao ano, 2ª manutenção seguida"},
+  {"label": "IPCA em 12 meses", "value": "4,82%", "note": "teto da meta: 4,5%"}
+ ],
+ "source": "BC, IBGE, InfoMoney, SpaceMoney"
+}

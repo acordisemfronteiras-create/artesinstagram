@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<defs>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0" stop-color="#10161f"/><stop offset="0.30" stop-color="#18202b"/>
+ <stop offset="0.36" stop-color="#1d1f22"/><stop offset="0.42" stop-color="#14110d"/>
+ <stop offset="0.55" stop-color="#0b0b0b"/><stop offset="1" stop-color="#0a0a0a"/></linearGradient>
+<radialGradient id="lamp" cx="0.16" cy="0.05" r="0.55">
+ <stop offset="0" stop-color="#e3b96a" stop-opacity="0.20"/><stop offset="1" stop-color="#e3b96a" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow" cx="0.5" cy="0.2" r="0.45">
+ <stop offset="0" stop-color="#c9a45c" stop-opacity="0.10"/><stop offset="1" stop-color="#c9a45c" stop-opacity="0"/></radialGradient>
+<linearGradient id="board" x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0" stop-color="#1a212b"/><stop offset="1" stop-color="#11161d"/></linearGradient>
+<linearGradient id="goldcell" x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0" stop-color="#c9a45c" stop-opacity="0.16"/><stop offset="1" stop-color="#c9a45c" stop-opacity="0.04"/></linearGradient>
+<linearGradient id="desk" x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0" stop-color="#2a2016"/><stop offset="0.25" stop-color="#17120d"/><stop offset="1" stop-color="#0a0a0a"/></linearGradient>
+<linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+ <stop offset="0" stop-color="#d9d0c0" stop-opacity="0.55"/><stop offset="1" stop-color="#8c8476" stop-opacity="0.35"/></linearGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0" stop-color="#0a0a0a" stop-opacity="0.45"/><stop offset="0.12" stop-color="#0a0a0a" stop-opacity="0"/>
+ <stop offset="0.31" stop-color="#0a0a0a" stop-opacity="0.04"/><stop offset="0.40" stop-color="#0a0a0a" stop-opacity="0.75"/>
+ <stop offset="0.46" stop-color="#0a0a0a" stop-opacity="1"/><stop offset="1" stop-color="#0a0a0a" stop-opacity="1"/></linearGradient>
+<radialGradient id="vign" cx="0.5" cy="0.28" r="0.8">
+ <stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.65"/></radialGradient>
+<filter id="grain" x="0" y="0" width="100%" height="100%">
+ <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="5"/>
+ <feColorMatrix type="saturate" values="0"/>
+ <feComponentTransfer><feFuncA type="table" tableValues="0 0.07"/></feComponentTransfer></filter>
+<filter id="soft"><feGaussianBlur stdDeviation="2"/></filter>
+<filter id="shadow"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<rect width="100%" height="100%" fill="url(#wall)"/>
+<rect width="100%" height="100%" fill="url(#lamp)"/>
+<rect width="100%" height="100%" fill="url(#glow)"/>
+<line x1="0" y1="0" x2="0" y2="430" stroke="#2a3240" stroke-opacity="0.18" stroke-width="1"/>
+<line x1="90" y1="0" x2="90" y2="430" stroke="#2a3240" stroke-opacity="0.18" stroke-width="1"/>
+<line x1="180" y1="0" x2="180" y2="430" stroke="#2a3240" stroke-opacity="0.18" stroke-width="1"/>
+<line x1="270" y1="0" x2="270" y2="430" stroke="#2a3240" stroke-opacity="0.18" stroke-width="1"/>
+<line x1="360" y1="0" x2="360" y2="430" stroke="#2a3240" stroke-opacity="0.18" stroke-width="1"/>
+<line x1="450" y1="0" x2="450" y2="430" stroke="#2a3240" stroke-opacity="0.18" stroke-width="1"/>
+<line x1="540" y1="0" x2="540" y2="430" stroke="#2a3240" stroke-opacity="0.18" stroke-width="1"/>
+<line x1="630" y1="0" x2="630" y2="430" stroke="#2a3240" stroke-opacity="0.18" stroke-width="1"/>
+<line x1="720" y1="0" x2="720" y2="430" stroke="#2a3240" stroke-opacity="0.18" stroke-width="1"/>
+<line x1="810" y1="0" x2="810" y2="430" stroke="#2a3240" stroke-opacity="0.18" stroke-width="1"/>
+<line x1="900" y1="0" x2="900" y2="430" stroke="#2a3240" stroke-opacity="0.18" stroke-width="1"/>
+<line x1="990" y1="0" x2="990" y2="430" stroke="#2a3240" stroke-opacity="0.18" stroke-width="1"/>
+<rect x="118" y="164" width="860" height="242" fill="#000" opacity="0.55" filter="url(#shadow)"/>
+<rect x="110" y="150" width="860" height="242" rx="4" fill="url(#board)" stroke="#3a4352" stroke-width="2"/>
+<rect x="110" y="150" width="860" height="46" fill="#0d1117" opacity="0.9"/>
+<line x1="110" y1="196" x2="970" y2="196" stroke="#c9a45c" stroke-opacity="0.35"/>
+<text x="196.0" y="181" text-anchor="middle" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" letter-spacing="5" fill="#7d8794" fill-opacity="0.7">SEG 14</text>
+<rect x="130.0" y="230" width="72.8" height="4" rx="2" fill="#7d8794" fill-opacity="0.22"/>
+<rect x="130.0" y="241" width="43.7" height="3" rx="1.5" fill="#7d8794" fill-opacity="0.12"/>
+<rect x="130.0" y="260" width="101.4" height="4" rx="2" fill="#7d8794" fill-opacity="0.22"/>
+<rect x="130.0" y="271" width="60.9" height="3" rx="1.5" fill="#7d8794" fill-opacity="0.12"/>
+<rect x="130.0" y="290" width="96.5" height="4" rx="2" fill="#7d8794" fill-opacity="0.22"/>
+<rect x="130.0" y="301" width="57.9" height="3" rx="1.5" fill="#7d8794" fill-opacity="0.12"/>
+<line x1="282.0" y1="150" x2="282.0" y2="392" stroke="#3a4352" stroke-opacity="0.7"/>
+<text x="368.0" y="181" text-anchor="middle" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" letter-spacing="5" fill="#c9a45c" fill-opacity="0.95">TER 15</text>
+<rect x="288.0" y="202" width="160.0" height="184" fill="url(#goldcell)" stroke="#c9a45c" stroke-opacity="0.75" stroke-width="2"/>
+<g transform="rotate(-3 368.0 290.0)">
+<rect x="320.0" y="227" width="104" height="136" fill="#000" opacity="0.5" filter="url(#soft)"/>
+<rect x="316.0" y="222" width="104" height="136" fill="#e7dcc6" fill-opacity="0.82"/>
+<polygon points="398.0,222 420.0,244 398.0,244" fill="#b8ad98"/>
+<rect x="328.0" y="238" width="52.0" height="7" fill="#1b2230" fill-opacity="0.85"/>
+<rect x="328.0" y="258" width="80.0" height="3.5" fill="#3a4150" fill-opacity="0.55"/>
+<rect x="328.0" y="270" width="80.0" height="3.5" fill="#3a4150" fill-opacity="0.55"/>
+<rect x="328.0" y="282" width="71.0" height="3.5" fill="#3a4150" fill-opacity="0.55"/>
+<rect x="328.0" y="294" width="80.0" height="3.5" fill="#3a4150" fill-opacity="0.55"/>
+<rect x="328.0" y="306" width="80.0" height="3.5" fill="#3a4150" fill-opacity="0.55"/>
+<rect x="328.0" y="318" width="71.0" height="3.5" fill="#3a4150" fill-opacity="0.55"/>
+<rect x="328.0" y="330" width="80.0" height="3.5" fill="#3a4150" fill-opacity="0.55"/>
+<circle cx="394.0" cy="336" r="13" fill="none" stroke="#9a7a3c" stroke-width="2.2"/>
+<circle cx="394.0" cy="336" r="7" fill="#9a7a3c" fill-opacity="0.7"/>
+<circle cx="368.0" cy="224" r="6" fill="#c9a45c"/><circle cx="366.5" cy="222" r="2" fill="#f2deb0"/>
+</g>
+<line x1="454.0" y1="150" x2="454.0" y2="392" stroke="#3a4352" stroke-opacity="0.7"/>
+<text x="540.0" y="181" text-anchor="middle" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" letter-spacing="5" fill="#7d8794" fill-opacity="0.7">QUA 16</text>
+<rect x="474.0" y="230" width="66.2" height="4" rx="2" fill="#7d8794" fill-opacity="0.22"/>
+<rect x="474.0" y="241" width="39.7" height="3" rx="1.5" fill="#7d8794" fill-opacity="0.12"/>
+<rect x="474.0" y="260" width="69.8" height="4" rx="2" fill="#7d8794" fill-opacity="0.22"/>
+<rect x="474.0" y="271" width="41.9" height="3" rx="1.5" fill="#7d8794" fill-opacity="0.12"/>
+<rect x="474.0" y="290" width="93.3" height="4" rx="2" fill="#7d8794" fill-opacity="0.22"/>
+<rect x="474.0" y="301" width="56.0" height="3" rx="1.5" fill="#7d8794" fill-opacity="0.12"/>
+<rect x="474.0" y="320" width="65.4" height="4" rx="2" fill="#7d8794" fill-opacity="0.22"/>
+<rect x="474.0" y="331" width="39.2" height="3" rx="1.5" fill="#7d8794" fill-opacity="0.12"/>
+<line x1="626.0" y1="150" x2="626.0" y2="392" stroke="#3a4352" stroke-opacity="0.7"/>
+<text x="712.0" y="181" text-anchor="middle" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" letter-spacing="5" fill="#c9a45c" fill-opacity="0.95">QUI 17</text>
+<rect x="632.0" y="202" width="160.0" height="184" fill="url(#goldcell)" stroke="#c9a45c" stroke-opacity="0.75" stroke-width="2"/>
+<g transform="rotate(2.5 712.0 290.0)">
+<rect x="664.0" y="227" width="104" height="136" fill="#000" opacity="0.5" filter="url(#soft)"/>
+<rect x="660.0" y="222" width="104" height="136" fill="#e7dcc6" fill-opacity="0.82"/>
+<polygon points="742.0,222 764.0,244 742.0,244" fill="#b8ad98"/>
+<rect x="672.0" y="238" width="52.0" height="7" fill="#1b2230" fill-opacity="0.85"/>
+<rect x="672.0" y="258" width="80.0" height="3.5" fill="#3a4150" fill-opacity="0.55"/>
+<rect x="672.0" y="270" width="80.0" height="3.5" fill="#3a4150" fill-opacity="0.55"/>
+<rect x="672.0" y="282" width="71.0" height="3.5" fill="#3a4150" fill-opacity="0.55"/>
+<rect x="672.0" y="294" width="80.0" height="3.5" fill="#3a4150" fill-opacity="0.55"/>
+<rect x="672.0" y="306" width="80.0" height="3.5" fill="#3a4150" fill-opacity="0.55"/>
+<rect x="672.0" y="318" width="62.0" height="3.5" fill="#3a4150" fill-opacity="0.55"/>
+<rect x="672.0" y="330" width="80.0" height="3.5" fill="#3a4150" fill-opacity="0.55"/>
+<polyline points="674.0,336 686.0,331 698.0,333 710.0,327 722.0,329 734.0,324 746.0,321" fill="none" stroke="#9a7a3c" stroke-width="2.4"/>
+<circle cx="712.0" cy="224" r="6" fill="#c9a45c"/><circle cx="710.5" cy="222" r="2" fill="#f2deb0"/>
+</g>
+<line x1="798.0" y1="150" x2="798.0" y2="392" stroke="#3a4352" stroke-opacity="0.7"/>
+<text x="884.0" y="181" text-anchor="middle" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" letter-spacing="5" fill="#7d8794" fill-opacity="0.7">SEX 18</text>
+<rect x="818.0" y="230" width="79.3" height="4" rx="2" fill="#7d8794" fill-opacity="0.22"/>
+<rect x="818.0" y="241" width="47.6" height="3" rx="1.5" fill="#7d8794" fill-opacity="0.12"/>
+<rect x="818.0" y="260" width="98.1" height="4" rx="2" fill="#7d8794" fill-opacity="0.22"/>
+<rect x="818.0" y="271" width="58.9" height="3" rx="1.5" fill="#7d8794" fill-opacity="0.12"/>
+<rect x="100" y="140" width="880" height="8" fill="#2a2f36"/>
+<line x1="100" y1="148" x2="980" y2="148" stroke="#c9a45c" stroke-opacity="0.3"/>
+<polygon points="0,420 1080,420 1080,1350 0,1350" fill="url(#desk)"/>
+<line x1="0" y1="420" x2="1080" y2="420" stroke="#c9a45c" stroke-opacity="0.28" stroke-width="1.5"/>
+<polygon points="150,430 390,426 410,460 140,466" fill="url(#paper)" opacity="0.12"/>
+<polygon points="153,427 392,423 412,457 143,463" fill="url(#paper)" opacity="0.18"/>
+<polygon points="156,424 394,420 414,454 146,460" fill="url(#paper)" opacity="0.24"/>
+<polygon points="159,421 396,417 416,451 149,457" fill="url(#paper)" opacity="0.30"/>
+<line x1="620" y1="460" x2="900" y2="438" stroke="#0e0e0e" stroke-width="13" stroke-linecap="round"/>
+<line x1="620" y1="460" x2="900" y2="438" stroke="#2b2b2e" stroke-width="10" stroke-linecap="round"/>
+<line x1="840" y1="442.7" x2="900" y2="438" stroke="#c9a45c" stroke-width="10" stroke-opacity="0.8" stroke-linecap="round"/>
+<line x1="700" y1="450" x2="760" y2="445" stroke="#c9a45c" stroke-width="2" stroke-opacity="0.7"/>
+<rect width="100%" height="100%" fill="url(#fade)"/>
+<rect width="100%" height="100%" fill="url(#vign)"/>
+<rect width="100%" height="100%" filter="url(#grain)"/>
+</svg>
