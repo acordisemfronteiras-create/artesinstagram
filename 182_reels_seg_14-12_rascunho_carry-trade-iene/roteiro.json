@@ -1,0 +1,224 @@
+{
+ "titulo": "O juro do Japão mexe com o dólar aqui? Entenda o carry trade",
+ "kicker": "Entenda em 1 minuto",
+ "formato": "personas",
+ "conceito": "Duas colunas de moedas, Japão (¥, juro baixo) e Brasil (R$, Selic), ligadas por uma ponte. Moedas douradas atravessam a ponte de lá pra cá (o carry trade); quando o juro lá sobe e o iene se valoriza, as moedas voltam de uma vez pela mesma ponte (o desmonte). Em agosto de 2024 a ponte vira a linha da bolsa de Tóquio, que despenca 12,4% num dia.",
+ "voz": {
+  "motor": "kokoro",
+  "nome": "pm_alex",
+  "velocidade": 1.06
+ },
+ "fontes": [
+  "Banco do Japão deve elevar o juro de 1,25% para 1,5% na reunião de 17 e 18/12/2026 (decisão na sexta, 18/12) — SBT News/Kyodo, 06/12/2026: https://sbtnews.sbt.com.br/noticia/economia/banco-central-do-japao-planeja-elevar-juros-a-1-5-ao-ano ; BPMoney, 07/12/2026: https://bpmoney.com.br/economia/internacional-economia/banco-do-japao-deve-elevar-juros-dezembro-cauteloso-alta-consecutiva/ ; Jiji via The Nation, 10/12/2026: https://www.nationthailand.com/news/world/40074498 ; pesquisa Reuters (70 de 70 economistas esperam 1,5%) via investingLive, 09/12/2026: https://investinglive.com/central-banks/all-70-economists-expect-a-boj-hike-this-month-but-dovish-board-picks-could-slow-2027",
+  "Selic mantida em 13,75% ao ano pelo Copom em 09/12/2026 — B3 Bora Investir: https://borainvestir.b3.com.br/noticias/na-ultima-reuniao-do-ano-copom-mantem-selic-em-1375-ao-ano/ ; Forbes Brasil: https://forbes.com.br/forbes-money/2026/12/copom-mantem-selic-em-1375-ao-ano-na-ultima-reuniao-de-2026/ ; Money Times: https://www.moneytimes.com.br/copom-mantem-taxa-selic-em-1375-na-ultima-reuniao-do-ano-mlim/",
+  "Carry trade: tomar dinheiro num país de juro baixo para aplicar em outro de juro mais alto; em 2024, investidores tomaram empréstimos em ienes para comprar outros ativos, e a moeda brasileira também é usada nesse tipo de operação — Exame, 05/08/2024: https://exame.com/invest/mercados/ibovespa-hoje-05-08-2024/ ; Reuters via InvestNews: https://investnews.com.br/economia/indice-acionario-do-japao-nikkei-sofre-maior-queda-desde-crash-de-1987/amp/ ; SBT News (link acima: a alta 'pode provocar a saída de capital estrangeiro do Brasil')",
+  "Agosto de 2024: Banco do Japão sobe o juro de 0,10% para 0,25% na semana anterior (Exame; SBT cita a alta para 0,25%); em 05/08/2024 o Nikkei cai 12,4%, a maior queda percentual desde o crash de outubro de 1987, junto com o medo de recessão nos EUA — Forbes Brasil: https://forbes.com.br/forbes-money/2024/08/bolsa-do-japao-sofre-maior-queda-desde-1987-com-alta-do-iene/ ; InvestNews/Reuters (link acima); Money Times: https://www.moneytimes.com.br/caos-nos-mercados-bolsa-no-japao-afunda-12-em-pior-sessao-desde-1987-veja-os-estragos-rnda/ ; Exame (link acima); SBT (link acima)",
+  "Dólar sobe no Brasil em 05/08/2024: fechou em alta de 0,56%, a R$ 5,741 (Exame); máxima do dia R$ 5,826 na Exame e R$ 5,86 no SBT. Como as máximas divergem, a tela não traz a cotação, só que o dólar subiu aqui também."
+ ],
+ "cenas": [
+  {
+   "id": "gancho",
+   "falas": [
+    {
+     "fala": "{sexta} Nesta sexta, o Japão deve subir o juro {de} de um vírgula vinte e cinco {pra} pra um e meio por cento.",
+     "legenda": "Nesta sexta, o Japão deve subir o juro de 1,25% pra 1,5%."
+    },
+    {
+     "fala": "{parece} Parece pouco. {mexe} Mas pode mexer com o dólar aqui.",
+     "legenda": "Parece pouco. Mas pode mexer com o dólar aqui."
+    },
+    {
+     "fala": "{nome} O nome disso é quéri trêide.",
+     "legenda": "O nome disso é carry trade."
+    }
+   ]
+  },
+  {
+   "id": "funciona",
+   "falas": [
+    {
+     "fala": "{toma} O investidor pega emprestado em iêne, {baixo} onde o juro é baixo.",
+     "legenda": "O investidor pega emprestado em iene, onde o juro é baixo."
+    },
+    {
+     "fala": "{leva} E leva pra onde o juro é alto. {selic} Aqui, a Selic está em treze e setenta e cinco.",
+     "legenda": "E leva pra onde o juro é alto. Aqui, a Selic está em 13,75%."
+    },
+    {
+     "fala": "{dif} Ele vive da diferença.",
+     "legenda": "Ele vive da diferença."
+    }
+   ]
+  },
+  {
+   "id": "risco",
+   "falas": [
+    {
+     "fala": "{presta} Presta atenção: a conta só fecha {quieto} se o iêne ficar quieto.",
+     "legenda": "Presta atenção: a conta só fecha se o iene ficar quieto."
+    },
+    {
+     "fala": "{sobe} Se o juro lá sobe e o iêne se valoriza, {divida} a dívida cresce.",
+     "legenda": "Se o juro lá sobe e o iene se valoriza, a dívida cresce."
+    },
+    {
+     "fala": "{volta} Aí muita gente desmonta junto {vende} e vende o que comprou lá fora.",
+     "legenda": "Aí muita gente desmonta junto e vende o que comprou lá fora."
+    }
+   ]
+  },
+  {
+   "id": "ago24",
+   "falas": [
+    {
+     "fala": "{ago} Em agosto de dois mil e vinte e quatro, {zero} o Japão subiu o juro pra zero vírgula vinte e cinco.",
+     "legenda": "Em agosto de 2024, o Japão subiu o juro pra 0,25%."
+    },
+    {
+     "fala": "{dias} Dias depois, com o medo de recessão nos Estados Unidos, {doze} a bolsa de Tóquio caiu doze vírgula quatro por cento num dia.",
+     "legenda": "Dias depois, com o medo de recessão nos EUA, a bolsa de Tóquio caiu 12,4% num dia."
+    },
+    {
+     "fala": "{desde} A maior queda desde oitenta e sete. {dolar} E o dólar subiu aqui também.",
+     "legenda": "A maior queda desde 1987. E o dólar subiu aqui também."
+    }
+   ],
+   "pausa_depois": 0.45
+  },
+  {
+   "id": "pratica",
+   "falas": [
+    {
+     "fala": "{agora} Agora, a alta já é esperada. {efeito} O tamanho do efeito, ninguém sabe.",
+     "legenda": "Agora, a alta já é esperada. O tamanho do efeito, ninguém sabe."
+    },
+    {
+     "fala": "{patri} Pra quem tem patrimônio, o recado é: {mundo} o câmbio aqui responde ao outro lado do mundo.",
+     "legenda": "Pra quem tem patrimônio, o recado é: o câmbio aqui responde ao outro lado do mundo."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "falas": [
+    {
+     "fala": "{cta} Você sabia que o juro do Japão mexia com o dólar? {sim} Sim {nao} ou não?",
+     "legenda": "Você sabia que o juro do Japão mexia com o dólar? Sim ou não?"
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "em": "@sexta-0.05",
+   "tipo": "riser",
+   "ganho": 0.5
+  },
+  {
+   "em": "@pra",
+   "tipo": "impacto",
+   "ganho": 0.6
+  },
+  {
+   "em": "@parece",
+   "tipo": "tique"
+  },
+  {
+   "em": "@mexe",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@nome",
+   "tipo": "brilho",
+   "ganho": 0.8
+  },
+  {
+   "em": "@toma",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@baixo",
+   "tipo": "pop"
+  },
+  {
+   "em": "@leva",
+   "tipo": "contagem",
+   "ganho": 0.6
+  },
+  {
+   "em": "@selic",
+   "tipo": "impacto",
+   "ganho": 0.55
+  },
+  {
+   "em": "@dif",
+   "tipo": "brilho",
+   "ganho": 0.6
+  },
+  {
+   "em": "@presta",
+   "tipo": "bip",
+   "ganho": 0.6
+  },
+  {
+   "em": "@sobe",
+   "tipo": "riser",
+   "ganho": 0.4
+  },
+  {
+   "em": "@divida",
+   "tipo": "pop"
+  },
+  {
+   "em": "@volta",
+   "tipo": "varredura",
+   "ganho": 0.6
+  },
+  {
+   "em": "@ago",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@zero",
+   "tipo": "pop"
+  },
+  {
+   "em": "@doze-0.05",
+   "tipo": "riser",
+   "ganho": 0.5
+  },
+  {
+   "em": "@doze+0.6",
+   "tipo": "impacto",
+   "ganho": 0.75
+  },
+  {
+   "em": "@dolar",
+   "tipo": "pop"
+  },
+  {
+   "em": "@agora",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@patri",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@mundo",
+   "tipo": "brilho",
+   "ganho": 0.7
+  },
+  {
+   "em": "@cta",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@nao+1.0",
+   "tipo": "pop"
+  }
+ ],
+ "ritmo": {
+  "final": 2.3
+ }
+}

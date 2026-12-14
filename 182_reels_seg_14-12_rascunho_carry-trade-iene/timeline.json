@@ -1,0 +1,159 @@
+{
+ "cenas": [
+  {
+   "id": "gancho",
+   "ini": 0.0,
+   "fim": 10.444
+  },
+  {
+   "id": "funciona",
+   "ini": 10.444,
+   "fim": 20.574
+  },
+  {
+   "id": "risco",
+   "ini": 20.574,
+   "fim": 31.125
+  },
+  {
+   "id": "ago24",
+   "ini": 31.125,
+   "fim": 47.396
+  },
+  {
+   "id": "pratica",
+   "ini": 47.396,
+   "fim": 55.994
+  },
+  {
+   "id": "cta",
+   "ini": 55.994,
+   "fim": 61.911
+  }
+ ],
+ "legendas": [
+  {
+   "cena": "gancho",
+   "ini": 0.45,
+   "fim": 5.498,
+   "texto": "Nesta sexta, o Japão deve subir o juro de 1,25% pra 1,5%."
+  },
+  {
+   "cena": "gancho",
+   "ini": 5.658,
+   "fim": 8.339,
+   "texto": "Parece pouco. Mas pode mexer com o dólar aqui."
+  },
+  {
+   "cena": "gancho",
+   "ini": 8.499,
+   "fim": 10.269,
+   "texto": "O nome disso é carry trade."
+  },
+  {
+   "cena": "funciona",
+   "ini": 10.619,
+   "fim": 13.914,
+   "texto": "O investidor pega emprestado em iene, onde o juro é baixo."
+  },
+  {
+   "cena": "funciona",
+   "ini": 14.074,
+   "fim": 18.655,
+   "texto": "E leva pra onde o juro é alto. Aqui, a Selic está em 13,75%."
+  },
+  {
+   "cena": "funciona",
+   "ini": 18.815,
+   "fim": 20.399,
+   "texto": "Ele vive da diferença."
+  },
+  {
+   "cena": "risco",
+   "ini": 20.749,
+   "fim": 24.04,
+   "texto": "Presta atenção: a conta só fecha se o iene ficar quieto."
+  },
+  {
+   "cena": "risco",
+   "ini": 24.2,
+   "fim": 27.406,
+   "texto": "Se o juro lá sobe e o iene se valoriza, a dívida cresce."
+  },
+  {
+   "cena": "risco",
+   "ini": 27.566,
+   "fim": 30.95,
+   "texto": "Aí muita gente desmonta junto e vende o que comprou lá fora."
+  },
+  {
+   "cena": "ago24",
+   "ini": 31.3,
+   "fim": 36.48,
+   "texto": "Em agosto de 2024, o Japão subiu o juro pra 0,25%."
+  },
+  {
+   "cena": "ago24",
+   "ini": 36.64,
+   "fim": 43.335,
+   "texto": "Dias depois, com o medo de recessão nos EUA, a bolsa de Tóquio caiu 12,4% num dia."
+  },
+  {
+   "cena": "ago24",
+   "ini": 43.495,
+   "fim": 47.121,
+   "texto": "A maior queda desde 1987. E o dólar subiu aqui também."
+  },
+  {
+   "cena": "pratica",
+   "ini": 47.571,
+   "fim": 51.178,
+   "texto": "Agora, a alta já é esperada. O tamanho do efeito, ninguém sabe."
+  },
+  {
+   "cena": "pratica",
+   "ini": 51.338,
+   "fim": 55.819,
+   "texto": "Pra quem tem patrimônio, o recado é: o câmbio aqui responde ao outro lado do mundo."
+  },
+  {
+   "cena": "cta",
+   "ini": 56.169,
+   "fim": 59.611,
+   "texto": "Você sabia que o juro do Japão mexia com o dólar? Sim ou não?"
+  }
+ ],
+ "cues": {
+  "sexta": 0.45,
+  "de": 1.89,
+  "pra": 4.2,
+  "parece": 5.658,
+  "mexe": 6.578,
+  "nome": 8.499,
+  "toma": 10.619,
+  "baixo": 12.759,
+  "leva": 14.074,
+  "selic": 15.954,
+  "dif": 18.815,
+  "presta": 20.749,
+  "quieto": 22.749,
+  "sobe": 24.2,
+  "divida": 26.42,
+  "volta": 27.566,
+  "vende": 29.206,
+  "ago": 31.3,
+  "zero": 33.6,
+  "dias": 36.64,
+  "doze": 39.08,
+  "desde": 43.495,
+  "dolar": 45.255,
+  "agora": 47.571,
+  "efeito": 49.451,
+  "patri": 51.338,
+  "mundo": 53.318,
+  "cta": 56.169,
+  "sim": 58.849,
+  "nao": 59.129
+ },
+ "duracao": 61.911
+}

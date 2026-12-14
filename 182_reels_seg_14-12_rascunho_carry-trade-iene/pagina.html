@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_kit_reels/base.css">
+<script src="../_kit_reels/personas.js"></script>
+<script src="../_kit_reels/base.js"></script>
+<style>
+/* Formato B (personas/peças) com um mundo só: duas colunas de moedas, Japão (¥) e Brasil (R$),
+   ligadas por uma ponte. Moedas atravessam de lá pra cá (carry trade) e voltam de uma vez (desmonte).
+   Em agosto de 2024 o mundo vira a linha da bolsa de Tóquio no dia 5/8. Tudo do mundo é controlado em onSeek. */
+#cap p{font-size:44px;line-height:1.24}
+#cap{top:1345px}
+.lbl{font-size:24px;letter-spacing:.3em;text-transform:uppercase;color:#cfc6b6;font-weight:600}
+.num{font-family:"Fraunces",serif;font-weight:500;font-size:150px;line-height:1.02;letter-spacing:-.02em;color:#f6eedf}
+.say{font-family:"Fraunces",serif;font-weight:500;font-size:72px;line-height:1.1;color:#f6eedf}
+.hud{position:absolute;left:80px;right:80px;top:290px}
+.btn{display:inline-block;border-radius:28px;padding:30px 64px;font-family:"Fraunces",serif;font-size:62px}
+#mundo{position:absolute;left:80px;top:640px;width:920px;height:620px}
+.pl{font-family:Inter;font-weight:600;font-size:26px;fill:#8f8a82}
+.cl{font-family:Inter;font-weight:700;font-size:28px;letter-spacing:.18em}
+.vl{font-family:"Fraunces",serif;font-weight:500;font-size:46px}
+</style></head>
+<body><div id="stage">
+
+<svg id="mundo" viewBox="0 0 920 620" style="overflow:visible" opacity="0">
+  <defs>
+    <pattern id="pilhaJ" width="200" height="16" patternUnits="userSpaceOnUse" y="560">
+      <rect width="200" height="16" fill="#b9b2a6"/><rect y="13" width="200" height="3" fill="#7d776d"/>
+    </pattern>
+    <pattern id="pilhaB" width="200" height="16" patternUnits="userSpaceOnUse" y="560">
+      <rect width="200" height="16" fill="#c9a45c"/><rect y="13" width="200" height="3" fill="#8f7240"/>
+    </pattern>
+    <linearGradient id="vela" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#0d0d0c" stop-opacity="0"/><stop offset="1" stop-color="#0d0d0c" stop-opacity=".6"/></linearGradient>
+  </defs>
+
+  <!-- ===== COLUNAS (gancho → risco; volta em "agora") ===== -->
+  <g id="colunas">
+    <line x1="40" y1="560" x2="880" y2="560" stroke="#cfc6b6" stroke-opacity=".3" stroke-width="2"/>
+    <!-- ponte -->
+    <path id="ponte" d="M190 500 Q460 -60 730 100" fill="none" stroke="#c9a45c" stroke-width="3" stroke-dasharray="10 12" stroke-opacity=".0"/>
+    <!-- Japão -->
+    <g id="colJ" opacity="0">
+      <rect id="rJ" x="90" y="520" width="200" height="40" rx="6" fill="url(#pilhaJ)"/>
+      <text class="cl" x="190" y="606" text-anchor="middle" fill="#cfc6b6">JAPÃO · ¥</text>
+      <text id="vJ" class="vl" x="306" y="556" text-anchor="start" fill="#f1e8d8">1,25%</text>
+    </g>
+    <!-- Brasil -->
+    <g id="colB" opacity="0">
+      <rect id="rB" x="630" y="120" width="200" height="440" rx="6" fill="url(#pilhaB)"/>
+      <text class="cl" x="730" y="606" text-anchor="middle" fill="#e6c88a">BRASIL · R$</text>
+      <g id="vBg" opacity="0"><rect x="650" y="170" width="160" height="56" rx="28" fill="rgba(10,10,10,.85)" stroke="#e6c88a" stroke-width="2"/>
+        <text x="730" y="209" text-anchor="middle" font-family="Inter" font-weight="700" font-size="30" fill="#e6c88a">13,75%</text></g>
+    </g>
+    <!-- a diferença -->
+    <g id="dif" opacity="0">
+      <line x1="300" y1="520" x2="880" y2="520" stroke="#cfc6b6" stroke-width="3" stroke-dasharray="10 8" stroke-opacity=".7"/>
+      <path d="M858 124 H876 V516 H858" fill="none" stroke="#e6c88a" stroke-width="4"/>
+      <text x="905" y="320" transform="rotate(90 905 320)" text-anchor="middle" font-family="Fraunces,serif" font-size="40" fill="#e6c88a">a diferença</text>
+    </g>
+    <!-- moedas que atravessam a ponte -->
+    <g id="moedas"></g>
+    <!-- a dívida em iene -->
+    <g id="divida" opacity="0">
+      <g id="ieneG" transform="translate(140 300)">
+        <circle r="58" fill="#e6c88a" stroke="#8f7240" stroke-width="6"/>
+        <text y="24" text-anchor="middle" font-family="Fraunces,serif" font-size="72" fill="#3a2a10">¥</text>
+      </g>
+      <g id="divChip" opacity="0"><rect x="40" y="420" width="300" height="56" rx="28" fill="rgba(10,10,10,.85)" stroke="#8a9bb0" stroke-width="2"/>
+        <text x="190" y="458" text-anchor="middle" font-family="Inter" font-weight="700" font-size="28" fill="#c4d0de">dívida em ¥ ↑</text></g>
+    </g>
+    <!-- o que se vende lá fora -->
+    <g id="vendas" font-family="Inter" font-weight="700" font-size="28" text-anchor="middle">
+      <g id="v1" opacity="0"><rect x="440" y="250" width="170" height="54" rx="27" fill="rgba(10,10,10,.85)" stroke="#8a9bb0" stroke-width="2"/><text x="525" y="287" fill="#c4d0de">ações</text></g>
+      <g id="v2" opacity="0"><rect x="440" y="320" width="170" height="54" rx="27" fill="rgba(10,10,10,.85)" stroke="#8a9bb0" stroke-width="2"/><text x="525" y="357" fill="#c4d0de">títulos</text></g>
+      <g id="v3" opacity="0"><rect x="440" y="390" width="170" height="54" rx="27" fill="rgba(10,10,10,.85)" stroke="#8a9bb0" stroke-width="2"/><text x="525" y="427" fill="#c4d0de">moedas</text></g>
+    </g>
+    <!-- ninguém sabe -->
+    <text id="interroga" x="455" y="250" text-anchor="middle" font-family="Fraunces,serif" font-size="150" fill="#e6c88a" opacity="0">?</text>
+  </g>
+
+  <!-- ===== AGOSTO DE 2024: a bolsa de Tóquio em 5/8 ===== -->
+  <g id="toquio" opacity="0">
+    <line x1="60" y1="80" x2="880" y2="80" stroke="#cfc6b6" stroke-opacity=".45" stroke-width="2" stroke-dasharray="10 8"/>
+    <text class="pl" x="60" y="62">fechamento anterior = 0%</text>
+    <line x1="60" y1="452" x2="880" y2="452" stroke="#8a9bb0" stroke-opacity=".35" stroke-width="2"/>
+    <text class="pl" x="880" y="500" text-anchor="end" fill="#8a9bb0">−12,4%</text>
+    <path id="Lt" d="M120 80 L860 452" fill="none" stroke="#c4d0de" stroke-width="7" stroke-linecap="round"/>
+    <circle id="dotT" cx="120" cy="80" r="15" fill="#e6c88a"/>
+    <text x="120" y="590" text-anchor="start" font-family="Inter" font-weight="600" font-size="26" fill="#a9a39a">sexta, 2/8</text>
+    <text x="860" y="590" text-anchor="end" font-family="Inter" font-weight="600" font-size="26" fill="#a9a39a">segunda, 5/8</text>
+  </g>
+</svg>
+
+<!-- 1. GANCHO -->
+<div class="scene" id="gancho">
+  <div class="hud" data-in="fade-up" data-at="@sexta-0.2" data-dur=".4" data-out="@mexe-0.45">
+    <div class="lbl">Japão · juro básico · sexta, 18/12</div>
+    <div class="num" style="margin-top:10px;font-size:130px"><span style="color:#cfc6b6">1,25%</span> <span data-in="left" data-at="@pra-0.1" data-dur=".4" style="display:inline-block;color:var(--gold2)">→ 1,5%</span></div>
+    <div data-in="pop" data-at="@parece" data-dur=".35" style="margin-top:10px"><span class="chip">parece pouco</span></div>
+  </div>
+  <div class="hud" style="top:330px" data-in="fade-up" data-at="@mexe-0.25" data-dur=".35" data-out="@nome-0.15">
+    <div class="say">mas pode mexer com<br>o <span class="gold">dólar</span> aqui</div>
+  </div>
+  <div class="hud" style="top:310px" data-in="fade-up" data-at="@nome" data-dur=".4">
+    <div class="lbl">O nome disso</div>
+    <div class="num" style="font-size:150px;margin-top:10px;font-style:italic;color:var(--gold2)">carry <span style="font-style:normal;color:#f6eedf">trade</span></div>
+  </div>
+</div>
+
+<!-- 2. PEÇA 1 · COMO FUNCIONA -->
+<div class="scene" id="funciona">
+  <div class="abs kick" style="left:80px;top:290px" data-in="fade-up" data-at="@toma-0.1">Peça 1 · Como funciona</div>
+  <div class="hud" style="top:350px" data-in="fade-up" data-at="@toma" data-dur=".35" data-out="@leva-0.3">
+    <div class="say">pega emprestado em <span class="gold">iene</span>,<br>onde o juro é <span class="gold">baixo</span></div>
+  </div>
+  <div class="hud" style="top:350px" data-in="fade-up" data-at="@leva" data-dur=".35" data-out="@dif-0.3">
+    <div class="say" style="font-size:60px">e leva pra onde o juro é <span class="gold">alto</span></div>
+    <div data-in="fade-up" data-at="@selic-0.1" data-dur=".35" style="margin-top:22px">
+      <div class="lbl">Selic · Brasil</div>
+      <div class="num" style="margin-top:4px;font-size:120px"><span data-count="13.75" data-from="0" data-dec="2" data-suf="%" data-at="@selic" data-dur=".9" style="color:var(--gold2)">0,00%</span></div>
+    </div>
+  </div>
+  <div class="hud" style="top:350px" data-in="fade-up" data-at="@dif" data-dur=".35">
+    <div class="say">ele vive da<br><span class="gold">diferença</span></div>
+  </div>
+</div>
+
+<!-- 3. PEÇA 2 · O RISCO -->
+<div class="scene" id="risco">
+  <div class="abs kick" style="left:80px;top:290px" data-in="fade-up" data-at="@presta-0.1">Peça 2 · O risco</div>
+  <div class="hud" style="top:350px" data-in="fade-up" data-at="@presta" data-dur=".35" data-out="@sobe-0.3">
+    <div class="say">a conta só fecha se<br>o iene ficar <span class="gold">quieto</span></div>
+  </div>
+  <div class="hud" style="top:350px" data-in="fade-up" data-at="@sobe" data-dur=".35" data-out="@volta-0.3">
+    <div class="say">juro lá sobe,<br>o iene se <span class="gold">valoriza</span></div>
+  </div>
+  <div class="hud" style="top:350px" data-in="fade-up" data-at="@volta" data-dur=".35">
+    <div class="say">muita gente<br><span class="gold">desmonta</span> junto</div>
+  </div>
+</div>
+
+<!-- 4. PEÇA 3 · JÁ ACONTECEU -->
+<div class="scene" id="ago24">
+  <div class="abs kick" style="left:80px;top:290px" data-in="fade-up" data-at="@ago-0.1">Peça 3 · Já aconteceu</div>
+  <div class="hud" style="top:365px" data-in="fade-up" data-at="@ago" data-dur=".35" data-out="@dias-0.3">
+    <div class="lbl">Japão · agosto de 2024</div>
+    <div class="num" style="margin-top:6px;font-size:130px"><span style="color:#cfc6b6;font-size:90px">juro</span> <span data-count="0.25" data-from="0.10" data-dec="2" data-suf="%" data-at="@zero" data-dur=".7" style="color:var(--gold2)">0,10%</span></div>
+  </div>
+  <div class="hud" style="top:365px" data-in="fade-up" data-at="@dias" data-dur=".35">
+    <div class="lbl">Bolsa de Tóquio · 5/8/2024</div>
+    <div class="num" style="margin-top:6px"><span data-count="12.4" data-from="0" data-dec="1" data-pre="−" data-suf="%" data-at="@doze" data-dur="1.4" style="color:#c4d0de">−0,0%</span></div>
+    <div style="margin-top:4px;display:flex;gap:18px;flex-wrap:wrap">
+      <span class="chip" data-in="pop" data-at="@desde" data-dur=".35" style="display:inline-block">maior queda desde 1987</span>
+      <span class="chip" data-in="pop" data-at="@dolar" data-dur=".35" style="display:inline-block;color:#f1e8d8;border-color:#cfc6b6">dólar subiu aqui também</span>
+    </div>
+  </div>
+</div>
+
+<!-- 5. NA PRÁTICA -->
+<div class="scene" id="pratica">
+  <div class="abs kick" style="left:80px;top:290px" data-in="fade-up" data-at="@agora-0.1" data-out="@patri-0.05">Agora</div>
+  <div class="hud" style="top:350px" data-in="fade-up" data-at="@agora" data-dur=".35" data-out="@patri-0.05">
+    <div class="say">a alta já é <span class="gold">esperada</span></div>
+    <div class="say" style="margin-top:14px;font-size:58px;color:#cfc6b6" data-in="fade-up" data-at="@efeito" data-dur=".35">o tamanho do efeito,<br>ninguém sabe</div>
+  </div>
+  <div class="hud" style="top:310px" data-in="fade-up" data-at="@patri+0.2" data-dur=".35">
+    <div class="lbl" style="color:var(--gold)">No patrimônio</div>
+    <div class="say" style="margin-top:18px;font-size:66px">o câmbio aqui responde ao <span class="gold">outro lado do mundo</span></div>
+  </div>
+</div>
+
+<!-- 6. CTA -->
+<div class="scene" id="cta">
+  <div class="hud" style="text-align:center;top:300px">
+    <div class="lbl" style="color:var(--gold)" data-in="fade-up" data-at="@cta" data-dur=".35">Você sabia</div>
+    <div class="say" style="margin-top:22px;font-size:62px" data-in="fade-up" data-at="@cta+0.3" data-dur=".4">que o juro do Japão<br>mexia com o dólar?</div>
+  </div>
+  <div class="abs" style="left:0;right:0;top:600px;display:flex;justify-content:center;gap:40px">
+    <div class="btn card" data-in="pop" data-at="@sim-0.1" data-dur=".4"><span class="gold">sim</span></div>
+    <div class="btn card" data-in="pop" data-at="@nao+0.1" data-dur=".4"><span style="color:#f1e8d8">não</span></div>
+  </div>
+  <div class="abs" style="left:0;right:0;top:800px;text-align:center" data-in="pop" data-at="@nao+0.4" data-dur=".45"><span class="chip" style="font-size:34px;padding:14px 36px">Comenta aí ↓</span></div>
+  <div class="abs" style="left:80px;right:80px;top:930px;text-align:center" data-in="fade-up" data-at="@sim-0.3" data-dur=".5">
+    <div class="serif" style="font-size:50px">Tiago Acordi <span class="gold" style="font-size:36px;margin-left:14px">@tiagoassessorxp</span></div>
+    <div class="tagp" style="font-size:19px;margin-top:10px">Assessor Alta Renda da XP Investimentos</div>
+    <div class="mute" style="font-size:21px;line-height:1.45;margin-top:18px">Conteúdo informativo. Não é recomendação de investimento.<br>Japão 1,25% → 1,5% esperado em 18/12 (Kyodo/SBT, Jiji, pesquisa Reuters).<br>Selic 13,75% (Copom, 9/12). Agosto de 2024: juro de 0,10% para 0,25%;<br>Nikkei −12,4% em 5/8 (Reuters, Forbes, Exame). Moedas ilustrativas.</div>
+  </div>
+</div>
+
+</div>
+<script>
+(function () {
+  const lin = (t, t0, d) => Math.max(0, Math.min(1, (t - t0) / d));
+  const $ = id => document.getElementById(id);
+  const mix = (a, b, k) => a + (b - a) * k;
+  const NS = 'http://www.w3.org/2000/svg';
+  // moedas
+  const N = 9, moedas = [];
+  for (let i = 0; i < N; i++) {
+    const g = document.createElementNS(NS, 'g');
+    g.innerHTML = '<circle r="24" fill="#e6c88a" stroke="#8f7240" stroke-width="3"/><text y="10" text-anchor="middle" font-family="Fraunces,serif" font-size="30" fill="#3a2a10">¥</text>';
+    $('moedas').appendChild(g); moedas.push(g);
+  }
+  const P0 = [190, 500], P1 = [460, -60], P2 = [730, 100];
+  const bz = s => [(1 - s) * (1 - s) * P0[0] + 2 * (1 - s) * s * P1[0] + s * s * P2[0], (1 - s) * (1 - s) * P0[1] + 2 * (1 - s) * s * P1[1] + s * s * P2[1]];
+  const frac = x => x - Math.floor(x);
+  const Lt = $('Lt'), nT = Lt.getTotalLength(); Lt.style.strokeDasharray = nT;
+  const altura = v => v * 32;  // px por ponto percentual
+  window.onSeek = function (t) {
+    // ---- visibilidade do mundo
+    const mIn = lin(t, cue('sexta') - 0.1, 0.5), mOut = lin(t, cue('cta') - 0.4, 0.35);
+    $('mundo').setAttribute('opacity', mIn * (1 - mOut));
+    // câmera viva: deriva lenta e contínua, sem tranco entre cenas
+    $('mundo').style.transformOrigin = '50% 60%';
+    $('mundo').style.transform = `scale(${(1.015 + 0.02 * Math.sin(t * 0.33)).toFixed(4)}) translateY(${(4 * Math.sin(t * 0.21)).toFixed(2)}px)`;
+    const em2024 = lin(t, cue('ago') - 0.35, 0.35) * (1 - lin(t, cue('agora') - 0.35, 0.35));
+    $('colunas').setAttribute('opacity', 1 - em2024);
+    $('toquio').setAttribute('opacity', em2024);
+    // gancho: só o Japão; o Brasil entra em "mexer com o dólar aqui"
+    $('colJ').setAttribute('opacity', lin(t, cue('sexta'), 0.4));
+    $('colB').setAttribute('opacity', lin(t, cue('mexe'), 0.4));
+    $('vBg').setAttribute('opacity', lin(t, cue('selic'), 0.3));
+    // coluna do Japão: 1,25% → 1,5% (em "pra") e volta a 1,5% depois
+    const kJ = ease(lin(t, cue('pra'), 0.6));
+    const hJ = altura(mix(1.25, 1.5, kJ));
+    $('rJ').setAttribute('y', 560 - hJ); $('rJ').setAttribute('height', hJ);
+        $('vJ').textContent = kJ > 0.5 ? '1,5%' : '1,25%';
+    // coluna do Brasil cresce do chão
+    const kB = ease(lin(t, cue('mexe'), 0.9)), hB = altura(13.75) * kB;
+    $('rB').setAttribute('y', 560 - hB); $('rB').setAttribute('height', hB);
+    // ponte
+    const kP = lin(t, cue('toma'), 0.5);
+    $('ponte').setAttribute('stroke-opacity', 0.55 * kP + 0.4 * lin(t, cue('mundo'), 0.4));
+    $('ponte').setAttribute('stroke-width', 3 + 3 * lin(t, cue('mundo'), 0.5));
+    // a diferença
+    $('dif').setAttribute('opacity', lin(t, cue('dif'), 0.4) * (1 - lin(t, cue('presta') + 0.6, 0.4)));
+    // moedas: vão (leva → sobe), param, voltam rápido (volta → ago)
+    const fwd = lin(t, cue('leva'), 0.4) * (1 - lin(t, cue('sobe'), 0.4));
+    const rev = lin(t, cue('volta'), 0.3) * (1 - lin(t, cue('ago') - 0.6, 0.3));
+    moedas.forEach((g, i) => {
+      let s, op;
+      if (rev > 0) { s = 1 - frac((t - cue('volta')) * 0.75 + i / N); op = rev; }
+      else { s = frac((t - cue('leva')) * 0.32 + i / N); op = Math.max(fwd, 0.85 * lin(t, cue('mundo'), 0.6)); }
+      const [x, y] = bz(s);
+      const borda = Math.min(1, Math.sin(Math.PI * s) * 3);
+      g.setAttribute('transform', `translate(${x.toFixed(1)} ${y.toFixed(1)})`);
+      g.setAttribute('opacity', (op * borda).toFixed(3));
+    });
+    // a dívida em iene: aparece em "presta atenção", cresce em "valoriza", some no desmonte
+    const kD = lin(t, cue('presta'), 0.4) * (1 - lin(t, cue('volta'), 0.35));
+    $('divida').setAttribute('opacity', kD);
+    const tremor = (t > cue('presta') && t < cue('sobe')) ? 3 * Math.sin(t * 40) * Math.max(0, 1 - (t - cue('quieto')) / 0.6) * (t > cue('quieto') ? 1 : 0) : 0;
+    const esc = 1 + 0.45 * ease(lin(t, cue('sobe') + 0.8, 0.8));
+    $('ieneG').setAttribute('transform', `translate(${140 + tremor} 300) scale(${esc.toFixed(3)})`);
+    $('divChip').setAttribute('opacity', lin(t, cue('divida'), 0.3));
+    // o que se vende lá fora
+    ['v1', 'v2', 'v3'].forEach((id, i) => $(id).setAttribute('opacity', lin(t, cue('vende') + i * 0.35, 0.25) * (1 - lin(t, cue('ago') - 0.6, 0.3))));
+    // ninguém sabe
+    $('interroga').setAttribute('opacity', lin(t, cue('efeito'), 0.4) * (1 - lin(t, cue('patri') - 0.2, 0.3)));
+    // Tóquio: a linha cai junto com o contador
+    const kT = ease(lin(t, cue('doze'), 1.4));
+    Lt.style.strokeDashoffset = nT * (1 - kT);
+    $('dotT').setAttribute('cx', mix(120, 860, kT)); $('dotT').setAttribute('cy', mix(80, 452, kT));
+  };
+})();
+</script>
+</body></html>
