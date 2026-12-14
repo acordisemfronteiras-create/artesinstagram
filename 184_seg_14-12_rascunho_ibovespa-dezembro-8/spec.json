@@ -1,0 +1,13 @@
+{
+ "kicker": "Bolsa · Fechamento",
+ "date": "14.12.2026",
+ "headline_html": "Ibovespa perde <em>8,3%</em> em dezembro e quase zera o ganho do ano.",
+ "sub": "Nona queda em dez pregões do mês, com mineração e siderurgia pressionadas pelo minério de ferro.",
+ "cells": [
+  {"label": "Ibovespa hoje", "value": "163.550", "arrow": "↓", "note": "pontos, queda de 0,98%"},
+  {"label": "Em dezembro", "value": "−8,3%", "note": "cerca de 14,8 mil pontos"},
+  {"label": "Em 2026", "value": "+1,51%", "note": "ganho acumulado no ano"},
+  {"label": "Dólar", "value": "R$ 5,77", "arrow": "↑", "note": "alta de 0,41%"}
+ ],
+ "source": "Agência Estado, Suno, SpaceMoney"
+}
