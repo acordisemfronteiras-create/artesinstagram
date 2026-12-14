@@ -1,0 +1,13 @@
+{
+ "kicker": "Juros no mundo · Bancos centrais",
+ "date": "14.12.2026",
+ "headline_html": "Europa, Reino Unido e Japão devem subir juros em <em>0,25 p.p.</em>",
+ "sub": "Depois da alta do Fed em 9.12, BCE e Banco da Inglaterra decidem na quinta e o Banco do Japão na sexta.",
+ "cells": [
+  {"label": "BCE · Zona do euro", "value": "2,75%", "arrow": "↑", "note": "taxa de depósito, hoje 2,50%"},
+  {"label": "Banco da Inglaterra", "value": "4,25%", "arrow": "↑", "note": "decisão na quinta, 17.12"},
+  {"label": "Banco do Japão", "value": "1,50%", "arrow": "↑", "note": "hoje 1,25%; decide na sexta, 18.12"},
+  {"label": "Fed · EUA", "value": "4%–4,25%", "note": "subiu 0,25 p.p. em 9.12"}
+ ],
+ "source": "Reuters, Danske, Goldman, Fed"
+}
