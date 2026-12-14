@@ -1,0 +1,31 @@
+{
+ "kicker": "Petróleo · Opep",
+ "date": "14.12.2026",
+ "tag": "Urgente",
+ "headline_html": "Produção saudita cai <em>mais de 10%</em>.",
+ "sub": "Relatório mensal da Opep, divulgado nesta segunda, mostra a produção saudita em 9,30 milhões de barris por dia em novembro. O relatório não informa o motivo.",
+ "cells": [
+  {
+   "label": "Arábia Saudita · nov.",
+   "value": "9,30 mi",
+   "arrow": "↓",
+   "note": "barris por dia"
+  },
+  {
+   "label": "Em outubro",
+   "value": "10,56 mi",
+   "note": "1,26 mi de barris/dia a mais"
+  },
+  {
+   "label": "Opep+ · nov.",
+   "value": "41,45 mi",
+   "note": "barris/dia, pouco acima de out."
+  },
+  {
+   "label": "Demanda 2026",
+   "value": "+120 mil",
+   "note": "barris/dia; previsão cortada"
+  }
+ ],
+ "source": "Opep via Reuters/Terra e Investing.com"
+}
