@@ -1,0 +1,32 @@
+{
+ "kicker": "Agro · Soja",
+ "date": "15.12.2026",
+ "headline_html": "Previsão de soja exportada cai <em>3 mi de toneladas</em>.",
+ "sub": "Conab cortou hoje a estimativa para 2027. Ela cita o alto volume exportado pelos EUA, especialmente para a China.",
+ "cells": [
+  {
+   "label": "Exportação 2027",
+   "value": "114,89 mi t",
+   "arrow": "↓",
+   "note": "mais de 3 mi abaixo de nov."
+  },
+  {
+   "label": "Exportação 2026",
+   "value": "113,93 mi t",
+   "arrow": "↓",
+   "note": "corte de cerca de 2,3 mi de t"
+  },
+  {
+   "label": "Processamento 2027",
+   "value": "65,34 mi t",
+   "arrow": "↑",
+   "note": "eram 63,86 mi em novembro"
+  },
+  {
+   "label": "Produção 2026/27",
+   "value": "181,6 mi t",
+   "note": "estável ante novembro"
+  }
+ ],
+ "source": "Conab (15/12), Reuters/InfoMoney"
+}
