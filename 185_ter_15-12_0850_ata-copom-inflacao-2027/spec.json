@@ -1,0 +1,13 @@
+{
+ "kicker": "Juros · Ata do Copom",
+ "date": "15.12.2026",
+ "headline_html": "BC projeta inflação de <em>5,1%</em> em 2027.",
+ "sub": "Ata do Copom defende juros altos por mais tempo e não indica quando os cortes podem voltar.",
+ "cells": [
+  {"label": "Taxa Selic", "value": "13,75%", "arrow": "→", "note": "ao ano, decisão unânime em 9.12"},
+  {"label": "IPCA 2026 · Projeção", "value": "5,5%", "arrow": "↓", "note": "era 5,6% em novembro"},
+  {"label": "IPCA 2027 · Projeção", "value": "5,1%", "arrow": "↑", "note": "era 4,7% em novembro"},
+  {"label": "2º tri de 2028", "value": "3,6%", "arrow": "↑", "note": "era 3,5%; a meta é 3%"}
+ ],
+ "source": "Banco Central, Exame, Money Times"
+}
