@@ -1,0 +1,14 @@
+{
+ "kicker": "Trabalho · STF",
+ "date": "15.12.2026",
+ "tag": "Urgente",
+ "headline_html": "STF forma maioria e semana de <em>42 horas</em> começa nesta quarta.",
+ "sub": "Seis ministros votaram contra o adiamento pedido por entidades empresariais. Sessão virtual vai até 23h59.",
+ "cells": [
+  {"label": "Limite semanal", "value": "44h para 42h", "arrow": "↓", "note": "a partir de 16/12/2026"},
+  {"label": "Próxima etapa", "value": "40 horas", "note": "a partir de 16/12/2027"},
+  {"label": "Descanso", "value": "2 dias", "note": "remunerados por semana"},
+  {"label": "Salário", "value": "Sem redução", "note": "conforme a EC 141/2026"}
+ ],
+ "source": "Planalto, Exame, InfoMoney"
+}
