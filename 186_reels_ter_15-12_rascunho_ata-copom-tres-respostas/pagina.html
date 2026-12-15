@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_kit_reels/base.css">
+<script src="../_kit_reels/base.js"></script>
+<style>
+/* Pedido do Tiago (15/12/2026): ata do Copom em três respostas. Fundo preto, texto em Fraunces dourada,
+   gráficos só em dourado e branco. Sem travessão, sem emoji, sem exclamação. */
+#stage{background:#050505}
+#grain{opacity:.025}
+#cap{top:1350px}
+#cap p{font-family:"Fraunces",serif;font-weight:500;font-size:46px;line-height:1.24;color:#4a463f}
+#cap p span.on{color:#f1e8d8}
+#cap p span.hl{color:var(--gold2)}
+.lbl{font-family:"Fraunces",serif;font-size:30px;letter-spacing:.18em;text-transform:uppercase;color:#f1e8d8;opacity:.8}
+.tit{font-family:"Fraunces",serif;font-weight:500;font-size:88px;line-height:1.06;color:var(--gold2);letter-spacing:-.01em}
+.say{font-family:"Fraunces",serif;font-weight:500;font-size:56px;line-height:1.18;color:#f1e8d8}
+.hud{position:absolute;left:80px;right:80px;top:290px}
+.fr{font-family:"Fraunces",serif}
+svg text{font-family:"Fraunces",serif}
+.mundo{position:absolute;left:80px;top:660px;width:920px;height:620px;overflow:visible}
+</style></head>
+<body><div id="stage">
+
+<!-- 1. GANCHO -->
+<div class="scene" id="gancho">
+  <div class="abs" style="left:80px;right:80px;top:520px;text-align:center">
+    <div class="lbl" data-in="fade" data-at="@ata-0.3" data-dur=".6">283ª reunião · 8 e 9/12/2026</div>
+    <div class="tit" style="font-size:132px;margin-top:30px" data-in="fade-up" data-at="@ata-0.2" data-dur=".8">Ata do Copom saiu.</div>
+    <div class="abs" style="left:0;right:0;top:420px;display:flex;justify-content:center;gap:56px">
+      <div data-in="pop" data-at="@tres" data-dur=".45"><svg width="130" height="130"><circle cx="65" cy="65" r="60" fill="none" stroke="#c9a45c" stroke-width="3"/><text x="65" y="88" text-anchor="middle" font-size="64" fill="#e6c88a">1</text></svg></div>
+      <div data-in="pop" data-at="@tres+0.25" data-dur=".45"><svg width="130" height="130"><circle cx="65" cy="65" r="60" fill="none" stroke="#c9a45c" stroke-width="3"/><text x="65" y="88" text-anchor="middle" font-size="64" fill="#e6c88a">2</text></svg></div>
+      <div data-in="pop" data-at="@tres+0.5" data-dur=".45"><svg width="130" height="130"><circle cx="65" cy="65" r="60" fill="none" stroke="#c9a45c" stroke-width="3"/><text x="65" y="88" text-anchor="middle" font-size="64" fill="#e6c88a">3</text></svg></div>
+    </div>
+    <div class="say" style="font-size:46px;margin-top:220px;opacity:.85" data-in="fade" data-at="@tres+0.9" data-dur=".6">três respostas</div>
+  </div>
+</div>
+
+<!-- 2. RESPOSTA 1 · INFLAÇÃO DESANCORADA -->
+<div class="scene" id="inflacao">
+  <div class="hud">
+    <div class="lbl" data-in="fade-up" data-at="@primeira-0.2" data-dur=".5">Resposta 1 de 3</div>
+    <div class="tit" style="margin-top:18px" data-in="fade-up" data-at="@primeira" data-dur=".6">Inflação desancorada</div>
+    <div class="say" style="font-size:40px;margin-top:22px;opacity:.85" data-in="fade" data-at="@proj" data-dur=".5">IPCA projetado, em % ao ano</div>
+  </div>
+  <svg class="mundo" viewBox="0 0 920 620">
+    <!-- eixo e teto da meta: y = 560 − v × 90 -->
+    <line x1="120" y1="560" x2="900" y2="560" stroke="#f1e8d8" stroke-opacity=".35" stroke-width="2" data-in="fade" data-at="@proj" data-dur=".5"/>
+    <g id="teto" opacity="0">
+      <line x1="120" y1="155" x2="900" y2="155" stroke="#f1e8d8" stroke-width="3" stroke-dasharray="12 10"/>
+      <text x="0" y="140" font-size="30" fill="#f1e8d8">teto</text>
+      <text x="0" y="176" font-size="30" fill="#f1e8d8">4,5%</text>
+    </g>
+    <!-- barras: parte até o teto em dourado escuro, acima do teto em dourado claro -->
+    <g id="b1"><rect id="b1a" x="140" width="200" fill="#8f7240"/><rect id="b1b" x="140" width="200" fill="#e6c88a"/>
+      <text id="b1t" x="240" text-anchor="middle" font-size="54" fill="#e6c88a"></text>
+      <text x="240" y="606" text-anchor="middle" font-size="30" fill="#f1e8d8">BC · 2027</text></g>
+    <g id="b2"><rect id="b2a" x="400" width="200" fill="#8f7240"/><rect id="b2b" x="400" width="200" fill="#e6c88a"/>
+      <text id="b2t" x="500" text-anchor="middle" font-size="54" fill="#e6c88a"></text>
+      <text x="500" y="606" text-anchor="middle" font-size="30" fill="#f1e8d8">Focus · 2026</text></g>
+    <g id="b3"><rect id="b3a" x="660" width="200" fill="#8f7240"/><rect id="b3b" x="660" width="200" fill="#e6c88a"/>
+      <text id="b3t" x="760" text-anchor="middle" font-size="54" fill="#e6c88a"></text>
+      <text x="760" y="606" text-anchor="middle" font-size="30" fill="#f1e8d8">Focus · 2027</text></g>
+    <text id="antes" x="240" y="18" text-anchor="middle" font-size="30" fill="#f1e8d8" opacity="0">ata de novembro: 4,7%</text>
+  </svg>
+</div>
+
+<!-- 3. RESPOSTA 2 · ATIVIDADE FRACA, MAS NÃO BASTA -->
+<div class="scene" id="atividade">
+  <div class="hud">
+    <div class="lbl" data-in="fade-up" data-at="@segunda-0.2" data-dur=".5">Resposta 2 de 3</div>
+    <div class="tit" style="margin-top:18px" data-in="fade-up" data-at="@segunda" data-dur=".6">Atividade fraca,<br>mas não basta</div>
+  </div>
+  <svg class="mundo" viewBox="0 0 920 620">
+    <g id="icones">
+      <!-- serviços: sineta de balcão -->
+      <g data-in="fade-up" data-at="@serv-0.1" data-dur=".5">
+        <g transform="translate(230 120)" fill="none" stroke="#e6c88a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M-80 40 A80 80 0 0 1 80 40"/><line x1="-100" y1="40" x2="100" y2="40"/><line x1="-110" y1="62" x2="110" y2="62"/>
+          <line x1="0" y1="-40" x2="0" y2="-56"/><line x1="-16" y1="-60" x2="16" y2="-60"/>
+        </g>
+        <text x="230" y="240" text-anchor="middle" font-size="40" fill="#f1e8d8">Serviços</text>
+      </g>
+      <!-- comércio: sacola -->
+      <g data-in="fade-up" data-at="@com-0.1" data-dur=".5">
+        <g transform="translate(690 120)" fill="none" stroke="#e6c88a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M-70 -30 H70 L82 70 H-82 Z"/><path d="M-32 -30 V-50 A32 32 0 0 1 32 -50 V-30"/>
+        </g>
+        <text x="690" y="240" text-anchor="middle" font-size="40" fill="#f1e8d8">Comércio</text>
+      </g>
+      <!-- linhas em queda suave -->
+      <path id="q1" d="M110 290 C170 288 220 300 260 318 S330 350 350 356" fill="none" stroke="#f1e8d8" stroke-width="4" stroke-linecap="round"/>
+      <path id="q2" d="M570 290 C630 288 680 300 720 318 S790 350 810 356" fill="none" stroke="#f1e8d8" stroke-width="4" stroke-linecap="round"/>
+      <text id="ab1" x="230" y="410" text-anchor="middle" font-size="30" fill="#e6c88a" opacity="0">abaixo do esperado</text>
+      <text id="ab2" x="690" y="410" text-anchor="middle" font-size="30" fill="#e6c88a" opacity="0">abaixo do esperado</text>
+    </g>
+    <g id="pibG" opacity="0">
+      <line x1="160" y1="450" x2="760" y2="450" stroke="#c9a45c" stroke-opacity=".5" stroke-width="2"/>
+      <text x="460" y="505" text-anchor="middle" font-size="30" fill="#f1e8d8" letter-spacing="4">PIB 2027 · PROJEÇÃO FOCUS</text>
+      <text id="pibT" x="460" y="610" text-anchor="middle" font-size="110" fill="#e6c88a">0,70%</text>
+    </g>
+  </svg>
+  <div class="abs" style="left:80px;right:80px;top:770px;text-align:center" data-in="fade-up" data-at="@mas+0.2" data-dur=".5">
+    <div class="say" style="font-size:60px">essa perda de força<br>ainda <span class="gold">não autoriza</span><br>retomar os cortes</div>
+  </div>
+</div>
+
+<!-- 4. RESPOSTA 3 · JUROS ALTOS POR MAIS TEMPO -->
+<div class="scene" id="juros">
+  <div class="hud">
+    <div class="lbl" data-in="fade-up" data-at="@terceira-0.2" data-dur=".5">Resposta 3 de 3</div>
+    <div class="tit" style="margin-top:18px" data-in="fade-up" data-at="@terceira" data-dur=".6">Juros altos<br>por mais tempo</div>
+  </div>
+  <svg class="mundo" viewBox="0 0 920 620">
+    <!-- eixo do tempo -->
+    <line x1="40" y1="430" x2="900" y2="430" stroke="#f1e8d8" stroke-opacity=".5" stroke-width="3" data-in="fade" data-at="@terceira" data-dur=".5"/>
+    <g data-in="fade" data-at="@terceira+0.2" data-dur=".5" font-size="28" fill="#f1e8d8" text-anchor="middle">
+      <line x1="80" y1="418" x2="80" y2="442" stroke="#f1e8d8" stroke-width="3"/><text x="80" y="482">dez/26</text>
+      <line x1="560" y1="400" x2="560" y2="460" stroke="#f1e8d8" stroke-opacity=".6" stroke-width="2"/>
+      <text x="370" y="530" fill-opacity=".8">1º semestre 2027</text>
+      <text x="730" y="530" fill-opacity=".8">2º semestre 2027</text>
+    </g>
+    <!-- próxima reunião -->
+    <g data-in="fade-up" data-at="@data" data-dur=".5">
+      <line x1="210" y1="418" x2="210" y2="442" stroke="#e6c88a" stroke-width="4"/>
+      <text x="210" y="482" text-anchor="middle" font-size="28" fill="#e6c88a">26 e 27/1</text>
+      <rect x="110" y="312" width="200" height="56" rx="28" fill="#050505" stroke="#c9a45c" stroke-width="2"/>
+      <text x="210" y="350" text-anchor="middle" font-size="30" fill="#e6c88a">sem data</text>
+      <text x="210" y="300" text-anchor="middle" font-size="24" fill="#f1e8d8" fill-opacity=".75">próximo corte</text>
+    </g>
+    <!-- Selic parada -->
+    <path id="selicL" d="M80 200 H560" fill="none" stroke="#e6c88a" stroke-width="8" stroke-linecap="round"/>
+    <path id="selicD" d="M560 200 H880" fill="none" stroke="#e6c88a" stroke-width="5" stroke-dasharray="4 14" stroke-linecap="round" opacity="0"/>
+    <text id="selicT" x="80" y="170" font-size="56" fill="#e6c88a" opacity="0">Selic 13,75%</text>
+    <!-- corte esperado pelo mercado -->
+    <g id="corte" opacity="0">
+      <circle cx="560" cy="200" r="16" fill="#e6c88a"/>
+      <circle id="corteHalo" cx="560" cy="200" r="30" fill="none" stroke="#e6c88a" stroke-width="2"/>
+      <text x="720" y="276" text-anchor="middle" font-size="30" fill="#f1e8d8">mercado espera o</text>
+      <text x="720" y="314" text-anchor="middle" font-size="30" fill="#f1e8d8">primeiro corte daqui</text>
+    </g>
+  </svg>
+</div>
+
+<!-- 5. FECHO -->
+<div class="scene" id="fecho">
+  <div class="abs" style="left:80px;right:80px;top:330px;text-align:center">
+    <div class="tit" style="font-size:104px" data-in="fade-up" data-at="@selic-0.15" data-dur=".7">Selic em 13,75%,</div>
+    <div class="tit" style="font-size:80px;margin-top:14px;color:#f1e8d8" data-in="fade-up" data-at="@pressa" data-dur=".6">sem pressa para cair.</div>
+  </div>
+  <div class="abs" style="left:300px;width:480px;top:640px;height:3px;background:#c9a45c;transform-origin:50% 50%" data-in="grow-x" data-at="@selic+0.2" data-dur="1.6"></div>
+  <div class="abs" style="left:90px;right:90px;top:700px;text-align:center" data-in="fade-up" data-at="@quem" data-dur=".6">
+    <div class="say" style="font-size:54px">Quem entende a ata entende o juro <span class="gold">antes de ele se mover.</span></div>
+  </div>
+  <div class="abs" style="left:80px;right:80px;top:960px;text-align:center" data-in="fade" data-at="@juro+0.6" data-dur=".8">
+    <div class="serif" style="font-size:46px;color:#e6c88a">Tiago Acordi <span style="font-size:34px;margin-left:12px;color:#f1e8d8">@tiagoassessorxp</span></div>
+    <div class="fr" style="font-size:24px;letter-spacing:.2em;text-transform:uppercase;margin-top:12px;color:#f1e8d8;opacity:.7">Assessor Alta Renda da XP Investimentos</div>
+    <div class="fr" style="font-size:24px;line-height:1.5;margin-top:26px;color:#f1e8d8;opacity:.75">Conteúdo informativo e educacional. Não é recomendação de investimento.<br>Ata da 283ª reunião do Copom (BC, 15/12/2026). Focus de 14/12/2026.<br>Expectativa de corte: Grupo Consultivo Macroeconômico da ANBIMA (9/12/2026).</div>
+  </div>
+</div>
+
+</div>
+<script>
+(function () {
+  const lin = (t, t0, d) => Math.max(0, Math.min(1, (t - t0) / d));
+  const $ = id => document.getElementById(id);
+  const mix = (a, b, k) => a + (b - a) * k;
+  const Y = v => 560 - v * 90, TETO = 4.5;
+  const fmt = v => v.toFixed(1).replace('.', ',') + '%';
+  function barra(id, v, op) {
+    const yTop = Y(v), yTeto = Y(Math.min(v, TETO));
+    $(id + 'a').setAttribute('y', yTeto); $(id + 'a').setAttribute('height', Math.max(0, 560 - yTeto));
+    const hb = Math.max(0, yTeto - yTop);
+    $(id + 'b').setAttribute('y', yTop); $(id + 'b').setAttribute('height', hb);
+    $(id + 't').setAttribute('y', yTop - 22);
+    $(id).setAttribute('opacity', op);
+  }
+  const sel = $('selicL'), nS = sel.getTotalLength(); sel.style.strokeDasharray = nS;
+  const q1 = $('q1'), q2 = $('q2'), n1 = q1.getTotalLength(), n2 = q2.getTotalLength();
+  q1.style.strokeDasharray = n1; q2.style.strokeDasharray = n2;
+  const mundos = document.querySelectorAll('.mundo'), tetoL = document.querySelector('#teto line');
+  window.onSeek = function (t) {
+    // câmera viva: deriva lenta e contínua nos gráficos; o tracejado do teto corre devagar
+    mundos.forEach(m => { m.style.transformOrigin = '50% 60%'; m.style.transform = `scale(${(1.012 + 0.018 * Math.sin(t * 0.4)).toFixed(4)}) translateY(${(5 * Math.sin(t * 0.27)).toFixed(2)}px)`; });
+    tetoL.style.strokeDashoffset = (-t * 18).toFixed(1);
+    // ---- resposta 1: BC 2027 sobe de 4,7 para 5,1; Focus 5,2 (2026) e 5,3 (2027)
+    const k0 = ease(lin(t, cue('proj') + 0.3, 1.0));
+    const k1 = ease(lin(t, cue('subiu'), 1.0));
+    const v1 = mix(0, 4.7, k0) + 0.4 * k1;
+    barra('b1', Math.max(v1, 0.01), lin(t, cue('proj') + 0.3, 0.3));
+    $('b1t').textContent = k1 > 0 ? fmt(4.7 + 0.4 * k1) : fmt(4.7 * k0);
+    $('antes').setAttribute('opacity', lin(t, cue('para') + 0.4, 0.4) * 0.8);
+    const k2 = ease(lin(t, cue('focus') + 0.2, 0.9)), k3 = ease(lin(t, cue('f27'), 0.9));
+    barra('b2', Math.max(5.2 * k2, 0.01), lin(t, cue('focus'), 0.3)); $('b2t').textContent = fmt(5.2 * k2);
+    barra('b3', Math.max(5.3 * k3, 0.01), lin(t, cue('f27') - 0.2, 0.3)); $('b3t').textContent = fmt(5.3 * k3);
+    $('teto').setAttribute('opacity', 0.35 * lin(t, cue('proj'), 0.5) + 0.65 * lin(t, cue('teto'), 0.4));
+    // ---- resposta 2: linhas descem devagar; PIB; ícones recuam em "não autoriza"
+    q1.style.strokeDashoffset = n1 * (1 - ease(lin(t, cue('serv') + 0.2, 1.6)));
+    q2.style.strokeDashoffset = n2 * (1 - ease(lin(t, cue('com') + 0.2, 1.6)));
+    $('ab1').setAttribute('opacity', lin(t, cue('com') + 0.9, 0.4));
+    $('ab2').setAttribute('opacity', lin(t, cue('com') + 1.2, 0.4));
+    $('pibG').setAttribute('opacity', lin(t, cue('pib'), 0.5));
+    $('icones').setAttribute('opacity', 1 - lin(t, cue('mas') - 0.2, 0.4));
+    // ---- resposta 3: a Selic parada se desenha; depois a parte pontilhada e o marcador do 2º semestre
+    sel.style.strokeDashoffset = nS * (1 - ease(lin(t, cue('terceira') + 0.3, 2.2)));
+    $('selicT').setAttribute('opacity', lin(t, cue('terceira') + 0.5, 0.5));
+    $('selicD').setAttribute('opacity', lin(t, cue('mercado'), 0.6) * 0.8);
+    $('corte').setAttribute('opacity', lin(t, cue('sem2'), 0.5));
+    const pul = (t - cue('sem2')) * 1.6;
+    $('corteHalo').setAttribute('r', 22 + 14 * (pul - Math.floor(pul)));
+    $('corteHalo').setAttribute('opacity', t > cue('sem2') ? 1 - (pul - Math.floor(pul)) : 0);
+  };
+})();
+</script>
+</body></html>

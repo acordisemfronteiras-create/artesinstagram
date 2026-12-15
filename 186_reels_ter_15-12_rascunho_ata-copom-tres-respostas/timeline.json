@@ -1,0 +1,135 @@
+{
+ "cenas": [
+  {
+   "id": "gancho",
+   "ini": 0.0,
+   "fim": 4.858
+  },
+  {
+   "id": "inflacao",
+   "ini": 4.858,
+   "fim": 23.761
+  },
+  {
+   "id": "atividade",
+   "ini": 23.761,
+   "fim": 41.153
+  },
+  {
+   "id": "juros",
+   "ini": 41.153,
+   "fim": 52.129
+  },
+  {
+   "id": "fecho",
+   "ini": 52.129,
+   "fim": 63.624
+  }
+ ],
+ "legendas": [
+  {
+   "cena": "gancho",
+   "ini": 0.45,
+   "fim": 4.158,
+   "texto": "A ata do Copom saiu hoje e já dá para ler três respostas nela."
+  },
+  {
+   "cena": "inflacao",
+   "ini": 5.158,
+   "fim": 7.384,
+   "texto": "A primeira é a inflação desancorada."
+  },
+  {
+   "cena": "inflacao",
+   "ini": 7.544,
+   "fim": 14.879,
+   "texto": "A projeção do próprio Banco Central para 2027 subiu de 4,7% para 5,1%,"
+  },
+  {
+   "cena": "inflacao",
+   "ini": 15.039,
+   "fim": 23.461,
+   "texto": "e o Focus marca 5,2% para 2026 e 5,3% para 2027, todos acima do teto da meta."
+  },
+  {
+   "cena": "atividade",
+   "ini": 24.061,
+   "fim": 27.164,
+   "texto": "A segunda é que a economia esfria, mas não o bastante."
+  },
+  {
+   "cena": "atividade",
+   "ini": 27.324,
+   "fim": 30.277,
+   "texto": "Serviços e comércio vieram abaixo do esperado,"
+  },
+  {
+   "cena": "atividade",
+   "ini": 30.437,
+   "fim": 35.903,
+   "texto": "e a projeção do PIB de 2027 está em 0,70%."
+  },
+  {
+   "cena": "atividade",
+   "ini": 36.063,
+   "fim": 40.853,
+   "texto": "Mas o Copom diz que essa perda de força ainda não autoriza retomar os cortes."
+  },
+  {
+   "cena": "juros",
+   "ini": 41.453,
+   "fim": 43.881,
+   "texto": "A terceira é juros altos por mais tempo."
+  },
+  {
+   "cena": "juros",
+   "ini": 44.041,
+   "fim": 46.937,
+   "texto": "O Copom não indica data para o próximo corte,"
+  },
+  {
+   "cena": "juros",
+   "ini": 47.097,
+   "fim": 51.829,
+   "texto": "e o mercado só espera um a partir do segundo semestre de 2027."
+  },
+  {
+   "cena": "fecho",
+   "ini": 52.429,
+   "fim": 56.725,
+   "texto": "Selic em 13,75%, sem pressa para cair."
+  },
+  {
+   "cena": "fecho",
+   "ini": 56.885,
+   "fim": 60.424,
+   "texto": "Quem entende a ata entende o juro antes de ele se mover."
+  }
+ ],
+ "cues": {
+  "ata": 0.45,
+  "tres": 1.93,
+  "primeira": 5.158,
+  "proj": 7.544,
+  "subiu": 11.283,
+  "para": 11.984,
+  "focus": 15.039,
+  "f27": 18.899,
+  "teto": 21.999,
+  "segunda": 24.061,
+  "serv": 27.324,
+  "com": 27.864,
+  "pib": 30.437,
+  "mas": 36.063,
+  "naut": 38.283,
+  "terceira": 41.453,
+  "data": 44.041,
+  "mercado": 47.097,
+  "sem2": 48.577,
+  "selic": 52.429,
+  "pressa": 55.669,
+  "quem": 56.885,
+  "juro": 58.225
+ },
+ "duracao": 63.624
+}

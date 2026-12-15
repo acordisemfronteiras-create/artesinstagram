@@ -1,0 +1,189 @@
+{
+ "titulo": "Ata do Copom: três respostas",
+ "kicker": "Ata do Copom · 15/12/2026",
+ "formato": "texto e dados (pedido do Tiago, roteiro dele)",
+ "voz": {
+  "motor": "kokoro",
+  "nome": "pm_alex",
+  "velocidade": 1.0
+ },
+ "fontes": [
+  "Ata da 283ª reunião do Copom (8 e 9/12/2026), publicada em 15/12/2026: Selic mantida em 13,75% por unanimidade, 2ª manutenção seguida; projeções do BC para o IPCA de 5,5% em 2026, 5,1% em 2027 (4,7% na reunião de novembro) e 3,6% no 2º tri de 2028; PIB, serviços e comércio abaixo do esperado; 'Em um ambiente de expectativas desancoradas... exige-se uma restrição monetária maior e por mais tempo do que outrora seria apropriado'; sem indicação de quando os cortes voltam — Atlas Público: https://atlaspublico.com.br/bcb/noticias/ata-do-copom-aponta-inflacao-acima-do-limite-e-juros-110795 ; Money Times: https://www.moneytimes.com.br/economia-esfria-mas-inflacao-nao-da-tregua-o-recado-do-copom-na-ata-jcav/ ; Brasil 247: https://www.brasil247.com/economia/ata-do-copom-indica-restricao-monetaria-maior-e-por-mais-tempo/ ; SpaceMoney: https://www.spacemoney.com.br/economia/macroeconomia/ata-do-copom-defende-firmeza-reancorar-expectativas ; Times Brasil (decisão de 9/12, projeções): https://timesbrasil.com.br/brasil/bc-eleva-projecao-de-inflacao-para-2028-e-preve-ipca-acima-de-5-em-2027/",
+  "Boletim Focus de 14/12/2026: IPCA 5,20% em 2026 e 5,32% em 2027 (na tela, 5,2% e 5,3%); PIB 2027 de 0,71% para 0,70% (9ª queda seguida); Selic 13% no fim de 2027; próxima reunião do Copom em 26 e 27/1/2027 — B3 Bora Investir: https://borainvestir.b3.com.br/noticias/focus-mercado-financeiro-eleva-previsao-da-inflacao-para-520-este-ano/ ; Central do Varejo: https://centraldovarejo.com.br/boletim-focus-mercado-preve-inflacao-de-520-em-2026-e-reduz-pib-de-2027/ ; WSCOM: https://wscom.com.br/economia/2026/12/14/boletim-focus-inflacao-projetada-para-2026-vai-a-520-enquanto-pib-de-2027-recua-pela-9a-semana/",
+  "Primeiro corte esperado no 2º semestre de 2027 (Selic em 13,75% até junho, três cortes de 0,25 a partir de julho) — Grupo Consultivo Macroeconômico da ANBIMA, 9/12/2026: https://www.anbima.com.br/pt_br/imprensa/corte-de-juros-deve-ficar-para-o-segundo-semestre-de-2027-projeta-anbima.htm ; economistas divergem (de junho de 2027 a nenhum corte em 2027) — InfoMoney: https://www.infomoney.com.br/economia/selic-1375-economistas-divergem-cortes-pausa-2027/",
+  "Teto da meta de inflação: 4,5% (meta de 3% com tolerância de 1,5 p.p.; Decreto 12.079/2024); Times Brasil: 5,1% fica 0,6 p.p. acima do teto"
+ ],
+ "cenas": [
+  {
+   "id": "gancho",
+   "falas": [
+    {
+     "fala": "{ata} A ata do Copom saiu hoje {tres} e já dá para ler três respostas nela.",
+     "legenda": "A ata do Copom saiu hoje e já dá para ler três respostas nela."
+    }
+   ],
+   "pausa_depois": 1.0
+  },
+  {
+   "id": "inflacao",
+   "falas": [
+    {
+     "fala": "{primeira} A primeira é a inflação desancorada.",
+     "legenda": "A primeira é a inflação desancorada."
+    },
+    {
+     "fala": "{proj} A projeção do próprio Banco Central para dois mil e vinte e sete {subiu} subiu de quatro vírgula sete {para} para cinco vírgula um por cento,",
+     "legenda": "A projeção do próprio Banco Central para 2027 subiu de 4,7% para 5,1%,"
+    },
+    {
+     "fala": "{focus} e o Focus marca cinco vírgula dois para dois mil e vinte e seis {f27} e cinco vírgula três para dois mil e vinte e sete, {teto} todos acima do teto da meta.",
+     "legenda": "e o Focus marca 5,2% para 2026 e 5,3% para 2027, todos acima do teto da meta."
+    }
+   ]
+  },
+  {
+   "id": "atividade",
+   "falas": [
+    {
+     "fala": "{segunda} A segunda é que a economia esfria, mas não o bastante.",
+     "legenda": "A segunda é que a economia esfria, mas não o bastante."
+    },
+    {
+     "fala": "{serv} Serviços {com} e comércio vieram abaixo do esperado,",
+     "legenda": "Serviços e comércio vieram abaixo do esperado,"
+    },
+    {
+     "fala": "{pib} e a projeção do PIB de dois mil e vinte e sete está em zero vírgula setenta por cento.",
+     "legenda": "e a projeção do PIB de 2027 está em 0,70%."
+    },
+    {
+     "fala": "{mas} Mas o Copom diz que essa perda de força {naut} ainda não autoriza retomar os cortes.",
+     "legenda": "Mas o Copom diz que essa perda de força ainda não autoriza retomar os cortes."
+    }
+   ]
+  },
+  {
+   "id": "juros",
+   "falas": [
+    {
+     "fala": "{terceira} A terceira é juros altos por mais tempo.",
+     "legenda": "A terceira é juros altos por mais tempo."
+    },
+    {
+     "fala": "{data} O Copom não indica data para o próximo corte,",
+     "legenda": "O Copom não indica data para o próximo corte,"
+    },
+    {
+     "fala": "{mercado} e o mercado só espera um {sem2} a partir do segundo semestre de dois mil e vinte e sete.",
+     "legenda": "e o mercado só espera um a partir do segundo semestre de 2027."
+    }
+   ]
+  },
+  {
+   "id": "fecho",
+   "falas": [
+    {
+     "fala": "{selic} Selic em treze vírgula setenta e cinco por cento, {pressa} sem pressa para cair.",
+     "legenda": "Selic em 13,75%, sem pressa para cair."
+    },
+    {
+     "fala": "{quem} Quem entende a ata {juro} entende o juro antes de ele se mover.",
+     "legenda": "Quem entende a ata entende o juro antes de ele se mover."
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "em": "@ata-0.05",
+   "tipo": "riser",
+   "ganho": 0.35
+  },
+  {
+   "em": "@ata+0.15",
+   "tipo": "impacto",
+   "ganho": 0.45
+  },
+  {
+   "em": "@tres",
+   "tipo": "pop",
+   "ganho": 0.6
+  },
+  {
+   "em": "@primeira",
+   "tipo": "whoosh",
+   "ganho": 0.7
+  },
+  {
+   "em": "@subiu",
+   "tipo": "contagem",
+   "ganho": 0.5
+  },
+  {
+   "em": "@para",
+   "tipo": "pop",
+   "ganho": 0.6
+  },
+  {
+   "em": "@focus",
+   "tipo": "tique"
+  },
+  {
+   "em": "@f27",
+   "tipo": "tique"
+  },
+  {
+   "em": "@teto",
+   "tipo": "brilho",
+   "ganho": 0.5
+  },
+  {
+   "em": "@segunda",
+   "tipo": "whoosh",
+   "ganho": 0.7
+  },
+  {
+   "em": "@serv",
+   "tipo": "pop",
+   "ganho": 0.5
+  },
+  {
+   "em": "@com",
+   "tipo": "pop",
+   "ganho": 0.5
+  },
+  {
+   "em": "@pib",
+   "tipo": "tique"
+  },
+  {
+   "em": "@mas",
+   "tipo": "bip",
+   "ganho": 0.45
+  },
+  {
+   "em": "@terceira",
+   "tipo": "whoosh",
+   "ganho": 0.7
+  },
+  {
+   "em": "@sem2",
+   "tipo": "pop",
+   "ganho": 0.5
+  },
+  {
+   "em": "@selic-0.05",
+   "tipo": "impacto",
+   "ganho": 0.45
+  },
+  {
+   "em": "@juro",
+   "tipo": "brilho",
+   "ganho": 0.5
+  }
+ ],
+ "ritmo": {
+  "final": 3.2,
+  "pausa_cena": 0.6
+ }
+}

@@ -103,13 +103,14 @@ def reamostrar(a, sr):
     return np.interp(np.linspace(0, len(a) - 1, n), np.arange(len(a)), a).astype(np.float32)
 
 
-def aparar(a, limiar=0.012, margem=0.03):
-    """Tira o silêncio do começo e do fim (as pausas são controladas pelo ritmo)."""
+def aparar(a, limiar=0.012, margem=0.03, margem_ini=0.12):
+    """Tira o silêncio do começo e do fim (as pausas são controladas pelo ritmo).
+    margem_ini maior: consoante fraca no começo da frase ("s" de "Selic") ficava abaixo do limiar e era cortada (15/12/2026)."""
     idx = np.where(np.abs(a) > limiar)[0]
     if len(idx) == 0:
         return a
-    m = int(margem * SR)
-    return a[max(0, idx[0] - m): min(len(a), idx[-1] + m)]
+    m, mi = int(margem * SR), int(margem_ini * SR)
+    return a[max(0, idx[0] - mi): min(len(a), idx[-1] + m)]
 
 
 def separar_deixas(fala):
