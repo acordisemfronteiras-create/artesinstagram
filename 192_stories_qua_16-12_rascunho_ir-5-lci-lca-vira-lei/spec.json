@@ -1,0 +1,30 @@
+{
+ "kicker": "Renda fixa · Lei nova",
+ "date": "16.12.2026",
+ "tag": "Urgente",
+ "headline_html": "IR de <em>5%</em> em LCI e LCA agora é lei.",
+ "sub": "A Lei 15.588 saiu hoje no Diário Oficial, sem vetos. O imposto é retido na fonte, no rendimento de pessoas físicas.",
+ "cells": [
+  {
+   "label": "Também entram",
+   "value": "CRI, CRA e LIG",
+   "note": "mesma alíquota de 5%"
+  },
+  {
+   "label": "Passa a valer",
+   "value": "1º/1/2027",
+   "note": "início dos efeitos da regra"
+  },
+  {
+   "label": "Até 31/12/2026",
+   "value": "Isenção mantida",
+   "note": "títulos emitidos e integralizados"
+  },
+  {
+   "label": "CSLL dos bancos",
+   "value": "20% → 25%",
+   "note": "a partir de abril de 2027"
+  }
+ ],
+ "source": "Lei 15.588/2026 (Planalto), Conjur"
+}
