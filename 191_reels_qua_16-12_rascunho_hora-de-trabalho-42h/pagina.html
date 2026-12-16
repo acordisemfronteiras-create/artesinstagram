@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_kit_reels/base.css">
+<script src="../_kit_reels/base.js"></script>
+<style>
+/* Formato A (metáfora única): a caixa de tamanho fixo é o salário; cada quadradinho é uma hora.
+   220 → 210 → 200: os quadradinhos saem e os que ficam se alargam. Os 200 finais viram duas
+   empresas de 100 (R$ 1 de cada R$ 100 de custo) e, no fim, uma empresa com a margem no alto.
+   Tudo do mundo é controlado em onSeek. */
+#cap p{font-size:44px;line-height:1.24}
+#cap{top:1345px}
+.lbl{font-size:26px;letter-spacing:.24em;text-transform:uppercase;color:#cfc6b6;font-weight:600}
+.num{font-family:"Fraunces",serif;font-weight:500;font-size:150px;line-height:1.02;letter-spacing:-.02em;color:#f6eedf;font-variant-numeric:tabular-nums}
+.say{font-family:"Fraunces",serif;font-weight:500;font-size:72px;line-height:1.1;color:#f6eedf}
+.hud{position:absolute;left:80px;right:80px;top:290px}
+.btn{display:inline-block;border-radius:28px;padding:30px 64px;font-family:"Fraunces",serif;font-size:62px}
+#mundo{position:absolute;left:80px;top:640px;width:920px;height:640px;overflow:visible}
+.rot{font-family:Inter;font-weight:600;font-size:30px;fill:#cfc6b6}
+.val{font-family:"Fraunces",serif;font-weight:500;font-size:64px;fill:#e6c88a}
+</style></head>
+<body><div id="stage">
+
+<svg id="mundo" viewBox="0 0 920 640">
+  <g id="caixa" opacity="0">
+    <rect id="cxR" x="12" y="82" width="896" height="416" rx="14" fill="none" stroke="#e6c88a" stroke-width="4"/>
+    <!-- régua do salário: sempre a mesma largura -->
+    <path d="M14 54 V38 H906 V54" fill="none" stroke="#e6c88a" stroke-width="3"/>
+    <rect id="regF" x="250" y="12" width="420" height="52" fill="#12110e"/>
+    <text x="460" y="50" text-anchor="middle" class="rot" fill="#e6c88a" style="fill:#e6c88a;font-size:34px;font-weight:700">salário: R$ 3.000</text>
+  </g>
+  <g id="tiles"></g>
+  <g id="relogio" transform="translate(460 290) scale(1.42) translate(-460 -290)">
+    <circle cx="460" cy="290" r="92" fill="none" stroke="#3a2a10" stroke-width="9"/>
+    <line id="pm" x1="460" y1="290" x2="460" y2="222" stroke="#3a2a10" stroke-width="9" stroke-linecap="round"/>
+    <line id="ph" x1="460" y1="290" x2="500" y2="312" stroke="#3a2a10" stroke-width="11" stroke-linecap="round"/>
+    <circle cx="460" cy="290" r="9" fill="#3a2a10"/>
+  </g>
+  <text id="rHora" x="460" y="556" text-anchor="middle" class="rot" style="font-size:38px">1 hora de trabalho</text>
+  <g id="cont" opacity="0">
+    <text id="contN" x="460" y="590" text-anchor="middle" class="val" style="font-size:78px">220 horas</text>
+    <text id="contS" x="460" y="630" text-anchor="middle" class="rot" style="font-size:28px">semana de 44 horas</text>
+  </g>
+  <!-- duas empresas -->
+  <g id="emp" opacity="0">
+    <g id="empA">
+      <text x="210" y="588" text-anchor="middle" class="rot" style="font-size:34px">indústria e comércio</text>
+      <text id="vA" x="210" y="96" text-anchor="middle" class="val" opacity="0" style="font-size:56px">menos de 1%</text>
+    </g>
+    <text id="ilu" x="460" y="630" text-anchor="middle" class="rot" style="font-size:28px;fill:#a9a39a" opacity="0"><tspan fill="#c4d0de">azul = gente</tspan> · proporção ilustrativa</text>
+    <g id="empB">
+      <text x="710" y="588" text-anchor="middle" class="rot" style="font-size:34px">vigilância</text>
+      <text id="vB" x="710" y="96" text-anchor="middle" class="val" opacity="0" style="font-size:72px">+0,0%</text>
+    </g>
+  </g>
+  <g id="extras"></g>
+  <!-- a sua empresa -->
+  <g id="sua" opacity="0">
+    <g id="suaM"><text x="704" y="140" class="rot" style="font-size:38px;fill:#e6c88a;font-weight:700">margem</text></g>
+    <text x="704" y="350" class="rot" style="font-size:38px">custos</text>
+    <path id="seta" d="M60 520 V120" stroke="#c4d0de" stroke-width="6" fill="none" stroke-linecap="round" opacity="0"/>
+    <g id="folha" opacity="0"><text x="216" y="350" text-anchor="end" class="rot" style="font-size:38px;fill:#c4d0de">folha ↑</text></g>
+    <text x="460" y="600" text-anchor="middle" class="rot" style="font-size:28px;fill:#a9a39a">desenho ilustrativo</text>
+  </g>
+</svg>
+
+<!-- 1. GANCHO -->
+<div class="scene" id="gancho">
+  <div class="hud" data-in="fade" data-at="-1" data-dur=".01" data-out="@cinco-0.35">
+    <div class="say" style="font-size:96px">a hora de trabalho<br>ficou mais <span class="gold">cara</span></div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@cinco-0.15" data-dur=".35" data-out="@salario-0.1">
+    <div class="lbl">Semana de 44h que virou 42h</div>
+    <div class="num" style="margin-top:8px;font-size:190px;color:var(--gold2)"><span data-count="4.8" data-from="0" data-dec="1" data-pre="+" data-suf="%" data-at="@cinco-0.1" data-dur=".9">+0,0%</span></div>
+  </div>
+  <div class="hud" style="top:310px" data-in="fade-up" data-at="@salario+0.1" data-dur=".35">
+    <div class="lbl">O salário</div>
+    <div class="say" style="margin-top:12px;font-size:110px">não <span class="gold">mudou</span></div>
+  </div>
+</div>
+
+<!-- 2. A CONTA -->
+<div class="scene" id="conta">
+  <div class="hud" data-in="fade-up" data-at="@caixa+0.1" data-dur=".35" data-out="@quad-0.15">
+    <div class="say">a caixa é<br>o <span class="gold">salário</span></div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@quad+0.1" data-dur=".35" data-out="@semana-0.15">
+    <div class="say">1 quadradinho<br>= <span class="gold">1 hora</span></div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@semana+0.1" data-dur=".35" data-out="@saem-0.1">
+    <div class="lbl">Semana de trabalho</div>
+    <div class="num" style="margin-top:10px"><span style="color:#cfc6b6">44h</span> <span data-in="left" data-at="@semana+1.5" data-dur=".4" style="display:inline-block;color:var(--gold2)">→ 42h</span></div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@saem+0.1" data-dur=".35" data-out="@hora-0.15">
+    <div class="say">menos horas,<br><span class="gold">mesma caixa</span></div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@hora+0.1" data-dur=".35">
+    <div class="lbl">Cada hora vale</div>
+    <div class="num" style="margin-top:10px;font-size:112px;white-space:nowrap"><span style="color:#cfc6b6">R$ 13,64</span> <span data-in="left" data-at="@vale" data-dur=".4" style="display:inline-block;color:var(--gold2)">→ 14,29</span></div>
+    <div data-in="pop" data-at="@vale+0.5" data-dur=".35" style="margin-top:20px"><span class="chip" style="font-size:32px">+4,8%</span></div>
+  </div>
+</div>
+
+<!-- 3. A OUTRA ETAPA -->
+<div class="scene" id="outra">
+  <div class="hud" data-in="fade-up" data-at="@tem+0.1" data-dur=".35" data-out="@quinze-0.15">
+    <div class="lbl">Dezembro de 2027</div>
+    <div class="num" style="margin-top:10px"><span style="color:#cfc6b6">42h</span> <span data-in="left" data-at="@dez27+0.3" data-dur=".4" style="display:inline-block;color:var(--gold2)">→ 40h</span></div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@quinze+0.1" data-dur=".35">
+    <div class="lbl">A mesma hora</div>
+    <div class="num" style="margin-top:10px"><span data-count="15" data-from="14.29" data-dec="2" data-pre="R$ " data-at="@quinze+0.1" data-dur=".7" style="color:var(--gold2)">R$ 14,29</span></div>
+    <div data-in="pop" data-at="@dezp" data-dur=".35" style="margin-top:12px"><span class="chip" style="font-size:32px">+10% sobre R$ 13,64</span></div>
+  </div>
+</div>
+
+<!-- 4. ONDE PESA -->
+<div class="scene" id="pesa">
+  <div class="hud" data-in="fade-up" data-at="@presta+0.1" data-dur=".35" data-out="@ipea-0.1">
+    <div class="say">o peso <span class="gold">não é<br>igual</span> pra todos</div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@ipea+0.1" data-dur=".35" data-out="@gente-0.1">
+    <div class="lbl">Ipea · semana de 40 horas</div>
+    <div class="say" style="margin-top:16px;font-size:64px">quanto sobe cada<br><span class="gold">R$ 100 de custo</span></div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@gente+0.1" data-dur=".35">
+    <div class="say">quanto do custo<br>é <span class="gold">gente?</span></div>
+  </div>
+</div>
+
+<!-- 5. PATRIMÔNIO -->
+<div class="scene" id="patri">
+  <div class="hud" data-in="fade-up" data-at="@ou+0.15" data-dur=".35" data-out="@margem-0.2">
+    <div class="say">seu patrimônio<br>é a sua <span class="gold">empresa</span>?</div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@margem" data-dur=".35">
+    <div class="say">a conta passa<br>pela <span class="gold">margem</span></div>
+  </div>
+</div>
+
+<!-- 6. CTA -->
+<div class="scene" id="cta">
+  <div class="hud" style="text-align:center;top:300px">
+    <div class="lbl" style="color:var(--gold)" data-in="fade-up" data-at="@cta" data-dur=".35">No seu negócio</div>
+    <div class="say" style="margin-top:22px;font-size:76px" data-in="fade-up" data-at="@cta+0.3" data-dur=".4">a folha pesa</div>
+  </div>
+  <div class="abs" style="left:0;right:0;top:560px;display:flex;justify-content:center;gap:40px">
+    <div class="btn card" data-in="pop" data-at="@muito-0.1" data-dur=".4"><span class="gold">muito</span></div>
+    <div class="btn card" data-in="pop" data-at="@pouco+0.15" data-dur=".4"><span style="color:#f1e8d8">pouco</span></div>
+  </div>
+  <div class="abs" style="left:0;right:0;top:765px;text-align:center" data-in="pop" data-at="@pouco+0.5" data-dur=".45"><span class="chip" style="font-size:36px;padding:14px 36px">Comenta aí ↓</span></div>
+  <div class="abs" style="left:80px;right:80px;top:900px;text-align:center" data-in="fade-up" data-at="@cta+0.5" data-dur=".5">
+    <div class="serif" style="font-size:50px">Tiago Acordi <span class="gold" style="font-size:36px;margin-left:14px">@tiagoassessorxp</span></div>
+    <div class="tagp" style="font-size:25px;letter-spacing:.14em;margin-top:10px;color:#a9a39a">Assessor Alta Renda da XP Investimentos</div>
+    <div style="font-size:29px;line-height:1.42;margin-top:24px;color:#cfc6b6">Conteúdo informativo. Não é recomendação de investimento.</div>
+    <div style="font-size:26px;line-height:1.42;margin-top:12px;color:#a9a39a">Exemplo: salário de R$ 3.000, jornada de 44h para 42h e 40h.<br>Fontes: Decreto 13.173/2026 (Casa Civil), Ministério do<br>Trabalho e Emprego e Ipea (custo operacional, fev/2026).</div>
+  </div>
+</div>
+
+</div>
+<script>
+(function () {
+  const lin = (t, t0, d) => Math.max(0, Math.min(1, (t - t0) / d));
+  const $ = id => document.getElementById(id);
+  const mix = (a, b, k) => a + (b - a) * k;
+  const NS = 'http://www.w3.org/2000/svg';
+  const out3 = k => 1 - Math.pow(1 - k, 3);
+  const rgb = (a, b, k) => `rgb(${a.map((v, i) => Math.round(mix(v, b[i], k))).join(',')})`;
+  const OURO = [201, 164, 92], CLARO = [230, 200, 138], AZUL = [138, 155, 176], CINZA = [92, 87, 78];
+  const T = [];
+  // a ordem de desenho deixa o quadradinho-herói por cima
+  const HC = 10, HR = 5;
+  for (let c = 0; c < 22; c++) for (let r = 0; r < 10; r++) {
+    const e = document.createElementNS(NS, 'rect'); T.push({ e, c, r, hero: c === HC && r === HR });
+  }
+  T.filter(o => !o.hero).concat(T.filter(o => o.hero)).forEach(o => $('tiles').appendChild(o.e));
+  const semente = (c, r) => { const x = Math.sin(c * 127.1 + r * 311.7) * 43758.5453; return x - Math.floor(x); };
+  // quadradinhos que entram por cima das empresas
+  const X = [];
+  const novo = (g, i, w) => { const e = document.createElementNS(NS, 'rect'); e.setAttribute('rx', 5); e.setAttribute('fill', '#e6c88a'); $('extras').appendChild(e); X.push({ e, g, i, w }); };
+  novo('A', 0, 0.7);
+  for (let i = 0; i < 7; i++) novo('B', i, i < 6 ? 1 : 0.6);
+  const S = 38, AX = 20, BX = 520, GY = 160;      // grades das duas empresas
+  const S5 = 44, CX = 240, CY = 90;               // a sua empresa
+  const fmt = v => v.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  window.onSeek = function (t) {
+    const mOut = lin(t, cue('cta') - 0.35, 0.3);
+    $('mundo').style.opacity = 1 - mOut;
+    $('mundo').style.transformOrigin = '50% 45%';
+    $('mundo').style.transform = `scale(${(1.006 + 0.008 * Math.sin(t * 0.5)).toFixed(4)})`;
+    const tZ = cue('caixa') - 0.35;                // a hora grande vira a caixa inteira
+    const kZ = ease(lin(t, tZ, 1.0));
+    const k1 = ease(lin(t, cue('fica') - 0.05, 0.8));            // 22 → 21 colunas
+    const tS2 = cue('dez27') + 1.5;
+    const k2 = ease(lin(t, tS2 + 0.5, 0.8));                     // 21 → 20
+    const tE = cue('presta') + 1.0;
+    const tP = cue('ou') + 0.05;
+    const cols = 22 - k1 - k2, w = 880 / cols;
+    // relógio dentro do quadradinho grande
+    $('relogio').setAttribute('opacity', 1 - lin(t, tZ, 0.3));
+    $('pm').setAttribute('transform', `rotate(${(t * 70).toFixed(1)} 460 290)`);
+    $('ph').setAttribute('transform', `rotate(${(t * 12).toFixed(1)} 460 290)`);
+    $('rHora').setAttribute('opacity', 1 - lin(t, tZ - 0.1, 0.25));
+    // pulso do valor no gancho
+    const pulso = 1 + 0.1 * ease(lin(t, cue('cinco') - 0.1, 0.5));
+    T.forEach(o => {
+      const { e, c, r, hero } = o;
+      let x = 20 + c * w, y = 90 + r * 40, ww = w - 5, hh = 35, op = 1, rot = 0, cor = rgb(OURO, OURO, 0);
+      const at = semente(c, r);
+      if (kZ < 1) {
+        if (hero) { const L = 360 * pulso; x = mix(460 - L / 2, x, kZ); y = mix(290 - L / 2, y, kZ); ww = mix(L, ww, kZ); hh = mix(L, hh, kZ); }
+      }
+      if (!hero) {                                  // os outros entram em onda quando a voz diz "cada quadradinho"
+        const d = Math.hypot(c - HC, r - HR) / 12;
+        const ka = out3(lin(t, cue('quad') + 0.2 + d * 1.3, 0.35));
+        op = ka; const s = 0.4 + 0.6 * ka; x += ww * (1 - s) / 2; y += hh * (1 - s) / 2; ww *= s; hh *= s;
+      }
+      // saída das colunas 21 (agora) e 20 (2027)
+      const sai = c === 21 ? cue('saem') + 0.1 : c === 20 ? tS2 : null;
+      if (sai !== null) {
+        const az = lin(t, sai - 0.25, 0.25); cor = rgb(OURO, AZUL, az);
+        const q = lin(t, sai + 0.1 + (9 - r) * 0.035, 0.6);
+        y += 320 * q * q; x += 40 * q; rot = 50 * q * (at - 0.5); op *= 1 - lin(q, 0.45, 0.55);
+      }
+      // herói destacado quando a fala é da hora
+      if (hero) {
+        const h = lin(t, cue('hora'), 0.3) * (1 - lin(t, cue('presta') - 0.1, 0.4));
+        let p = 1 + 0.75 * ease(lin(t, cue('hora'), 0.5)) * (1 - ease(lin(t, cue('presta') - 0.1, 0.5)));
+        p += 0.55 * (ease(lin(t, cue('quinze') + 0.1, 0.4)) - ease(lin(t, cue('presta') - 0.1, 0.5))) + 0.35 * (ease(lin(t, cue('dezp') + 0.2, 0.5)) - ease(lin(t, cue('presta') - 0.1, 0.5)));
+        x -= ww * (p - 1) / 2; y -= hh * (p - 1) / 2; ww *= p; hh *= p;
+        cor = rgb(OURO, [246, 238, 223], h);
+      } else cor = cor === rgb(OURO, OURO, 0) ? rgb(OURO, [128, 106, 64], lin(t, cue('hora'), 0.3) * (1 - lin(t, cue('presta') - 0.1, 0.4))) : cor;
+      // duas empresas de 100
+      const q4 = ease(lin(t, tE + at * 0.25 + c * 0.012, 0.8));
+      if (q4 > 0 && c < 20) {
+        const A = c < 10, gx = (A ? AX : BX) + (c % 10) * S, gy = GY + r * S;
+        x = mix(x, gx, q4); y = mix(y, gy, q4) - 40 * Math.sin(Math.PI * q4) * (at - 0.3); ww = mix(ww, S - 5, q4); hh = mix(hh, S - 5, q4);
+        cor = rgb(OURO, CINZA, q4);
+        // onda que percorre a empresa de que a voz está falando (os 100 reais de custo)
+        const t0 = (A ? cue('ipea') + 0.3 : cue('vigi')) + ((9 - r) + (c % 10)) * (A ? 0.11 : 0.05);
+        const on = lin(t, t0, 0.35) * (1 - lin(t, t0 + 0.45, 0.6));
+        if (on > 0) cor = rgb(CINZA, [190, 178, 154], on);
+        // "quanto do custo é gente": parte da grade acende (mão de obra), ilustrativo
+        const gente = A ? r >= 9 : r >= 3;
+        const kg = lin(t, cue('gente') + 0.3 + (9 - r) * 0.07, 0.3) * (1 - lin(t, tP, 0.4));
+        if (gente) cor = rgb(CINZA, AZUL, kg);
+        // a empresa da esquerda vira a sua empresa
+        const q5 = ease(lin(t, tP + at * 0.15, 0.8));
+        if (A) {
+          x = mix(x, CX + c * S5, q5); y = mix(y, CY + r * S5, q5); ww = mix(ww, S5 - 5, q5); hh = mix(hh, S5 - 5, q5);
+          if (q5 > 0) {
+            if (r < 2) {
+              const come = r === 1 && c < 5 ? lin(t, cue('margem') + 0.35 + c * 0.16, 0.35) : 0;
+              cor = rgb(CINZA, CLARO, q5); if (come > 0) cor = rgb(CLARO, AZUL, come);
+            }
+          }
+        } else { op *= 1 - lin(q5, 0.1, 0.5); x += 120 * q5; }
+      }
+      e.setAttribute('x', x.toFixed(2)); e.setAttribute('y', y.toFixed(2));
+      e.setAttribute('width', Math.max(0, ww).toFixed(2)); e.setAttribute('height', Math.max(0, hh).toFixed(2));
+      e.setAttribute('rx', Math.min(26, ww * 0.12 + 1).toFixed(1));
+      e.setAttribute('fill', cor); e.setAttribute('opacity', op.toFixed(3));
+      e.setAttribute('transform', rot ? `rotate(${rot.toFixed(1)} ${(x + ww / 2).toFixed(1)} ${(y + hh / 2).toFixed(1)})` : '');
+    });
+    // caixa fixa e contador
+    $('caixa').setAttribute('opacity', (lin(t, tZ + 0.35, 0.45) * (1 - lin(t, tE - 0.1, 0.3))).toFixed(3));
+    const brilho = lin(t, cue('fica') + 0.3, 0.3) * (1 - lin(t, cue('hora') - 0.2, 0.4));
+    $('cxR').setAttribute('stroke-width', 4 + 5 * brilho);
+    $('cont').setAttribute('opacity', (lin(t, cue('duz') - 0.1, 0.3) * (1 - lin(t, tE - 0.1, 0.3))).toFixed(3));
+    const n = t < cue('saem') + 0.2 ? 220 : t < tS2 ? Math.max(210, 220 - Math.floor((t - cue('saem') - 0.2) / 0.06)) : Math.max(200, 210 - Math.floor((t - tS2) / 0.06));
+    $('contN').textContent = n + ' horas';
+    $('contS').textContent = t < cue('saem') + 0.2 ? 'na conta do mês · semana de 44h' : t < tS2 ? 'na conta do mês · semana de 42h' : 'na conta do mês · semana de 40h';
+    // empresas
+    $('emp').setAttribute('opacity', (lin(t, cue('ipea') - 0.3, 0.4) * (1 - lin(t, tP - 0.1, 0.3))).toFixed(3));
+    $('empB').setAttribute('opacity', 0.35 + 0.65 * lin(t, cue('vigi') - 0.1, 0.3));
+    $('ilu').setAttribute('opacity', lin(t, cue('gente') + 0.3, 0.3));
+    $('vA').setAttribute('opacity', lin(t, cue('menos'), 0.3));
+    $('vB').setAttribute('opacity', lin(t, cue('seis') - 0.1, 0.25));
+    $('vB').textContent = '+' + fmt(6.6 * out3(lin(t, cue('seis'), 1.0))) + '%';
+    X.forEach(o => {
+      const t0 = o.g === 'A' ? cue('menos') : cue('seis') + o.i * 0.12;
+      const k = out3(lin(t, t0, 0.4));
+      const x = (o.g === 'A' ? AX : BX) + o.i * S, y = GY - S - 30 * (1 - k);
+      o.e.setAttribute('x', x); o.e.setAttribute('y', y.toFixed(1)); o.e.setAttribute('width', S * o.w - 5); o.e.setAttribute('height', S - 5);
+      o.e.setAttribute('opacity', (k * (1 - lin(t, tP - 0.1, 0.25))).toFixed(3));
+    });
+    // a sua empresa
+    $('sua').setAttribute('opacity', lin(t, tP + 0.7, 0.4).toFixed(3));
+    $('folha').setAttribute('opacity', lin(t, cue('margem') + 0.2, 0.3).toFixed(3));
+  };
+})();
+</script>
+</body></html>

@@ -1,0 +1,222 @@
+{
+ "titulo": "A hora de trabalho ficou mais cara. E o salário não mudou",
+ "kicker": "Entenda em 1 minuto",
+ "formato": "metafora-unica",
+ "conceito": "Uma caixa de tamanho fixo é o salário de R$ 3.000; cada quadradinho é uma hora. A caixa não muda: saem 10 quadradinhos (220 para 210, depois 200) e os que ficam se alargam, porque cada hora passa a valer mais. Os 200 que sobram se dividem em duas empresas de 100 (cada quadradinho vira R$ 1 de cada R$ 100 de custo) e mostram onde a regra pesa pouco e onde pesa muito.",
+ "voz": {
+  "motor": "kokoro",
+  "nome": "pm_alex",
+  "velocidade": 1.06
+ },
+ "fontes": [
+  "Divisor 210 para 42 h (desde 16/12/2026) e 200 para 40 h (16/12/2027), Decreto 13.173/2026 — Casa Civil, 19/11/2026: https://www.gov.br/casacivil/pt-br/assuntos/noticias/2026/novembro/decreto-regulamenta-novas-regras-sobre-jornada-de-trabalho-e-descanso-semanal-remunerado ; Felsberg: https://www.felsberg.com.br/decreto-13173-2026-reducao-jornada-trabalho/",
+  "Exemplo oficial: salário de R$ 3 mil, hora de R$ 13,64 para R$ 14,29 (dez/2026) e R$ 15,00 (dez/2027); divisor 220 na jornada de 44 h — Ministério do Trabalho e Emprego: https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/novembro/governo-do-brasil-regulamenta-jornada-de-trabalho-na-escala-5x2",
+  "Valor da hora sobe cerca de 4,8% agora e chega a 10% no fim de 2027; hora extra mínima de R$ 20,45 para R$ 21,43 (salário de R$ 3 mil) — Gazeta do Povo, 16/12/2026: https://www.gazetadopovo.com.br/economia/supremo-valida-reducao-da-carga-horaria-para-trabalhadores-brasileiros/ ; Mix Vale, 15/12/2026: https://www.mixvale.com.br/2026/12/15/calculo-da-hora-extra-muda-com-jornada-de-42-horas-e-divisor-210-a-partir-de-16-de-dezembro/",
+  "STF rejeita o adiamento por 8 a 2 em 15/12/2026; até 8h24 por dia em 5 dias sem hora extra; micro e pequenas seguem a regra geral até lei específica — O Tempo: https://www.otempo.com.br/politica/judiciario/2026/12/15/stf-rejeita-adiar-fim-da-escala-6x1-por-8-a-2-e-jornada-de-42-horas-comeca-nesta-quarta ; Metrópoles via Blog do GBU: https://www.blogdogbu.com.br/2026/12/stf-conclui-julgamento-e-por-maioria.html",
+  "Jornada de 40 h: impacto inferior a 1% do custo operacional total em indústria e comércio; 6,6% em vigilância, segurança e investigação; diferença vem do peso do trabalho no custo de cada setor — Ipea, 10/02/2026 (fonte primária): https://www.ipea.gov.br/portal/categorias/45-todas-as-noticias/noticias/16263-reducao-da-jornada-de-trabalho-teria-custo-similar-ao-de-reajustes-historicos-do-salario-minimo"
+ ],
+ "cenas": [
+  {
+   "id": "gancho",
+   "falas": [
+    {
+     "fala": "{desde} Desde dezesseis de dezembro, a hora de trabalho {cinco} ficou quase cinco por cento mais cara.",
+     "legenda": "Desde 16 de dezembro, a hora de trabalho ficou quase 5% mais cara."
+    },
+    {
+     "fala": "{salario} E o salário não mudou.",
+     "legenda": "E o salário não mudou."
+    }
+   ]
+  },
+  {
+   "id": "conta",
+   "falas": [
+    {
+     "fala": "{caixa} Essa caixa é um salário de três mil reais.",
+     "legenda": "Essa caixa é um salário de R$ 3.000."
+    },
+    {
+     "fala": "{quad} Cada quadradinho é uma hora. {duz} São duzentas e vinte na conta do mês.",
+     "legenda": "Cada quadradinho é uma hora. São 220 na conta do mês."
+    },
+    {
+     "fala": "{semana} A semana caiu de quarenta e quatro pra quarenta e duas horas.",
+     "legenda": "A semana caiu de 44 pra 42 horas."
+    },
+    {
+     "fala": "{saem} Saem dez quadradinhos. {fica} Mas a caixa continua do mesmo tamanho.",
+     "legenda": "Saem 10 quadradinhos. Mas a caixa continua do mesmo tamanho."
+    },
+    {
+     "fala": "{hora} A hora valia treze reais e sessenta e quatro. {vale} Agora vale catorze e vinte e nove.",
+     "legenda": "A hora valia R$ 13,64. Agora vale R$ 14,29."
+    }
+   ]
+  },
+  {
+   "id": "outra",
+   "falas": [
+    {
+     "fala": "{tem} E tem outra etapa. {dez27} Em dezembro de dois mil e vinte e sete, saem mais dez.",
+     "legenda": "E tem outra etapa. Em dezembro de 2027, saem mais 10."
+    },
+    {
+     "fala": "{quinze} A mesma hora vai a quinze reais. {dezp} Dez por cento acima de antes.",
+     "legenda": "A mesma hora vai a R$ 15: 10% acima de antes."
+    }
+   ]
+  },
+  {
+   "id": "pesa",
+   "falas": [
+    {
+     "fala": "{presta} Presta atenção: isso não pesa igual pra todo mundo.",
+     "legenda": "Presta atenção: isso não pesa igual pra todo mundo."
+    },
+    {
+     "fala": "{ipea} Nas contas do Ipéa, indústria e comércio sentem {menos} menos de um por cento do custo total.",
+     "legenda": "Nas contas do Ipea, indústria e comércio sentem menos de 1% do custo total."
+    },
+    {
+     "fala": "{vigi} Na vigilância, {seis} seis vírgula seis por cento.",
+     "legenda": "Na vigilância, 6,6%."
+    },
+    {
+     "fala": "{gente} O que muda é quanto do custo é gente.",
+     "legenda": "O que muda é quanto do custo é gente."
+    }
+   ]
+  },
+  {
+   "id": "patri",
+   "falas": [
+    {
+     "fala": "{ou} Ou seja: se o seu patrimônio é a sua empresa,",
+     "legenda": "Ou seja: se o seu patrimônio é a sua empresa,"
+    },
+    {
+     "fala": "{margem} essa conta passa pela margem.",
+     "legenda": "essa conta passa pela margem."
+    }
+   ],
+   "pausa_depois": 0.5
+  },
+  {
+   "id": "cta",
+   "falas": [
+    {
+     "fala": "{cta} No seu negócio, a folha pesa {muito} muito {pouco} ou pouco?",
+     "legenda": "No seu negócio, a folha pesa muito ou pouco?"
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "em": "@desde-0.05",
+   "tipo": "whoosh",
+   "ganho": 0.6
+  },
+  {
+   "em": "@cinco",
+   "tipo": "impacto",
+   "ganho": 0.6
+  },
+  {
+   "em": "@salario",
+   "tipo": "tique"
+  },
+  {
+   "em": "@caixa-0.1",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@quad+0.2",
+   "tipo": "varredura",
+   "ganho": 0.6
+  },
+  {
+   "em": "@duz+0.5",
+   "tipo": "pop"
+  },
+  {
+   "em": "@saem",
+   "tipo": "pop"
+  },
+  {
+   "em": "@fica",
+   "tipo": "whoosh",
+   "ganho": 0.6
+  },
+  {
+   "em": "@vale-0.05",
+   "tipo": "riser",
+   "ganho": 0.4
+  },
+  {
+   "em": "@vale+0.1",
+   "tipo": "impacto",
+   "ganho": 0.55
+  },
+  {
+   "em": "@tem",
+   "tipo": "tique"
+  },
+  {
+   "em": "@dez27+1.4",
+   "tipo": "pop",
+   "ganho": 0.9
+  },
+  {
+   "em": "@quinze+0.5",
+   "tipo": "impacto",
+   "ganho": 0.6
+  },
+  {
+   "em": "@presta",
+   "tipo": "bip",
+   "ganho": 0.6
+  },
+  {
+   "em": "@presta+1.0",
+   "tipo": "whoosh",
+   "ganho": 0.8
+  },
+  {
+   "em": "@menos",
+   "tipo": "pop"
+  },
+  {
+   "em": "@seis",
+   "tipo": "contagem",
+   "ganho": 0.6
+  },
+  {
+   "em": "@seis+0.9",
+   "tipo": "impacto",
+   "ganho": 0.65
+  },
+  {
+   "em": "@ou",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@margem+0.3",
+   "tipo": "varredura",
+   "ganho": 0.5
+  },
+  {
+   "em": "@cta",
+   "tipo": "whoosh",
+   "ganho": 0.7
+  },
+  {
+   "em": "@pouco+0.6",
+   "tipo": "pop"
+  }
+ ],
+ "ritmo": {
+  "final": 3.2
+ }
+}

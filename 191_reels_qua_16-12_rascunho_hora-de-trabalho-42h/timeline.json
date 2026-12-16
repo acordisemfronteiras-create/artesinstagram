@@ -1,0 +1,161 @@
+{
+ "cenas": [
+  {
+   "id": "gancho",
+   "ini": 0.0,
+   "fim": 7.152
+  },
+  {
+   "id": "conta",
+   "ini": 7.152,
+   "fim": 26.354
+  },
+  {
+   "id": "outra",
+   "ini": 26.354,
+   "fim": 34.844
+  },
+  {
+   "id": "pesa",
+   "ini": 34.844,
+   "fim": 48.24
+  },
+  {
+   "id": "patri",
+   "ini": 48.24,
+   "fim": 53.327
+  },
+  {
+   "id": "cta",
+   "ini": 53.327,
+   "fim": 59.134
+  }
+ ],
+ "legendas": [
+  {
+   "cena": "gancho",
+   "ini": 0.45,
+   "fim": 5.414,
+   "texto": "Desde 16 de dezembro, a hora de trabalho ficou quase 5% mais cara."
+  },
+  {
+   "cena": "gancho",
+   "ini": 5.574,
+   "fim": 6.977,
+   "texto": "E o salário não mudou."
+  },
+  {
+   "cena": "conta",
+   "ini": 7.327,
+   "fim": 9.916,
+   "texto": "Essa caixa é um salário de R$ 3.000."
+  },
+  {
+   "cena": "conta",
+   "ini": 10.076,
+   "fim": 14.04,
+   "texto": "Cada quadradinho é uma hora. São 220 na conta do mês."
+  },
+  {
+   "cena": "conta",
+   "ini": 14.2,
+   "fim": 17.738,
+   "texto": "A semana caiu de 44 pra 42 horas."
+  },
+  {
+   "cena": "conta",
+   "ini": 17.898,
+   "fim": 21.412,
+   "texto": "Saem 10 quadradinhos. Mas a caixa continua do mesmo tamanho."
+  },
+  {
+   "cena": "conta",
+   "ini": 21.572,
+   "fim": 26.179,
+   "texto": "A hora valia R$ 13,64. Agora vale R$ 14,29."
+  },
+  {
+   "cena": "outra",
+   "ini": 26.529,
+   "fim": 30.843,
+   "texto": "E tem outra etapa. Em dezembro de 2027, saem mais 10."
+  },
+  {
+   "cena": "outra",
+   "ini": 31.003,
+   "fim": 34.669,
+   "texto": "A mesma hora vai a R$ 15: 10% acima de antes."
+  },
+  {
+   "cena": "pesa",
+   "ini": 35.019,
+   "fim": 37.901,
+   "texto": "Presta atenção: isso não pesa igual pra todo mundo."
+  },
+  {
+   "cena": "pesa",
+   "ini": 38.061,
+   "fim": 42.97,
+   "texto": "Nas contas do Ipea, indústria e comércio sentem menos de 1% do custo total."
+  },
+  {
+   "cena": "pesa",
+   "ini": 43.13,
+   "fim": 45.708,
+   "texto": "Na vigilância, 6,6%."
+  },
+  {
+   "cena": "pesa",
+   "ini": 45.868,
+   "fim": 48.065,
+   "texto": "O que muda é quanto do custo é gente."
+  },
+  {
+   "cena": "patri",
+   "ini": 48.415,
+   "fim": 50.984,
+   "texto": "Ou seja: se o seu patrimônio é a sua empresa,"
+  },
+  {
+   "cena": "patri",
+   "ini": 51.144,
+   "fim": 53.002,
+   "texto": "essa conta passa pela margem."
+  },
+  {
+   "cena": "cta",
+   "ini": 53.502,
+   "fim": 55.934,
+   "texto": "No seu negócio, a folha pesa muito ou pouco?"
+  }
+ ],
+ "cues": {
+  "desde": 0.45,
+  "cinco": 2.79,
+  "salario": 5.574,
+  "caixa": 7.327,
+  "quad": 10.076,
+  "duz": 11.816,
+  "semana": 14.2,
+  "saem": 17.898,
+  "fica": 19.378,
+  "hora": 21.572,
+  "vale": 24.152,
+  "tem": 26.529,
+  "dez27": 27.869,
+  "quinze": 31.003,
+  "dezp": 32.143,
+  "presta": 35.019,
+  "ipea": 38.061,
+  "menos": 40.321,
+  "vigi": 43.13,
+  "seis": 43.23,
+  "gente": 45.868,
+  "ou": 48.415,
+  "margem": 51.144,
+  "cta": 53.502,
+  "muito": 55.062,
+  "pouco": 55.262
+ },
+ "duracao": 59.134
+}
