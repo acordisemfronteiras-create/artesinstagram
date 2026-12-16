@@ -1,0 +1,14 @@
+{
+ "kicker": "Agro · Safra 2027",
+ "date": "16.12.2026",
+ "tag": "",
+ "headline_html": "IBGE prevê safra <em>2%</em> menor em 2027, com menos milho.",
+ "sub": "São 348,9 milhões de toneladas de grãos, 7 milhões a menos que o recorde estimado para 2026.",
+ "cells": [
+  {"label": "Milho", "value": "138,4 mi t", "arrow": "↓", "note": "−4,8% sobre 2026"},
+  {"label": "Milho 2ª safra", "value": "108,9 mi t", "arrow": "↓", "note": "−6,0% sobre 2026"},
+  {"label": "Soja", "value": "175,0 mi t", "arrow": "→", "note": "−0,1% sobre 2026"},
+  {"label": "Trigo", "value": "+14,5%", "arrow": "↑", "note": "após safra muito baixa em 2026"}
+ ],
+ "source": "IBGE (LSPA), 15.12.2026"
+}
