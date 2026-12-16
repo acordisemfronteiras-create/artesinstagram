@@ -1,0 +1,14 @@
+{
+ "kicker": "Empresas · Tributação",
+ "date": "16.12.2026",
+ "tag": "",
+ "headline_html": "Teto do Simples pode ir a <em>R$&nbsp;7&nbsp;milhões</em>.",
+ "sub": "Câmara tenta votar nesta semana a proposta que eleva, em três anos, o limite anual de faturamento.",
+ "cells": [
+  {"label": "Limite atual", "value": "R$ 4,8 milhões", "note": "por ano, segue valendo até nova lei"},
+  {"label": "Proposta", "value": "R$ 7 milhões", "arrow": "↑", "note": "aumento gradual até 2029"},
+  {"label": "MEI em 2027", "value": "R$ 110 mil", "note": "já é lei; R$ 140 mil em 2028"},
+  {"label": "Impacto fiscal", "value": "Sem estimativa", "note": "versão anterior: cerca de R$ 50 bi/ano"}
+ ],
+ "source": "O Globo, CNN Brasil, gov.br"
+}
