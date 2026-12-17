@@ -1,0 +1,14 @@
+{
+ "kicker": "Economia · Banco Central",
+ "date": "17.12.2026",
+ "tag": "",
+ "headline_html": "BC corta pela metade a projeção do PIB de 2027: <em>0,7%</em>.",
+ "sub": "Relatório de hoje também eleva a inflação esperada e a mantém acima do teto da meta no ano que vem.",
+ "cells": [
+  {"label": "PIB 2027 · Projeção", "value": "0,7%", "arrow": "↓", "note": "era 1,4% em setembro"},
+  {"label": "PIB 2026 · Projeção", "value": "1,7%", "arrow": "↓", "note": "era 1,8% em setembro"},
+  {"label": "IPCA 2027 · Projeção", "value": "5,1%", "arrow": "↑", "note": "era 3,9%; o teto da meta é 4,5%"},
+  {"label": "IPCA 2026 · Projeção", "value": "5,5%", "arrow": "↑", "note": "era 5,2% em setembro"}
+ ],
+ "source": "BC, via Reuters, CNN e SBT News"
+}
