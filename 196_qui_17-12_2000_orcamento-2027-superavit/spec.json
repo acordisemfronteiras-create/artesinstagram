@@ -1,0 +1,30 @@
+{
+ "kicker": "Contas públicas · Orçamento",
+ "date": "17.12.2026",
+ "tag": "",
+ "headline_html": "Orçamento de 2027 prevê superávit de <em>R$&nbsp;108,5&nbsp;bi</em>.",
+ "sub": "Texto passou na comissão e vai ao plenário. Com as despesas fora da meta, o saldo cai para R$ 43,8 bi.",
+ "cells": [
+  {
+   "label": "Meta fiscal 2027",
+   "value": "R$ 73,2 bi",
+   "note": "superávit de 0,5% do PIB"
+  },
+  {
+   "label": "Fora da meta",
+   "value": "R$ 64,7 bi",
+   "note": "parte dos precatórios, defesa e saúde"
+  },
+  {
+   "label": "Emendas",
+   "value": "R$ 68,7 bi",
+   "note": "R$ 11,3 bi sob controle do Executivo"
+  },
+  {
+   "label": "Limite de gastos",
+   "value": "2,5% → 1,8%",
+   "note": "crescimento real máximo em 2027"
+  }
+ ],
+ "source": "Agência Senado, CNN Brasil, O Globo"
+}
