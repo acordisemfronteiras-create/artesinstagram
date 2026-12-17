@@ -1,0 +1,30 @@
+{
+ "kicker": "Tributos · STF",
+ "date": "17.12.2026",
+ "tag": "Urgente",
+ "headline_html": "STF julga se a CBS começa em <em>janeiro</em>.",
+ "sub": "Relator negou o adiamento pedido por confederações empresariais. O plenário virtual analisa essa decisão.",
+ "cells": [
+  {
+   "label": "Fim da sessão",
+   "value": "18/12, às 12h",
+   "note": "início previsto: hoje, às 11h"
+  },
+  {
+   "label": "CBS substitui",
+   "value": "PIS e Cofins",
+   "note": "pelo cronograma, em 1º/1/2027"
+  },
+  {
+   "label": "Alíquota da CBS",
+   "value": "10,5%",
+   "note": "referência para 2027, do Senado"
+  },
+  {
+   "label": "IBS em 2027",
+   "value": "0,1%",
+   "note": "0,05% estadual e 0,05% municipal"
+  }
+ ],
+ "source": "Conjur, InfoMoney, Senado Notícias"
+}
