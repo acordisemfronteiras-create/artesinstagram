@@ -1,0 +1,14 @@
+{
+ "kicker": "Juros no mundo · Japão",
+ "date": "18.12.2026",
+ "tag": "Urgente",
+ "headline_html": "Japão sobe os juros a <em>1,5%</em>, o maior nível desde 1995.",
+ "sub": "Terceira alta do ano. O Banco do Japão indica que pode subir mais, sem ritmo definido.",
+ "cells": [
+  {"label": "Juro no Japão", "value": "1,50%", "arrow": "↑", "note": "era 1,25%; vale a partir de 21/12"},
+  {"label": "Votação", "value": "7 a 2", "note": "dois diretores queriam manter"},
+  {"label": "Inflação núcleo", "value": "2,6%", "note": "em novembro; a meta é 2%"},
+  {"label": "BCE, na véspera", "value": "2,75%", "arrow": "↑", "note": "3ª alta do ano na zona do euro"}
+ ],
+ "source": "Reuters, AFP, Gazeta do Povo"
+}
