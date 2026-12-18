@@ -1,0 +1,29 @@
+{
+ "kicker": "Contas externas · BC",
+ "date": "18.12.2026",
+ "headline_html": "Investimento direto: <em>US$ 11,3 bi</em>.",
+ "sub": "Entrada de novembro supera com folga o déficit externo de US$ 4,4 bi e fica acima do que analistas esperavam, mostra o BC.",
+ "cells": [
+  {
+   "label": "Déficit em novembro",
+   "value": "US$ 4,4 bi",
+   "note": "nov/2025: US$ 3,4 bi"
+  },
+  {
+   "label": "Investimento em nov/25",
+   "value": "US$ 7,4 bi",
+   "note": "alta de mais de 50% em 1 ano"
+  },
+  {
+   "label": "Déficit em 12 meses",
+   "value": "2,37% do PIB",
+   "note": "era 3,31% um ano antes"
+  },
+  {
+   "label": "Investimento em 12 meses",
+   "value": "US$ 91,3 bi",
+   "note": "3,51% do PIB"
+  }
+ ],
+ "source": "BC, Agência Brasil, Metrópoles"
+}
