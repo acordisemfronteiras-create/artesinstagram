@@ -1,0 +1,179 @@
+{
+ "titulo": "1º de janeiro: a nota fiscal da sua empresa muda de cara",
+ "kicker": "A regra que mudou",
+ "formato": "G (antes e depois de uma regra) com metáfora única: a nota fiscal da empresa é o único desenho; as linhas de imposto se transformam (PIS e Cofins riscadas e fundidas na CBS, IBS em teste, IPI a zero, Imposto Seletivo só em alguns itens, ICMS e ISS ficam e depois encolhem numa régua 2029-2033); um carimbo do Supremo e a etiqueta do Simples",
+ "conceito": "A nota fiscal de dezembro tem PIS, Cofins, IPI, ICMS e ISS. Em 1º/1/2027 PIS e Cofins são extintos e viram uma linha só, a CBS, com alíquota de referência de 10,5% (Senado, 9/12/2026). O IBS estreia em teste com 0,1% (e a CBS é reduzida em 0,1 ponto em 2027 e 2028). O IPI vai a zero exceto para produtos com industrialização incentivada na Zona Franca. O Imposto Seletivo passa a valer para o que faz mal à saúde ou ao meio ambiente. ICMS e ISS ficam: transição gradual de 2029 a 2032 e extinção em 2033. Confederações empresariais pediram ao STF para adiar; o relator negou em 16/12 e o plenário formou maioria (6 a 0) para manter janeiro. Simples Nacional segue, sem obrigação de migrar. Fecho: para quem tem empresa, janeiro muda a conta do preço, do crédito e da nota.",
+ "voz": {
+  "motor": "kokoro",
+  "nome": "pm_alex",
+  "velocidade": 1.06
+ },
+ "fontes": [
+  "Agência Gov (EBC), 'Reforma tributária: entenda as regras que passam a valer a partir de 2027' (26/11/2026): extinção de PIS e Cofins em 1º/1/2027, CBS com redução de 0,1 p.p., IBS com 0,1, IPI a zero salvo produtos incentivados na Zona Franca de Manaus, Imposto Seletivo, ICMS e ISS em transição de 2029 a 2032 e extinção em 2033, Simples Nacional permanece sem obrigação de migrar, revisão anual das alíquotas: https://agenciagov.ebc.com.br/noticias/202611/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-1",
+  "Agência Senado (16/12/2024): PIS e Cofins extintos em 2027, Imposto Seletivo em 2027, IPI zerado exceto Zona Franca, ICMS e ISS extintos em 2033: https://www12.senado.leg.br/noticias/materias/2024/12/16/novos-tributos-comecam-a-ser-testados-em-2026-e-transicao-vai-ate-2033",
+  "InfoMoney/Reuters, 'Senado aprova alíquota de referência de 10,5% para a CBS em 2027' (9/12/2026), abaixo dos 11,3% do TCU: https://infomoney.com.br/politica/senado-aprova-aliquota-de-referencia-de-105-para-a-cbs-em-2027",
+  "Mattos Filho, 'Senado aprova alíquota de referência de 10,5% para a CBS em 2027' (10/12/2026): aprovada em 9/12/2026; redução de 0,1 p.p. em 2027 e 2028 pelo IBS experimental; alíquota de cada operação depende do regime do bem ou serviço: https://www.mattosfilho.com.br/unico/aliquota-cbs-2027-aprovada-senado/",
+  "Exame, 'Toffoli rejeita pedidos para adiar reforma tributária e mantém cobrança da CBS em 2027' (16-17/12/2026): quatro confederações empresariais; CBS substitui PIS e Cofins a partir de janeiro; IBS de 0,1%; CBS 10,5%: https://exame.com/brasil/toffoli-rejeita-pedidos-para-adiar-reforma-tributaria-e-mantem-cobranca-da-cbs-em-2027/",
+  "Migalhas, 'STF forma maioria para manter cobrança de IBS e CBS em 2027' (18/12/2026, 7h22): placar 6 a 0 no plenário virtual, ADIs 8.053 e 8.071, prazo de 90 dias pedido pelas confederações: https://www.migalhas.com.br/quentes/470841/stf-forma-maioria-para-manter-cobranca-de-ibs-e-cbs-em-2027",
+  "Mix Vale, 'STF mantém cobrança da CBS e do IBS a partir de janeiro de 2027' (17/12/2026): seis votos com o relator; sessão virtual de 17 a 18/12: https://www.mixvale.com.br/2026/12/17/stf-mantem-cobranca-da-cbs-e-do-ibs-a-partir-de-janeiro-de-2027/",
+  "Contábeis, 'STF mantém início da CBS e do IBS em 2027' (liminar negada em 16/12/2026): https://www.contabeis.com.br/noticias/81904/stf-mantem-inicio-da-cbs-e-do-ibs-em-2027/",
+  "Constituição, art. 153, VIII (EC 132/2023): imposto sobre bens e serviços prejudiciais à saúde ou ao meio ambiente: https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm"
+ ],
+ "cenas": [
+  {
+   "id": "nota",
+   "falas": [
+    {
+     "fala": "{nota}Essa é a nota fiscal da sua empresa {dezembro}em dezembro.",
+     "legenda": "Essa é a nota fiscal da sua empresa em dezembro."
+    },
+    {
+     "fala": "{janeiro}No dia primeiro de janeiro, {cara}ela muda de cara.",
+     "legenda": "No dia 1º de janeiro, ela muda de cara."
+    },
+    {
+     "fala": "{atencao}Presta atenção {pis}nessas duas linhas: pis e cofins. {risca}Elas deixam de existir.",
+     "legenda": "Presta atenção nessas duas linhas: PIS e Cofins. Elas deixam de existir."
+    },
+    {
+     "fala": "{cbs}No lugar, vem uma linha só: a cê-bê-ésse, {dez}com dez e meio por cento de referência.",
+     "legenda": "No lugar, vem uma linha só: a CBS, com 10,5% de referência."
+    },
+    {
+     "fala": "{ibs}Do lado, estreia o i-bê-ésse, em teste, {zero}com zero vírgula um por cento.",
+     "legenda": "Do lado, estreia o IBS, em teste, com 0,1%."
+    },
+    {
+     "fala": "{ipi}O ipê-i vai a zero {quase}na maioria dos produtos.",
+     "legenda": "O IPI vai a zero na maioria dos produtos."
+    },
+    {
+     "fala": "{seletivo}E nasce o Imposto Seletivo, {mal}para o que faz mal à saúde ou ao meio ambiente.",
+     "legenda": "E nasce o Imposto Seletivo, para o que faz mal à saúde ou ao meio ambiente."
+    },
+    {
+     "fala": "{icms}E o ICMS e o ISS? {ficam}Ficam, por enquanto.",
+     "legenda": "E o ICMS e o ISS? Ficam, por enquanto."
+    },
+    {
+     "fala": "{encolhe}Eles diminuem de dois mil e vinte e nove a dois mil e trinta e dois {somem}e somem em dois mil e trinta e três.",
+     "legenda": "Eles diminuem de 2029 a 2032 e somem em 2033."
+    },
+    {
+     "fala": "{pedido}Confederações empresariais pediram ao Supremo para adiar. {maioria}O Supremo formou maioria para manter janeiro.",
+     "legenda": "Confederações empresariais pediram ao Supremo para adiar. O Supremo formou maioria para manter janeiro."
+    },
+    {
+     "fala": "{simples}E quem está no Simples {continua}continua no Simples.",
+     "legenda": "E quem está no Simples continua no Simples."
+    },
+    {
+     "fala": "{ouseja}Ou seja: se você tem empresa, {conta}janeiro muda a conta do preço, do crédito e da nota.",
+     "legenda": "Ou seja: se você tem empresa, janeiro muda a conta do preço, do crédito e da nota."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "falas": [
+    {
+     "fala": "{cta}Me conta: a sua empresa {ja}já fez a conta da cê-bê-ésse? {comenta}Comenta sim ou não.",
+     "legenda": "Me conta: a sua empresa já fez a conta da CBS? Comenta sim ou não."
+    }
+   ]
+  }
+ ],
+ "ritmo": {
+  "final": 3.0
+ },
+ "sfx": [
+  {
+   "em": "@nota-0.6",
+   "tipo": "riser",
+   "ganho": 0.4
+  },
+  {
+   "em": "@nota",
+   "tipo": "pop",
+   "ganho": 0.7
+  },
+  {
+   "em": "@janeiro",
+   "tipo": "whoosh",
+   "ganho": 0.8
+  },
+  {
+   "em": "@atencao",
+   "tipo": "bip",
+   "ganho": 0.7
+  },
+  {
+   "em": "@risca",
+   "tipo": "whoosh",
+   "ganho": 0.7
+  },
+  {
+   "em": "@cbs",
+   "tipo": "impacto",
+   "ganho": 0.6
+  },
+  {
+   "em": "@dez",
+   "tipo": "contagem",
+   "ganho": 0.5
+  },
+  {
+   "em": "@ibs",
+   "tipo": "pop"
+  },
+  {
+   "em": "@ipi",
+   "tipo": "tique"
+  },
+  {
+   "em": "@seletivo",
+   "tipo": "pop"
+  },
+  {
+   "em": "@icms",
+   "tipo": "whoosh",
+   "ganho": 0.7
+  },
+  {
+   "em": "@encolhe",
+   "tipo": "varredura",
+   "ganho": 0.5
+  },
+  {
+   "em": "@pedido",
+   "tipo": "whoosh",
+   "ganho": 0.7
+  },
+  {
+   "em": "@maioria",
+   "tipo": "impacto",
+   "ganho": 0.6
+  },
+  {
+   "em": "@simples",
+   "tipo": "pop"
+  },
+  {
+   "em": "@ouseja",
+   "tipo": "tique"
+  },
+  {
+   "em": "@conta",
+   "tipo": "brilho",
+   "ganho": 0.6
+  },
+  {
+   "em": "@cta",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@comenta+0.6",
+   "tipo": "pop"
+  }
+ ]
+}

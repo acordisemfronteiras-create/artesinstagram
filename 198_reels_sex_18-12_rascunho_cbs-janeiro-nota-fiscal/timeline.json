@@ -1,0 +1,125 @@
+{
+ "cenas": [
+  {
+   "id": "nota",
+   "ini": 0.0,
+   "fim": 48.592
+  },
+  {
+   "id": "cta",
+   "ini": 48.592,
+   "fim": 55.524
+  }
+ ],
+ "legendas": [
+  {
+   "cena": "nota",
+   "ini": 0.45,
+   "fim": 3.114,
+   "texto": "Essa é a nota fiscal da sua empresa em dezembro."
+  },
+  {
+   "cena": "nota",
+   "ini": 3.274,
+   "fim": 5.989,
+   "texto": "No dia 1º de janeiro, ela muda de cara."
+  },
+  {
+   "cena": "nota",
+   "ini": 6.149,
+   "fim": 10.477,
+   "texto": "Presta atenção nessas duas linhas: PIS e Cofins. Elas deixam de existir."
+  },
+  {
+   "cena": "nota",
+   "ini": 10.637,
+   "fim": 15.059,
+   "texto": "No lugar, vem uma linha só: a CBS, com 10,5% de referência."
+  },
+  {
+   "cena": "nota",
+   "ini": 15.219,
+   "fim": 18.959,
+   "texto": "Do lado, estreia o IBS, em teste, com 0,1%."
+  },
+  {
+   "cena": "nota",
+   "ini": 19.119,
+   "fim": 21.546,
+   "texto": "O IPI vai a zero na maioria dos produtos."
+  },
+  {
+   "cena": "nota",
+   "ini": 21.706,
+   "fim": 25.845,
+   "texto": "E nasce o Imposto Seletivo, para o que faz mal à saúde ou ao meio ambiente."
+  },
+  {
+   "cena": "nota",
+   "ini": 26.005,
+   "fim": 28.48,
+   "texto": "E o ICMS e o ISS? Ficam, por enquanto."
+  },
+  {
+   "cena": "nota",
+   "ini": 28.64,
+   "fim": 34.429,
+   "texto": "Eles diminuem de 2029 a 2032 e somem em 2033."
+  },
+  {
+   "cena": "nota",
+   "ini": 34.589,
+   "fim": 40.692,
+   "texto": "Confederações empresariais pediram ao Supremo para adiar. O Supremo formou maioria para manter janeiro."
+  },
+  {
+   "cena": "nota",
+   "ini": 40.852,
+   "fim": 43.418,
+   "texto": "E quem está no Simples continua no Simples."
+  },
+  {
+   "cena": "nota",
+   "ini": 43.578,
+   "fim": 48.417,
+   "texto": "Ou seja: se você tem empresa, janeiro muda a conta do preço, do crédito e da nota."
+  },
+  {
+   "cena": "cta",
+   "ini": 48.767,
+   "fim": 52.524,
+   "texto": "Me conta: a sua empresa já fez a conta da CBS? Comenta sim ou não."
+  }
+ ],
+ "cues": {
+  "nota": 0.45,
+  "dezembro": 2.37,
+  "janeiro": 3.274,
+  "cara": 5.074,
+  "atencao": 6.149,
+  "pis": 6.849,
+  "risca": 9.069,
+  "cbs": 10.637,
+  "dez": 12.617,
+  "ibs": 15.219,
+  "zero": 16.559,
+  "ipi": 19.119,
+  "quase": 20.119,
+  "seletivo": 21.706,
+  "mal": 23.166,
+  "icms": 26.005,
+  "ficam": 26.985,
+  "encolhe": 28.64,
+  "somem": 31.62,
+  "pedido": 34.589,
+  "maioria": 38.189,
+  "simples": 40.852,
+  "continua": 42.032,
+  "ouseja": 43.578,
+  "conta": 45.658,
+  "cta": 48.767,
+  "ja": 49.767,
+  "comenta": 51.467
+ },
+ "duracao": 55.524
+}
