@@ -1,0 +1,32 @@
+{
+ "kicker": "Câmbio · Fechamento da semana",
+ "date": "18.12.2026",
+ "headline_html": "Dólar cai <em>1,6%</em> na semana e fecha a R$ 5,66.",
+ "sub": "O real ganhou força mesmo com o dólar em alta lá fora. Em 2026, a moeda americana ainda sobe 3,1%.",
+ "cells": [
+  {
+   "label": "Dólar hoje",
+   "value": "R$ 5,659",
+   "arrow": "↓",
+   "note": "−0,31% nesta sexta-feira"
+  },
+  {
+   "label": "Na semana",
+   "value": "−1,58%",
+   "arrow": "↓",
+   "note": "fechou a sexta (11) perto de R$ 5,75"
+  },
+  {
+   "label": "Ibovespa",
+   "value": "165.061 pts",
+   "note": "+0,02% no dia; −0,07% na semana"
+  },
+  {
+   "label": "Petróleo Brent",
+   "value": "US$ 90",
+   "arrow": "↑",
+   "note": "alta de cerca de 6% na semana"
+  }
+ ],
+ "source": "Agência Brasil, Forbes Brasil, SpaceMoney"
+}
