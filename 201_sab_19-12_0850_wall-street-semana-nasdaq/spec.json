@@ -1,0 +1,13 @@
+{
+ "kicker": "Bolsas lá fora · Wall Street",
+ "date": "19.12.2026",
+ "headline_html": "Nasdaq sobe <em>5,5%</em> na semana e Wall Street vira o jogo.",
+ "sub": "O S&P 500 teve a melhor sequência de três dias desde abril de 2025, com a volta das ações de tecnologia.",
+ "cells": [
+  {"label": "Nasdaq", "value": "24.888 pts", "arrow": "↑", "note": "+1,91% na sexta; +5,51% na semana"},
+  {"label": "S&P 500", "value": "7.301 pts", "arrow": "↑", "note": "+1,46% na sexta; +3,33% na semana"},
+  {"label": "Dow Jones", "value": "49.575 pts", "arrow": "↑", "note": "+1,23% na sexta; +1,19% na semana"},
+  {"label": "Treasury 10 anos", "value": "4,98%", "note": "juro do título americano"}
+ ],
+ "source": "AP, Agora SP, El Tiempo Latino"
+}
