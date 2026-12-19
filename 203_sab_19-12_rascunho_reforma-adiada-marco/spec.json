@@ -1,0 +1,31 @@
+{
+ "kicker": "Reforma tributária · CBS e IBS",
+ "date": "19.12.2026",
+ "tag": "Urgente",
+ "headline_html": "Governo propõe adiar CBS e IBS para <em>1º&nbsp;de&nbsp;março</em>.",
+ "sub": "Acordo vai ao STF e só vale se for homologado. Até lá, segue o calendário de 1º de janeiro.",
+ "cells": [
+  {
+   "label": "Nova data proposta",
+   "value": "01.03.2027",
+   "note": "cobrança de CBS, IBS e Imposto Seletivo"
+  },
+  {
+   "label": "Data em vigor",
+   "value": "01.01.2027",
+   "note": "vale até a decisão do STF"
+  },
+  {
+   "label": "Até 28 de fevereiro",
+   "value": "PIS e Cofins",
+   "note": "seguem em vigor, com IPI e IOF-Seguros"
+  },
+  {
+   "label": "Período de testes",
+   "value": "+2 meses",
+   "arrow": "→",
+   "note": "prorrogado até 1º de março"
+  }
+ ],
+ "source": "Fazenda, AGU e CG-IBS (nota); O Globo; Gazeta do Povo"
+}
