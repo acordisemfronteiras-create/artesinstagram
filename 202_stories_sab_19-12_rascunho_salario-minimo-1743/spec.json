@@ -1,0 +1,13 @@
+{
+ "kicker": "Renda · Governo",
+ "date": "19.12.2026",
+ "headline_html": "Salário mínimo vai a <em>R$ 1.743</em>.",
+ "sub": "Planejamento confirma alta de R$ 122 a partir de 1º de janeiro. Decreto deve sair nos próximos dias.",
+ "cells": [
+  {"label": "Piso atual", "value": "R$ 1.621", "note": "alta de 7,5% em 2027"},
+  {"label": "INPC 12 meses", "value": "4,89%", "note": "inflação até novembro"},
+  {"label": "Ganho real", "value": "2,5%", "note": "PIB de 2025, teto da regra"},
+  {"label": "Previsto em agosto", "value": "R$ 1.741", "note": "projeto do Orçamento"}
+ ],
+ "source": "Planejamento, CNN Brasil, NSC Total"
+}
