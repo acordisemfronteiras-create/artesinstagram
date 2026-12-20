@@ -1,0 +1,14 @@
+{
+ "kicker": "Tributos · Prazo",
+ "date": "20.12.2026",
+ "tag": "Urgente",
+ "headline_html": "Prazo do Simples acaba <em>hoje</em>.",
+ "sub": "Empresas podem cancelar a adesão para 2027 ou a opção pelo IBS e pela CBS fora do DAS no 1º semestre. Cancelamento é irretratável.",
+ "cells": [
+  {"label": "Regime regular", "value": "1,09 mi", "note": "pedidos de IBS e CBS fora do DAS"},
+  {"label": "Simples 2027", "value": "657 mil", "note": "pedidos de adesão"},
+  {"label": "Janela aberta", "value": "3.11 a 20.12", "note": "Portal do Simples ou gov.br"},
+  {"label": "Quem mantém", "value": "Nada a fazer", "note": "escolhas seguem valendo"}
+ ],
+ "source": "Receita Federal, Fenacon, SBT News, IstoÉ"
+}
