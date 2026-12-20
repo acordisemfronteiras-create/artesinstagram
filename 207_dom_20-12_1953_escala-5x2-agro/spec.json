@@ -1,0 +1,13 @@
+{
+ "kicker": "Agro · Trabalho",
+ "date": "20.12.2026",
+ "headline_html": "Escala 5x2 exigiria <em>313,5 mil</em> contratações no agro.",
+ "sub": "Estudo da FGV Agro estima alta de 6,2% no custo da folha com a jornada de 40 horas.",
+ "cells": [
+  {"label": "Novas vagas", "value": "313,5 mil", "note": "em tempo integral"},
+  {"label": "Custo da folha", "value": "+6,2%", "arrow": "↑", "note": "no agro como um todo"},
+  {"label": "Suínos", "value": "+8,5%", "arrow": "↑", "note": "no custo da hora trabalhada"},
+  {"label": "Frigoríficos", "value": "40,9 mil", "note": "vagas no abate e produtos de carne"}
+ ],
+ "source": "FGV Agro, via G1 e SpaceMoney"
+}
