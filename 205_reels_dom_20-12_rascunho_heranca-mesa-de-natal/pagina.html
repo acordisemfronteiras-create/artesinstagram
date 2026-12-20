@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_kit_reels/base.css">
+<script src="../_kit_reels/base.js"></script>
+<style>
+/* Formato C — herança: o que a lei já decide pela sua família.
+   Conceito: um fio visual só. A mesa de Natal vista de cima, com a travessa (o patrimônio) no centro e seis pratos (a família).
+   Ponto 1: a travessa se parte ao meio (legítima × parte livre) e acendem os pratos dos herdeiros necessários.
+   Ponto 2: um arco liga o cônjuge aos filhos (herda junto?) e muda com o regime de bens.
+   Ponto 3: uma fatia de até 7% sai da travessa para o imposto; a travessa cresce (valor de mercado).
+   Ponto 4: o prato do cônjuge se afasta, tracejado (proposta), e o carimbo "ainda não é lei". */
+.claro-bg{position:absolute;inset:0;background:radial-gradient(ellipse 900px 800px at 50% 35%,#f6f1e6 0%,#ebe3d3 70%,#e2d8c5 100%)}
+.cin{top:330px;font-size:66px}
+.ctr{position:absolute;left:60px;right:60px;text-align:center}
+.etq{position:absolute;left:80px;top:240px;display:flex;align-items:baseline;gap:20px}
+.etq b{font-family:"Fraunces",serif;font-weight:500;font-size:58px;color:var(--gold);line-height:1}
+.etq span{font-size:25px;letter-spacing:.28em;text-transform:uppercase;color:#8f8a82;font-weight:600}
+.claro .etq b{color:#a47c2f}.claro .etq span{color:#6d665b}
+.pill{display:inline-block;border-radius:999px;padding:11px 26px;font-size:30px;font-weight:600;white-space:nowrap}
+.pill.g{background:rgba(201,164,92,.16);color:#e6c88a;border:1.5px solid rgba(201,164,92,.6)}
+.pill.c{background:#f3ecdf;color:#8f6a1f;border:1.5px solid #c9bfa9}
+.pill.r{background:rgba(192,83,63,.16);color:#e59a86;border:1.5px solid rgba(192,83,63,.6)}
+.pill.cr{background:#f6e3dc;color:#a8402e;border:1.5px solid #d9a497}
+.stamp{z-index:4;position:absolute;border:6px solid #c0533f;color:#e59a86;border-radius:16px;padding:10px 30px;font-family:"Fraunces",serif;font-size:58px;background:rgba(14,13,11,.94);white-space:nowrap}
+#mesa{z-index:2;position:absolute;left:0;top:0;width:1080px;height:1920px;pointer-events:none}
+/* barra de status */
+#status{position:absolute;left:150px;right:150px;top:1222px;height:92px;border-radius:999px;background:rgba(16,15,13,.94);border:1.5px solid #3a3328;box-shadow:0 20px 60px rgba(0,0,0,.45);opacity:0}
+#glow{position:absolute;left:250px;right:250px;top:1175px;height:190px;border-radius:50%;filter:blur(60px);opacity:0}
+.st{position:absolute;inset:0;display:flex;align-items:center;gap:22px;padding:0 34px 0 16px;opacity:0}
+.st .ic{width:60px;height:60px;border-radius:50%;background:#1d1a14;border:1.5px solid var(--gold);display:flex;align-items:center;justify-content:center;flex:none;font-family:Fraunces,serif;font-size:32px;color:var(--gold)}
+.st .tx{font-size:28px;color:#efe6d6;font-weight:500;flex:1;white-space:nowrap}
+.st .tx i{font-style:normal;color:#8f8a82}
+.st .dots{display:flex;gap:10px}
+.st .dots s{width:13px;height:13px;border-radius:50%;background:#3a352c;display:block}
+.st .dots s.on{background:var(--gold)}
+#p2,#p4,#virada{z-index:3}
+.fim{position:absolute;left:90px;right:90px;top:640px;text-align:center}
+.fim .nm{font-family:"Fraunces",serif;font-size:66px;color:#f1e8d8}
+.fim .rl{font-size:24px;letter-spacing:.26em;color:#8f8a82;text-transform:uppercase;margin-top:10px}
+.fim .hd{font-family:"Fraunces",serif;font-size:46px;color:var(--gold);margin-top:22px}
+.fim .bio{font-size:30px;color:#cfc6b6;margin-top:16px}
+.fim .disc{font-size:23px;color:#8f8a82;margin-top:34px;line-height:1.45}
+</style></head>
+<body><div id="stage">
+
+<!-- ABERTURA (escuro) -->
+<div class="scene" id="abre">
+  <div class="cin" data-cin="L1" data-cin-hold="auto">Nesta semana, a família inteira senta na mesma <em>mesa.</em></div>
+  <div class="cin" data-cin="L2" data-cin-hold="auto">E a lei já decidiu muito sobre o <em>patrimônio</em> dela.</div>
+  <div class="cin" data-cin="L3" data-cin-hold="0.3">São <em>4 pontos.</em> Presta atenção.</div>
+</div>
+
+<!-- PONTO 1: METADE JÁ TEM DONO (claro) -->
+<div class="scene claro" id="p1">
+  <div class="claro-bg" data-in="fade" data-at="0" data-dur=".12"></div>
+  <div class="etq" data-in="left" data-at="@e1" data-dur=".4"><b>1</b><span>Metade já tem dono</span></div>
+  <div class="cin claro" data-cin="L1" data-cin-hold="auto">Ponto 1: <em>metade</em> já tem dono.</div>
+  <div class="cin claro" data-cin="L2" data-cin-hold="auto">Hoje, metade da herança é dos <em>herdeiros necessários:</em></div>
+  <div class="cin claro" data-cin="L3" data-cin-hold="auto"><em>filhos, pais</em> e o <em>cônjuge.</em></div>
+  <div class="cin claro" data-cin="L4" data-cin-hold="0.3">Nem o <em>testamento</em> tira essa metade.</div>
+</div>
+
+<!-- PONTO 2: REGIME DE BENS (escuro) -->
+<div class="scene" id="p2">
+  <div class="etq" data-in="left" data-at="@e2" data-dur=".4"><b>2</b><span>Regime de bens</span></div>
+  <div class="ctr" style="top:560px" data-in="pop" data-at="@universal+0.2" data-dur=".35" data-out="@parcial-0.3"><span class="pill r">comunhão universal: não herda junto</span></div>
+  <div class="ctr" style="top:560px" data-in="pop" data-at="@parcial+0.1" data-dur=".35"><span class="pill g">comunhão parcial: depende dos bens particulares</span></div>
+  <div class="cin" data-cin="L1" data-cin-hold="auto">Ponto 2: o <em>regime de bens.</em></div>
+  <div class="cin" data-cin="L2" data-cin-hold="auto">Ele decide se o cônjuge herda <em>junto</em> com os filhos.</div>
+  <div class="cin" data-cin="L3" data-cin-hold="auto">Na comunhão <em>universal,</em> não herda junto.</div>
+  <div class="cin" data-cin="L4" data-cin-hold="0.3">Na <em>parcial,</em> depende dos bens particulares.</div>
+</div>
+
+<!-- PONTO 3: IMPOSTO (claro) -->
+<div class="scene claro" id="p3">
+  <div class="claro-bg" data-in="fade" data-at="0" data-dur=".12"></div>
+  <div class="etq" data-in="left" data-at="@e3" data-dur=".4"><b>3</b><span>O imposto (ITCMD)</span></div>
+  <div class="cin claro" data-cin="L1" data-cin-hold="auto">Ponto 3: o <em>imposto.</em></div>
+  <div class="cin claro" data-cin="L2" data-cin-hold="auto">Em Santa Catarina, o imposto sobre herança vai até <em>7%,</em></div>
+  <div class="cin claro" data-cin="L3" data-cin-hold="0.3">calculado sobre o <em>valor de mercado.</em></div>
+</div>
+
+<!-- PONTO 4: A REGRA PODE MUDAR (escuro) -->
+<div class="scene" id="p4">
+  <div class="etq" data-in="left" data-at="@e4" data-dur=".4"><b>4</b><span>A regra pode mudar</span></div>
+  <div class="ctr" style="top:550px" data-in="fade-up" data-at="@codigo" data-dur=".4" data-out="@digital-0.35"><span class="pill g">PL 4/2025 · reforma do Código Civil</span></div>
+  <div class="abs" style="left:90px;top:550px" data-in="pop" data-at="@digital-0.05" data-dur=".35" data-out="@ouseja-0.2"><span class="pill g">herança digital</span></div>
+  <div class="abs" style="right:90px;top:550px" data-in="pop" data-at="@medida-0.05" data-dur=".35" data-out="@ouseja-0.2"><span class="pill g">regime de bens sob medida</span></div>
+  <div class="cin" data-cin="L1" data-cin-hold="auto">Ponto 4: a regra pode <em>mudar.</em></div>
+  <div class="cin" data-cin="L2" data-cin-hold="auto">O Senado discute a reforma do <em>Código Civil.</em></div>
+  <div class="cin" data-cin="L3" data-cin-hold="auto">O texto original tira o cônjuge dessa <em>lista.</em></div>
+  <div class="cin" style="font-size:58px" data-cin="L4" data-cin-hold="auto">O relatório deste mês traz <em>herança digital</em> e regime de bens <em>sob medida.</em></div>
+  <div class="cin" data-cin="L5" data-cin-hold="0.3">Nada disso é <em>lei</em> ainda.</div>
+</div>
+
+<!-- VIRADA + PERGUNTA + CARTÃO FINAL (escuro) -->
+<div class="scene" id="virada">
+  <div class="cin" data-cin="L1" data-cin-hold="auto">Ou seja: se a família <em>não organiza,</em></div>
+  <div class="cin" data-cin="L2" data-cin-hold="auto">a lei <em>organiza</em> por ela.</div>
+  <div class="cin" data-cin="L3" data-cin-hold="auto">E na sua família, esse assunto chega à mesa de <em>Natal?</em></div>
+  <div class="cin" data-cin="L4" data-cin-out="L4+60">Responde <em>sim</em> ou <em>não.</em></div>
+  <div class="fim" data-in="fade-up" data-at="@simnao+0.9" data-dur=".5">
+    <div class="nm">Tiago Acordi</div>
+    <div class="rl">Assessor Alta Renda da XP Investimentos</div>
+    <div class="hd">@tiagoassessorxp</div>
+    <div class="bio">Fale comigo pelo link da bio</div>
+    <div class="disc">Conteúdo informativo. Não é recomendação de investimento.<br>Regras vigentes em 20/12/2026; PL 4/2025 em análise no Senado.<br>Fontes: Código Civil, arts. 1.829, 1.845 e 1.846; Lei SC 13.136/2004;<br>LC 227/2026; Agência Senado (24/11/2025 e 18/12/2026).</div>
+  </div>
+</div>
+
+<!-- A MESA: fio visual que atravessa todas as cenas -->
+<svg id="mesa" viewBox="0 0 1080 1920">
+  <defs>
+    <radialGradient id="tampo" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#2a241b"/><stop offset="1" stop-color="#15120e"/></radialGradient>
+    <radialGradient id="ouro" cx="45%" cy="40%" r="65%"><stop offset="0" stop-color="#f0d699"/><stop offset="1" stop-color="#b08a43"/></radialGradient>
+    <filter id="brilhoF" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <g id="mundo">
+    <circle id="halo" cx="540" cy="905" r="200" fill="#e6c88a" opacity="0" filter="url(#brilhoF)"/>
+    <circle id="tampoC" cx="540" cy="905" r="205" fill="url(#tampo)" stroke="#c9a45c" stroke-width="4"/>
+    <circle cx="540" cy="905" r="188" fill="none" stroke="#3a3328" stroke-width="2"/>
+    <path id="arco" d="M 300 880 Q 540 610 780 880" fill="none" stroke="#e6c88a" stroke-width="6" stroke-linecap="round" opacity="0"/>
+    <g id="arcoX" opacity="0" transform="translate(540 745)"><circle r="26" fill="#14120f" stroke="#c0533f" stroke-width="4"/><path d="M-10 -10L10 10M10 -10L-10 10" stroke="#e59a86" stroke-width="5" stroke-linecap="round"/></g>
+    <g id="pratos"></g>
+    <!-- travessa -->
+    <g id="travessa" transform="translate(540 905)">
+      <circle id="tInteira" r="120" fill="url(#ouro)" stroke="#f3e2b8" stroke-width="3"/>
+      <path id="tEsq" d="M0 -120 A120 120 0 0 0 0 120 Z" fill="#a47c2f" stroke="#f3e2b8" stroke-width="3" opacity="0"/>
+      <path id="tDir" d="M0 -120 A120 120 0 0 1 0 120 Z" fill="#f3e2b8" stroke="#a47c2f" stroke-width="3" opacity="0"/>
+      <text id="tTxt" y="12" text-anchor="middle" font-family="Fraunces,serif" font-size="34" fill="#17140f">patrimônio</text>
+      <g id="tMetades" opacity="0">
+        <text x="-60" y="-2" text-anchor="middle" font-family="Fraunces,serif" font-size="42" fill="#fff5df">50%</text>
+        <text x="-60" y="30" text-anchor="middle" font-family="Inter" font-weight="700" font-size="17" letter-spacing="1.5" fill="#fff5df">LEGÍTIMA</text>
+        <text x="60" y="-2" text-anchor="middle" font-family="Fraunces,serif" font-size="42" fill="#17140f">50%</text>
+        <text x="60" y="30" text-anchor="middle" font-family="Inter" font-weight="700" font-size="17" letter-spacing="1.5" fill="#6d4f17">LIVRE</text>
+      </g>
+      <g id="cadeado" opacity="0" transform="translate(-60 -62)"><rect x="-17" y="-6" width="34" height="26" rx="5" fill="#17140f"/><path d="M-10 -6v-8a10 10 0 0 1 20 0v8" fill="none" stroke="#17140f" stroke-width="5"/></g>
+      <text id="tMercado" y="150" text-anchor="middle" font-family="Inter" font-weight="700" font-size="19" letter-spacing="2" fill="#e6c88a" opacity="0">VALOR DE MERCADO</text>
+    </g>
+    <!-- testamento -->
+    <g id="doc" opacity="0"><rect x="-34" y="-44" width="68" height="88" rx="8" fill="#f6f1e6" stroke="#6d665b" stroke-width="3"/>
+      <path d="M-20 -22h40M-20 -8h40M-20 6h28" stroke="#8f8a82" stroke-width="4" stroke-linecap="round"/>
+      <text y="-58" text-anchor="middle" font-family="Inter" font-weight="700" font-size="18" letter-spacing="1.5" fill="#cfc6b6">TESTAMENTO</text></g>
+    <!-- fatia do imposto -->
+    <path id="fatia" d="" fill="#c0533f" stroke="#f6e3dc" stroke-width="3" opacity="0"/>
+    <g id="regua" opacity="0"></g>
+  </g>
+  <g id="rotulos"></g>
+</svg>
+
+<div id="carimbo" class="stamp" style="left:265px;top:852px;opacity:0">ainda não é lei</div>
+
+<!-- barra de status: pontos 1 a 4 -->
+<div id="glow"></div>
+<div id="status">
+  <div class="st"><div class="ic">1</div><div class="tx">Metade já tem dono <i>· ponto 1 de 4</i></div><div class="dots"><s class="on"></s><s></s><s></s><s></s></div></div>
+  <div class="st"><div class="ic">2</div><div class="tx">Regime de bens <i>· ponto 2 de 4</i></div><div class="dots"><s class="on"></s><s class="on"></s><s></s><s></s></div></div>
+  <div class="st"><div class="ic">3</div><div class="tx">O imposto <i>· ponto 3 de 4</i></div><div class="dots"><s class="on"></s><s class="on"></s><s class="on"></s><s></s></div></div>
+  <div class="st"><div class="ic">4</div><div class="tx">A regra pode mudar <i>· ponto 4 de 4</i></div><div class="dots"><s class="on"></s><s class="on"></s><s class="on"></s><s class="on"></s></div></div>
+</div>
+
+</div>
+<script>
+const NS = 'http://www.w3.org/2000/svg';
+const CX = 540, CY = 905, DIST = 262;
+// pratos: ângulo (graus, 0 = direita, negativo = para cima), grupo
+const PR = [
+  { id: 'f1', a: -50, g: 'filhos' }, { id: 'f2', a: 0, g: 'filhos' },
+  { id: 'pa', a: -130, g: 'pais' }, { id: 'cj', a: 180, g: 'conjuge' },
+  { id: 'o1', a: 130, g: 'outro' }, { id: 'o2', a: 50, g: 'outro' }];
+const gP = document.getElementById('pratos');
+PR.forEach(p => {
+  const g = document.createElementNS(NS, 'g'); g.id = 'p_' + p.id;
+  g.innerHTML = `<circle r="46" fill="#1d1a14" stroke="#5a5244" stroke-width="3"/><circle class="in" r="30" fill="none" stroke="#5a5244" stroke-width="2"/>`;
+  gP.appendChild(g); p.el = g;
+});
+// rótulos (pílulas em SVG, legíveis no claro e no escuro)
+const gR = document.getElementById('rotulos');
+function rotulo(id, x, y, txt, cor) {
+  const g = document.createElementNS(NS, 'g'); g.id = id; g.setAttribute('opacity', 0);
+  const w = txt.length * 15.5 + 44;
+  g.innerHTML = `<rect x="${x - w / 2}" y="${y - 24}" width="${w}" height="48" rx="24" fill="#14120f" stroke="${cor}" stroke-width="2"/>
+    <text x="${x}" y="${y + 9}" text-anchor="middle" font-family="Inter" font-weight="600" font-size="26" fill="${cor === '#c0533f' ? '#e59a86' : '#efe6d6'}">${txt}</text>`;
+  gR.appendChild(g); return g;
+}
+const rF = rotulo('rF', 905, 790, 'filhos e netos', '#c9a45c');
+const rP = rotulo('rP', 210, 640, 'pais e avós', '#c9a45c');
+const rC = rotulo('rC', 150, 1010, 'cônjuge', '#c9a45c');
+const rC2 = rotulo('rC2', 175, 1010, 'fora da lista?', '#c0533f');
+const rH = rotulo('rH', 540, 690, 'herda junto?', '#c9a45c');
+// régua do ITCMD em SC
+const gRg = document.getElementById('regua');
+[['1%', 330], ['3%', 470], ['5%', 610], ['7%', 750]].forEach(([t, x], i) => {
+  const g = document.createElementNS(NS, 'g'); g.setAttribute('class', 'rg'); g.setAttribute('transform', `translate(${x} 590)`);
+  g.innerHTML = `<rect x="-58" y="-30" width="116" height="60" rx="30" fill="#14120f" stroke="${i === 3 ? '#c0533f' : '#6d665b'}" stroke-width="2.5"/>
+    <text y="12" text-anchor="middle" font-family="Fraunces,serif" font-size="34" fill="${i === 3 ? '#e59a86' : '#cfc6b6'}">${t}</text>`;
+  gRg.appendChild(g);
+});
+const rgs = () => gRg.querySelectorAll('.rg');
+
+const lin = (t, t0, d) => Math.max(0, Math.min(1, (t - t0) / d));
+const cen = id => TL.cenas.find(c => c.id === id);
+const $ = id => document.getElementById(id);
+const ETAPAS = [['p1', '#c9a45c'], ['p2', '#e6c88a'], ['p3', '#c0533f'], ['p4', '#a47c2f']];
+function setPrato(p, x, y, s, aceso, tracejado) {
+  p.el.setAttribute('transform', `translate(${x} ${y}) scale(${s})`);
+  const [c0, c1] = p.el.querySelectorAll('circle');
+  const k = aceso;
+  c0.setAttribute('fill', k > 0.5 ? '#3a2f1a' : '#1d1a14');
+  c0.setAttribute('stroke', k > 0.01 ? `rgba(230,200,138,${0.35 + 0.65 * k})` : '#5a5244');
+  c0.setAttribute('stroke-width', 3 + 2 * k);
+  c0.setAttribute('stroke-dasharray', tracejado ? '10 8' : 'none');
+  c1.setAttribute('stroke', k > 0.01 ? `rgba(230,200,138,${0.3 + 0.7 * k})` : '#5a5244');
+}
+window.onSeek = function (t) {
+  // mesa: entra no "mesa", sai antes do cartão final
+  const kIn = ease(lin(t, cue('mesa', -0.15), 0.7));
+  const kOut = ease(lin(t, cue('simnao', 0.5), 0.5));
+  const mesa = $('mesa');
+  mesa.style.opacity = kIn * (1 - kOut);
+  // câmera: leve aproximação contínua e o "crescer" do valor de mercado
+  const zMerc = 0.1 * ease(lin(t, cue('mercado', -0.1), 0.8)) * (1 - ease(lin(t, cen('p4').ini, 0.6)));
+  const z = (0.9 + 0.1 * kIn) * (1 + 0.03 * (t / TL.duracao));
+  $('mundo').setAttribute('transform', `translate(${CX} ${CY}) scale(${z}) translate(${-CX} ${-CY})`);
+
+  // pratos entram um a um logo depois da mesa
+  const cjOut = ease(lin(t, cue('lista', -0.1), 0.6));
+  PR.forEach((p, i) => {
+    const k = ease(lin(t, cue('mesa', 0.15 + i * 0.09), 0.45));
+    let d = DIST + (p.g === 'conjuge' ? 55 * cjOut : 0);
+    const a = p.a * Math.PI / 180;
+    let aceso = 0;
+    const lit = n => ease(lin(t, cue(n, -0.05), 0.35));
+    if (p.g === 'filhos') aceso = lit('filhos');
+    if (p.g === 'pais') aceso = lit('pais');
+    if (p.g === 'conjuge') aceso = lit('conjuge') * (1 - 0.6 * cjOut);
+    const brilho = ease(lin(t, cue('organiza', -0.1), 0.5));
+    aceso = Math.max(aceso, brilho);
+    setPrato(p, CX + d * Math.cos(a), CY + d * Math.sin(a), 0.4 + 0.6 * k, aceso, p.g === 'conjuge' && cjOut > 0.05);
+    p.el.setAttribute('opacity', k * (p.g === 'conjuge' ? 1 - 0.45 * cjOut : 1));
+  });
+
+  // travessa: aparece no "patrimônio", parte ao meio no "metade"
+  const kT = ease(lin(t, cue('patrimonio', -0.1), 0.45));
+  const kM = ease(lin(t, cue('metade', 0), 0.5));
+  const junta = ease(lin(t, cue('organiza', -0.1), 0.5));
+  const sep = 10 * kM * (1 - junta);
+  $('travessa').setAttribute('transform', `translate(${CX} ${CY}) scale(${(0.3 + 0.7 * kT) * (1 + zMerc)})`);
+  $('travessa').setAttribute('opacity', kT);
+  $('tInteira').setAttribute('opacity', 1 - kM);
+  $('tEsq').setAttribute('opacity', kM); $('tEsq').setAttribute('transform', `translate(${-sep} 0)`);
+  $('tDir').setAttribute('opacity', kM); $('tDir').setAttribute('transform', `translate(${sep} 0)`);
+  $('tTxt').setAttribute('opacity', 1 - kM);
+  const kMtxt = ease(lin(t, cue('metade', 0.3), 0.4)) * (1 - ease(lin(t, cue('mercado', -0.3), 0.3)) * 0.0);
+  $('tMetades').setAttribute('opacity', kMtxt);
+  $('cadeado').setAttribute('opacity', ease(lin(t, cue('testamento', 0.55), 0.3)) * (1 - ease(lin(t, cen('p2').ini, 0.4))));
+  $('tMercado').setAttribute('opacity', ease(lin(t, cue('mercado', 0.1), 0.4)) * (1 - ease(lin(t, cen('p4').ini, 0.4))));
+  $('halo').setAttribute('opacity', 0.55 * junta);
+
+  // testamento: chega pela direita e para na metade livre
+  const kD = ease(lin(t, cue('testamento', -0.2), 0.7));
+  const dOut = ease(lin(t, cen('p2').ini, 0.4));
+  $('doc').setAttribute('transform', `translate(${1010 - 298 * kD} 905)`);
+  $('doc').setAttribute('opacity', Math.min(1, kD * 3) * (1 - dOut));
+
+  // rótulos dos herdeiros (pontos 1 e 2)
+  const fimP2 = 1 - ease(lin(t, cen('p3').ini, 0.4));
+  $('rF').setAttribute('opacity', ease(lin(t, cue('filhos', 0), 0.3)) * fimP2);
+  $('rP').setAttribute('opacity', ease(lin(t, cue('pais', 0), 0.3)) * fimP2);
+  $('rC').setAttribute('opacity', ease(lin(t, cue('conjuge', 0), 0.3)) * fimP2);
+  $('rC2').setAttribute('opacity', ease(lin(t, cue('lista', 0.3), 0.3)) * (1 - ease(lin(t, cue('ouseja', -0.2), 0.3))));
+
+  // arco cônjuge ↔ filhos (ponto 2)
+  const arco = $('arco'), L = 640;
+  const kA = ease(lin(t, cue('junto', -0.1), 0.6));
+  const univ = ease(lin(t, cue('universal', 0), 0.3)), parc = ease(lin(t, cue('parcial', 0), 0.3));
+  arco.setAttribute('opacity', kA * fimP2);
+  arco.setAttribute('stroke-dasharray', t < cue('universal') ? `${kA * L} ${L}` : (t < cue('parcial') ? '6 18' : '24 12'));
+  arco.setAttribute('stroke', t >= cue('universal') && t < cue('parcial') ? '#8a3d30' : '#e6c88a');
+  $('arcoX').setAttribute('opacity', univ * (1 - parc));
+  $('rH').setAttribute('opacity', ease(lin(t, cue('junto', 0.3), 0.3)) * (1 - univ));
+
+  // imposto: régua 1·3·5·7% e uma fatia de 7% que sai da travessa (ponto 3)
+  const kR = ease(lin(t, cue('itcmd', -0.1), 0.4)) * (1 - ease(lin(t, cen('p4').ini, 0.3)));
+  gRg.setAttribute('opacity', kR);
+  rgs().forEach((g, i) => {
+    const k = ease(lin(t, cue('itcmd', -0.1 + i * 0.12), 0.35));
+    const x = [330, 470, 610, 750][i];
+    g.setAttribute('transform', `translate(${x} ${590 + 20 * (1 - k)}) scale(${i === 3 ? 1 + 0.18 * ease(lin(t, cue('sete', 0), 0.3)) : 1})`);
+    g.setAttribute('opacity', k);
+  });
+  const kF = ease(lin(t, cue('sete', 0.1), 0.9));
+  const fOut = ease(lin(t, cen('p4').ini, 0.3));
+  if (kF > 0) {
+    // fatia de 25° (7% de 360°) tirada da metade livre, viaja até o "7%"
+    const r = 120 * (1 + zMerc), a0 = -12.6 * Math.PI / 180, a1 = 12.6 * Math.PI / 180;
+    const x = CX + 590 * 0 + (750 - CX) * kF * 0.98, y = CY + (612 - CY) * kF;
+    const p = `M ${x} ${y} L ${x + r * Math.cos(a0)} ${y + r * Math.sin(a0)} A ${r} ${r} 0 0 1 ${x + r * Math.cos(a1)} ${y + r * Math.sin(a1)} Z`;
+    $('fatia').setAttribute('d', p);
+    $('fatia').setAttribute('transform', `translate(${x} ${y}) scale(${1 - 0.55 * kF}) translate(${-x} ${-y})`);
+    $('fatia').setAttribute('opacity', Math.min(1, kF * 4) * (1 - fOut) * (1 - 0.4 * kF));
+  } else $('fatia').setAttribute('opacity', 0);
+
+  // carimbo "ainda não é lei": da última fala do ponto 4 até o "organiza"
+  const kc = ease(lin(t, cue('lei', -0.45), 0.3)), kco = ease(lin(t, cue('organiza', -0.35), 0.3));
+  const cb = $('carimbo'); cb.style.opacity = kc * (1 - kco);
+  cb.style.transform = `rotate(-6deg) scale(${1.25 - 0.25 * kc})`;
+  // barra de status
+  const ini = cen('p1').ini + 0.2, fim = cen('p4').fim - 0.1;
+  const vis = Math.max(0, Math.min(1, (t - ini) / 0.3, (fim - t) / 0.3));
+  const st = $('status'), gl = $('glow');
+  st.style.opacity = vis; gl.style.opacity = 0.45 * vis;
+  st.style.transform = `translateY(${(1 - ease(vis)) * 40}px)`;
+  let k = 0; ETAPAS.forEach(([id], i) => { if (t >= cen(id).ini) k = i; });
+  document.querySelectorAll('#status .st').forEach((el, i) => {
+    const c = cen(ETAPAS[i][0]);
+    el.style.opacity = Math.max(0, Math.min(1, (t - c.ini) / 0.25, (c.fim + 0.1 - t) / 0.2));
+  });
+  gl.style.background = ETAPAS[k][1];
+};
+</script>
+</body></html>

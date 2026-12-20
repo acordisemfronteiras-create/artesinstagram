@@ -1,0 +1,210 @@
+{
+ "cenas": [
+  {
+   "id": "abre",
+   "ini": 0.0,
+   "fim": 8.621
+  },
+  {
+   "id": "p1",
+   "ini": 8.621,
+   "fim": 17.85
+  },
+  {
+   "id": "p2",
+   "ini": 17.85,
+   "fim": 28.083
+  },
+  {
+   "id": "p3",
+   "ini": 28.083,
+   "fim": 36.089
+  },
+  {
+   "id": "p4",
+   "ini": 36.089,
+   "fim": 50.115
+  },
+  {
+   "id": "virada",
+   "ini": 50.115,
+   "fim": 61.989
+  }
+ ],
+ "legendas": [
+  {
+   "cena": "abre",
+   "ini": 0.4,
+   "fim": 3.364,
+   "texto": "Nesta semana, a família inteira senta na mesma mesa."
+  },
+  {
+   "cena": "abre",
+   "ini": 3.484,
+   "fim": 6.329,
+   "texto": "E a lei já decidiu muito sobre o patrimônio dela."
+  },
+  {
+   "cena": "abre",
+   "ini": 6.449,
+   "fim": 8.471,
+   "texto": "São 4 pontos. Presta atenção."
+  },
+  {
+   "cena": "p1",
+   "ini": 8.771,
+   "fim": 10.555,
+   "texto": "Ponto 1: metade já tem dono."
+  },
+  {
+   "cena": "p1",
+   "ini": 10.675,
+   "fim": 13.69,
+   "texto": "Hoje, metade da herança é dos herdeiros necessários:"
+  },
+  {
+   "cena": "p1",
+   "ini": 13.81,
+   "fim": 15.408,
+   "texto": "filhos, pais e o cônjuge."
+  },
+  {
+   "cena": "p1",
+   "ini": 15.528,
+   "fim": 17.7,
+   "texto": "Nem o testamento tira essa metade."
+  },
+  {
+   "cena": "p2",
+   "ini": 18.0,
+   "fim": 19.889,
+   "texto": "Ponto 2: o regime de bens."
+  },
+  {
+   "cena": "p2",
+   "ini": 20.009,
+   "fim": 22.875,
+   "texto": "Ele decide se o cônjuge herda junto com os filhos."
+  },
+  {
+   "cena": "p2",
+   "ini": 22.995,
+   "fim": 25.222,
+   "texto": "Na comunhão universal, não herda junto."
+  },
+  {
+   "cena": "p2",
+   "ini": 25.342,
+   "fim": 27.933,
+   "texto": "Na parcial, depende dos bens particulares."
+  },
+  {
+   "cena": "p3",
+   "ini": 28.233,
+   "fim": 29.634,
+   "texto": "Ponto 3: o imposto."
+  },
+  {
+   "cena": "p3",
+   "ini": 29.754,
+   "fim": 33.712,
+   "texto": "Em Santa Catarina, o imposto sobre herança vai até 7%,"
+  },
+  {
+   "cena": "p3",
+   "ini": 33.832,
+   "fim": 35.939,
+   "texto": "calculado sobre o valor de mercado."
+  },
+  {
+   "cena": "p4",
+   "ini": 36.239,
+   "fim": 38.282,
+   "texto": "Ponto 4: a regra pode mudar."
+  },
+  {
+   "cena": "p4",
+   "ini": 38.402,
+   "fim": 41.136,
+   "texto": "O Senado discute a reforma do Código Civil."
+  },
+  {
+   "cena": "p4",
+   "ini": 41.256,
+   "fim": 43.831,
+   "texto": "O texto original tira o cônjuge dessa lista."
+  },
+  {
+   "cena": "p4",
+   "ini": 43.951,
+   "fim": 48.254,
+   "texto": "O relatório deste mês traz herança digital e regime de bens sob medida."
+  },
+  {
+   "cena": "p4",
+   "ini": 48.374,
+   "fim": 49.965,
+   "texto": "Nada disso é lei ainda."
+  },
+  {
+   "cena": "virada",
+   "ini": 50.265,
+   "fim": 52.285,
+   "texto": "Ou seja: se a família não organiza,"
+  },
+  {
+   "cena": "virada",
+   "ini": 52.405,
+   "fim": 53.819,
+   "texto": "a lei organiza por ela."
+  },
+  {
+   "cena": "virada",
+   "ini": 53.939,
+   "fim": 56.796,
+   "texto": "E na sua família, esse assunto chega à mesa de Natal?"
+  },
+  {
+   "cena": "virada",
+   "ini": 56.916,
+   "fim": 58.389,
+   "texto": "Responde sim ou não."
+  }
+ ],
+ "cues": {
+  "mesa": 2.88,
+  "patrimonio": 5.364,
+  "quatro": 6.609,
+  "presta": 7.289,
+  "e1": 8.771,
+  "metade": 9.171,
+  "necessarios": 12.355,
+  "filhos": 13.81,
+  "pais": 14.25,
+  "conjuge": 14.75,
+  "testamento": 15.868,
+  "e2": 18.0,
+  "regime": 18.8,
+  "junto": 21.629,
+  "universal": 23.555,
+  "parcial": 25.442,
+  "particulares": 27.022,
+  "e3": 28.233,
+  "imposto": 29.013,
+  "itcmd": 31.594,
+  "sete": 32.214,
+  "mercado": 35.392,
+  "e4": 36.239,
+  "mudar": 37.139,
+  "codigo": 40.182,
+  "lista": 43.316,
+  "digital": 45.831,
+  "medida": 47.671,
+  "lei": 49.354,
+  "ouseja": 50.265,
+  "organiza": 52.665,
+  "natal": 56.319,
+  "simnao": 57.396
+ },
+ "duracao": 61.989
+}

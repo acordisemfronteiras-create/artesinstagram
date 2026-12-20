@@ -1,0 +1,258 @@
+{
+ "titulo": "Herança: o que a lei já decide pela sua família",
+ "kicker": "Entenda em 1 minuto",
+ "formato": "C (texto cinético com etapas e barra de status 'ponto N de 4'), com um fio visual só: a travessa no centro da mesa de Natal (o patrimônio) que a lei divide: metade reservada (legítima), o regime de bens decide quem senta junto, o imposto tira uma fatia, e o Senado discute mudar os lugares",
+ "conceito": "Semana de Natal: a família senta na mesma mesa, e a lei já decidiu boa parte do que acontece com o patrimônio dela. Quatro pontos de hoje (legítima de 50%, regime de bens e concorrência do cônjuge, ITCMD em SC até 7% com base no valor de mercado) e um que pode mudar (reforma do Código Civil, PL 4/2025: texto original tira o cônjuge da lista de herdeiros necessários; relatório de 9/12 prevê herança digital e regime de bens sob medida; nada é lei, análise continua em 2027).",
+ "legenda_na_tela": false,
+ "voz": {
+  "motor": "kokoro",
+  "nome": "pm_alex",
+  "velocidade": 1.06
+ },
+ "ritmo": {
+  "pausa_fala": 0.12,
+  "pausa_cena": 0.3,
+  "intro": 0.4,
+  "final": 3.6
+ },
+ "fontes": [
+  "Código Civil (Lei 10.406/2002), art. 1.845 ('São herdeiros necessários os descendentes, os ascendentes e o cônjuge'), art. 1.846 ('Pertence aos herdeiros necessários, de pleno direito, a metade dos bens da herança, constituindo a legítima') e art. 1.829, I (concorrência do cônjuge com descendentes, salvo comunhão universal, separação obrigatória ou comunhão parcial sem bens particulares): https://www.normasbrasil.com.br/norma/lei-10406-2002_85380.html ; conferido com Agência Senado, Senado Verifica (24/11/2025: herdeiros necessários 'devem receber pelo menos 50% da herança, não podendo ser excluídos nem por testamento') https://www12.senado.leg.br/noticias/materias/2025/11/24/o-projeto-do-codigo-civil-deixa-viuvos-e-viuvas-sem-nada-isso-e-falso e Jornal do Brasil (11/10/2026) https://www.jb.com.br/editorias/2026/10/11/testamento-legitima-heranca-filhos.html",
+  "Regime de bens e concorrência do cônjuge (comunhão parcial: concorre sobre bens particulares; universal e separação obrigatória: não concorre): CC art. 1.829, I (acima) e Capital Aberto (12/05/2026) https://capitalaberto.com.br/regulacao/legislacao-mercados/2026/05/conjuge-perde-garantia-no-novo-codigo-civil",
+  "ITCMD em SC: alíquotas de 1% a 7% por faixa (Lei SC 13.136/2004, art. 9º; 8% revogado pela Lei 19.053/2024), texto da SEF/SC https://legislacao.sef.sc.gov.br/legtrib_internet/html/leis/2004/Lei_04_13136_pas.htm ; InvestNews (17/11/2026: máximo em SC 7%) https://investnews.com.br/negocios/itcmd-aliquotas-estados/ ; base = valor de mercado: LC 227/2026, art. 152 https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-227-13-janeiro-2026-798657-normaatualizada-pl.html (verificados no Reels 140, de 04/12/2026)",
+  "PL 4/2025 (reforma do Código Civil) tira o cônjuge da lista de herdeiros necessários, proposta em debate: Agência Senado (24/11/2025, acima); InfoMoney (01/08/2026) https://www.infomoney.com.br/minhas-financas/projeto-que-exclui-conjuge-da-lista-de-herdeiros-necessarios-divide-especialistas/ ('nenhuma mudança entrou em vigor por enquanto'); Diário do Nordeste (14/06/2026) https://diariodonordeste.verdesmares.com.br/pontopoder/com-polemicas-nas-reformas-familiares-votacao-do-codigo-civil-e-adiada-no-senado-1.3770190",
+  "Relatório da senadora Soraya Thronicke (família e sucessões), apresentado em 9/12/2026 à comissão temporária: bens digitais podem compor a herança; regime de bens que combina regras de regimes diferentes (ex.: separação nos 10 primeiros anos e depois comunhão); comissão continua os trabalhos no próximo ano: Agência Senado (18/12/2026) https://www12.senado.leg.br/noticias/materias/2026/12/18/relatora-preve-heranca-digital-e-regime-de-bens-sob-medida-no-codigo-civil ; calendário proposto com votação do relatório final no 1º semestre do próximo ano: Agência Senado (18/11/2026) https://www12.senado.leg.br/noticias/materias/2026/11/18/comissao-define-proximos-passos-para-analise-da-reforma-do-codigo-civil"
+ ],
+ "cenas": [
+  {
+   "id": "abre",
+   "falas": [
+    {
+     "fala": "Nesta semana, a família inteira senta na mesma {mesa}mesa.",
+     "legenda": "Nesta semana, a família inteira senta na mesma mesa."
+    },
+    {
+     "fala": "E a lei já decidiu muito sobre o {patrimonio}patrimônio dela.",
+     "legenda": "E a lei já decidiu muito sobre o patrimônio dela."
+    },
+    {
+     "fala": "São {quatro}quatro pontos. {presta}Presta atenção.",
+     "legenda": "São 4 pontos. Presta atenção."
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "falas": [
+    {
+     "fala": "{e1}Ponto um: {metade}metade já tem dono.",
+     "legenda": "Ponto 1: metade já tem dono."
+    },
+    {
+     "fala": "Hoje, metade da herança é dos {necessarios}herdeiros necessários:",
+     "legenda": "Hoje, metade da herança é dos herdeiros necessários:"
+    },
+    {
+     "fala": "{filhos}filhos, {pais}pais e o {conjuge}cônjuge.",
+     "legenda": "filhos, pais e o cônjuge."
+    },
+    {
+     "fala": "Nem o {testamento}testamento tira essa metade.",
+     "legenda": "Nem o testamento tira essa metade."
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "falas": [
+    {
+     "fala": "{e2}Ponto dois: o {regime}regime de bens.",
+     "legenda": "Ponto 2: o regime de bens."
+    },
+    {
+     "fala": "Ele decide se o cônjuge herda {junto}junto com os filhos.",
+     "legenda": "Ele decide se o cônjuge herda junto com os filhos."
+    },
+    {
+     "fala": "Na comunhão {universal}universal, não herda junto.",
+     "legenda": "Na comunhão universal, não herda junto."
+    },
+    {
+     "fala": "Na {parcial}parcial, depende dos bens {particulares}particulares.",
+     "legenda": "Na parcial, depende dos bens particulares."
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "falas": [
+    {
+     "fala": "{e3}Ponto três: o {imposto}imposto.",
+     "legenda": "Ponto 3: o imposto."
+    },
+    {
+     "fala": "Em Santa Catarina, o imposto sobre {itcmd}herança vai até {sete}sete por cento,",
+     "legenda": "Em Santa Catarina, o imposto sobre herança vai até 7%,"
+    },
+    {
+     "fala": "calculado sobre o valor de {mercado}mercado.",
+     "legenda": "calculado sobre o valor de mercado."
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "falas": [
+    {
+     "fala": "{e4}Ponto quatro: a {mudar}regra pode mudar.",
+     "legenda": "Ponto 4: a regra pode mudar."
+    },
+    {
+     "fala": "O Senado discute a reforma do {codigo}Código Civil.",
+     "legenda": "O Senado discute a reforma do Código Civil."
+    },
+    {
+     "fala": "O texto original tira o cônjuge dessa {lista}lista.",
+     "legenda": "O texto original tira o cônjuge dessa lista."
+    },
+    {
+     "fala": "O relatório deste mês traz herança {digital}digital e regime de bens sob {medida}medida.",
+     "legenda": "O relatório deste mês traz herança digital e regime de bens sob medida."
+    },
+    {
+     "fala": "Nada disso é {lei}lei ainda.",
+     "legenda": "Nada disso é lei ainda."
+    }
+   ]
+  },
+  {
+   "id": "virada",
+   "falas": [
+    {
+     "fala": "{ouseja}Ou seja: se a família não organiza,",
+     "legenda": "Ou seja: se a família não organiza,"
+    },
+    {
+     "fala": "a lei {organiza}organiza por ela.",
+     "legenda": "a lei organiza por ela."
+    },
+    {
+     "fala": "E na sua família, esse assunto chega à mesa de {natal}Natal?",
+     "legenda": "E na sua família, esse assunto chega à mesa de Natal?"
+    },
+    {
+     "fala": "Responde {simnao}sim ou não.",
+     "legenda": "Responde sim ou não."
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "em": "@mesa-0.9",
+   "tipo": "riser",
+   "ganho": 0.45
+  },
+  {
+   "em": "@mesa",
+   "tipo": "impacto",
+   "ganho": 0.55
+  },
+  {
+   "em": "@patrimonio",
+   "tipo": "pop"
+  },
+  {
+   "em": "@quatro",
+   "tipo": "impacto",
+   "ganho": 0.8
+  },
+  {
+   "em": "@presta",
+   "tipo": "bip"
+  },
+  {
+   "em": "@e1-0.15",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@metade",
+   "tipo": "impacto",
+   "ganho": 0.6
+  },
+  {
+   "em": "@filhos",
+   "tipo": "pop",
+   "ganho": 0.7
+  },
+  {
+   "em": "@pais",
+   "tipo": "pop",
+   "ganho": 0.7
+  },
+  {
+   "em": "@conjuge",
+   "tipo": "pop",
+   "ganho": 0.7
+  },
+  {
+   "em": "@testamento+0.4",
+   "tipo": "tique"
+  },
+  {
+   "em": "@e2-0.15",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@junto",
+   "tipo": "pop"
+  },
+  {
+   "em": "@universal",
+   "tipo": "tique"
+  },
+  {
+   "em": "@particulares",
+   "tipo": "pop"
+  },
+  {
+   "em": "@e3-0.15",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@sete-0.6",
+   "tipo": "contagem",
+   "ganho": 0.6
+  },
+  {
+   "em": "@sete",
+   "tipo": "impacto",
+   "ganho": 0.7
+  },
+  {
+   "em": "@e4-0.15",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@lista",
+   "tipo": "pop"
+  },
+  {
+   "em": "@lei",
+   "tipo": "impacto",
+   "ganho": 0.55
+  },
+  {
+   "em": "@ouseja-0.1",
+   "tipo": "whoosh",
+   "ganho": 0.7
+  },
+  {
+   "em": "@organiza",
+   "tipo": "brilho"
+  },
+  {
+   "em": "@natal",
+   "tipo": "pop"
+  }
+ ]
+}
