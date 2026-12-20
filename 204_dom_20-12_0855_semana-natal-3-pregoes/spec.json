@@ -1,0 +1,13 @@
+{
+ "kicker": "Agenda · Semana de Natal",
+ "date": "20.12.2026",
+ "headline_html": "Semana de Natal terá só <em>3 pregões</em> na B3.",
+ "sub": "IPCA-15, inflação PCE e PIB dos EUA saem todos na quarta (23), véspera do feriado.",
+ "cells": [
+  {"label": "IPCA-15 de dezembro", "value": "Quarta, 23.12", "note": "às 9h, pelo IBGE"},
+  {"label": "PCE e PIB dos EUA", "value": "Quarta, 23.12", "note": "às 10h30 (Brasília)"},
+  {"label": "Pregões na B3", "value": "21 a 23.12", "note": "fechada na quinta (24) e sexta (25)"},
+  {"label": "IPCA-15 de novembro", "value": "0,22%", "note": "prévia anterior, IBGE"}
+ ],
+ "source": "IBGE, Valor, Veja, Times Brasil, Safras"
+}
