@@ -1,0 +1,13 @@
+{
+ "kicker": "Petróleo · Oriente Médio",
+ "date": "21.12.2026",
+ "headline_html": "Petróleo ronda <em>US$ 90</em> com novos ataques no Oriente Médio.",
+ "sub": "Dois navios foram atingidos em Ormuz e um drone acertou uma empresa de gás na Arábia Saudita.",
+ "cells": [
+  {"label": "Brent na sexta", "value": "US$ 90,02", "note": "o barril, no fechamento de 18.12"},
+  {"label": "Na semana", "value": "+6,2%", "arrow": "↑", "note": "acumulado até sexta-feira"},
+  {"label": "Estreito de Ormuz", "value": "2 navios", "note": "um graneleiro e um petroleiro"},
+  {"label": "Diesel no Brasil", "value": "R$ 2,12", "note": "subsídio por litro, em vigor"}
+ ],
+ "source": "Reuters, UKMTO, Money Times"
+}
