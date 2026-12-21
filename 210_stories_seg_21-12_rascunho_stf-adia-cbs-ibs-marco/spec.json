@@ -1,0 +1,14 @@
+{
+ "kicker": "Tributos · STF",
+ "date": "21.12.2026",
+ "tag": "Urgente",
+ "headline_html": "STF adia CBS e IBS para <em>1º&nbsp;de&nbsp;março</em>.",
+ "sub": "Relator homologa o acordo entre governo e confederações empresariais. A decisão já vale em todo o país.",
+ "cells": [
+  {"label": "Nova data", "value": "01.03.2027", "note": "antes, seria 1º de janeiro"},
+  {"label": "Até 28 de fevereiro", "value": "PIS e Cofins", "note": "seguem valendo, com o IPI atual"},
+  {"label": "Novo adiamento", "value": "Descartado", "note": "decisão trata a data como definitiva"},
+  {"label": "Próximo passo", "value": "Plenário", "note": "STF ainda precisa referendar"}
+ ],
+ "source": "CNN Brasil, InfoMoney, BPMoney"
+}
