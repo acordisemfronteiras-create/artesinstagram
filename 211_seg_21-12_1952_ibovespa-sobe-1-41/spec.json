@@ -1,0 +1,31 @@
+{
+ "kicker": "Bolsa · Fechamento",
+ "date": "21.12.2026",
+ "tag": "",
+ "headline_html": "Ibovespa sobe <em>1,41%</em> e volta aos 167 mil.",
+ "sub": "Alta espalhada pelo índice, com exterior positivo e pregão de liquidez reduzida na semana de Natal.",
+ "cells": [
+  {
+   "label": "Fechamento",
+   "value": "167.388",
+   "note": "pontos, ante 165.061 na sexta"
+  },
+  {
+   "label": "Máxima do dia",
+   "value": "167.786",
+   "note": "pontos"
+  },
+  {
+   "label": "Ações em queda",
+   "value": "Só 7",
+   "note": "a grande maioria subiu"
+  },
+  {
+   "label": "Selic fim de 2027",
+   "value": "12,75%",
+   "arrow": "↓",
+   "note": "no Focus, antes 13%"
+  }
+ ],
+ "source": "BPMoney, SpaceMoney, TradeMap"
+}
