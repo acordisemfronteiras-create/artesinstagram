@@ -1,0 +1,31 @@
+{
+ "kicker": "EUA x China · Chips",
+ "date": "22.12.2026",
+ "tag": "",
+ "headline_html": "Câmara dos EUA aprova cerco aos chips da China por <em>331 a 0</em>.",
+ "sub": "Pacote que restringe o acesso chinês a chips de IA segue para Trump; Pequim promete contramedidas.",
+ "cells": [
+  {
+   "label": "Alvo do pacote",
+   "value": "Chips de IA",
+   "note": "e máquinas para fabricá-los"
+  },
+  {
+   "label": "Senado",
+   "value": "Unânime",
+   "note": "aprovação no domingo, 20/12"
+  },
+  {
+   "label": "Próximo passo",
+   "value": "Sanção",
+   "arrow": "→",
+   "note": "Casa Branca não diz se Trump assina"
+  },
+  {
+   "label": "Reação de Pequim",
+   "value": "Contramedidas",
+   "note": "prometidas pelo governo chinês"
+  }
+ ],
+ "source": "Bloomberg Línea, AP, AFP, Lusa"
+}
