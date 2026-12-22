@@ -1,0 +1,32 @@
+{
+ "kicker": "Fazenda · Equipe econômica",
+ "date": "22.12.2026",
+ "tag": "",
+ "headline_html": "Trabuco chama<br><em>Samuel Pessôa</em><br>para a Fazenda.",
+ "sub": "Convite para a Secretaria de Política Econômica, segundo Bloomberg e Broadcast.",
+ "cells": [
+  {
+   "label": "Política Econômica",
+   "value": "S. Pessôa",
+   "note": "convidado, a partir de 2027"
+  },
+  {
+   "label": "Tesouro Nacional",
+   "value": "F. Salto",
+   "note": "nome cotado para o cargo"
+  },
+  {
+   "label": "Dólar à vista",
+   "value": "R$ 5,65",
+   "arrow": "→",
+   "note": "praticamente estável"
+  },
+  {
+   "label": "Ibovespa",
+   "value": "165.944",
+   "arrow": "↓",
+   "note": "−0,86%, com Nasdaq −1,1%"
+  }
+ ],
+ "source": "Bloomberg, Broadcast, Reuters"
+}
