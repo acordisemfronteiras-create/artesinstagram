@@ -1,0 +1,180 @@
+{
+ "titulo": "A inflação de novembro em 36 quadradinhos",
+ "kicker": "A inflação em 36 quadradinhos",
+ "formato": "metafora-unica",
+ "voz": {
+  "motor": "kokoro",
+  "nome": "pm_alex",
+  "velocidade": 1.06
+ },
+ "fontes": [
+  "IBGE, IPCA e INPC novembro de 2026 (caderno, 11/12/2026), Tabela 1, variação e impacto por grupo; faixa de 1 a 40 salários mínimos; pesos da POF 2017-2018: https://ftp.ibge.gov.br/Precos_Indices_de_Precos_ao_Consumidor/IPCA/Fasciculo_Indicadores_IBGE/ipca-inpc_202611caderno.pdf",
+  "InfoMoney/Reuters, IPCA sobe 0,36% em novembro (11/12/2026): https://www.infomoney.com.br/economia/ipca-inflacao-novembro-2026-dados-ibge/",
+  "Times Brasil/CNBC, IPCA acelera para 0,36% em novembro (11/12/2026), tomate 43,36% e impacto 0,16 p.p.: https://timesbrasil.com.br/brasil/ipca-acelera-para-036-em-novembro-pressionado-pela-alta-dos-alimentos/",
+  "Canal Rural, inflação acelera a 0,36% em novembro (11/12/2026), tomate 0,16 ponto percentual, maior impacto individual, 172,04% no ano: https://www.canalrural.com.br/economia/inflacao-acelera-a-036-em-novembro-com-avanco-de-alimentacao-e-bebidas/",
+  "Band/Estadão Conteúdo, alimentação sobe 1,70% e puxa alta de 0,36% (11/12/2026), tomate 0,16 p.p. e 172,04% no ano: https://www.band.com.br/economia/alimentacao-sobe-170-e-puxa-alta-de-036-do-ipca-em-novembro",
+  "ICL Notícias/Folhapress, tomate dispara 43% em novembro (11/12/2026), 172,04% no ano: https://iclnoticias.com.br/economia/tomate-dispara-43-em-novembro/"
+ ],
+ "cenas": [
+  {
+   "id": "mundo",
+   "falas": [
+    {
+     "fala": "{prato} A inflação de novembro inteira {coube} coube num prato.",
+     "legenda": "A inflação de novembro inteira coube num prato."
+    },
+    {
+     "fala": "{ipca} O IPCA subiu zero vírgula trinta e seis por cento. {quad} Cada quadradinho desses é um centésimo de ponto. {total} São trinta e seis.",
+     "legenda": "O IPCA subiu 0,36%. Cada quadradinho desses é um centésimo de ponto. São 36."
+    },
+    {
+     "fala": "{atencao} Agora presta atenção.",
+     "legenda": "Agora presta atenção."
+    },
+    {
+     "fala": "{comida} Os vermelhos são alimentação e bebidas. {c36} Todos os trinta e seis. {sozinha} Sozinha, a comida fez a inflação do mês.",
+     "legenda": "Os vermelhos são alimentação e bebidas. Todos os 36. Sozinha, a comida fez a inflação do mês."
+    },
+    {
+     "fala": "{tomate} E dezesseis deles vieram de um produto só: {t43} o tomate, que subiu quarenta e três por cento no mês. {ano} No ano, cento e setenta e dois.",
+     "legenda": "E 16 deles vieram de um produto só: o tomate, que subiu 43% no mês. No ano, 172%."
+    },
+    {
+     "fala": "{outros} E os outros grupos? {sobe} Habitação, despesas pessoais e comunicação somaram treze. {desce} Transportes, saúde e artigos de residência tiraram treze. {zero} Um anulou o outro.",
+     "legenda": "E os outros grupos? Habitação, despesas pessoais e comunicação somaram 13. Transportes, saúde e artigos de residência tiraram 13. Um anulou o outro."
+    },
+    {
+     "fala": "{ouseja} Ou seja: o índice é uma média. {seu} A inflação que você sente depende do que você consome.",
+     "legenda": "Ou seja: o índice é uma média. A inflação que você sente depende do que você consome."
+    },
+    {
+     "fala": "{patrimonio} E pra quem tem patrimônio, a pergunta não é só quanto foi a inflação. {protegido} É se o seu patrimônio está protegido dela.",
+     "legenda": "E pra quem tem patrimônio, a pergunta não é só quanto foi a inflação. É se o seu patrimônio está protegido dela."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "falas": [
+    {
+     "fala": "{cta} Me conta nos comentários: {cor} na sua casa, o que mais subiu esse ano?",
+     "legenda": "Me conta nos comentários: na sua casa, o que mais subiu esse ano?"
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "em": "@prato",
+   "tipo": "riser",
+   "ganho": 0.8
+  },
+  {
+   "em": "@coube",
+   "tipo": "impacto"
+  },
+  {
+   "em": "@ipca",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@quad",
+   "tipo": "varredura",
+   "ganho": 0.8
+  },
+  {
+   "em": "@total",
+   "tipo": "impacto",
+   "ganho": 0.9
+  },
+  {
+   "em": "@atencao",
+   "tipo": "bip"
+  },
+  {
+   "em": "@comida",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@comida+0.1",
+   "tipo": "varredura"
+  },
+  {
+   "em": "@c36",
+   "tipo": "pop"
+  },
+  {
+   "em": "@tomate",
+   "tipo": "whoosh",
+   "ganho": 1.1
+  },
+  {
+   "em": "@t43",
+   "tipo": "riser",
+   "ganho": 0.6
+  },
+  {
+   "em": "@t43",
+   "tipo": "impacto"
+  },
+  {
+   "em": "@ano",
+   "tipo": "pop"
+  },
+  {
+   "em": "@outros",
+   "tipo": "whoosh",
+   "ganho": 1.2
+  },
+  {
+   "em": "@sobe",
+   "tipo": "contagem"
+  },
+  {
+   "em": "@desce",
+   "tipo": "contagem",
+   "ganho": 0.8
+  },
+  {
+   "em": "@zero",
+   "tipo": "impacto",
+   "ganho": 0.8
+  },
+  {
+   "em": "@ouseja",
+   "tipo": "whoosh",
+   "ganho": 1.2
+  },
+  {
+   "em": "@seu",
+   "tipo": "tique"
+  },
+  {
+   "em": "@patrimonio",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@protegido",
+   "tipo": "brilho"
+  },
+  {
+   "em": "@cta",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@cor",
+   "tipo": "pop"
+  },
+  {
+   "em": "@cor+2.4",
+   "tipo": "brilho",
+   "ganho": 0.7
+  }
+ ],
+ "ritmo": {
+  "pausa_fala": 0.16,
+  "pausa_cena": 0.35,
+  "intro": 0.45,
+  "final": 5.6
+ }
+}

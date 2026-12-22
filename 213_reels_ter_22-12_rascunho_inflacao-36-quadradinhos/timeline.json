@@ -1,0 +1,95 @@
+{
+ "cenas": [
+  {
+   "id": "mundo",
+   "ini": 0.0,
+   "fim": 47.16
+  },
+  {
+   "id": "cta",
+   "ini": 47.16,
+   "fim": 56.517
+  }
+ ],
+ "legendas": [
+  {
+   "cena": "mundo",
+   "ini": 0.45,
+   "fim": 3.032,
+   "texto": "A inflação de novembro inteira coube num prato."
+  },
+  {
+   "cena": "mundo",
+   "ini": 3.192,
+   "fim": 10.055,
+   "texto": "O IPCA subiu 0,36%. Cada quadradinho desses é um centésimo de ponto. São 36."
+  },
+  {
+   "cena": "mundo",
+   "ini": 10.215,
+   "fim": 11.79,
+   "texto": "Agora presta atenção."
+  },
+  {
+   "cena": "mundo",
+   "ini": 11.95,
+   "fim": 18.039,
+   "texto": "Os vermelhos são alimentação e bebidas. Todos os 36. Sozinha, a comida fez a inflação do mês."
+  },
+  {
+   "cena": "mundo",
+   "ini": 18.199,
+   "fim": 25.737,
+   "texto": "E 16 deles vieram de um produto só: o tomate, que subiu 43% no mês. No ano, 172%."
+  },
+  {
+   "cena": "mundo",
+   "ini": 25.897,
+   "fim": 35.111,
+   "texto": "E os outros grupos? Habitação, despesas pessoais e comunicação somaram 13. Transportes, saúde e artigos de residência tiraram 13. Um anulou o outro."
+  },
+  {
+   "cena": "mundo",
+   "ini": 35.271,
+   "fim": 40.354,
+   "texto": "Ou seja: o índice é uma média. A inflação que você sente depende do que você consome."
+  },
+  {
+   "cena": "mundo",
+   "ini": 40.514,
+   "fim": 46.985,
+   "texto": "E pra quem tem patrimônio, a pergunta não é só quanto foi a inflação. É se o seu patrimônio está protegido dela."
+  },
+  {
+   "cena": "cta",
+   "ini": 47.335,
+   "fim": 50.917,
+   "texto": "Me conta nos comentários: na sua casa, o que mais subiu esse ano?"
+  }
+ ],
+ "cues": {
+  "prato": 0.45,
+  "coube": 2.05,
+  "ipca": 3.192,
+  "quad": 6.452,
+  "total": 9.112,
+  "atencao": 10.215,
+  "comida": 11.95,
+  "c36": 14.27,
+  "sozinha": 15.67,
+  "tomate": 18.199,
+  "t43": 19.919,
+  "ano": 23.939,
+  "outros": 25.897,
+  "sobe": 27.017,
+  "desce": 30.537,
+  "zero": 34.157,
+  "ouseja": 35.271,
+  "seu": 37.391,
+  "patrimonio": 40.514,
+  "protegido": 44.594,
+  "cta": 47.335,
+  "cor": 48.555
+ },
+ "duracao": 56.517
+}

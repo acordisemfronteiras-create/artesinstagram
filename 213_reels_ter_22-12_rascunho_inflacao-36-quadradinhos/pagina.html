@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_kit_reels/base.css">
+<script src="../_kit_reels/base.js"></script>
+<style>
+/* Formato A: um prato com 36 quadradinhos (cada um = 0,01 ponto do IPCA de novembro); câmera contínua */
+#cap p{font-size:42px;line-height:1.24}
+#cap{top:1345px}
+#luz{position:absolute;left:0;right:0;top:420px;height:1000px;background:radial-gradient(ellipse 620px 480px at 50% 50%,rgba(229,107,78,.13),transparent 70%)}
+#persp{position:absolute;inset:0;perspective:1500px;perspective-origin:50% 48%}
+#world{position:absolute;left:540px;top:950px;width:0;height:0;transform-origin:0 0;transform-style:flat;will-change:transform}
+#veu-topo{position:absolute;left:0;right:0;top:0;height:720px;background:linear-gradient(180deg,rgba(11,11,10,.97) 0,rgba(11,11,10,.93) 560px,rgba(11,11,10,0) 720px)}
+#veu-base{position:absolute;left:0;right:0;top:1210px;bottom:0;background:linear-gradient(180deg,rgba(10,10,10,0) 0,rgba(10,10,10,.94) 120px,#0a0a0a 210px)}
+#prato{position:absolute;left:-180px;top:-180px;width:960px;height:960px;border-radius:50%;
+  background:radial-gradient(circle at 50% 50%,#1c1a16 0,#1a1814 58%,#2a261f 59.5%,#201d18 66%,#2e2a22 67%,#15130f 72%,#0f0e0c 100%);
+  border:3px solid rgba(201,164,92,.28);box-shadow:0 40px 120px rgba(0,0,0,.7), inset 0 0 60px rgba(0,0,0,.6)}
+#anel{position:absolute;left:-230px;top:-230px;width:1060px;height:1060px;overflow:visible}
+.sq{position:absolute;width:84px;height:84px;border-radius:19px}
+.sq .fo{position:absolute;left:30px;top:-11px;width:24px;height:16px;border-radius:50% 50% 40% 40%;background:#4fbf6a;opacity:0}
+.mn{position:absolute;width:84px;height:84px;border-radius:19px;border:4px dashed #9fb0c4;color:#9fb0c4;font:600 54px/72px Inter,sans-serif;text-align:center}
+.hud{position:absolute;left:60px;right:60px;top:285px;text-align:center}
+.tagc{font-size:27px;letter-spacing:.3em;text-transform:uppercase;color:#cfc6b6;font-weight:600}
+.tagc i{display:inline-block;width:20px;height:20px;border-radius:6px;margin-right:16px;vertical-align:-1px}
+.num{font-family:"Fraunces",serif;font-weight:500;font-size:176px;line-height:1.02;letter-spacing:-.02em;color:#f6eedf}
+.num.m{font-size:136px;line-height:1.08}
+.sub{font-size:33px;color:#cfc6b6;margin-top:6px;line-height:1.3}
+.say{font-family:"Fraunces",serif;font-weight:500;font-size:104px;line-height:1.05;color:#f6eedf;margin-top:34px}
+.say.s{font-size:68px;line-height:1.12;margin-top:20px}
+.pre{font-size:30px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-top:10px}
+.red{color:#ff7a62}
+.blu{color:#8db8ff}
+.risca{position:relative;display:inline-block}
+.risca b{position:absolute;left:-2%;right:-2%;top:54%;height:8px;background:#d98a6c;border-radius:5px;transform-origin:0 50%}
+.chips{margin-top:22px;display:flex;gap:18px;justify-content:center}
+.chip.r{border-color:#ff7a62;color:#ff9a86}
+.nota{font-size:29px;color:#a9a39a;margin-top:22px;line-height:1.35}
+</style></head>
+<body><div id="stage">
+
+<div class="scene" id="mundo">
+  <div id="luz"></div>
+  <div id="persp"><div id="world">
+    <div id="prato"></div>
+    <svg id="anel" viewBox="0 0 1060 1060"><circle id="anelc" cx="530" cy="530" r="512" fill="none" stroke="#e6c88a" stroke-width="7" stroke-linecap="round" opacity="0"/></svg>
+  </div></div>
+  <div id="veu-topo"></div><div id="veu-base"></div>
+
+  <div class="hud" data-in="fade" data-at="0.2" data-dur=".4" data-out="@ipca-0.08">
+    <div class="pre" style="margin-top:60px">A inflação de novembro inteira</div>
+    <div class="say" data-in="pop" data-at="@coube-0.05" data-dur=".4">coube num <span class="gold">prato.</span></div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@ipca" data-dur=".35" data-out="@quad-0.3">
+    <div class="tagc">IPCA · novembro de 2026</div>
+    <div class="num" data-count="0.36" data-from="0" data-dec="2" data-suf="%" data-at="@ipca+0.2" data-dur="1.3">0,36%</div>
+    <div class="sub">a inflação oficial do mês</div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@quad" data-dur=".35" data-out="@total-0.3">
+    <div class="pre" style="margin-top:30px">cada quadradinho</div>
+    <div class="say" style="margin-top:14px">= <span class="gold">0,01</span> ponto</div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@total" data-dur=".35" data-out="@atencao-0.08">
+    <div class="num" data-count="36" data-from="1" data-at="@total" data-dur=".9">36</div>
+    <div class="sub">quadradinhos = 0,36 ponto</div>
+  </div>
+  <div class="hud" data-in="pop" data-at="@atencao" data-dur=".4" data-out="@comida-0.3"><div class="say" style="margin-top:70px">presta <span class="gold">atenção.</span></div></div>
+
+  <div class="hud" data-in="fade-up" data-at="@comida" data-dur=".35" data-out="@tomate-0.3">
+    <div class="tagc"><i style="background:#e56b4e"></i>Alimentação e bebidas</div>
+    <div class="num" data-count="36" data-from="0" data-at="@comida+0.2" data-dur="1.6">36</div>
+    <div class="sub">de 36 quadradinhos</div>
+    <div class="sub gold" style="font-weight:600" data-in="pop" data-at="@sozinha" data-dur=".4">sozinha, a inflação do mês</div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@tomate" data-dur=".35" data-out="@outros-0.3">
+    <div class="tagc"><i style="background:#ff3b2f"></i>Tomate</div>
+    <div class="num" data-count="16" data-from="0" data-at="@tomate+0.2" data-dur="1.1">16</div>
+    <div class="sub">dos 36 quadradinhos vieram dele</div>
+    <div class="chips">
+      <span class="chip r" data-in="pop" data-at="@t43" data-dur=".4">+43,36% no mês</span>
+      <span class="chip r" data-in="pop" data-at="@ano" data-dur=".4">+172% no ano</span>
+    </div>
+  </div>
+
+  <div class="hud" data-in="pop" data-at="@outros" data-dur=".4" data-out="@sobe-0.08"><div class="say s" style="margin-top:70px">E os <span class="gold">outros</span><br>grupos?</div></div>
+  <div class="hud" data-in="fade-up" data-at="@sobe" data-dur=".35" data-out="@desce-0.3">
+    <div class="sub blu" style="font-weight:600">Habitação · Despesas pessoais · Comunicação</div>
+    <div class="num" data-count="13" data-from="0" data-pre="+" data-at="@sobe+0.2" data-dur="1.4">+13</div>
+    <div class="sub">quadradinhos de alta</div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@desce" data-dur=".35" data-out="@zero-0.3">
+    <div class="sub" style="font-weight:600;color:#b8c6d6">Transportes · Saúde · Artigos de residência</div>
+    <div class="num" data-count="13" data-from="0" data-pre="−" data-at="@desce+0.2" data-dur="1.4">−13</div>
+    <div class="sub">quadradinhos de queda</div>
+  </div>
+  <div class="hud" data-in="pop" data-at="@zero" data-dur=".4" data-out="@ouseja-0.08">
+    <div class="num">= 0</div>
+    <div class="sub">um anulou o outro</div>
+  </div>
+
+  <div class="hud" data-in="fade-up" data-at="@ouseja" data-dur=".4" data-out="@seu-0.3"><div class="say s" style="margin-top:60px">o índice é<br>uma <span class="gold">média.</span></div></div>
+  <div class="hud" data-in="fade-up" data-at="@seu" data-dur=".35" data-out="@patrimonio-0.3">
+    <div class="say s">a inflação que você sente<br>depende do que <span class="gold">você consome.</span></div>
+    <div class="nota">O IPCA mede famílias de 1 a 40 salários mínimos.</div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@patrimonio" data-dur=".4" data-out="@protegido-0.3">
+    <div class="pre" style="margin-top:30px">pra quem tem patrimônio</div>
+    <div class="say s" style="margin-top:14px">a pergunta não é só<br><span class="risca">quanto foi<b data-in="grow-x" data-at="@patrimonio+2.2" data-dur=".4"></b></span></div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@protegido" data-dur=".35">
+    <div class="pre" style="margin-top:30px">é se ele está</div>
+    <div class="say s" style="margin-top:14px"><span class="gold">protegido</span> dela.</div>
+  </div>
+</div>
+
+<div class="scene" id="cta">
+  <div class="hud">
+    <div class="pre" data-in="fade-up" data-at="@cta" data-dur=".35">Me conta nos comentários</div>
+    <div class="say s" data-in="pop" data-at="@cor-0.1" data-dur=".45">Na sua casa, o que<br>mais <span class="gold">subiu</span> esse ano?</div>
+  </div>
+  <div class="abs" style="left:0;right:0;top:720px;text-align:center" data-in="pop" data-at="@cor+0.4" data-dur=".45">
+    <svg width="300" height="190" viewBox="0 0 300 190">
+      <ellipse cx="150" cy="120" rx="140" ry="58" fill="#1c1a16" stroke="rgba(201,164,92,.45)" stroke-width="3"/>
+      <ellipse cx="150" cy="116" rx="96" ry="36" fill="#15130f"/>
+      <g fill="#e56b4e"><rect x="96" y="92" width="30" height="30" rx="7"/><rect x="134" y="86" width="30" height="30" rx="7" fill="#ff3b2f"/><rect x="172" y="92" width="30" height="30" rx="7"/></g>
+    </svg>
+  </div>
+  <div class="abs" style="left:0;right:0;top:965px;text-align:center" data-in="pop" data-at="@cor+0.9" data-dur=".45"><span class="chip" style="font-size:36px;padding:16px 38px">Comenta aqui ↓</span></div>
+  <div class="abs" style="left:80px;right:80px;top:1085px;text-align:center" data-in="fade-up" data-at="@cor+1.5" data-dur=".5">
+    <div class="serif" style="font-size:50px">Tiago Acordi <span class="gold" style="font-size:36px;margin-left:14px">@tiagoassessorxp</span></div>
+    <div class="tagp" style="font-size:19px;margin-top:10px">Assessor Alta Renda da XP Investimentos</div>
+    <div class="mute" style="font-size:21px;line-height:1.45;margin-top:18px">Conteúdo informativo. Não é recomendação de investimento.<br>Fonte: IBGE, IPCA de novembro de 2026 (impacto por grupo, em pontos percentuais).<br>Tomate: impacto de 0,16 p.p. (IBGE, via Canal Rural e Estadão Conteúdo).</div>
+  </div>
+</div>
+
+</div>
+<script>
+(function () {
+  const N = 6, P = 100, S = 84;
+  const CREME = [233, 223, 205], BRANCO = [255, 255, 255], COMIDA = [229, 107, 78], TOMATE = [255, 59, 47], AZUL = [79, 141, 240];
+  const world = document.getElementById('world');
+  const C = n => cue(n);
+  const mix = (a, b, k) => a.map((v, i) => v + (b[i] - v) * k);
+  const lin = (t, t0, d) => Math.max(0, Math.min(1, (t - t0) / d));
+  const rgb = c => `rgb(${c.map(Math.round)})`;
+
+  // 36 quadradinhos no prato (6 x 6); os 16 do miolo (4 x 4) são o tomate
+  const cells = [];
+  for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) {
+    const el = document.createElement('div'); el.className = 'sq';
+    el.style.left = (c * P + (P - S) / 2) + 'px'; el.style.top = (r * P + (P - S) / 2) + 'px';
+    const fo = document.createElement('i'); fo.className = 'fo'; el.appendChild(fo);
+    world.appendChild(el);
+    const tom = r >= 1 && r <= 4 && c >= 1 && c <= 4;
+    cells.push({ el, fo, r, c, tom, d: Math.hypot(c - 2.5, r - 2.5), ordem: r * N + c });
+  }
+  const maxd = Math.max(...cells.map(q => q.d));
+
+  // fora do prato: bloco de +13 (azul) e bloco de -13 (tracejado), 5 colunas
+  const BX = 1150, BY = 40;
+  const pos13 = i => [BX + (i % 5) * P + (P - S) / 2, Math.floor(i / 5) * P + (P - S) / 2];
+  const mais = [], menos = [];
+  for (let i = 0; i < 13; i++) {
+    const [x, y] = pos13(i);
+    const a = document.createElement('div'); a.className = 'sq'; a.style.left = x + 'px'; a.style.top = (BY + y) + 'px';
+    world.appendChild(a); mais.push({ el: a, i });
+    const b = document.createElement('div'); b.className = 'mn'; b.textContent = '−'; b.style.left = x + 'px'; b.style.top = (BY + 360 + y) + 'px';
+    world.appendChild(b); menos.push({ el: b, i });
+  }
+  const anel = document.getElementById('anelc'), ANEL = 2 * Math.PI * 512;
+  anel.style.strokeDasharray = ANEL;
+
+  // câmera: [instante, duração, foco x, foco y, zoom, inclinação, giro]
+  const cam = [
+    [0, 0.01, 300, 300, 1.55, 18, -4],
+    [C('coube') - 0.2, 1.4, 300, 300, 0.92, 38, -8],
+    [C('quad') - 0.1, 1.3, 300, 300, 1.05, 32, 4],
+    [C('comida') - 0.15, 1.4, 300, 300, 0.96, 42, -10],
+    [C('tomate') - 0.15, 1.3, 300, 330, 1.22, 36, 6],
+    [C('outros') - 0.15, 1.6, 1400, 380, 1.0, 34, -4],
+    [C('desce') - 0.1, 1.0, 1400, 420, 1.0, 30, 2],
+    [C('zero') - 0.05, 1.0, 1400, 180, 1.2, 26, 0],
+    [C('ouseja') - 0.15, 1.7, 300, 300, 0.8, 40, -6],
+    [C('patrimonio') - 0.15, 1.5, 300, 300, 0.9, 34, 6],
+    [C('protegido') - 0.1, 1.4, 300, 300, 0.82, 28, -2],
+  ];
+  function pose(t) {
+    let i = 0; while (i + 1 < cam.length && t >= cam[i + 1][0]) i++;
+    if (i === 0) return cam[0].slice(2);
+    const a = cam[i - 1].slice(2), b = cam[i].slice(2), k = ease((t - cam[i][0]) / cam[i][1]);
+    return a.map((v, j) => v + (b[j] - v) * k);
+  }
+
+  window.onSeek = function (t) {
+    const [fx, fy, s, rx, rz] = pose(t);
+    const dz = 1 + 0.012 * Math.sin(t * 0.6);
+    world.style.transform = `rotateX(${rx + Math.sin(t * 0.37)}deg) rotateZ(${rz + 1.5 * Math.sin(t * 0.5)}deg) scale(${s * dz}) translate(${-fx}px,${-fy}px)`;
+
+    const kTom = lin(t, C('tomate') + 0.15, 0.5);              // tomate em foco
+    const kOut = lin(t, C('outros') - 0.1, 0.6) * (1 - lin(t, C('ouseja') - 0.1, 0.6));
+    for (const q of cells) {
+      const ka = ease(lin(t, 0.15 + (q.d / maxd) * 1.2 + q.ordem * 0.012, 0.45));   // entram do centro para fora
+      let col = CREME;
+      col = mix(col, COMIDA, lin(t, C('comida') + 0.15 + q.ordem * 0.035, 0.3));
+      if (q.tom) col = mix(col, TOMATE, kTom);
+      const dim = q.tom ? 1 : 1 - 0.55 * kTom * (1 - lin(t, C('outros'), 0.6));
+      const op = ka * dim * (1 - 0.5 * kOut);
+      const pulso = 1 + (q.tom ? 0.06 * kTom * (1 - lin(t, C('outros'), 0.5)) * Math.sin(2 * Math.PI * (t * 1.2 - q.ordem * 0.05)) : 0);
+      const conta = lin(t, C('quad') + 0.1 + q.ordem * 0.06, 0.12);   // os quadradinhos "acendem" na contagem
+      const luz = 0.25 + 0.35 * conta * (1 - lin(t, C('comida'), 0.5)) + (q.tom ? 0.5 * kTom : 0) + 0.3 * lin(t, C('comida') + 0.15 + q.ordem * 0.035, 0.3);
+      q.el.style.opacity = op;
+      q.el.style.transform = `scale(${(0.3 + 0.7 * ka) * pulso})`;
+      q.el.style.background = `linear-gradient(160deg, ${rgb(mix(col, BRANCO, 0.3))}, ${rgb(col)})`;
+      q.el.style.boxShadow = `0 0 ${Math.round(16 + 30 * luz)}px rgba(${col.map(Math.round)},${Math.min(.85, luz).toFixed(2)})`;
+      q.fo.style.opacity = q.tom ? kTom * (1 - lin(t, C('outros'), 0.5)) : 0;
+    }
+    // +13 e -13
+    const kZero = ease(lin(t, C('zero') - 0.1, 0.8));
+    const some = lin(t, C('zero') + 0.7, 0.4);
+    for (const m of mais) {
+      const k = ease(lin(t, C('sobe') + 0.2 + m.i * 0.1, 0.35));
+      m.el.style.opacity = k * (1 - some);
+      m.el.style.transform = `scale(${(0.3 + 0.7 * k) * (1 - 0.6 * some)})`;
+      m.el.style.background = `linear-gradient(160deg, ${rgb(mix(AZUL, BRANCO, 0.35))}, ${rgb(AZUL)})`;
+      m.el.style.boxShadow = `0 0 ${Math.round(20 + 20 * kZero)}px rgba(79,141,240,${(0.45 + 0.4 * kZero * (1 - some)).toFixed(2)})`;
+    }
+    for (const m of menos) {
+      const k = ease(lin(t, C('desce') + 0.2 + m.i * 0.1, 0.35));
+      m.el.style.opacity = k * (1 - some);
+      m.el.style.transform = `translateY(${-360 * kZero}px) scale(${(0.3 + 0.7 * k) * (1 - 0.6 * some)})`;
+    }
+    // anel dourado: "protegido"
+    const ka = ease(lin(t, C('protegido') + 0.1, 1.4));
+    anel.style.opacity = ka > 0 ? 1 : 0;
+    anel.style.strokeDashoffset = ANEL * (1 - ka);
+    anel.style.filter = `drop-shadow(0 0 ${Math.round(18 * ka)}px rgba(230,200,138,.8))`;
+  };
+})();
+</script>
+</body></html>
