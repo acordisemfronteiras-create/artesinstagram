@@ -1,0 +1,32 @@
+{
+ "kicker": "Petróleo · Agora",
+ "date": "22.12.2026",
+ "tag": "Urgente",
+ "headline_html": "Petróleo salta <em>3%</em> com ataques.",
+ "sub": "Brent e WTI sobem com novos ataques a petroleiros perto do Estreito de Ormuz, com liquidez baixa antes do Natal.",
+ "cells": [
+  {
+   "label": "Alta do dia",
+   "value": "3%",
+   "arrow": "↑",
+   "note": "Brent e WTI, nesta terça"
+  },
+  {
+   "label": "Brent",
+   "value": "US$ 90+",
+   "note": "acima desse nível hoje"
+  },
+  {
+   "label": "Em 2026",
+   "value": "Desde 2021",
+   "note": "rumo à maior alta anual"
+  },
+  {
+   "label": "Ibovespa",
+   "value": "Mais de 1%",
+   "arrow": "↓",
+   "note": "chegou a cair, perto de 165 mil"
+  }
+ ],
+ "source": "InfoMoney, BPMoney, Times Brasil"
+}
