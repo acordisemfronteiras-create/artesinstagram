@@ -15,6 +15,7 @@ Pautas que cabem na estratégia do Tiago (alta renda, empreendedores, produtores
 - [ ] Os 365 dias do ano em quadradinhos: em quantos o Ibovespa subiu, caiu, ficou parado (B3)
 
 - [ ] O IPCA como um copo que se enche: os pesos de cada grupo no índice (IBGE), camada por camada (técnica "recipiente em camadas" da biblioteca de motion)
+  - variação feita em 22/12/2026 com o IMPACTO de cada grupo em novembro (prato de 36 quadradinhos, Reels 213); a versão com os pesos segue em aberto
 - [ ] O que acontece em 1 dia no Pix (ou na B3): contadores com o dado oficial mais recente (BC / B3), técnica "o que acontece em X"
 
 ## Formato B (explicação com personas)
