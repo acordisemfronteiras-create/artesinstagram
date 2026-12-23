@@ -1,0 +1,74 @@
+[
+ {
+  "id": "l01",
+  "text": "O mesmo rendimento pode deixar valores diferentes no seu bolso. O motivo é o imposto.",
+  "leg": "O mesmo rendimento pode deixar valores diferentes no seu bolso. O motivo é o imposto.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l02",
+  "text": "No cê dê bê e no Tesouro Direto, o imposto de renda incide sobre o rendimento e segue o prazo.",
+  "leg": "No CDB e no Tesouro Direto, o imposto de renda incide sobre o rendimento e segue o prazo.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l03",
+  "text": "Até seis meses, vinte e dois e meio por cento. De seis meses a um ano, vinte por cento.",
+  "leg": "Até seis meses, 22,5%. De seis meses a um ano, 20%.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l04",
+  "text": "De um a dois anos, dezessete e meio. Acima de dois anos, quinze por cento.",
+  "leg": "De um a dois anos, 17,5%. Acima de dois anos, 15%.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l05",
+  "text": "Nos primeiros trinta dias, há também o i ó éfe, que diminui a cada dia até zerar.",
+  "leg": "Nos primeiros 30 dias, há também o IOF, que diminui a cada dia até zerar.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l06",
+  "text": "Na éli cê i, éli cê a, cri e cra, continuam isentos para pessoa física os emitidos até o fim de dois mil e vinte e seis.",
+  "leg": "Na LCI, LCA, CRI e CRA, continuam isentos para pessoa física os emitidos até o fim de 2026.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l07",
+  "text": "Nos emitidos a partir de dois mil e vinte e sete, o imposto é de cinco por cento.",
+  "leg": "Nos emitidos a partir de 2027, o imposto é de 5%.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l08",
+  "text": "Fim da série. Para comparar dois títulos, vale o que sobra depois do imposto, no mesmo prazo e olhando o risco de cada um.",
+  "leg": "Fim da série. Para comparar dois títulos, vale o que sobra depois do imposto, no mesmo prazo e olhando o risco de cada um.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l09",
+  "text": "Qual dúvida sobre renda fixa ficou? Escreve nos comentários.",
+  "leg": "Qual dúvida sobre renda fixa ficou? Escreve nos comentários.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ }
+]

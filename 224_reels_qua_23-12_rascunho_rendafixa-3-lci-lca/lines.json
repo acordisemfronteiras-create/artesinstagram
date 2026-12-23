@@ -1,0 +1,74 @@
+[
+ {
+  "id": "l01",
+  "text": "éli cê i e éli cê a: qual é a diferença entre as duas?",
+  "leg": "LCI e LCA: qual é a diferença entre as duas?",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l02",
+  "text": "As duas são letras de crédito emitidas por bancos. Você empresta ao banco, como no cê dê bê.",
+  "leg": "As duas são letras de crédito emitidas por bancos. Você empresta ao banco, como no CDB.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l03",
+  "text": "A éli cê i é ligada a crédito imobiliário. A éli cê a, a crédito do agronegócio.",
+  "leg": "A LCI é ligada a crédito imobiliário. A LCA, a crédito do agronegócio.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l04",
+  "text": "Elas têm um prazo mínimo em que o dinheiro fica parado. Nas prefixadas e nas ligadas ao cedeí, são seis meses.",
+  "leg": "Elas têm um prazo mínimo em que o dinheiro fica parado. Nas prefixadas e nas ligadas ao CDI, são seis meses.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l05",
+  "text": "E as duas têm a cobertura do efegecê, dentro do mesmo limite do cê dê bê.",
+  "leg": "E as duas têm a cobertura do FGC, dentro do mesmo limite do CDB.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l06",
+  "text": "Agora, a mudança. Uma lei de dezembro de dois mil e vinte e seis criou imposto de renda de cinco por cento para pessoa física, nas emitidas a partir de dois mil e vinte e sete.",
+  "leg": "Agora, a mudança. Uma lei de dezembro de 2026 criou imposto de renda de 5% para pessoa física, nas emitidas a partir de 2027.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l07",
+  "text": "As emitidas e integralizadas até trinta e um de dezembro de dois mil e vinte e seis continuam isentas.",
+  "leg": "As emitidas e integralizadas até 31 de dezembro de 2026 continuam isentas.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l08",
+  "text": "Por isso, ao comparar com um cê dê bê, a conta precisa ser feita depois do imposto.",
+  "leg": "Por isso, ao comparar com um CDB, a conta precisa ser feita depois do imposto.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l09",
+  "text": "Você tem éli cê i ou éli cê a? Escreve nos comentários: sim ou não.",
+  "leg": "Você tem LCI ou LCA? Escreve nos comentários: sim ou não.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "l01",
+  "text": "cri e cra parecem com éli cê i e éli cê a. Mas têm uma diferença importante.",
+  "leg": "CRI e CRA parecem com LCI e LCA. Mas têm uma diferença importante.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l02",
+  "text": "São certificados de recebíveis: imobiliários, no cri, e do agronegócio, no cra.",
+  "leg": "São certificados de recebíveis: imobiliários, no CRI, e do agronegócio, no CRA.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l03",
+  "text": "Quem emite não é um banco, é uma securitizadora. Ela transforma valores a receber em títulos.",
+  "leg": "Quem emite não é um banco, é uma securitizadora. Ela transforma valores a receber em títulos.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l04",
+  "text": "A diferença principal: cri e cra não têm a cobertura do efegecê.",
+  "leg": "A diferença principal: CRI e CRA não têm a cobertura do FGC.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l05",
+  "text": "Se quem deve não pagar, o investidor pode perder. O que protege são as garantias de cada operação.",
+  "leg": "Se quem deve não pagar, o investidor pode perder. O que protege são as garantias de cada operação.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l06",
+  "text": "Os prazos costumam ser longos, e vender antes depende de achar comprador, pelo preço do dia.",
+  "leg": "Os prazos costumam ser longos, e vender antes depende de achar comprador, pelo preço do dia.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l07",
+  "text": "No imposto, seguem a regra das letras: isentos os emitidos até o fim de dois mil e vinte e seis. Nos novos, cinco por cento para pessoa física.",
+  "leg": "No imposto, seguem a regra das letras: isentos os emitidos até o fim de 2026; nos novos, 5% para pessoa física.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l08",
+  "text": "Por isso, contam o devedor, as garantias e o prazo, e não só a taxa.",
+  "leg": "Por isso, contam o devedor, as garantias e o prazo, e não só a taxa.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l09",
+  "text": "Você sabia que eles não têm efegecê? Escreve: sabia ou não sabia.",
+  "leg": "Você sabia que eles não têm FGC? Escreve: sabia ou não sabia.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ }
+]

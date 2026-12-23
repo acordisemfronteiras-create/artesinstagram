@@ -1,0 +1,66 @@
+[
+ {
+  "id": "l01",
+  "text": "Renda fixa: você sabe o que está por trás desse nome?",
+  "leg": "Renda fixa: você sabe o que está por trás desse nome?",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l02",
+  "text": "Na prática, é um empréstimo. Você empresta a um banco, a uma empresa ou ao governo, e a promessa é receber de volta com juros.",
+  "leg": "Na prática, é um empréstimo. Você empresta a um banco, a uma empresa ou ao governo, e a promessa é receber de volta com juros.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l03",
+  "text": "A regra da remuneração é combinada na entrada. E costuma ser de três tipos.",
+  "leg": "A regra da remuneração é combinada na entrada. E costuma ser de três tipos.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l04",
+  "text": "Prefixada, com a taxa já definida. Pós-fixada, que acompanha um indicador, como o cedeí. Ou atrelada à inflação: ipeceá mais uma taxa.",
+  "leg": "Prefixada, com a taxa já definida. Pós-fixada, que acompanha um indicador, como o CDI. Ou atrelada à inflação: IPCA mais uma taxa.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l05",
+  "text": "Mas atenção: renda fixa não quer dizer valor fixo. Em muitos títulos, se você vender antes do vencimento, o preço pode estar maior ou menor.",
+  "leg": "Mas atenção: renda fixa não quer dizer valor fixo. Em muitos títulos, se você vender antes do vencimento, o preço pode estar maior ou menor.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l06",
+  "text": "E existe o risco de quem pegou o dinheiro não pagar. Por isso, importa saber quem é o devedor e se há garantia.",
+  "leg": "E existe o risco de quem pegou o dinheiro não pagar. Por isso, importa saber quem é o devedor e se há garantia.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l07",
+  "text": "Nos próximos vídeos: cê dê bê, éli cê i, éli cê a, cri, cra, a garantia e o imposto.",
+  "leg": "Nos próximos vídeos: CDB, LCI, LCA, CRI, CRA, a garantia e o imposto.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l08",
+  "text": "Qual desses nomes você já viu no seu extrato? Escreve nos comentários.",
+  "leg": "Qual desses nomes você já viu no seu extrato? Escreve nos comentários.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ }
+]

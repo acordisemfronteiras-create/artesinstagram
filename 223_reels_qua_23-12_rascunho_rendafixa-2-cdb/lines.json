@@ -1,0 +1,74 @@
+[
+ {
+  "id": "l01",
+  "text": "cê dê bê: o título de banco mais conhecido. Mas o que ele é, de verdade?",
+  "leg": "CDB: o título de banco mais conhecido. Mas o que ele é, de verdade?",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l02",
+  "text": "É o Certificado de Depósito Bancário. Você empresta dinheiro ao banco, e ele devolve com juros.",
+  "leg": "É o Certificado de Depósito Bancário. Você empresta dinheiro ao banco, e ele devolve com juros.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l03",
+  "text": "A remuneração pode ser prefixada, um percentual do cedeí, ou o ipeceá mais uma taxa.",
+  "leg": "A remuneração pode ser prefixada, um percentual do CDI, ou o IPCA mais uma taxa.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l04",
+  "text": "Alguns permitem resgate em qualquer dia útil. Outros, só no vencimento. Isso faz diferença no planejamento do caixa.",
+  "leg": "Alguns permitem resgate em qualquer dia útil. Outros, só no vencimento. Isso faz diferença no planejamento do caixa.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l05",
+  "text": "Há imposto de renda sobre o rendimento: de vinte e dois e meio a quinze por cento. Quanto mais tempo, menor a alíquota.",
+  "leg": "Há imposto de renda sobre o rendimento: de 22,5% a 15%. Quanto mais tempo, menor a alíquota.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l06",
+  "text": "E nos primeiros trinta dias, o resgate também paga i ó éfe.",
+  "leg": "E nos primeiros 30 dias, o resgate também paga IOF.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l07",
+  "text": "O cê dê bê tem a cobertura do efegecê, até duzentos e cinquenta mil reais por CPF ou CNPJ, em cada conglomerado financeiro.",
+  "leg": "O CDB tem a cobertura do FGC, até 250 mil reais por CPF ou CNPJ, em cada conglomerado financeiro.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l08",
+  "text": "Além da taxa, contam o prazo, a liquidez e quem é o banco emissor.",
+  "leg": "Além da taxa, contam o prazo, a liquidez e quem é o banco emissor.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l09",
+  "text": "Você sabe quando vence o seu? Escreve nos comentários: sabe ou não sabe.",
+  "leg": "Você sabe quando vence o seu? Escreve nos comentários: sabe ou não sabe.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ }
+]

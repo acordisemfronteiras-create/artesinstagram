@@ -1,0 +1,74 @@
+[
+ {
+  "id": "l01",
+  "text": "O efegecê garante o seu dinheiro? Depende do produto e do valor.",
+  "leg": "O FGC garante o seu dinheiro? Depende do produto e do valor.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l02",
+  "text": "É o Fundo Garantidor de Créditos. Ele entra quando um banco ou financeira sofre intervenção ou liquidação.",
+  "leg": "É o Fundo Garantidor de Créditos. Ele entra quando um banco ou financeira sofre intervenção ou liquidação.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l03",
+  "text": "Estão cobertos, entre outros, conta corrente, poupança, cê dê bê, éli cê i e éli cê a.",
+  "leg": "Estão cobertos, entre outros, conta corrente, poupança, CDB, LCI e LCA.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l04",
+  "text": "Ficam de fora cri, cra, fundos de investimento, pê gê bê éle e vê gê bê éle.",
+  "leg": "Ficam de fora CRI, CRA, fundos de investimento, PGBL e VGBL.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l05",
+  "text": "O limite é de duzentos e cinquenta mil reais por CPF ou CNPJ, em cada conglomerado, somando o que foi aplicado e o que rendeu.",
+  "leg": "O limite é de 250 mil reais por CPF ou CNPJ, em cada conglomerado, somando o aplicado e o rendimento.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l06",
+  "text": "Bancos do mesmo conglomerado contam como um só.",
+  "leg": "Bancos do mesmo conglomerado contam como um só.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l07",
+  "text": "E existe um teto geral: um milhão de reais a cada período de quatro anos.",
+  "leg": "E existe um teto geral: um milhão de reais a cada período de quatro anos.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l08",
+  "text": "A garantia tem limite. Por isso, conhecer o emissor continua importante.",
+  "leg": "A garantia tem limite. Por isso, conhecer o emissor continua importante.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l09",
+  "text": "Você sabe quanto tem em cada banco? Escreve: sim ou não.",
+  "leg": "Você sabe quanto tem em cada banco? Escreve: sim ou não.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ }
+]
