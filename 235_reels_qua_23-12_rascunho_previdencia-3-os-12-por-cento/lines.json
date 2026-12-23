@@ -1,0 +1,74 @@
+[
+ {
+  "id": "l01",
+  "text": "Doze por cento: o número do pê gê bê éle que volta em todo fim de ano.",
+  "leg": "12%: o número do PGBL que volta em todo fim de ano.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l02",
+  "text": "Quem declara pelo modelo completo pode deduzir as contribuições em pê gê bê éle até doze por cento da renda tributável do ano.",
+  "leg": "Quem declara pelo modelo completo pode deduzir as contribuições em PGBL até 12% da renda tributável do ano.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l03",
+  "text": "É preciso também contribuir para o i ene esse esse ou para um regime próprio.",
+  "leg": "É preciso também contribuir para o INSS ou para um regime próprio.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l04",
+  "text": "Um exemplo: com renda tributável de duzentos mil reais no ano, o limite é de vinte e quatro mil.",
+  "leg": "Um exemplo: com renda tributável de 200 mil reais no ano, o limite é de 24 mil.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l05",
+  "text": "Com essa dedução, a base do imposto pode cair de duzentos mil para cento e setenta e seis mil.",
+  "leg": "Com essa dedução, a base do imposto pode cair de 200 mil para 176 mil.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l06",
+  "text": "Mas não é isenção. O imposto é adiado: ele volta no resgate, sobre o valor todo.",
+  "leg": "Mas não é isenção. O imposto é adiado: ele volta no resgate, sobre o valor todo.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l07",
+  "text": "E quem não tem imposto a pagar não ganha nada com essa dedução.",
+  "leg": "E quem não tem imposto a pagar não ganha nada com essa dedução.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l08",
+  "text": "Para entrar na declaração de dois mil e vinte e sete, a contribuição precisa ser feita em dois mil e vinte e seis. Cada seguradora tem seu prazo, que pode ser antes do dia trinta e um.",
+  "leg": "Para entrar na declaração de 2027, a contribuição precisa ser feita em 2026. Cada seguradora tem seu prazo, que pode ser antes do dia 31.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l09",
+  "text": "Você declara no completo ou no simplificado? Escreve nos comentários.",
+  "leg": "Você declara no completo ou no simplificado? Escreve nos comentários.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ }
+]

@@ -1,0 +1,66 @@
+[
+ {
+  "id": "l01",
+  "text": "Progressiva ou regressiva? Essa escolha muda quanto sobra da sua previdência.",
+  "leg": "Progressiva ou regressiva? Essa escolha muda quanto sobra da sua previdência.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l02",
+  "text": "Na tabela regressiva, o imposto começa em trinta e cinco por cento e cai com o tempo.",
+  "leg": "Na tabela regressiva, o imposto começa em 35% e cai com o tempo.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l03",
+  "text": "A cada dois anos, cai cinco pontos, até chegar a dez por cento, depois de dez anos.",
+  "leg": "A cada dois anos, cai 5 pontos, até chegar a 10%, depois de dez anos.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l04",
+  "text": "E o prazo conta para cada aplicação, separadamente.",
+  "leg": "E o prazo conta para cada aplicação, separadamente.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l05",
+  "text": "Na progressiva, vale a tabela do imposto de renda: quinze por cento na fonte, e o acerto na declaração anual, até vinte e sete e meio.",
+  "leg": "Na progressiva, vale a tabela do imposto de renda: 15% na fonte, e o acerto na declaração anual, até 27,5%.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l06",
+  "text": "A lei permite escolher até o primeiro resgate ou benefício. Depois, não dá para voltar atrás.",
+  "leg": "A lei permite escolher até o primeiro resgate ou benefício. Depois, não dá para voltar atrás.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l07",
+  "text": "O tempo de aplicação e a renda lá na frente pesam nessa decisão.",
+  "leg": "O tempo de aplicação e a renda lá na frente pesam nessa decisão.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l08",
+  "text": "Você sabe qual tabela o seu plano usa? Escreve: sei ou não sei.",
+  "leg": "Você sabe qual tabela o seu plano usa? Escreve: sei ou não sei.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ }
+]

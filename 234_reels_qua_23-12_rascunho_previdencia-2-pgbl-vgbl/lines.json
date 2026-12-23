@@ -1,0 +1,66 @@
+[
+ {
+  "id": "l01",
+  "text": "pê gê bê éle ou vê gê bê éle? A grande diferença está no imposto.",
+  "leg": "PGBL ou VGBL? A grande diferença está no imposto.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l02",
+  "text": "No pê gê bê éle, o que você aplica pode ser deduzido da base do imposto de renda, dentro de um limite.",
+  "leg": "No PGBL, o que você aplica pode ser deduzido da base do imposto de renda, dentro de um limite.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l03",
+  "text": "Em compensação, no resgate, o imposto cai sobre o valor todo: o que você aplicou e o que rendeu.",
+  "leg": "Em compensação, no resgate, o imposto cai sobre o valor todo: o que você aplicou e o que rendeu.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l04",
+  "text": "No vê gê bê éle, não existe essa dedução.",
+  "leg": "No VGBL, não existe essa dedução.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l05",
+  "text": "Mas, no resgate, o imposto cai só sobre o rendimento.",
+  "leg": "Mas, no resgate, o imposto cai só sobre o rendimento.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l06",
+  "text": "A dedução do pê gê bê éle só aparece para quem faz a declaração completa. Quem usa a simplificada, ou não tem imposto a pagar, não aproveita.",
+  "leg": "A dedução do PGBL só aparece para quem faz a declaração completa. Quem usa a simplificada, ou não tem imposto a pagar, não aproveita.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l07",
+  "text": "Resumindo. pê gê bê éle: deduz agora, e tributa o total depois. vê gê bê éle: não deduz, e tributa só o ganho.",
+  "leg": "Resumindo. PGBL: deduz agora, e tributa o total depois. VGBL: não deduz, e tributa só o ganho.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l08",
+  "text": "Você sabe qual é o seu? Escreve: pê gê bê éle, vê gê bê éle ou não sei.",
+  "leg": "Você sabe qual é o seu? Escreve: PGBL, VGBL ou não sei.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ }
+]

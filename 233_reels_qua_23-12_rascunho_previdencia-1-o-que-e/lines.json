@@ -1,0 +1,66 @@
+[
+ {
+  "id": "l01",
+  "text": "Previdência privada é a mesma coisa que o i ene esse esse? Não é.",
+  "leg": "Previdência privada é a mesma coisa que o INSS? Não é.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l02",
+  "text": "É um plano complementar, que você contrata por conta própria, para formar uma reserva de longo prazo.",
+  "leg": "É um plano complementar, que você contrata por conta própria, para formar uma reserva de longo prazo.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l03",
+  "text": "Tem duas fases: a de acumulação, quando você aplica, e a do benefício, quando resgata ou recebe uma renda.",
+  "leg": "Tem duas fases: a de acumulação, quando você aplica, e a do benefício, quando resgata ou recebe uma renda.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l04",
+  "text": "Os dois planos mais comuns são o pê gê bê éle e o vê gê bê éle. Por dentro, o dinheiro vai para um fundo.",
+  "leg": "Os dois planos mais comuns são o PGBL e o VGBL. Por dentro, o dinheiro vai para um fundo.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l05",
+  "text": "Pode haver taxa de administração e de carregamento. Elas reduzem o que sobra no fim.",
+  "leg": "Pode haver taxa de administração e de carregamento. Elas reduzem o que sobra no fim.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l06",
+  "text": "E o resultado varia conforme o fundo, sem a garantia do efegecê.",
+  "leg": "E o resultado varia conforme o fundo, sem a garantia do FGC.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l07",
+  "text": "Nos próximos vídeos: pê gê bê éle e vê gê bê éle, os doze por cento e as tabelas de imposto.",
+  "leg": "Nos próximos vídeos: PGBL e VGBL, os 12% e as tabelas de imposto.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l08",
+  "text": "Você tem previdência privada? Escreve: tenho ou não tenho.",
+  "leg": "Você tem previdência privada? Escreve: tenho ou não tenho.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ }
+]

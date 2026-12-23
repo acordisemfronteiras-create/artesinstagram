@@ -120,7 +120,7 @@ ep('pv2', 234, 'previdencia-2-pgbl-vgbl', PV, 2, 5, 'Previdência privada 2 de 5
   'No VGBL não há essa dedução, mas no resgate o imposto cai só sobre o rendimento.',
   'A dedução do PGBL só aparece para quem faz a declaração completa. Quem usa a simplificada, ou não tem imposto a pagar, não aproveita.'],
  'Você sabe qual é o seu: PGBL ou VGBL?', 'Lei 9.532/1997 (art. 11) e Lei 11.053/2004.', 'Fontes: Lei 9.532/1997 e Lei 11.053/2004.', TAG_PV,
- [L('A', 'PGBL ou VGBL? A grande diferença está no imposto.', [t('PGBL', 500, 200, 'B', w=24), t('ou', 640, 80), t('VGBL', 900, 200, 'O', w=24), t('a diferença está no imposto', 1140, 58)]),
+ [L('A', 'PGBL ou VGBL? A grande diferença está no imposto.', [t('PGBL', 540, 200, 'B', w=24), t('ou', 680, 80), t('VGBL', 930, 200, 'O', w=24), t('a diferença está no imposto', 1160, 58)]),
   L('B', 'No PGBL, o que você aplica pode ser deduzido da base do imposto de renda, dentro de um limite.', [t('PGBL', 430, 130, 'B', w=16), t('o que você aplica', 580, 68), a(540, 620, 540, 720, 'O'), t('deduz da base do IR', 810, 70, 'O'), t('(dentro de um limite)', 900, 50)]),
   L('B', 'Em compensação, no resgate, o imposto cai sobre o valor todo: o que você aplicou e o que rendeu.', [t('no resgate:', 1020, 60), r(180, 1070, 720, 130, 'O'), hh(180, 1070, 720, 130, 'O'), t('imposto sobre TUDO', 1280, 60, 'O')]),
   L('C', 'No VGBL, não existe essa dedução.', [t('VGBL', 430, 130, 'O', w=16), t('sem dedução', 590, 80)]),
@@ -165,8 +165,8 @@ ep('pv4', 236, 'previdencia-4-tabelas', PV, 4, 5, 'Previdência privada 4 de 5: 
   L('D', 'Na progressiva, vale a tabela do imposto de renda: 15% na fonte, e o acerto na declaração anual, até 27,5%.', [t('PROGRESSIVA', 420, 100, 'B'), t('15% na fonte', 590, 90), a(540, 630, 540, 740, 'O'), t('acerto na declaração', 840, 66), t('até 27,5%', 1010, 104, 'O')],
     'Na progressiva, vale a tabela do imposto de renda: quinze por cento na fonte, e o acerto na declaração anual, até vinte e sete e meio.'),
   L('D', 'A lei permite escolher até o primeiro resgate ou benefício. Depois, não dá para voltar atrás.', [t('escolha até o 1º resgate', 1140, 60, 'B'), t('depois, não muda', 1260, 72, 'O')]),
-  L('F', 'O tempo de aplicação e a renda lá na frente pesam nessa decisão.', [t('o que pesa na escolha', 450, 76), i('relogio', 300, 700, 1.5, 'B'), i('moeda', 780, 700, 1.7, 'O'), t('prazo', 960, 80, 'B', x=300, mw=380), t('renda futura', 960, 68, 'O', x=770, mw=440)]),
-  L('F', 'Você sabe qual tabela o seu plano usa? Escreve: sei ou não sei.', [t('qual tabela é a sua?', 1040, 80, 'O'), t('SEI ou NÃO SEI?', 1150, 62)])],
+  L('F', 'O tempo de aplicação e a renda lá na frente pesam nessa decisão.', [t('o que pesa na escolha', 450, 76), i('relogio', 300, 700, 1.5, 'B'), i('moeda', 780, 700, 1.7, 'O'), t('prazo', 915, 80, 'B', x=300, mw=380), t('renda futura', 915, 68, 'O', x=770, mw=440)]),
+  L('F', 'Você sabe qual tabela o seu plano usa? Escreve: sei ou não sei.', [t('qual tabela é a sua?', 1065, 76, 'O'), t('SEI ou NÃO SEI?', 1165, 62)])],
  [['relogio', 'l02', 1.8, -18]])
 
 ep('pv5', 237, 'previdencia-5-sucessao-iof-portabilidade', PV, 5, 5, 'Previdência privada 5 de 5: sucessão, IOF e portabilidade',

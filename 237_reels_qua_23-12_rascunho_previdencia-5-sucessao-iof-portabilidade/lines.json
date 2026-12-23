@@ -1,0 +1,66 @@
+[
+ {
+  "id": "l01",
+  "text": "A previdência também aparece no planejamento sucessório. Veja por quê.",
+  "leg": "A previdência também aparece no planejamento sucessório. Veja por quê.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l02",
+  "text": "Você indica os beneficiários. Em caso de morte, em regra, o valor vai direto para eles, sem esperar o inventário.",
+  "leg": "Você indica os beneficiários. Em caso de morte, em regra, o valor vai direto para eles, sem esperar o inventário.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l03",
+  "text": "O Supremo decidiu que o imposto estadual sobre herança não incide nesses valores.",
+  "leg": "O Supremo decidiu que o imposto estadual sobre herança não incide nesses valores.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l04",
+  "text": "Isso não é isenção total: pode haver imposto de renda, e casos de simulação podem ser questionados.",
+  "leg": "Isso não é isenção total: pode haver imposto de renda, e casos de simulação podem ser questionados.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l05",
+  "text": "No vê gê bê éle, pela regra em vigor em dois mil e vinte e seis, há i ó éfe de cinco por cento sobre o que passar de seiscentos mil reais aplicados no ano, somando todas as seguradoras.",
+  "leg": "No VGBL, pela regra em vigor em 2026, há IOF de 5% sobre o que passar de 600 mil reais aplicados no ano, somando todas as seguradoras.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l06",
+  "text": "E dá para mudar de instituição pela portabilidade, sem resgatar: de pê gê bê éle para pê gê bê éle e de vê gê bê éle para vê gê bê éle.",
+  "leg": "E dá para mudar de instituição pela portabilidade, sem resgatar: de PGBL para PGBL e de VGBL para VGBL.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l07",
+  "text": "Fim da série. Previdência é prazo longo: as regras de saída contam tanto quanto as de entrada.",
+  "leg": "Fim da série. Previdência é prazo longo: as regras de saída contam tanto quanto as de entrada.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l08",
+  "text": "Qual dúvida sobre previdência ficou? Escreve nos comentários.",
+  "leg": "Qual dúvida sobre previdência ficou? Escreve nos comentários.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ }
+]
