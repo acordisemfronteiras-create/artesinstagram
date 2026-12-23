@@ -1,0 +1,66 @@
+[
+ {
+  "id": "l01",
+  "text": "Você sabe como é pago o atendimento dos seus investimentos?",
+  "leg": "Você sabe como é pago o atendimento dos seus investimentos?",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l02",
+  "text": "Na xis pê, há três modelos de atendimento: transacional, fi fixo e consultoria.",
+  "leg": "Na XP, há três modelos de atendimento: transacional, fee fixo e consultoria.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l03",
+  "text": "No transacional, você paga por operação.",
+  "leg": "No transacional, você paga por operação.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l04",
+  "text": "No fi fixo, paga uma cobrança periódica, um percentual sobre o valor investido.",
+  "leg": "No fee fixo, paga uma cobrança periódica, um percentual sobre o valor investido.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l05",
+  "text": "Na consultoria, um consultor também cobra um percentual, e olha o patrimônio inteiro, inclusive o que está em outras instituições.",
+  "leg": "Na consultoria, um consultor também cobra um percentual, e olha o patrimônio inteiro, inclusive o que está em outras instituições.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l06",
+  "text": "E não existe um melhor para todo mundo.",
+  "leg": "E não existe um melhor para todo mundo.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l07",
+  "text": "Nos próximos vídeos, cada um deles com calma.",
+  "leg": "Nos próximos vídeos, cada um deles com calma.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l08",
+  "text": "Você sabe em qual está hoje? Escreve nos comentários: sei ou não sei.",
+  "leg": "Você sabe em qual está hoje? Escreve nos comentários: sei ou não sei.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ }
+]

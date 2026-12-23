@@ -1,0 +1,58 @@
+[
+ {
+  "id": "l01",
+  "text": "Consultoria de investimentos: não é a mesma coisa que assessoria.",
+  "leg": "Consultoria de investimentos: não é a mesma coisa que assessoria.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l02",
+  "text": "O consultor tem registro próprio na cê vê eme, e pode analisar e recomendar o que fazer com a sua carteira.",
+  "leg": "O consultor tem registro próprio na CVM, e pode analisar e recomendar o que fazer com a sua carteira.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l03",
+  "text": "Pela regra, o assessor de investimentos não pode atuar como consultor.",
+  "leg": "Pela regra, o assessor de investimentos não pode atuar como consultor.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l04",
+  "text": "O consultor é remunerado pelo cliente. Em regra, não pode receber de terceiros vantagens que afetem a independência dele.",
+  "leg": "O consultor é remunerado pelo cliente. Em regra, não pode receber de terceiros vantagens que afetem a independência dele.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l05",
+  "text": "Na xis pê, a consultoria cobra um percentual e olha o patrimônio inteiro, inclusive o que está em outras instituições.",
+  "leg": "Na XP, a consultoria cobra um percentual e olha o patrimônio inteiro, inclusive o que está em outras instituições.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l06",
+  "text": "Fim da série. Por operação, por percentual, ou com consultor: cada modelo tem um custo e um jeito de atender.",
+  "leg": "Fim da série. Por operação, por percentual, ou com consultor: cada modelo tem um custo e um jeito de atender.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l07",
+  "text": "Qual dúvida sobre os modelos ficou? Escreve nos comentários.",
+  "leg": "Qual dúvida sobre os modelos ficou? Escreve nos comentários.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ }
+]

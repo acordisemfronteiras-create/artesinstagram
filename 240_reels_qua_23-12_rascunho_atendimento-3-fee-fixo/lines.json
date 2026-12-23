@@ -1,0 +1,58 @@
+[
+ {
+  "id": "l01",
+  "text": "Fee fixo: o que muda na forma de pagar?",
+  "leg": "Fee fixo: o que muda na forma de pagar?",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l02",
+  "text": "Em vez de pagar por operação, você paga uma cobrança periódica: um percentual sobre o valor investido.",
+  "leg": "Em vez de pagar por operação, você paga uma cobrança periódica: um percentual sobre o valor investido.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l03",
+  "text": "Ela paga o acompanhamento e o planejamento financeiro, e o atendimento segue com o assessor.",
+  "leg": "Ela paga o acompanhamento e o planejamento financeiro, e o atendimento segue com o assessor.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l04",
+  "text": "A cobrança vem mesmo nos meses sem nenhuma operação.",
+  "leg": "A cobrança vem mesmo nos meses sem nenhuma operação.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l05",
+  "text": "E quem cobra é a instituição: o assessor não pode receber dinheiro direto do cliente.",
+  "leg": "E quem cobra é a instituição: o assessor não pode receber dinheiro direto do cliente.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l06",
+  "text": "Antes de aderir, quatro perguntas: qual o percentual, sobre quais ativos, de quanto em quanto tempo, e o que acontece com as comissões.",
+  "leg": "Antes de aderir, quatro perguntas: qual o percentual, sobre quais ativos, de quanto em quanto tempo, e o que acontece com as comissões.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l07",
+  "text": "O que você perguntaria? Escreve nos comentários.",
+  "leg": "O que você perguntaria? Escreve nos comentários.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ }
+]

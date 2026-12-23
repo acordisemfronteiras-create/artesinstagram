@@ -1,0 +1,66 @@
+[
+ {
+  "id": "l01",
+  "text": "Modelo transacional: como funciona a remuneração?",
+  "leg": "Modelo transacional: como funciona a remuneração?",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l02",
+  "text": "Não há uma cobrança periódica pelo atendimento. A remuneração está ligada às operações e aos produtos que você contrata.",
+  "leg": "Não há uma cobrança periódica pelo atendimento. A remuneração está ligada às operações e aos produtos que você contrata.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l03",
+  "text": "O assessor recebe uma parte das taxas cobradas pela corretora.",
+  "leg": "O assessor recebe uma parte das taxas cobradas pela corretora.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l04",
+  "text": "Quem movimenta mais, pode gerar mais custos. E alguns produtos, como fundos, têm taxas mesmo sem operação nova.",
+  "leg": "Quem movimenta mais, pode gerar mais custos. E alguns produtos, como fundos, têm taxas mesmo sem operação nova.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l05",
+  "text": "E você tem direito de saber quanto. Os valores aparecem na hora da operação, e um extrato a cada trimestre traz o total e a parcela do assessor.",
+  "leg": "E você tem direito de saber quanto. Os valores aparecem na hora da operação, e um extrato a cada trimestre traz o total e a parcela do assessor.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l06",
+  "text": "Você também pode perguntar ao assessor como ele é pago.",
+  "leg": "Você também pode perguntar ao assessor como ele é pago.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l07",
+  "text": "Então, antes de cada decisão, o custo é uma informação que você pode pedir.",
+  "leg": "Então, antes de cada decisão, o custo é uma informação que você pode pedir.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l08",
+  "text": "Você já olhou o seu extrato trimestral? Escreve: sim ou não.",
+  "leg": "Você já olhou o seu extrato trimestral? Escreve: sim ou não.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ }
+]
