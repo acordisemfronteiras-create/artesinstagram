@@ -85,7 +85,7 @@ export async function build() {
   }
   keys.push(K0(DUR, cur, 1.03, 'l'));
   const cam = new W.Camera(keys);
-  for (const pen of [K, O, B]) board.objs.push({ draw: (ctx, t, c) => W.drawMarker(ctx, pen, W.penPose(pen, t, cam), c, t) });
+  if (!location.search.includes('capa')) for (const pen of [K, O, B]) board.objs.push({ draw: (ctx, t, c) => W.drawMarker(ctx, pen, W.penPose(pen, t, cam), c, t) });
 
   // legendas, cabeçalho e rodapé legal (tela)
   const subs = [];
