@@ -1,0 +1,90 @@
+[
+ {
+  "id": "l01",
+  "text": "Três documentos. Se a sua família não souber onde eles estão, tudo trava.",
+  "leg": "Três documentos. Se a sua família não souber onde eles estão, tudo trava.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l02",
+  "text": "Primeiro: o testamento.",
+  "leg": "Primeiro: o testamento.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l03",
+  "text": "Com filhos, pais, marido ou esposa, ele só decide sobre metade. A outra metade já é deles, por lei.",
+  "leg": "Com filhos, pais, marido ou esposa, ele só decide sobre metade. A outra já é deles, por lei.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l04",
+  "text": "E sem testamento, vale a ordem da lei.",
+  "leg": "E sem testamento, vale a ordem da lei.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l05",
+  "text": "Segundo: a lista de bens e contas.",
+  "leg": "Segundo: a lista de bens e contas.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l06",
+  "text": "Onde está o dinheiro, os imóveis, a empresa e as dívidas. Sem essa lista, a família sai procurando antes de dividir.",
+  "leg": "Onde está o dinheiro, os imóveis, a empresa e as dívidas. Sem essa lista, a família sai procurando antes de dividir.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l07",
+  "text": "Terceiro: o seguro de vida e a previdência.",
+  "leg": "Terceiro: o seguro de vida e a previdência.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l08",
+  "text": "É ali que está o nome de quem recebe. Pela lei, o seguro de vida nem entra na herança.",
+  "leg": "É ali que está o nome de quem recebe. Pela lei, o seguro de vida nem entra na herança.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l09",
+  "text": "Então confira se o nome que está lá ainda é o certo.",
+  "leg": "Então confira se o nome que está lá ainda é o certo.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l10",
+  "text": "Organizar isso não é pensar no pior. É deixar a família com menos briga e menos espera.",
+  "leg": "Organizar isso não é pensar no pior. É deixar a família com menos briga e menos espera.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l11",
+  "text": "E aí, a sua família sabe onde estão esses três? Comenta sim ou não.",
+  "leg": "A sua família sabe onde estão esses três? Comenta sim ou não.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ }
+]
