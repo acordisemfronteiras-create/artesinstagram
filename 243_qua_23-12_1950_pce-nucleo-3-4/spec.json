@@ -1,0 +1,13 @@
+{
+ "kicker": "Inflação nos EUA · PCE",
+ "date": "23.12.2026",
+ "headline_html": "Núcleo da inflação do Fed vai a <em>3,4%</em>, o maior em três anos.",
+ "sub": "PCE de novembro reforça a aposta de nova alta de juros nos EUA na reunião de janeiro.",
+ "cells": [
+  {"label": "Núcleo do PCE", "value": "3,4%", "arrow": "↑", "note": "em 12 meses; outubro: 3,3%"},
+  {"label": "PCE cheio", "value": "3,8%", "arrow": "↓", "note": "em 12 meses; outubro: 3,9%"},
+  {"label": "Juros nos EUA", "value": "4%–4,25%", "note": "após alta de 0,25 p.p. em 9.12"},
+  {"label": "Chance de alta em janeiro", "value": "85%", "note": "CME FedWatch; reunião em 26 e 27.1"}
+ ],
+ "source": "Reuters, Money Times, SpaceMoney"
+}
