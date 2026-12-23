@@ -1,0 +1,66 @@
+[
+ {
+  "id": "l01",
+  "text": "Nem tudo o que está no seu nome vira herança. Antes, a lei separa a parte do casal.",
+  "leg": "Nem tudo o que está no seu nome vira herança. Antes, a lei separa a parte do casal.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l02",
+  "text": "Na comunhão parcial, o regime padrão, o que o casal comprou durante o casamento é dos dois.",
+  "leg": "Na comunhão parcial, o regime padrão, o que o casal comprou durante o casamento é dos dois.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l03",
+  "text": "Quando um morre, o outro já tem a metade desses bens. Essa parte se chama meação, e não entra na herança.",
+  "leg": "Quando um morre, o outro já tem a metade desses bens. Essa parte se chama meação, e não entra na herança.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l04",
+  "text": "O que cada um já tinha antes, ou recebeu sozinho por herança ou doação, é só dele.",
+  "leg": "O que cada um já tinha antes, ou recebeu sozinho por herança ou doação, é só dele.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l05",
+  "text": "A herança é a outra metade dos bens do casal, mais os bens só de quem morreu.",
+  "leg": "A herança é a outra metade dos bens do casal, mais os bens só de quem morreu.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l06",
+  "text": "E nos bens só de quem morreu, o marido ou a esposa também divide com os filhos.",
+  "leg": "E nos bens só de quem morreu, o marido ou a esposa também divide com os filhos.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l07",
+  "text": "Em outros regimes, a conta muda. No próximo: o prazo do inventário.",
+  "leg": "Em outros regimes, a conta muda. No próximo: o prazo do inventário.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l08",
+  "text": "Você sabe qual é o seu regime de bens? Comenta sim ou não.",
+  "leg": "Você sabe qual é o seu regime de bens? Comenta sim ou não.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ }
+]

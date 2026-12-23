@@ -1,0 +1,66 @@
+[
+ {
+  "id": "l01",
+  "text": "Sem testamento, quem fica com o que é seu? A lei já tem uma fila.",
+  "leg": "Sem testamento, quem fica com o que é seu? A lei já tem uma fila.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l02",
+  "text": "Primeiro, os filhos e netos. O marido ou a esposa pode dividir com eles, conforme o regime de bens.",
+  "leg": "Primeiro, os filhos e netos. O marido ou a esposa pode dividir com eles, conforme o regime de bens.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l03",
+  "text": "Sem filhos nem netos, entram os pais e os avós, junto com o marido ou a esposa.",
+  "leg": "Sem filhos nem netos, entram os pais e os avós, junto com o marido ou a esposa.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l04",
+  "text": "Sem filhos, netos, pais ou avós, fica tudo para o marido ou a esposa.",
+  "leg": "Sem filhos, netos, pais ou avós, fica tudo para o marido ou a esposa.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l05",
+  "text": "Depois vêm os irmãos, sobrinhos, tios e primos, até o quarto grau.",
+  "leg": "Depois vêm os irmãos, sobrinhos, tios e primos, até o quarto grau.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l06",
+  "text": "Não sobrou ninguém? Vai para o poder público. Com testamento, dá para mudar parte desse caminho.",
+  "leg": "Não sobrou ninguém? Vai para o poder público. Com testamento, dá para mudar parte desse caminho.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l07",
+  "text": "No próximo: por que uma parte pode nem entrar nessa fila.",
+  "leg": "No próximo: por que uma parte pode nem entrar nessa fila.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l08",
+  "text": "E aí, você conhecia essa ordem? Comenta sim ou não.",
+  "leg": "Você conhecia essa ordem? Comenta sim ou não.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ }
+]

@@ -1,0 +1,66 @@
+[
+ {
+  "id": "l01",
+  "text": "Seu sócio morreu. O filho dele vira seu sócio? Nem sempre.",
+  "leg": "Seu sócio morreu. O filho dele vira seu sócio? Nem sempre.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l02",
+  "text": "Pela regra do Código Civil, a cota é liquidada. O valor da parte dele é calculado e pago aos herdeiros.",
+  "leg": "Pela regra do Código Civil, a quota é liquidada. O valor da parte dele é calculado e pago aos herdeiros.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l03",
+  "text": "Mas há três exceções. Primeira: o contrato social dizer diferente.",
+  "leg": "Mas há 3 exceções. Primeira: o contrato social dizer diferente.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l04",
+  "text": "Segunda: os sócios que ficam decidirem encerrar a sociedade.",
+  "leg": "Segunda: os sócios que ficam decidirem encerrar a sociedade.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l05",
+  "text": "Terceira: um acordo com os herdeiros para alguém entrar no lugar.",
+  "leg": "Terceira: um acordo com os herdeiros para alguém entrar no lugar.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l06",
+  "text": "Sem nada combinado, a empresa pode ter que pagar essa parte num momento difícil.",
+  "leg": "Sem nada combinado, a empresa pode ter que pagar essa parte num momento difícil.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l07",
+  "text": "Por isso, o contrato social merece uma releitura. No próximo: testamento ou doação.",
+  "leg": "Por isso, o contrato social merece uma releitura. No próximo: testamento ou doação.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l08",
+  "text": "O contrato da sua empresa trata disso? Comenta sim ou não.",
+  "leg": "O contrato da sua empresa trata disso? Comenta sim ou não.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ }
+]

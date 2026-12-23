@@ -1,0 +1,1 @@
+../_serie_sucessao/serie.js

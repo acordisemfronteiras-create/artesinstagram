@@ -1,0 +1,66 @@
+[
+ {
+  "id": "l01",
+  "text": "Quando alguém morre, um relógio começa a correr. São dois meses para abrir o inventário.",
+  "leg": "Quando alguém morre, um relógio começa a correr. São 2 meses para abrir o inventário.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l02",
+  "text": "Perder o prazo pode gerar multa no imposto. Cada estado tem a sua regra.",
+  "leg": "Perder o prazo pode gerar multa no imposto. Cada estado tem a sua regra.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l03",
+  "text": "Se todos são capazes e concordam, dá para fazer no cartório, com advogado.",
+  "leg": "Se todos são capazes e concordam, dá para fazer no cartório, com advogado.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l04",
+  "text": "Até com herdeiro menor, ou com testamento, o cartório é possível, mas com condições.",
+  "leg": "Até com herdeiro menor, ou com testamento, o cartório é possível, mas com condições.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l05",
+  "text": "Sem acordo, o caminho é a Justiça.",
+  "leg": "Sem acordo, o caminho é a Justiça.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l06",
+  "text": "E tem a conta: imposto, custas e advogado. Em Santa Catarina, o imposto vai de um a sete por cento.",
+  "leg": "E tem a conta: imposto, custas e advogado. Em Santa Catarina, o imposto vai de 1% a 7%.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l07",
+  "text": "De onde sai esse dinheiro, se os bens ainda estão no inventário? No próximo: a empresa.",
+  "leg": "De onde sai esse dinheiro, se os bens ainda estão no inventário? No próximo: a empresa.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l08",
+  "text": "A sua família sabe desse prazo? Comenta sim ou não.",
+  "leg": "A sua família sabe desse prazo? Comenta sim ou não.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ }
+]

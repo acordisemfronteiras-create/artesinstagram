@@ -1,0 +1,66 @@
+[
+ {
+  "id": "l01",
+  "text": "Testamento ou doação em vida? Os dois organizam a sucessão, mas funcionam diferente.",
+  "leg": "Testamento ou doação em vida? Os dois organizam a sucessão, mas funcionam diferente.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l02",
+  "text": "O testamento vale para depois da morte, e pode ser mudado a qualquer tempo.",
+  "leg": "O testamento vale para depois da morte, e pode ser mudado a qualquer tempo.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l03",
+  "text": "Os três tipos comuns são o público, feito no cartório, o cerrado, que fica lacrado, e o particular, com testemunhas.",
+  "leg": "Os três tipos comuns são o público, feito no cartório, o cerrado, que fica lacrado, e o particular, com testemunhas.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l04",
+  "text": "A doação acontece em vida: o bem já muda de dono.",
+  "leg": "A doação acontece em vida: o bem já muda de dono.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l05",
+  "text": "De pai para filho, ela conta, em regra, como adiantamento da herança.",
+  "leg": "De pai para filho, ela conta, em regra, como adiantamento da herança.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l06",
+  "text": "E nenhum dos dois passa por cima da metade dos herdeiros necessários.",
+  "leg": "E nenhum dos dois passa por cima da metade dos herdeiros necessários.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l07",
+  "text": "Cada caminho tem imposto e custo próprios. Vale estudar o seu caso com um advogado.",
+  "leg": "Cada caminho tem imposto e custo próprios. Vale estudar o seu caso com um advogado.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l08",
+  "text": "Fim da série. Qual dúvida sobre sucessão ficou? Escreve nos comentários.",
+  "leg": "Fim da série. Qual dúvida sobre sucessão ficou? Escreve nos comentários.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ }
+]
