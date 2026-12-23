@@ -1,0 +1,66 @@
+[
+ {
+  "id": "l01",
+  "text": "Nem todo fundo imobiliário é dono de prédio. Existem tipos bem diferentes.",
+  "leg": "Nem todo fundo imobiliário é dono de prédio. Existem tipos bem diferentes.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l02",
+  "text": "Fundo de tijolo tem imóveis físicos, como galpões, lajes de escritório e shoppings. A renda vem principalmente dos aluguéis.",
+  "leg": "Fundo de tijolo tem imóveis físicos, como galpões, lajes de escritório e shoppings. A renda vem principalmente dos aluguéis.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l03",
+  "text": "O risco aqui é imóvel vazio, inquilino que não paga e queda no valor do imóvel.",
+  "leg": "O risco aqui é imóvel vazio, inquilino que não paga e queda no valor do imóvel.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l04",
+  "text": "Fundo de papel investe em títulos do setor, como cri. A renda vem dos juros, muitas vezes ligados ao cedeí ou ao ipeceá.",
+  "leg": "Fundo de papel investe em títulos do setor, como CRI. A renda vem dos juros, muitas vezes ligados ao CDI ou ao IPCA.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l05",
+  "text": "O principal risco é o de quem deve não pagar.",
+  "leg": "O principal risco é o de quem deve não pagar.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l06",
+  "text": "O híbrido mistura os dois. E o fundo de fundos compra cotas de outros fundos, com taxas em duas camadas.",
+  "leg": "O híbrido mistura os dois. E o fundo de fundos compra cotas de outros fundos, com taxas em duas camadas.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l07",
+  "text": "O nome do tipo não diz tudo. O relatório do fundo mostra onde o dinheiro está.",
+  "leg": "O nome do tipo não diz tudo. O relatório do fundo mostra onde o dinheiro está.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l08",
+  "text": "Você sabe qual é o tipo do seu? Escreve nos comentários.",
+  "leg": "Você sabe qual é o tipo do seu? Escreve nos comentários.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ }
+]

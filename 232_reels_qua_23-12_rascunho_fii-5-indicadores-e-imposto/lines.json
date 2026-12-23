@@ -1,0 +1,74 @@
+[
+ {
+  "id": "l01",
+  "text": "Dois números aparecem em quase toda conversa sobre fundos imobiliários.",
+  "leg": "Dois números aparecem em quase toda conversa sobre fundos imobiliários.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l02",
+  "text": "O dividend yield: quanto o fundo distribuiu, em geral em doze meses, dividido pelo preço da cota.",
+  "leg": "O dividend yield: quanto o fundo distribuiu, em geral em doze meses, dividido pelo preço da cota.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l03",
+  "text": "Atenção: ele sobe quando o preço cai, e pode estar inflado por um ganho que não se repete.",
+  "leg": "Atenção: ele sobe quando o preço cai, e pode estar inflado por um ganho que não se repete.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l04",
+  "text": "O outro é o pê sobre vê pê: o preço da cota na bolsa comparado ao valor patrimonial dela.",
+  "leg": "O outro é o P/VP: o preço da cota na bolsa comparado ao valor patrimonial dela.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l05",
+  "text": "Abaixo de um, a cota vale menos na bolsa do que no balanço. Mas isso, sozinho, não diz se está barata.",
+  "leg": "Abaixo de um, a cota vale menos na bolsa do que no balanço. Mas isso, sozinho, não diz se está barata.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l06",
+  "text": "E na venda com lucro, há imposto de vinte por cento, sem a isenção de vinte mil reais que existe nas ações.",
+  "leg": "E na venda com lucro, há imposto de 20%, sem a isenção de 20 mil reais das ações.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l07",
+  "text": "Quem calcula e recolhe é o próprio investidor.",
+  "leg": "Quem calcula e recolhe é o próprio investidor.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l08",
+  "text": "Fim da série. Indicador é começo de análise, não é conclusão.",
+  "leg": "Fim da série. Indicador é começo de análise, não é conclusão.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l09",
+  "text": "Qual dúvida sobre fundos imobiliários ficou? Escreve nos comentários.",
+  "leg": "Qual dúvida sobre fundos imobiliários ficou? Escreve nos comentários.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ }
+]

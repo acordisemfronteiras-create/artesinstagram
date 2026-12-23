@@ -1,0 +1,74 @@
+[
+ {
+  "id": "l01",
+  "text": "Dividendo de fundo imobiliário pinga todo mês? Todo mês não é obrigação.",
+  "leg": "Dividendo de fundo imobiliário pinga todo mês? Todo mês não é obrigação.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l02",
+  "text": "A lei manda distribuir pelo menos noventa e cinco por cento do lucro em caixa, apurado a cada semestre.",
+  "leg": "A lei manda distribuir pelo menos 95% do lucro em caixa, apurado a cada semestre.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l03",
+  "text": "Muitos pagam todo mês, por prática. Mas o valor pode subir, cair ou parar.",
+  "leg": "Muitos pagam todo mês, por prática. Mas o valor pode subir, cair ou parar.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l04",
+  "text": "Para a pessoa física, o rendimento é isento de imposto de renda quando três condições são cumpridas.",
+  "leg": "Para a pessoa física, o rendimento é isento de imposto de renda quando três condições são cumpridas.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l05",
+  "text": "O fundo tem pelo menos cem cotistas, as cotas são negociadas só em bolsa ou balcão organizado, e você tem menos de dez por cento delas.",
+  "leg": "O fundo tem pelo menos 100 cotistas, as cotas são negociadas só em bolsa ou balcão organizado, e você tem menos de 10% delas.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l06",
+  "text": "A partir de dois mil e vinte e sete, o fundo passa a pagar cinco por cento sobre o que ganhar com éli cê i, éli cê a, cri e cra emitidos de dois mil e vinte e sete em diante.",
+  "leg": "A partir de 2027, o fundo passa a pagar 5% sobre o que ganhar com LCI, LCA, CRI e CRA emitidos de 2027 em diante.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l07",
+  "text": "Isso pode reduzir o que sobra para distribuir, principalmente nos fundos de papel.",
+  "leg": "Isso pode reduzir o que sobra para distribuir, principalmente nos fundos de papel.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l08",
+  "text": "E lembre: o rendimento passado não garante o próximo.",
+  "leg": "E lembre: o rendimento passado não garante o próximo.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l09",
+  "text": "Você olha de onde vem o dividendo? Escreve nos comentários: sim ou não.",
+  "leg": "Você olha de onde vem o dividendo? Escreve nos comentários: sim ou não.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ }
+]

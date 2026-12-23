@@ -13,8 +13,8 @@ ep('xp1', 238, 'atendimento-1-os-tres-modelos', XS, 1, 4, 'Modelos de atendiment
   L('D', 'Na consultoria, um consultor também cobra um percentual, e olha o patrimônio inteiro, inclusive o que está em outras instituições.',
     [t('CONSULTORIA', 440, 100), i('pessoa', 540, 640, 1.8, 'B'), t('percentual sobre', 870, 62), t('o patrimônio inteiro', 970, 74, 'O'), i('banco', 260, 1150, 1.1, 'B'), i('banco', 540, 1150, 1.1, 'K'), i('banco', 820, 1150, 1.1, 'B')]),
   L('D', 'E não existe um melhor para todo mundo.', [t('não há um melhor para todos', 1290, 52, 'O')]),
-  L('F', 'Nos próximos vídeos, cada um deles com calma.', [t('NOS PRÓXIMOS VÍDEOS', 440, 76), *lista(['2. transacional', '3. fee fixo', '4. consultoria'], 620, 120, 70, x=240), t('um de cada vez, com calma', 1000, 56, 'O')]),
-  L('F', 'Você sabe em qual está hoje? Escreve nos comentários: sei ou não sei.', [t('você sabe o seu?', 1070, 66, 'O'), t('SEI ou NÃO SEI?', 1160, 56)])],
+  L('F', 'Nos próximos vídeos, cada um deles com calma.', [t('NOS PRÓXIMOS VÍDEOS', 440, 76), *lista(['2. transacional', '3. fee fixo', '4. consultoria'], 620, 120, 70, x=240), t('um de cada vez, com calma', 950, 50, 'O')]),
+  L('F', 'Você sabe em qual está hoje? Escreve nos comentários: sei ou não sei.', [t('você sabe o seu?', 1080, 66, 'O'), t('SEI ou NÃO SEI?', 1170, 56)])],
  [['moedas', 'l01', 1.6, -14]])
 
 ep('xp2', 239, 'atendimento-2-transacional', XS, 2, 4, 'Modelos de atendimento 2 de 4: transacional',
@@ -23,7 +23,7 @@ ep('xp2', 239, 'atendimento-2-transacional', XS, 2, 4, 'Modelos de atendimento 2
   'Você tem direito de saber quanto custa: os valores ou percentuais aparecem no momento da operação, o extrato trimestral traz o total e a parcela do assessor, e você pode perguntar diretamente a ele.'],
  'Você já olhou o seu extrato de remuneração?', 'Resolução CVM 178 (art. 23 e Anexo A), Resolução CVM 179 e InfoMoney (veículo do grupo XP).', 'Fontes: Resoluções CVM 178 e 179.', TAG_XS,
  [L('A', 'Modelo transacional: como funciona a remuneração?', [t('TRANSACIONAL', 520, 130, 'B', w=16), t('como é pago?', 680, 90, 'O'), i('moeda', 540, 950, 2.0, 'O'), t('por operação', 1180, 74)]),
-  L('B', 'Não há uma cobrança periódica pelo atendimento. A remuneração está ligada às operações e aos produtos que você contrata.', [t('sem mensalidade', 440, 90), t('a remuneração vem das', 640, 60), t('OPERAÇÕES', 760, 110, 'B'), t('e dos produtos', 860, 64), i('folha', 340, 1060, 1.3, 'O'), i('barras', 740, 1060, 1.3, 'B')]),
+  L('B', 'Não há uma cobrança periódica pelo atendimento. A remuneração está ligada às operações e aos produtos que você contrata.', [t('sem mensalidade', 440, 90), t('a remuneração vem das', 640, 60), t('OPERAÇÕES', 790, 110, 'B'), t('e dos produtos', 900, 64), i('folha', 340, 1090, 1.3, 'O'), i('barras', 740, 1090, 1.3, 'B')]),
   L('C', 'O assessor recebe uma parte das taxas cobradas pela corretora.', [t('a corretora cobra taxas', 440, 68), r(160, 540, 760, 180, 'K'), ln(620, 540, 620, 720, 'K'), hh(625, 545, 290, 170, 'O'), t('corretora', 650, 60, x=390), t('assessor', 800, 60, 'O', x=765), t('uma parte vai para o assessor', 940, 52)]),
   L('C', 'Sem operação nova, pode não haver custo novo. Já quem movimenta mais, pode gerar mais custos.', [t('mexeu pouco: pouco custo', 1100, 58, 'B'), t('mexeu muito: mais custo', 1210, 58, 'O')]),
   L('D', 'E você tem direito de saber quanto. Os valores aparecem na hora da operação, e um extrato a cada trimestre traz o total e a parcela do assessor.',

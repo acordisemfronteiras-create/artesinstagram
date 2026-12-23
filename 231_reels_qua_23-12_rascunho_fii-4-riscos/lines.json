@@ -1,0 +1,66 @@
+[
+ {
+  "id": "l01",
+  "text": "Fundo imobiliário recebe aluguel, então não tem risco? Tem, e vale conhecer.",
+  "leg": "Fundo imobiliário recebe aluguel, então não tem risco? Tem, e vale conhecer.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l02",
+  "text": "Primeiro: o preço da cota oscila na bolsa. E, quando os juros sobem, as cotas podem sofrer.",
+  "leg": "Primeiro: o preço da cota oscila na bolsa. E, quando os juros sobem, as cotas podem sofrer.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l03",
+  "text": "Segundo: vacância. Imóvel vazio não paga aluguel.",
+  "leg": "Segundo: vacância. Imóvel vazio não paga aluguel.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l04",
+  "text": "Terceiro: calote. Nos fundos de papel, quem deve pode não pagar.",
+  "leg": "Terceiro: calote. Nos fundos de papel, quem deve pode não pagar.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l05",
+  "text": "Quarto: liquidez. Em fundos pouco negociados, pode ser difícil vender rápido.",
+  "leg": "Quarto: liquidez. Em fundos pouco negociados, pode ser difícil vender rápido.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l06",
+  "text": "E não existe garantia do efegecê. Nem de valor, nem de rendimento.",
+  "leg": "E não existe garantia do FGC. Nem de valor, nem de rendimento.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l07",
+  "text": "Concentrar em um só imóvel, um só inquilino ou um só devedor aumenta o risco.",
+  "leg": "Concentrar em um só imóvel, um só inquilino ou um só devedor aumenta o risco.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l08",
+  "text": "Qual desses riscos você não conhecia? Escreve nos comentários.",
+  "leg": "Qual desses riscos você não conhecia? Escreve nos comentários.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ }
+]

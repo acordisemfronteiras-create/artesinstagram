@@ -1,0 +1,74 @@
+[
+ {
+  "id": "l01",
+  "text": "Dá para investir em imóveis sem comprar um imóvel inteiro? É a ideia do fundo imobiliário.",
+  "leg": "Dá para investir em imóveis sem comprar um imóvel inteiro? É a ideia do fundo imobiliário.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l02",
+  "text": "Muitos investidores juntam dinheiro em um fundo, e esse fundo aplica em ativos do setor imobiliário, com administração profissional.",
+  "leg": "Muitos investidores juntam dinheiro em um fundo, e esse fundo aplica em ativos do setor imobiliário, com administração profissional.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l03",
+  "text": "O fundo é dividido em cotas. Cada cota é uma parte dele, e elas são negociadas na bolsa.",
+  "leg": "O fundo é dividido em cotas. Cada cota é uma parte dele, e elas são negociadas na bolsa.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l04",
+  "text": "Você não é dono de um andar ou de uma loja. Você é cotista do fundo.",
+  "leg": "Você não é dono de um andar ou de uma loja. Você é cotista do fundo.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l05",
+  "text": "E, em regra, o fundo é fechado: para sair, é preciso vender a cota a outro investidor.",
+  "leg": "E, em regra, o fundo é fechado: para sair, é preciso vender a cota a outro investidor.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l06",
+  "text": "O preço muda todo dia. Pode estar acima ou abaixo do que você pagou.",
+  "leg": "O preço muda todo dia. Pode estar acima ou abaixo do que você pagou.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l07",
+  "text": "O cotista pode receber rendimentos, mas eles não são garantidos.",
+  "leg": "O cotista pode receber rendimentos, mas eles não são garantidos.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l08",
+  "text": "Nos próximos vídeos: os tipos, os dividendos, os riscos e o imposto.",
+  "leg": "Nos próximos vídeos: os tipos, os dividendos, os riscos e o imposto.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ },
+ {
+  "id": "l09",
+  "text": "Você já conhecia fundo imobiliário? Escreve nos comentários: sim ou não.",
+  "leg": "Você já conhecia fundo imobiliário? Escreve nos comentários: sim ou não.",
+  "voice": "pm_santa",
+  "speed": 1.05,
+  "lang": "pt-br"
+ }
+]
