@@ -37,3 +37,18 @@ Testado em 20/11/2026 nesta máquina (Linux, 2 CPUs, sem placa de vídeo).
   junto com a instalação derrubou o processo).
 - Para liberar YouTube/Instagram (yt-dlp) ou os pesos do demucs, o Tiago precisa liberar esses domínios nas
   configurações de rede do Claude (Configurações > Capacidades).
+
+## Lemo-Opuscar (`instalar.sh --opuscar`)
+Estilos de animação desenhados por código (MIT; os filmes são nossos, uso comercial liberado). Testado no Reels 216 com o estilo Whiteboard Explainer.
+- A página do filme expõe `window.render(t)`, `window.DUR` e `window.EV`; renderiza com `node core/render/video.mjs <pasta> --size 1080x1920`, rodado de dentro de `~/lemo-opuscar`.
+- O demo do quadro branco é só horizontal: para o Reels, use a versão vertical `wb.js` da pasta do Reels 216 (modelo: `film.js`, `voz.py`, `mix.py`, `montar.sh`).
+- O `mux.sh` do projeto exige ffmpeg 7; aqui o áudio entra com o nosso ffmpeg (ver `montar.sh`).
+- Não copiar os guias de estilo (`*.md`) para este repositório: a licença deles não permite redistribuir.
+
+## Earshot (`--earshot` ou `--ouvir`)
+Efeitos sonoros por descrição: `~/earshot/bin/earshot make "paper page turning" -o papel.wav --seed 7`.
+Com `--ouvir`: `earshot timeline reels.mp4` lista o que se ouve no vídeo (volume, picos, buracos). As etiquetas são palpites; as medidas são confiáveis.
+Depois de mixar, transcreva o áudio: no Reels 216 um efeito em cima de uma palavra fez "trava" soar "pra lá".
+
+## Blender (`--3d`)
+`bpy` sem tela, em `~/blender/bin/python`. Não há app do Blender nem BlenderMCP: as Blender Skills (`~/ref/arjun988_blender-skills/.claude/skills`) servem de consulta para escrever o script.

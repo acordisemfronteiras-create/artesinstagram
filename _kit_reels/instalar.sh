@@ -5,6 +5,10 @@
 #   bash _kit_reels/instalar.sh --ia     # + ambiente ~/ia: DeepFilterNet, Chatterbox, rembg, Real-ESRGAN, demucs  (~3 min, ~6 GB)
 #   bash _kit_reels/instalar.sh --hf     # + CLI da HyperFrames (conferência: bash _kit_reels/conferir_hf.sh)
 #   bash _kit_reels/instalar.sh --ref    # + clona as skills de referência (remotion-dev/skills, heygen-com/hyperframes) em ~/ref
+#   bash _kit_reels/instalar.sh --opuscar # + Lemo-Opuscar em ~/lemo-opuscar (quadro branco e outros estilos de animação, com voz)
+#   bash _kit_reels/instalar.sh --earshot # + Earshot em ~/earshot (efeitos sonoros)
+#   bash _kit_reels/instalar.sh --ouvir   # + Earshot com a escuta de vídeo (timeline/critique)  (~7 GB)
+#   bash _kit_reels/instalar.sh --3d      # + Blender sem tela (bpy) em ~/blender e as Blender Skills em ~/ref  (~1 GB)
 # As opções se somam (ex.: --ia --hf). O que cada ferramenta faz e quando usar: _kit_reels/ferramentas.md
 set -uo pipefail
 PIP="pip install -q --break-system-packages"
@@ -36,4 +40,32 @@ for op in "$@"; do case "$op" in
   for r in remotion-dev/skills heygen-com/hyperframes; do
     d=~/ref/$(echo $r | tr / _); [ -d "$d" ] || git clone -q --depth 1 https://github.com/$r.git "$d"; echo "$d"
   done ;;
+--opuscar)
+  echo "== Lemo-Opuscar em ~/lemo-opuscar (versão fixada, sem atualização automática) =="
+  L=${LEMO_OPUSCAR_HOME:-$HOME/lemo-opuscar}
+  if [ ! -d "$L/.git" ]; then
+    git init -q "$L"; git -C "$L" remote add origin https://github.com/lemomo-ai/lemo-opuscar.git
+    git -C "$L" sparse-checkout set --no-cone '/*' '!/styles/*/demo/' '!/styleboard/' '!/docs/readme/' '!/docs/cover.jpg' '!/styles/*/poster.jpg' '/styles/whiteboard/demo/'
+    git -C "$L" fetch -q --depth 1 --filter=blob:none origin 439b98af08b04400f8fd8a8dd19cd773c0c96532 && git -C "$L" checkout -q FETCH_HEAD
+  fi
+  LEMO_OPUSCAR_HOME="$L" sh "$L/plugin/skills/lemo-opuscar/scripts/setup.sh" deps voice 2>&1 | tail -4 ;;
+--earshot|--ouvir)
+  echo "== Earshot em ~/earshot =="
+  E=git+https://github.com/Leonxlnx/earshot@613c86743cc912c1dbbbf7a8c54ac472184b5b05
+  [ -x ~/earshot/bin/python ] || uv venv -q -p python3.12 ~/earshot
+  if [ "$op" = --ouvir ]; then   # --no-sources: o torch vem do PyPI, porque download.pytorch.org é barrado
+    VIRTUAL_ENV=~/earshot uv pip install -q --no-sources "earshot[listen] @ $E" && ~/earshot/bin/earshot doctor --fetch | tail -3
+  else VIRTUAL_ENV=~/earshot uv pip install -q "earshot @ $E"; fi
+  test -x ~/earshot/bin/earshot && echo "earshot ok" ;;
+--3d)
+  echo "== Blender sem tela (bpy) em ~/blender + Blender Skills em ~/ref =="
+  [ -x ~/blender/bin/python ] || uv venv -q -p python3.11 ~/blender
+  VIRTUAL_ENV=~/blender uv pip install -q bpy==5.0.1
+  ~/blender/bin/python -c "import bpy; print('bpy', bpy.app.version_string)"
+  d=~/ref/arjun988_blender-skills
+  if [ ! -d "$d/.git" ]; then
+    git init -q "$d"; git -C "$d" remote add origin https://github.com/arjun988/blender-skills.git
+    git -C "$d" fetch -q --depth 1 origin 7b6c2b12b00c9774d4e504f785db32ce9761f250 && git -C "$d" checkout -q FETCH_HEAD
+  fi
+  echo "$d/.claude/skills" ;;
 esac; done
