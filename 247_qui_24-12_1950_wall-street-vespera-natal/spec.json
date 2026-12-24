@@ -1,0 +1,32 @@
+{
+ "kicker": "Bolsas lá fora · Wall Street",
+ "date": "24.12.2026",
+ "headline_html": "Wall Street sobe na véspera de Natal; Dow <em>+0,86%</em>.",
+ "sub": "A prorrogação da trégua EUA-China sustentou a sessão curta. A B3 não abriu e volta na segunda, 28.",
+ "cells": [
+  {
+   "label": "Dow Jones",
+   "value": "50.539",
+   "arrow": "↑",
+   "note": "pontos no fechamento"
+  },
+  {
+   "label": "S&P 500",
+   "value": "+0,71%",
+   "arrow": "↑",
+   "note": "7.430,93 pontos"
+  },
+  {
+   "label": "Nasdaq",
+   "value": "+0,63%",
+   "arrow": "↑",
+   "note": "25.187,15 pontos"
+  },
+  {
+   "label": "Treasury 10 anos",
+   "value": "5,03%",
+   "note": "taxa ao ano, no fim da tarde"
+  }
+ ],
+ "source": "Jornal Económico, InfoMoney, B3"
+}
