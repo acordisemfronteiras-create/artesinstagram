@@ -1,0 +1,244 @@
+{
+ "titulo": "De cada 100 sacas que a China comprou, quantas eram do Brasil?",
+ "kicker": "Entenda em 1 minuto",
+ "formato": "personas",
+ "conceito": "Um porão de 100 sacas (o que a China importou de soja num mês) é o fio condutor. Em outubro, 90 sacas douradas (Brasil); em novembro, 28 viram azul (EUA). Entram as peças: o comprador e os dois vendedores, o compromisso de 25 milhões de t da trégua, as barras de novembro contra um ano antes, as outras causas, o acumulado do ano. No fim, as sacas azuis ganham um cadeado: parte do pedido já tem dono.",
+ "voz": {
+  "motor": "kokoro",
+  "nome": "pm_alex",
+  "velocidade": 1.06
+ },
+ "fontes": [
+  "Fatia de cada origem nas importações chinesas de soja: novembro/2026 Brasil 62,1% e EUA 28,2%; outubro/2026 Brasil 90,3% e EUA 2,4% (dados da alfândega chinesa, GACC) — UkrAgroConsult, 21/12/2026: https://ukragroconsult.com/en/news/us-gains-share-in-chinas-soybean-market-as-brazilian-shipments-decline/ ; conferido com os volumes (3,79/6,10 e 1,72/6,10; outubro 6,64/7,35 e 0,18/7,35) da Reuters via Business Recorder: https://www.brecorder.com/news/40454491",
+  "Novembro/2026: China importou 6,10 mi t (−24,8%, menor para o mês desde 2018); do Brasil 3,79 mi t, ante 5,85 mi t em nov/2025 (−35%); dos EUA 1,72 mi t, ante zero em nov/2025 — Reuters via Business Recorder (link acima); Reuters via Forbes Brasil, 20/12/2026: https://forbes.com.br/forbes-agro/2026/12/importacao-de-soja-brasileira-pela-china-recua-35-em-novembro/ ; Reuters via CNN Brasil: https://www.cnnbrasil.com.br/agro/importacoes-chinesas-de-soja-3/ ; UkrAgroConsult (link acima); CNN Brasil 08/12/2026: https://www.cnnbrasil.com.br/agro/importacoes-de-soja-pela-7/",
+  "Janeiro a novembro/2026: do Brasil 76,27 mi t (−0,5%); dos EUA 13,01 mi t (−23%); total 99,63 mi t (−4%) — Forbes/Reuters e CNN/Reuters (links acima), UkrAgroConsult (links acima e https://ukragroconsult.com/en/news/chinas-november-soybean-imports-fall-to-an-eight-year-low/)",
+  "Compromisso da trégua: China compraria 25 milhões de t de soja dos EUA por ano em 2026, 2027 e 2028 — UkrAgroConsult, 14/12/2026: https://ukragroconsult.com/en/news/us-and-china-agree-to-extend-trade-truce-as-soybean-purchases-rise/ ; Bloomberg via Farm Policy News (Univ. de Illinois), 27/01/2026: https://farmpolicynews.illinois.edu/2026/01/china-turning-to-brazil-soybeans-after-meeting-us-purchase-pledge/ ; Reuters (Forbes/CNN acima): 'cumpriu a maior parte' do compromisso de 25 mi t para o ano-safra 2026/27",
+  "Trégua prorrogada até 10/7/2027 (venceria em 10/1/2027), anúncio de Bessent e Greer em 23/12/2026 — conferido no post 244 (AP, Yahoo Finance, InfoMoney/Estadão, Dimsum Daily, Revista Oeste)",
+  "Outras causas da queda em novembro: margens fracas de esmagamento, demanda fraca por ração, estoques altos nas esmagadoras, atraso no desembaraço e fim dos estoques da safra velha no Brasil — Reuters (Forbes, CNN, Business Recorder), CNN Brasil 08/12, UkrAgroConsult (links acima)"
+ ],
+ "cenas": [
+  {
+   "id": "gancho",
+   "falas": [
+    {
+     "fala": "{out} Em outubro, de cada cem sacas de soja que a China importou, {noventa} noventa eram do Brasil.",
+     "legenda": "Em outubro, de cada 100 sacas de soja que a China importou, 90 eram do Brasil."
+    },
+    {
+     "fala": "{nov} Em novembro, {sessenta} foram sessenta e duas.",
+     "legenda": "Em novembro, foram 62."
+    },
+    {
+     "fala": "{meio} O que aconteceu?",
+     "legenda": "O que aconteceu?"
+    }
+   ]
+  },
+  {
+   "id": "tregua",
+   "falas": [
+    {
+     "fala": "{comprador} Um comprador. {dois} Dois vendedores.",
+     "legenda": "Um comprador. Dois vendedores."
+    },
+    {
+     "fala": "{tregua} Na trégua, a China prometeu comprar {vinte} vinte e cinco milhões de toneladas de soja americana por ano.",
+     "legenda": "Na trégua, a China prometeu comprar 25 milhões de toneladas de soja americana por ano."
+    },
+    {
+     "fala": "{julho} E acaba de ser esticada até julho.",
+     "legenda": "E acaba de ser esticada até julho."
+    }
+   ]
+  },
+  {
+   "id": "novembro",
+   "falas": [
+    {
+     "fala": "{presta} Presta atenção em novembro.",
+     "legenda": "Presta atenção em novembro."
+    },
+    {
+     "fala": "{br} Do Brasil, três milhões e oitocentas mil toneladas. {menos} Trinta e cinco por cento a menos.",
+     "legenda": "Do Brasil, 3,79 milhões de toneladas. 35% a menos que em novembro de 2025."
+    },
+    {
+     "fala": "{eua} Dos Estados Unidos, um milhão e setecentas mil. {zero} Um ano antes, zero.",
+     "legenda": "Dos EUA, 1,72 milhão. Um ano antes, zero."
+    }
+   ]
+  },
+  {
+   "id": "naoeso",
+   "falas": [
+    {
+     "fala": "{mas} Mas não é só a trégua.",
+     "legenda": "Mas não é só a trégua."
+    },
+    {
+     "fala": "{margem} Na China, a margem de quem esmaga está fraca, {racao} e a ração vende pouco.",
+     "legenda": "Na China, a margem de quem esmaga está fraca, e a ração vende pouco."
+    },
+    {
+     "fala": "{velha} E aqui, a safra velha já estava no fim.",
+     "legenda": "E aqui, a safra velha já estava no fim."
+    }
+   ]
+  },
+  {
+   "id": "ano",
+   "falas": [
+    {
+     "fala": "{ano} No ano, o Brasil segue na frente: {setenta} setenta e seis milhões de toneladas até novembro.",
+     "legenda": "No ano, o Brasil segue na frente: 76 milhões de toneladas até novembro."
+    },
+    {
+     "fala": "{treze} Dos Estados Unidos, treze.",
+     "legenda": "Dos EUA, 13."
+    }
+   ]
+  },
+  {
+   "id": "virada",
+   "falas": [
+    {
+     "fala": "{ou} Ou seja: o cliente é o mesmo, {dono} mas parte do pedido agora tem dono.",
+     "legenda": "Ou seja: o cliente é o mesmo, mas parte do pedido agora tem dono."
+    },
+    {
+     "fala": "{patri} Pra quem tem patrimônio no agro, a pergunta muda: {quanto} quanto da renda depende de um comprador só?",
+     "legenda": "Pra quem tem patrimônio no agro, a pergunta muda: quanto da renda depende de um comprador só?"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "falas": [
+    {
+     "fala": "{cta} Você venderia noventa por cento da safra pra um cliente só? {sim} Sim {nao} ou não?",
+     "legenda": "Você venderia 90% da safra pra um cliente só? Sim ou não?"
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "em": "@out",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@noventa-0.05",
+   "tipo": "impacto",
+   "ganho": 0.6
+  },
+  {
+   "em": "@nov",
+   "tipo": "varredura",
+   "ganho": 0.6
+  },
+  {
+   "em": "@sessenta",
+   "tipo": "impacto",
+   "ganho": 0.55
+  },
+  {
+   "em": "@meio",
+   "tipo": "tique"
+  },
+  {
+   "em": "@comprador",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@dois",
+   "tipo": "pop"
+  },
+  {
+   "em": "@vinte-0.05",
+   "tipo": "riser",
+   "ganho": 0.45
+  },
+  {
+   "em": "@vinte+0.6",
+   "tipo": "impacto",
+   "ganho": 0.6
+  },
+  {
+   "em": "@julho",
+   "tipo": "pop"
+  },
+  {
+   "em": "@presta",
+   "tipo": "bip",
+   "ganho": 0.6
+  },
+  {
+   "em": "@br",
+   "tipo": "contagem",
+   "ganho": 0.5
+  },
+  {
+   "em": "@menos",
+   "tipo": "impacto",
+   "ganho": 0.55
+  },
+  {
+   "em": "@eua",
+   "tipo": "contagem",
+   "ganho": 0.5
+  },
+  {
+   "em": "@zero",
+   "tipo": "pop"
+  },
+  {
+   "em": "@mas",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@margem",
+   "tipo": "pop"
+  },
+  {
+   "em": "@racao",
+   "tipo": "pop"
+  },
+  {
+   "em": "@velha",
+   "tipo": "pop"
+  },
+  {
+   "em": "@ano",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@setenta",
+   "tipo": "impacto",
+   "ganho": 0.5
+  },
+  {
+   "em": "@ou",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@dono",
+   "tipo": "tique"
+  },
+  {
+   "em": "@quanto",
+   "tipo": "brilho",
+   "ganho": 0.7
+  },
+  {
+   "em": "@cta",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@nao+1.0",
+   "tipo": "pop"
+  }
+ ],
+ "ritmo": {
+  "final": 2.0
+ }
+}

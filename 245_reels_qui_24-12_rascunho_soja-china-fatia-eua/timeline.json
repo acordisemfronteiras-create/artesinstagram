@@ -1,0 +1,175 @@
+{
+ "cenas": [
+  {
+   "id": "gancho",
+   "ini": 0.0,
+   "fim": 8.887
+  },
+  {
+   "id": "tregua",
+   "ini": 8.887,
+   "fim": 19.251
+  },
+  {
+   "id": "novembro",
+   "ini": 19.251,
+   "fim": 30.641
+  },
+  {
+   "id": "naoeso",
+   "ini": 30.641,
+   "fim": 39.038
+  },
+  {
+   "id": "ano",
+   "ini": 39.038,
+   "fim": 46.159
+  },
+  {
+   "id": "virada",
+   "ini": 46.159,
+   "fim": 55.71
+  },
+  {
+   "id": "cta",
+   "ini": 55.71,
+   "fim": 61.935
+  }
+ ],
+ "legendas": [
+  {
+   "cena": "gancho",
+   "ini": 0.45,
+   "fim": 5.08,
+   "texto": "Em outubro, de cada 100 sacas de soja que a China importou, 90 eram do Brasil."
+  },
+  {
+   "cena": "gancho",
+   "ini": 5.24,
+   "fim": 7.329,
+   "texto": "Em novembro, foram 62."
+  },
+  {
+   "cena": "gancho",
+   "ini": 7.489,
+   "fim": 8.712,
+   "texto": "O que aconteceu?"
+  },
+  {
+   "cena": "tregua",
+   "ini": 9.062,
+   "fim": 10.958,
+   "texto": "Um comprador. Dois vendedores."
+  },
+  {
+   "cena": "tregua",
+   "ini": 11.118,
+   "fim": 16.684,
+   "texto": "Na trégua, a China prometeu comprar 25 milhões de toneladas de soja americana por ano."
+  },
+  {
+   "cena": "tregua",
+   "ini": 16.844,
+   "fim": 19.076,
+   "texto": "E acaba de ser esticada até julho."
+  },
+  {
+   "cena": "novembro",
+   "ini": 19.426,
+   "fim": 21.158,
+   "texto": "Presta atenção em novembro."
+  },
+  {
+   "cena": "novembro",
+   "ini": 21.318,
+   "fim": 26.436,
+   "texto": "Do Brasil, 3,79 milhões de toneladas. 35% a menos que em novembro de 2025."
+  },
+  {
+   "cena": "novembro",
+   "ini": 26.596,
+   "fim": 30.466,
+   "texto": "Dos EUA, 1,72 milhão. Um ano antes, zero."
+  },
+  {
+   "cena": "naoeso",
+   "ini": 30.816,
+   "fim": 32.306,
+   "texto": "Mas não é só a trégua."
+  },
+  {
+   "cena": "naoeso",
+   "ini": 32.466,
+   "fim": 36.419,
+   "texto": "Na China, a margem de quem esmaga está fraca, e a ração vende pouco."
+  },
+  {
+   "cena": "naoeso",
+   "ini": 36.579,
+   "fim": 38.863,
+   "texto": "E aqui, a safra velha já estava no fim."
+  },
+  {
+   "cena": "ano",
+   "ini": 39.213,
+   "fim": 44.152,
+   "texto": "No ano, o Brasil segue na frente: 76 milhões de toneladas até novembro."
+  },
+  {
+   "cena": "ano",
+   "ini": 44.312,
+   "fim": 45.984,
+   "texto": "Dos EUA, 13."
+  },
+  {
+   "cena": "virada",
+   "ini": 46.334,
+   "fim": 50.073,
+   "texto": "Ou seja: o cliente é o mesmo, mas parte do pedido agora tem dono."
+  },
+  {
+   "cena": "virada",
+   "ini": 50.233,
+   "fim": 55.535,
+   "texto": "Pra quem tem patrimônio no agro, a pergunta muda: quanto da renda depende de um comprador só?"
+  },
+  {
+   "cena": "cta",
+   "ini": 55.885,
+   "fim": 59.935,
+   "texto": "Você venderia 90% da safra pra um cliente só? Sim ou não?"
+  }
+ ],
+ "cues": {
+  "out": 0.45,
+  "noventa": 3.89,
+  "nov": 5.24,
+  "sessenta": 5.9,
+  "meio": 7.489,
+  "comprador": 9.062,
+  "dois": 9.902,
+  "tregua": 11.118,
+  "vinte": 12.918,
+  "julho": 16.844,
+  "presta": 19.426,
+  "br": 21.318,
+  "menos": 23.578,
+  "eua": 26.596,
+  "zero": 29.316,
+  "mas": 30.816,
+  "margem": 32.466,
+  "racao": 34.926,
+  "velha": 36.579,
+  "ano": 39.213,
+  "setenta": 40.813,
+  "treze": 44.312,
+  "ou": 46.334,
+  "dono": 48.174,
+  "patri": 50.233,
+  "quanto": 53.133,
+  "cta": 55.885,
+  "sim": 59.145,
+  "nao": 59.445
+ },
+ "duracao": 61.935
+}

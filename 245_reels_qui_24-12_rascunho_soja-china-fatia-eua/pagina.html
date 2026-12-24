@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_kit_reels/base.css">
+<script src="../_kit_reels/personas.js"></script>
+<script src="../_kit_reels/base.js"></script>
+<style>
+/* Formato B (peças) com um fio condutor só: o porão de 100 sacas = tudo o que a China importou de soja num mês.
+   Dourado = Brasil, azul = EUA, cinza = outras origens. Em outubro, 90/2/8; em novembro, 62/28/10.
+   As peças entram por cima do porão (personas, barras de novembro, causas, o ano) e ele volta no fim com cadeados. */
+#cap p{font-size:44px;line-height:1.24}
+#cap{top:1345px}
+.lbl{font-size:24px;letter-spacing:.3em;text-transform:uppercase;color:#cfc6b6;font-weight:600}
+.num{font-family:"Fraunces",serif;font-weight:500;font-size:150px;line-height:1.02;letter-spacing:-.02em;color:#f6eedf}
+.say{font-family:"Fraunces",serif;font-weight:500;font-size:72px;line-height:1.1;color:#f6eedf}
+.hud{position:absolute;left:80px;right:80px;top:290px}
+.btn{display:inline-block;border-radius:28px;padding:30px 64px;font-family:"Fraunces",serif;font-size:62px}
+.azul{color:#a9bdd3}
+#mundo{position:absolute;left:80px;top:650px;width:920px;height:600px}
+.cl{font-family:Inter;font-weight:700;font-size:26px;letter-spacing:.16em}
+.vl{font-family:"Fraunces",serif;font-weight:500;font-size:48px}
+.pl{font-family:Inter;font-weight:600;font-size:24px;fill:#8f8a82}
+.pers{position:absolute;width:190px;height:300px;opacity:0}
+.tagc{position:absolute;font-family:Inter;font-weight:700;font-size:26px;letter-spacing:.16em;text-align:center;width:240px;opacity:0}
+.causa{position:absolute;left:80px;right:80px;display:flex;align-items:center;gap:26px;padding:26px 34px;opacity:0}
+.causa b{font-family:"Fraunces",serif;font-weight:500;font-size:44px;color:var(--gold2);min-width:64px}
+.causa span{font-size:36px;line-height:1.2;color:#f1e8d8;font-weight:500}
+.causa i{font-style:normal;display:block;font-size:22px;letter-spacing:.22em;text-transform:uppercase;color:#8f8a82;margin-bottom:6px;font-weight:600}
+</style></head>
+<body><div id="stage">
+
+<!-- ===== O PORÃO DE 100 SACAS ===== -->
+<svg id="mundo" viewBox="0 0 920 600" style="overflow:visible" opacity="0">
+  <defs>
+    <linearGradient id="veu" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#0d0d0c" stop-opacity="0"/><stop offset="1" stop-color="#0d0d0c" stop-opacity=".85"/></linearGradient>
+  </defs>
+  <g id="porao">
+    <rect x="4" y="-6" width="912" height="540" rx="22" fill="none" stroke="#3a3328" stroke-width="2"/>
+    <g id="sacas"></g>
+    <g id="legPorao" font-family="Inter" font-weight="700" font-size="26" letter-spacing="3">
+      <rect x="40" y="566" width="26" height="26" rx="6" fill="#c9a45c"/><text x="78" y="589" fill="#e6c88a">BRASIL</text>
+      <rect x="270" y="566" width="26" height="26" rx="6" fill="#8aa3bf"/><text x="308" y="589" fill="#a9bdd3">EUA</text>
+      <rect x="440" y="566" width="26" height="26" rx="6" fill="#4a463f"/><text x="478" y="589" fill="#8f8a82">OUTROS</text>
+      <text x="880" y="589" text-anchor="end" fill="#8f8a82" font-weight="600" letter-spacing="1">1 saca = 1%</text>
+    </g>
+  </g>
+
+  <!-- PEÇA 2: novembro de 2026 contra novembro de 2025 (milhões de t) -->
+  <g id="barras" opacity="0">
+    <line x1="40" y1="500" x2="880" y2="500" stroke="#cfc6b6" stroke-opacity=".35" stroke-width="2"/>
+    <!-- Brasil -->
+    <rect id="gBr" x="110" y="0" width="150" height="0" rx="8" fill="none" stroke="#c9a45c" stroke-opacity=".7" stroke-width="3" stroke-dasharray="10 8"/>
+    <text id="gBrT" x="185" y="0" text-anchor="middle" class="pl" opacity="0">nov/2025 · 5,85</text>
+    <rect id="bBr" x="280" y="500" width="150" height="0" rx="8" fill="#c9a45c"/>
+    <text id="bBrT" x="355" y="0" text-anchor="middle" class="vl" fill="#e6c88a" opacity="0">3,79</text>
+    <text x="270" y="545" text-anchor="middle" class="cl" fill="#e6c88a">BRASIL</text>
+    <!-- EUA -->
+    <rect id="gUs" x="510" y="497" width="150" height="3" rx="2" fill="#8aa3bf" fill-opacity=".6"/>
+    <text id="gUsT" x="560" y="478" text-anchor="middle" class="pl" opacity="0">nov/2025 · zero</text>
+    <rect id="bUs" x="680" y="500" width="150" height="0" rx="8" fill="#8aa3bf"/>
+    <text id="bUsT" x="755" y="0" text-anchor="middle" class="vl" fill="#c4d3e4" opacity="0">1,72</text>
+    <text x="670" y="545" text-anchor="middle" class="cl" fill="#a9bdd3">EUA</text>
+    <text x="880" y="590" text-anchor="end" class="pl">milhões de toneladas · novembro/2026</text>
+  </g>
+
+  <!-- NO ANO: janeiro a novembro de 2026 -->
+  <g id="anoG" opacity="0">
+    <text x="0" y="40" class="pl" fill="#a9a39a">China · tudo o que importou de soja · jan–nov/2026</text>
+    <rect x="0" y="70" width="920" height="70" rx="14" fill="#24211c"/>
+    <text x="900" y="176" text-anchor="end" font-family="Fraunces,serif" font-size="40" fill="#cfc6b6">99,63 mi t</text>
+    <text x="0" y="250" class="cl" fill="#e6c88a">BRASIL</text>
+    <rect x="0" y="270" width="920" height="70" rx="14" fill="#1a1814"/>
+    <rect id="aBr" x="0" y="270" width="0" height="70" rx="14" fill="#c9a45c"/>
+    <text id="aBrT" x="0" y="320" font-family="Fraunces,serif" font-size="44" fill="#1b140a" opacity="0">76,27 mi t</text>
+    <text x="0" y="420" class="cl" fill="#a9bdd3">EUA</text>
+    <rect x="0" y="440" width="920" height="70" rx="14" fill="#1a1814"/>
+    <rect id="aUs" x="0" y="440" width="0" height="70" rx="14" fill="#8aa3bf"/>
+    <text id="aUsT" x="0" y="490" font-family="Fraunces,serif" font-size="44" fill="#c4d3e4" opacity="0">13,01 mi t</text>
+  </g>
+</svg>
+
+<!-- personas da peça 1 (fora do svg) -->
+<div id="pComp" class="pers" style="left:445px;top:640px"></div>
+<div id="tComp" class="tagc" style="left:340px;top:950px;width:400px;color:#f1e8d8">COMPRADOR · CHINA</div>
+<div id="pBr" class="pers" style="left:120px;top:800px"></div>
+<div id="tBr" class="tagc" style="left:95px;top:1110px;color:#e6c88a">BRASIL</div>
+<div id="pUs" class="pers" style="left:770px;top:800px"></div>
+<div id="tUs" class="tagc" style="left:745px;top:1110px;color:#a9bdd3">EUA</div>
+<div id="contrato" class="abs card" style="left:770px;top:640px;width:230px;padding:18px 20px;text-align:center;opacity:0;border-color:#8aa3bf">
+  <div style="font-size:19px;letter-spacing:.22em;color:#a9bdd3;font-weight:700">COMPROMISSO</div>
+  <div class="serif" style="font-size:54px;color:#e7eef6;line-height:1.05;margin-top:4px">25 mi t</div>
+  <div style="font-size:21px;color:#cfc6b6;margin-top:4px">por ano · 2026 a 2028</div>
+</div>
+<svg id="setas" class="abs" style="left:0;top:0;width:1080px;height:1920px;overflow:visible;opacity:0" viewBox="0 0 1080 1920">
+  <path d="M260 900 Q360 830 450 820" fill="none" stroke="#c9a45c" stroke-width="4" stroke-dasharray="10 10"/>
+  <path d="M820 900 Q720 830 630 820" fill="none" stroke="#8aa3bf" stroke-width="4" stroke-dasharray="10 10"/>
+</svg>
+
+<!-- 1. GANCHO -->
+<div class="scene" id="gancho">
+  <div class="hud" data-in="fade-up" data-at="@out-0.2" data-dur=".4" data-out="@meio-0.3">
+    <div class="lbl" id="mesLbl">China · soja importada · outubro</div>
+    <div class="num" style="margin-top:8px"><span id="cntBr" style="color:var(--gold2)">0</span> <span style="font-size:70px;color:#cfc6b6">de 100 sacas</span></div>
+    <div style="font-size:34px;color:#cfc6b6;margin-top:4px">vieram do <span class="gold" style="font-weight:700">Brasil</span></div>
+  </div>
+  <div class="hud" style="top:330px" data-in="fade-up" data-at="@meio-0.15" data-dur=".4">
+    <div class="say">o que <span class="gold">aconteceu</span>?</div>
+  </div>
+</div>
+
+<!-- 2. PEÇA 1 · A TRÉGUA -->
+<div class="scene" id="tregua">
+  <div class="abs kick" style="left:80px;top:290px" data-in="fade-up" data-at="@comprador-0.1">Peça 1 · A trégua</div>
+  <div class="hud" style="top:350px" data-in="fade-up" data-at="@comprador" data-dur=".35" data-out="@tregua-0.3">
+    <div class="say">um <span class="gold">comprador</span>,<br>dois vendedores</div>
+  </div>
+  <div class="hud" style="top:350px" data-in="fade-up" data-at="@tregua" data-dur=".35" data-out="@julho-0.3">
+    <div class="lbl">Soja americana · por ano</div>
+    <div class="num" style="margin-top:4px;font-size:130px"><span data-count="25" data-from="0" data-dec="0" data-at="@vinte" data-dur=".9" class="azul">0</span> <span style="font-size:60px;color:#cfc6b6">milhões de t</span></div>
+  </div>
+  <div class="hud" style="top:350px" data-in="fade-up" data-at="@julho" data-dur=".35">
+    <div class="lbl">Trégua EUA × China</div>
+    <div class="say" style="margin-top:14px">esticada até<br><span class="gold">10 de julho de 2027</span></div>
+  </div>
+</div>
+
+<!-- 3. PEÇA 2 · NOVEMBRO -->
+<div class="scene" id="novembro">
+  <div class="abs kick" style="left:80px;top:290px" data-in="fade-up" data-at="@presta-0.1">Peça 2 · Novembro</div>
+  <div class="hud" style="top:350px" data-in="fade-up" data-at="@presta" data-dur=".35" data-out="@br-0.3">
+    <div class="say">presta atenção<br>em <span class="gold">novembro</span></div>
+  </div>
+  <div class="hud" style="top:350px" data-in="fade-up" data-at="@br" data-dur=".35" data-out="@eua-0.3">
+    <div class="lbl">Do Brasil · nov/2026 · 3,79 mi t</div>
+    <div class="num" style="margin-top:4px;font-size:130px"><span data-count="35" data-from="0" data-dec="0" data-pre="−" data-suf="%" data-at="@menos" data-dur=".8" style="color:var(--gold2)">−0%</span></div>
+    <div style="font-size:32px;color:#cfc6b6">contra novembro de 2025</div>
+  </div>
+  <div class="hud" style="top:350px" data-in="fade-up" data-at="@eua" data-dur=".35">
+    <div class="lbl">Dos EUA · nov/2026</div>
+    <div class="num" style="margin-top:4px;font-size:130px"><span class="azul">1,72</span> <span style="font-size:56px;color:#cfc6b6">mi t</span></div>
+    <div style="font-size:32px;color:#cfc6b6" data-in="fade" data-at="@zero" data-dur=".3">um ano antes: <span class="azul" style="font-weight:700">zero</span></div>
+  </div>
+</div>
+
+<!-- 4. PEÇA 3 · NÃO É SÓ A TRÉGUA -->
+<div class="scene" id="naoeso">
+  <div class="abs kick" style="left:80px;top:290px" data-in="fade-up" data-at="@mas-0.1">Peça 3 · O resto da conta</div>
+  <div class="hud" style="top:350px" data-in="fade-up" data-at="@mas" data-dur=".35">
+    <div class="say">mas não é<br>só a <span class="gold">trégua</span></div>
+  </div>
+  <div class="causa card" style="top:700px" data-in="left" data-at="@margem" data-dur=".45"><b>1</b><div><i>China</i><span>margem fraca de quem esmaga a soja</span></div></div>
+  <div class="causa card" style="top:880px" data-in="left" data-at="@racao" data-dur=".45"><b>2</b><div><i>China</i><span>ração vendendo pouco</span></div></div>
+  <div class="causa card" style="top:1060px" data-in="left" data-at="@velha" data-dur=".45"><b>3</b><div><i>Brasil</i><span>soja da safra velha no fim</span></div></div>
+</div>
+
+<!-- 5. NO ANO -->
+<div class="scene" id="ano">
+  <div class="abs kick" style="left:80px;top:290px" data-in="fade-up" data-at="@ano-0.1">No ano</div>
+  <div class="hud" style="top:350px" data-in="fade-up" data-at="@ano" data-dur=".35">
+    <div class="say">o Brasil segue<br><span class="gold">na frente</span></div>
+    <div style="font-size:32px;color:#cfc6b6;margin-top:12px">janeiro a novembro de 2026</div>
+  </div>
+</div>
+
+<!-- 6. VIRADA -->
+<div class="scene" id="virada">
+  <div class="abs kick" style="left:80px;top:290px" data-in="fade-up" data-at="@ou-0.1" data-out="@patri-0.05">Ou seja</div>
+  <div class="hud" style="top:350px" data-in="fade-up" data-at="@ou" data-dur=".35" data-out="@patri-0.3">
+    <div class="say" style="font-size:66px">o cliente é o mesmo,<br>mas parte do pedido<br>agora <span class="azul">tem dono</span></div>
+  </div>
+  <div class="hud" style="top:310px" data-in="fade-up" data-at="@patri" data-dur=".35">
+    <div class="lbl" style="color:var(--gold)">No patrimônio do agro</div>
+    <div class="say" style="margin-top:18px;font-size:64px">quanto da renda depende de <span class="gold">um comprador só</span>?</div>
+  </div>
+</div>
+
+<!-- 7. CTA -->
+<div class="scene" id="cta">
+  <div class="hud" style="text-align:center;top:300px">
+    <div class="lbl" style="color:var(--gold)" data-in="fade-up" data-at="@cta" data-dur=".35">E você</div>
+    <div class="say" style="margin-top:22px;font-size:60px" data-in="fade-up" data-at="@cta+0.3" data-dur=".4">venderia 90% da safra<br>pra um cliente só?</div>
+  </div>
+  <div class="abs" style="left:0;right:0;top:600px;display:flex;justify-content:center;gap:40px">
+    <div class="btn card" data-in="pop" data-at="@sim-0.1" data-dur=".4"><span class="gold">sim</span></div>
+    <div class="btn card" data-in="pop" data-at="@nao+0.1" data-dur=".4"><span style="color:#f1e8d8">não</span></div>
+  </div>
+  <div class="abs" style="left:0;right:0;top:800px;text-align:center" data-in="pop" data-at="@nao+0.4" data-dur=".45"><span class="chip" style="font-size:34px;padding:14px 36px">Comenta aí ↓</span></div>
+  <div class="abs" style="left:70px;right:70px;top:930px;text-align:center" data-in="fade-up" data-at="@sim-0.3" data-dur=".5">
+    <div class="serif" style="font-size:50px">Tiago Acordi <span class="gold" style="font-size:36px;margin-left:14px">@tiagoassessorxp</span></div>
+    <div class="tagp" style="font-size:19px;margin-top:10px">Assessor Alta Renda da XP Investimentos</div>
+    <div class="mute" style="font-size:21px;line-height:1.45;margin-top:18px">Conteúdo informativo. Não é recomendação de investimento.<br>Importações chinesas de soja: alfândega da China (GACC), via Reuters<br>e UkrAgroConsult. Fatias de out. e nov./2026 arredondadas. Compromisso de<br>25 mi t/ano: Bloomberg, UkrAgroConsult. Trégua até 10/7/2027 (AP).</div>
+  </div>
+</div>
+
+</div>
+<script>
+(function () {
+  const lin = (t, t0, d) => Math.max(0, Math.min(1, (t - t0) / d));
+  const $ = id => document.getElementById(id);
+  const mix = (a, b, k) => a + (b - a) * k;
+  const NS = 'http://www.w3.org/2000/svg';
+  // personas
+  $('pComp').innerHTML = persona({ tipo: 'executivo', terno: '#3a3f4a' });
+  $('pBr').innerHTML = persona({ tipo: 'produtor', pele: '#b98a62' });
+  $('pUs').innerHTML = persona({ tipo: 'produtor', pele: '#d8b08c', cabelo: '#6b4a2a' });
+  // 100 sacas: índice 0..99, Brasil primeiro, depois outros, depois EUA
+  const COR = { b: [201, 164, 92], u: [138, 163, 191], o: [74, 70, 63] };
+  const origem = (i, nov) => nov ? (i < 62 ? 'b' : i < 72 ? 'o' : 'u') : (i < 90 ? 'b' : i < 98 ? 'o' : 'u');
+  const sacas = [];
+  for (let i = 0; i < 100; i++) {
+    const c = i % 10, r = Math.floor(i / 10);
+    const g = document.createElementNS(NS, 'g');
+    const x = 50 + c * 91, y = 30 + r * 51;
+    g.innerHTML = `<path d="M-24 -12 Q-30 18 -20 21 H20 Q30 18 24 -12 Q12 -19 0 -17 Q-12 -19 -24 -12Z"/>` +
+      `<path d="M-9 -19 L0 -14 L9 -19" fill="none" stroke="#0d0d0c" stroke-opacity=".45" stroke-width="3"/>` +
+      `<g class="cad" opacity="0"><rect x="-9" y="-3" width="18" height="14" rx="3" fill="#0d0d0c"/><path d="M-5 -3 V-7 A5 5 0 0 1 5 -7 V-3" fill="none" stroke="#0d0d0c" stroke-width="3"/></g>`;
+    $('sacas').appendChild(g);
+    sacas.push({ g, x, y, c, r, body: g.firstChild, cad: g.querySelector('.cad') });
+  }
+  const rgb = a => `rgb(${a.map(v => Math.round(v)).join(',')})`;
+  const mixc = (a, b, k) => a.map((v, j) => v + (b[j] - v) * k);
+  // barras de novembro
+  const PX = 82;  // px por milhão de t
+  const hGBr = 5.85 * PX, hBr = 3.79 * PX, hUs = 1.72 * PX;
+  $('gBr').setAttribute('y', 500 - hGBr); $('gBr').setAttribute('height', hGBr); $('gBrT').setAttribute('y', 500 - hGBr - 16);
+  window.onSeek = function (t) {
+    const mIn = lin(t, cue('out') - 0.2, 0.5), mOut = lin(t, cue('cta') - 0.4, 0.35);
+    $('mundo').setAttribute('opacity', mIn * (1 - mOut));
+    $('mundo').style.transformOrigin = '50% 50%';
+    $('mundo').style.transform = `scale(${(1.0 + 0.015 * Math.sin(t * 0.31)).toFixed(4)}) translateY(${(4 * Math.sin(t * 0.23)).toFixed(2)}px)`;
+    // fases do mundo
+    const fTre = lin(t, cue('comprador') - 0.3, 0.35) * (1 - lin(t, cue('presta') - 0.3, 0.3));
+    const fBar = lin(t, cue('presta') - 0.1, 0.35) * (1 - lin(t, cue('mas') - 0.3, 0.3));
+    const fCau = lin(t, cue('mas') - 0.1, 0.35) * (1 - lin(t, cue('ano') - 0.3, 0.3));
+    const fAno = lin(t, cue('ano') - 0.1, 0.35) * (1 - lin(t, cue('ou') - 0.3, 0.3));
+    const porao = 1 - Math.max(fBar, fCau, fAno) - 0.85 * fTre;
+    $('porao').setAttribute('opacity', Math.max(0, porao).toFixed(3));
+    $('barras').setAttribute('opacity', fBar);
+    $('anoG').setAttribute('opacity', fAno);
+    // sacas: entram em onda no começo; viram novembro em "sessenta"
+    const tNov = cue('sessenta') - 0.35;
+    const dimVirada = lin(t, cue('patri'), 0.4);
+    sacas.forEach((s, i) => {
+      const kIn = ease(lin(t, cue('out') + 0.02 * (s.r + s.c), 0.45));
+      const kNov = ease(lin(t, tNov + 0.012 * (99 - i), 0.35));
+      const a = COR[origem(i, false)], b = COR[origem(i, true)];
+      let col = mixc(a, b, kNov);
+      // brilho em quem é do Brasil no "noventa"
+      s.body.setAttribute('fill', rgb(col));
+      const pulso = (origem(i, false) === 'b') ? 0.06 * Math.max(0, 1 - Math.abs(t - cue('noventa') - 0.15 - 0.006 * i) / 0.25) : 0;
+      const sc = (0.4 + 0.6 * kIn) * (1 + pulso);
+      s.g.setAttribute('transform', `translate(${s.x} ${s.y + 16 * (1 - kIn)}) scale(${sc.toFixed(3)})`);
+      let op = kIn;
+      // virada: as sacas dos EUA ganham cadeado; no "patrimônio" o resto apaga um pouco
+      const ehEua = origem(i, true) === 'u';
+      if (ehEua) s.cad.setAttribute('opacity', ease(lin(t, cue('dono') + 0.01 * (i - 72), 0.3)));
+      else s.cad.setAttribute('opacity', 0);
+      if (!ehEua && origem(i, true) === 'o') op *= 1 - 0.5 * dimVirada;
+      s.g.setAttribute('opacity', op.toFixed(3));
+    });
+    // contador do gancho
+    const kC = lin(t, cue('noventa') - 0.1, 0.6), kC2 = lin(t, cue('sessenta') - 0.1, 0.6);
+    const n = t < cue('sessenta') - 0.1 ? Math.round(90 * ease(kC)) : Math.round(mix(90, 62, ease(kC2)));
+    $('cntBr').textContent = n;
+    $('mesLbl').textContent = t < cue('nov') ? 'China · soja importada · outubro/2026' : 'China · soja importada · novembro/2026';
+    // personas da peça 1
+    const kComp = lin(t, cue('comprador'), 0.4) * (1 - lin(t, cue('presta') - 0.3, 0.3));
+    const kDois = lin(t, cue('dois'), 0.4) * (1 - lin(t, cue('presta') - 0.3, 0.3));
+    ['pComp', 'tComp'].forEach(id => $(id).style.opacity = kComp);
+    ['pBr', 'tBr', 'pUs', 'tUs'].forEach(id => $(id).style.opacity = kDois);
+    $('pBr').style.transform = `translateX(${-60 * (1 - ease(lin(t, cue('dois'), 0.5)))}px)`;
+    $('pUs').style.transform = `translateX(${60 * (1 - ease(lin(t, cue('dois'), 0.5)))}px)`;
+    $('setas').style.opacity = 0.8 * kDois;
+    const kCt = lin(t, cue('vinte') + 0.4, 0.35) * (1 - lin(t, cue('presta') - 0.3, 0.3));
+    $('contrato').style.opacity = kCt;
+    $('contrato').style.transform = `translateY(${30 * (1 - ease(lin(t, cue('vinte') + 0.4, 0.45)))}px)`;
+    // barras de novembro
+    $('gBrT').setAttribute('opacity', lin(t, cue('br') - 0.2, 0.3));
+    $('gUsT').setAttribute('opacity', lin(t, cue('zero') - 0.1, 0.3));
+    const kBr = ease(lin(t, cue('br'), 0.9)), kUs = ease(lin(t, cue('eua'), 0.9));
+    $('bBr').setAttribute('y', 500 - hBr * kBr); $('bBr').setAttribute('height', hBr * kBr);
+    $('bBrT').setAttribute('y', 500 - hBr - 18); $('bBrT').setAttribute('opacity', lin(t, cue('br') + 0.7, 0.3));
+    $('bUs').setAttribute('y', 500 - hUs * kUs); $('bUs').setAttribute('height', hUs * kUs);
+    $('bUsT').setAttribute('y', 500 - hUs - 18); $('bUsT').setAttribute('opacity', lin(t, cue('eua') + 0.7, 0.3));
+    // o ano
+    const W = 920 / 99.63;
+    const kA = ease(lin(t, cue('setenta') - 0.2, 1.0)), kU = ease(lin(t, cue('treze') - 0.1, 0.8));
+    $('aBr').setAttribute('width', 76.27 * W * kA);
+    $('aBrT').setAttribute('x', 22); $('aBrT').setAttribute('opacity', lin(t, cue('setenta') + 0.6, 0.3));
+    $('aUs').setAttribute('width', 13.01 * W * kU);
+    $('aUsT').setAttribute('x', 13.01 * W + 20); $('aUsT').setAttribute('opacity', lin(t, cue('treze') + 0.5, 0.3));
+  };
+})();
+</script>
+</body></html>
