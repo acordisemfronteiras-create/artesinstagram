@@ -1,0 +1,32 @@
+{
+ "kicker": "Trabalho · Decreto",
+ "date": "24.12.2026",
+ "headline_html": "Licença do pai vai a <em>10 dias</em>.",
+ "sub": "Decreto de 23/12 regulamenta a nova licença-paternidade e o salário-paternidade do INSS, que vale também para autônomos e MEI.",
+ "cells": [
+  {
+   "label": "Regra atual",
+   "value": "5 dias",
+   "note": "até 31/12/2026"
+  },
+  {
+   "label": "Em 2027",
+   "value": "10 dias",
+   "arrow": "↑",
+   "note": "a partir de 1º de janeiro"
+  },
+  {
+   "label": "Em 2028",
+   "value": "15 dias",
+   "arrow": "↑",
+   "note": "a partir de 1º de janeiro"
+  },
+  {
+   "label": "Em 2029",
+   "value": "20 dias",
+   "arrow": "↑",
+   "note": "fim da transição"
+  }
+ ],
+ "source": "DOU, Agência Senado, Agência Brasil"
+}
