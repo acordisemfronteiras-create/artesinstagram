@@ -1,0 +1,30 @@
+{
+ "kicker": "Cripto · Natal",
+ "date": "25.12.2026",
+ "headline_html": "Bitcoin toca <em>US$ 50 mil</em>.",
+ "sub": "No feriado, com B3 e Wall Street fechadas, a cripto voltou ao patamar pela manhã, mas ainda vale menos da metade do recorde.",
+ "cells": [
+  {
+   "label": "Bitcoin às 7h03",
+   "value": "US$ 50,3 mil",
+   "arrow": "↑",
+   "note": "horário de Brasília"
+  },
+  {
+   "label": "Recorde",
+   "value": "US$ 126 mil",
+   "note": "outubro de 2025"
+  },
+  {
+   "label": "ETFs nos EUA",
+   "value": "+US$ 282 mi",
+   "note": "entrada líquida em 24/12"
+  },
+  {
+   "label": "B3",
+   "value": "Fechada",
+   "note": "pregão volta em 28/12"
+  }
+ ],
+ "source": "SpaceMoney, Crypto Times, BBN Times"
+}
