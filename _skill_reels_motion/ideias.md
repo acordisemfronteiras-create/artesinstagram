@@ -44,7 +44,7 @@ Pautas que cabem na estratégia do Tiago (alta renda, empreendedores, produtores
 
 - [ ] Linha da vida em loop: o mesmo valor guardado em fases diferentes da vida, só com inflação realizada (IPCA), sem projetar rentabilidade
 
-- [ ] Linha do tempo: a Selic de 2020 até hoje, em 60 s
+- [x] Linha do tempo: a Selic de 2020 até hoje, em 60 s — 26/12/2026 (Reels 251, montanha-russa da Selic: 2% → 13,75% → 10,5% → 15% → 13,75%)
 - [ ] Mito ou verdade: "dólar alto é bom para o agro" (o lado da receita e o lado do custo)
 - [x] Antes e depois: o que muda com a regra nova da semana (quando houver) — 10/12/2026 (IR de 5% nas letras isentas, Reels 166)
 
