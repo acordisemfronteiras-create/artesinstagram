@@ -1,0 +1,128 @@
+{
+ "cenas": [
+  {
+   "id": "gancho",
+   "ini": 0.0,
+   "fim": 10.463
+  },
+  {
+   "id": "montanha",
+   "ini": 10.463,
+   "fim": 34.944
+  },
+  {
+   "id": "efeito",
+   "ini": 34.944,
+   "fim": 44.192
+  },
+  {
+   "id": "patrimonio",
+   "ini": 44.192,
+   "fim": 52.935
+  },
+  {
+   "id": "cta",
+   "ini": 52.935,
+   "fim": 60.913
+  }
+ ],
+ "legendas": [
+  {
+   "cena": "gancho",
+   "ini": 0.45,
+   "fim": 5.164,
+   "texto": "13,75%. É assim que a Selic fecha 2026."
+  },
+  {
+   "cena": "gancho",
+   "ini": 5.324,
+   "fim": 10.288,
+   "texto": "O mesmo número de agosto de 2022. Só que, no meio do caminho, teve de tudo."
+  },
+  {
+   "cena": "montanha",
+   "ini": 10.638,
+   "fim": 14.521,
+   "texto": "Agosto de 2020: 2%. O menor da série histórica."
+  },
+  {
+   "cena": "montanha",
+   "ini": 14.681,
+   "fim": 20.087,
+   "texto": "Em março de 2021, começa a subida. 12 altas seguidas, até 13,75%."
+  },
+  {
+   "cena": "montanha",
+   "ini": 20.247,
+   "fim": 24.579,
+   "texto": "Em agosto de 2023, os cortes. Até 10,5%, em 2024."
+  },
+  {
+   "cena": "montanha",
+   "ini": 24.739,
+   "fim": 29.003,
+   "texto": "Aí, sobe de novo: 7 altas, até 15%. O maior desde 2006."
+  },
+  {
+   "cena": "montanha",
+   "ini": 29.163,
+   "fim": 34.769,
+   "texto": "Em março deste ano, 5 cortes de 0,25. E voltou para 13,75%."
+  },
+  {
+   "cena": "efeito",
+   "ini": 35.119,
+   "fim": 38.519,
+   "texto": "Ou seja: em 6 anos, o juro básico foi de 2% a 15%."
+  },
+  {
+   "cena": "efeito",
+   "ini": 38.679,
+   "fim": 44.017,
+   "texto": "Isso mexe no custo do crédito da empresa e do produtor. E no quanto rende o dinheiro em caixa."
+  },
+  {
+   "cena": "patrimonio",
+   "ini": 44.367,
+   "fim": 52.76,
+   "texto": "Para quem tem patrimônio, a pergunta não é adivinhar o próximo Copom. É saber se a carteira e as dívidas estão prontas para os dois lados da montanha."
+  },
+  {
+   "cena": "cta",
+   "ini": 53.11,
+   "fim": 56.913,
+   "texto": "E você, em que ponto dessa montanha começou a investir? Comenta o ano."
+  }
+ ],
+ "cues": {
+  "a": 0.45,
+  "fecha": 2.93,
+  "mesmo": 5.324,
+  "meio": 8.144,
+  "tudo": 9.324,
+  "d20": 10.638,
+  "dois": 12.178,
+  "minima": 13.238,
+  "d21": 14.681,
+  "doze": 16.461,
+  "d22": 18.361,
+  "d23": 20.247,
+  "dez": 22.387,
+  "d24": 24.739,
+  "sete": 25.759,
+  "quinze": 26.399,
+  "maior": 27.299,
+  "d26": 29.163,
+  "cortes": 30.443,
+  "volta": 32.023,
+  "ouseja": 35.119,
+  "seis": 35.839,
+  "credito": 38.679,
+  "caixa": 42.019,
+  "pergunta": 44.367,
+  "lados": 48.667,
+  "cta": 53.11,
+  "comenta": 56.19
+ },
+ "duracao": 60.913
+}

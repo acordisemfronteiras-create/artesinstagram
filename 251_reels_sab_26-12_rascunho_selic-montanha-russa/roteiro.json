@@ -1,0 +1,202 @@
+{
+ "titulo": "A montanha-russa da Selic: de 2% a 15% e de volta a 13,75%",
+ "kicker": "Entenda em 1 minuto",
+ "formato": "linha do tempo com câmera (candidato D): a Selic desenhada como uma montanha que a câmera percorre",
+ "conceito": "A Selic de 2020 a 2026 é uma montanha: 2% (mínima da série), 12 altas até 13,75%, cortes até 10,5%, 7 altas até 15% (maior desde 2006), 5 cortes e de volta a 13,75%, a mesma altura de agosto de 2022. O que muda para quem tem crédito e caixa; para quem tem patrimônio, a pergunta é se a carteira e as dívidas estão prontas para os dois lados.",
+ "voz": {
+  "motor": "kokoro",
+  "nome": "pm_alex",
+  "velocidade": 1.06
+ },
+ "fontes": [
+  "2% em agosto de 2020, menor nível da série histórica iniciada em 1986; 12º reajuste consecutivo até 13,75% em 3/8/2022; maior nível desde jan/2017: Agência Brasil https://agenciabrasil.ebc.com.br/economia/noticia/2022-08/copom-eleva-juros-basicos-da-economia-para-1375-ao-ano",
+  "Alta começa em março de 2021, com a Selic em 2%; doze altas seguidas: CNN Brasil https://www.cnnbrasil.com.br/business/copom-mantem-selic-em-1375-ao-ano-apos-doze-altas-seguidas/",
+  "Primeiro corte em três anos, 13,75% → 13,25% em 2/8/2023: Agência Brasil https://agenciabrasil.ebc.com.br/economia/noticia/2023-08/copom-reduz-juros-basicos-da-economia-para-1325-ao-ano e CNN Brasil https://www.cnnbrasil.com.br/economia/decisao-copom-selic-050-02-ago-23/",
+  "10,50% em 8/5/2024: InfoMoney https://www.infomoney.com.br/economia/copom-reduz-ritmo-e-corta-a-selic-em-025-p-p-para-1050/ e IstoÉ Dinheiro https://istoedinheiro.com.br/bc-reduz-ritmo-de-cortes-dos-juros-e-selic-cai-para-1050-ao-ano",
+  "Alta recomeça em setembro de 2024 depois de 10,5%; 7ª alta seguida até 15% em 18/6/2025; maior nível desde julho de 2006: Agência Brasil https://agenciabrasil.ebc.com.br/economia/noticia/2025-06/copom-eleva-juros-basicos-da-economia-para-15-ao-ano e Exame (\"de setembro de 2024 a junho de 2025, a taxa foi elevada sete vezes seguidas\") https://exame.com/economia/copom-baixa-juros-para-1475-apos-9-meses/",
+  "Primeiro corte de 2026 em 18/3/2026, de 15% para 14,75%: Exame (acima) e O Povo https://opovo.com.br/noticias/economia/2026/12/09/copom-mantem-selic-em-1375-pela-segunda-vez-consecutiva.html",
+  "Cinco cortes de 0,25 p.p. até 13,75% em setembro de 2026: O Povo+ https://mais.opovo.com.br/jornal/economia/2026/09/17/copom-faz-quinto-corte-de-025-ponto-percentual-e-selic-vai-a-1375.html e Suno https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/",
+  "Manutenção em 13,75% em 9/12/2026, última reunião do ano, segunda seguida: Suno (acima), O Povo (acima), Canal Rural https://www.canalrural.com.br/economia/copom-mantem-taxa-selic-em-1375-ao-ano-e-reforca-cautela-com-a-inflacao/",
+  "Datas intermediárias do gráfico (abr, jun e ago/2026): lista da Suno; entre os pontos verificados a linha é simplificada (indicado na tela)"
+ ],
+ "cenas": [
+  {
+   "id": "gancho",
+   "falas": [
+    {
+     "fala": "{a} Treze e setenta e cinco por cento. {fecha} É assim que a Selic fecha dois mil e vinte e seis.",
+     "legenda": "13,75%. É assim que a Selic fecha 2026."
+    },
+    {
+     "fala": "{mesmo} O mesmo número de agosto de dois mil e vinte e dois. {meio} Só que, no meio do caminho, {tudo} teve de tudo.",
+     "legenda": "O mesmo número de agosto de 2022. Só que, no meio do caminho, teve de tudo."
+    }
+   ]
+  },
+  {
+   "id": "montanha",
+   "falas": [
+    {
+     "fala": "{d20} Agosto de dois mil e vinte: {dois} dois por cento. {minima} O menor da série histórica.",
+     "legenda": "Agosto de 2020: 2%. O menor da série histórica."
+    },
+    {
+     "fala": "{d21} Em março de vinte e um, começa a subida. {doze} Doze altas seguidas, {d22} até treze e setenta e cinco.",
+     "legenda": "Em março de 2021, começa a subida. 12 altas seguidas, até 13,75%."
+    },
+    {
+     "fala": "{d23} Em agosto de vinte e três, os cortes. {dez} Até dez e meio, em vinte e quatro.",
+     "legenda": "Em agosto de 2023, os cortes. Até 10,5%, em 2024."
+    },
+    {
+     "fala": "{d24} Aí, sobe de novo: {sete} sete altas, {quinze} até quinze. {maior} O maior desde dois mil e seis.",
+     "legenda": "Aí, sobe de novo: 7 altas, até 15%. O maior desde 2006."
+    },
+    {
+     "fala": "{d26} Em março deste ano, {cortes} cinco cortes de zero vinte e cinco. {volta} E voltou para treze e setenta e cinco.",
+     "legenda": "Em março deste ano, 5 cortes de 0,25. E voltou para 13,75%."
+    }
+   ]
+  },
+  {
+   "id": "efeito",
+   "falas": [
+    {
+     "fala": "{ouseja} Ou seja: {seis} em seis anos, o juro básico foi de dois a quinze.",
+     "legenda": "Ou seja: em 6 anos, o juro básico foi de 2% a 15%."
+    },
+    {
+     "fala": "{credito} Isso mexe no custo do crédito da empresa e do produtor. {caixa} E no quanto rende o dinheiro em caixa.",
+     "legenda": "Isso mexe no custo do crédito da empresa e do produtor. E no quanto rende o dinheiro em caixa."
+    }
+   ]
+  },
+  {
+   "id": "patrimonio",
+   "falas": [
+    {
+     "fala": "{pergunta} Para quem tem patrimônio, a pergunta não é adivinhar o próximo Copom. {lados} É saber se a carteira e as dívidas estão prontas para os dois lados da montanha.",
+     "legenda": "Para quem tem patrimônio, a pergunta não é adivinhar o próximo Copom. É saber se a carteira e as dívidas estão prontas para os dois lados da montanha."
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "falas": [
+    {
+     "fala": "{cta} E você, em que ponto dessa montanha começou a investir? {comenta} Comenta o ano.",
+     "legenda": "E você, em que ponto dessa montanha começou a investir? Comenta o ano."
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "em": "@a-0.05",
+   "tipo": "riser",
+   "ganho": 0.5
+  },
+  {
+   "em": "@a",
+   "tipo": "impacto",
+   "ganho": 0.7
+  },
+  {
+   "em": "@mesmo",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@mesmo+0.4",
+   "tipo": "pop"
+  },
+  {
+   "em": "@meio+0.1",
+   "tipo": "varredura",
+   "ganho": 0.5
+  },
+  {
+   "em": "@d20-0.4",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@dois",
+   "tipo": "pop"
+  },
+  {
+   "em": "@doze",
+   "tipo": "contagem",
+   "ganho": 0.7
+  },
+  {
+   "em": "@d22",
+   "tipo": "impacto",
+   "ganho": 0.7
+  },
+  {
+   "em": "@d23",
+   "tipo": "whoosh",
+   "ganho": 0.8
+  },
+  {
+   "em": "@dez",
+   "tipo": "pop"
+  },
+  {
+   "em": "@quinze-0.9",
+   "tipo": "riser",
+   "ganho": 0.5
+  },
+  {
+   "em": "@quinze",
+   "tipo": "impacto",
+   "ganho": 0.8
+  },
+  {
+   "em": "@cortes",
+   "tipo": "contagem",
+   "ganho": 0.6
+  },
+  {
+   "em": "@volta+0.5",
+   "tipo": "brilho",
+   "ganho": 0.8
+  },
+  {
+   "em": "@ouseja-0.2",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@seis",
+   "tipo": "bip",
+   "ganho": 0.6
+  },
+  {
+   "em": "@credito",
+   "tipo": "pop"
+  },
+  {
+   "em": "@caixa",
+   "tipo": "pop"
+  },
+  {
+   "em": "@pergunta-0.1",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@lados+0.1",
+   "tipo": "varredura",
+   "ganho": 0.5
+  },
+  {
+   "em": "@cta",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@comenta+0.6",
+   "tipo": "pop"
+  }
+ ],
+ "ritmo": {
+  "final": 4.0
+ }
+}

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_kit_reels/base.css">
+<script src="../_kit_reels/personas.js"></script>
+<script src="../_kit_reels/base.js"></script>
+<style>
+/* A montanha da Selic: uma linha do tempo só (ago/2020 a dez/2026) que a câmera percorre.
+   O "mundo" (gráfico) fica fora das cenas e atravessa o vídeo inteiro; as cenas só trocam o texto do alto. */
+#cap p{font-size:44px;line-height:1.24}
+#cap{top:1345px}
+.lbl{font-size:24px;letter-spacing:.3em;text-transform:uppercase;color:#cfc6b6;font-weight:600}
+.num{font-family:"Fraunces",serif;font-weight:500;font-size:170px;line-height:1.02;letter-spacing:-.02em;color:#f6eedf}
+.say{font-family:"Fraunces",serif;font-weight:500;font-size:70px;line-height:1.1;color:#f6eedf}
+.hud{position:absolute;left:80px;right:80px;top:290px}
+.btn{display:inline-block;border-radius:24px;padding:24px 40px;font-family:"Fraunces",serif;font-size:52px}
+#mundo{position:absolute;left:0;top:600px;width:1080px;height:700px}
+.mini{display:flex;gap:28px;margin-top:4px}
+.mini .card{flex:1;padding:26px 28px;height:250px}
+.mini .t{font-size:30px;font-weight:700;color:#f1e8d8;margin-top:14px;line-height:1.2}
+.mini .s{font-size:24px;color:#8f8a82;margin-top:8px}
+</style></head>
+<body><div id="stage">
+
+<!-- MUNDO: a montanha (gráfico contínuo controlado em window.onSeek) -->
+<div id="mundo">
+  <svg id="msvg" viewBox="0 600 1080 700" width="1080" height="700" style="position:absolute;left:0;top:0">
+    <defs>
+      <clipPath id="clip"><rect x="130" y="600" width="880" height="700"/></clipPath>
+      <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9a45c" stop-opacity=".28"/><stop offset="1" stop-color="#c9a45c" stop-opacity="0"/></linearGradient>
+      <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
+    </defs>
+    <g id="grade"></g>
+    <g clip-path="url(#clip)">
+      <rect id="futuro" y="640" height="560" fill="#c9a45c" fill-opacity=".05" opacity="0"/>
+      <text id="futTxt" y="1184" font-family="Inter" font-weight="700" font-size="24" fill="#8f8a82" letter-spacing="3" opacity="0">2027</text>
+      <g id="anos" font-family="Inter" font-size="24" fill="#8f8a82" text-anchor="middle"></g>
+      <path id="fantasma" fill="none" stroke="#cfc6b6" stroke-opacity=".16" stroke-width="5" stroke-linejoin="round" stroke-dasharray="2 12" stroke-linecap="round"/>
+      <path id="area" fill="url(#area)"/>
+      <path id="linha" fill="none" stroke="#e6c88a" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+      <line id="igual" stroke="#e6c88a" stroke-width="3" stroke-dasharray="14 12" opacity="0"/>
+      <text id="igualTxt" font-family="Inter" font-weight="700" font-size="26" fill="#e6c88a" text-anchor="middle" opacity="0">mesma altura: 13,75%</text>
+      <g id="garfo" opacity="0">
+        <path id="gUp" fill="none" stroke="#e6c88a" stroke-width="5" stroke-dasharray="12 10" stroke-linecap="round"/>
+        <path id="gDn" fill="none" stroke="#8a9bb0" stroke-width="5" stroke-dasharray="12 10" stroke-linecap="round"/>
+        <text id="gUpT" font-family="Inter" font-weight="700" font-size="28" fill="#e6c88a">sobe?</text>
+        <text id="gDnT" font-family="Inter" font-weight="700" font-size="28" fill="#c9d4e2">cai?</text>
+      </g>
+      <g id="rotulos" font-family="Fraunces,serif" font-size="42" fill="#e6c88a" text-anchor="middle"></g>
+      <circle id="aneisMin" r="26" fill="none" stroke="#e6c88a" stroke-width="3" opacity="0"/>
+      <circle id="aneisMax" r="26" fill="none" stroke="#e6c88a" stroke-width="3" opacity="0"/>
+      <circle id="p22" r="12" fill="#e6c88a" opacity="0"/>
+      <circle id="brilho" r="26" fill="#e6c88a" filter="url(#glow)" opacity="0"/>
+      <circle id="ponta" r="13" fill="#f6eedf" stroke="#c9a45c" stroke-width="5" opacity="0"/>
+    </g>
+    <text id="nota" x="540" y="1290" text-anchor="middle" font-family="Inter" font-size="19" fill="#6f6a62" letter-spacing="2.5" opacity="0">META SELIC · LINHA SIMPLIFICADA ENTRE AS DECISÕES CITADAS</text>
+  </svg>
+</div>
+
+<!-- 1. GANCHO: 13,75% no fim de 2026 = agosto de 2022; no meio, teve de tudo -->
+<div class="scene" id="gancho">
+  <div class="hud" data-in="fade-up" data-at="@a-0.2" data-dur=".4">
+    <div class="lbl">Selic · fim de 2026</div>
+    <div class="num" style="margin-top:8px"><span style="color:var(--gold2)" data-count="13.75" data-from="0" data-dec="2" data-suf="%" data-at="@a" data-dur="1.0">0,00%</span></div>
+    <div class="lbl" style="margin-top:4px;color:#e6c88a;letter-spacing:.16em;font-size:30px" data-in="fade-up" data-at="@mesmo+0.3" data-dur=".4">= agosto de 2022</div>
+  </div>
+</div>
+
+<!-- 2. MONTANHA: a câmera percorre a linha; número e data seguem a ponta -->
+<div class="scene" id="montanha">
+  <div class="hud" data-in="fade" data-at="@d20-0.2" data-dur=".3">
+    <div class="lbl" id="dataPonta">ago/2020</div>
+    <div class="num" style="margin-top:8px"><span id="numPonta" style="color:var(--gold2)">2%</span></div>
+  </div>
+  <div class="abs" style="left:80px;top:530px">
+    <span class="chip" data-in="pop" data-at="@minima" data-dur=".35" data-out="@d21-0.2">o menor da série histórica</span>
+    <span class="chip abs" style="left:0;top:0;white-space:nowrap" data-in="pop" data-at="@doze" data-dur=".35" data-out="@d23-0.25">12 altas seguidas</span>
+    <span class="chip abs" style="left:0;top:0;white-space:nowrap" data-in="pop" data-at="@d23+0.1" data-dur=".35" data-out="@d24-0.25">começam os cortes</span>
+    <span class="chip abs" style="left:0;top:0;white-space:nowrap" data-in="pop" data-at="@sete" data-dur=".35" data-out="@maior-0.2">7 altas seguidas</span>
+    <span class="chip abs" style="left:0;top:0;white-space:nowrap" data-in="pop" data-at="@maior" data-dur=".35" data-out="@d26-0.25">o maior desde 2006</span>
+    <span class="chip abs" style="left:0;top:0;white-space:nowrap" data-in="pop" data-at="@cortes" data-dur=".35" data-out="@volta-0.2">5 cortes de 0,25</span>
+    <span class="chip abs" style="left:0;top:0;white-space:nowrap" data-in="pop" data-at="@volta+0.5" data-dur=".35">de volta a ago/2022</span>
+  </div>
+</div>
+
+<!-- 3. EFEITO: de 2% a 15% em 6 anos; crédito e caixa -->
+<div class="scene" id="efeito">
+  <div class="hud" data-in="fade-up" data-at="@ouseja" data-dur=".35" data-out="@credito-0.3">
+    <div class="lbl">Ou seja · em 6 anos</div>
+    <div class="say" style="margin-top:18px">o juro básico foi de <span class="gold">2%</span> a <span class="gold">15%</span>.</div>
+  </div>
+  <div class="hud" style="top:300px">
+    <div class="mini">
+      <div class="card" data-in="fade-up" data-at="@credito" data-dur=".4">
+        <svg width="70" height="70" viewBox="0 0 70 70"><rect x="8" y="22" width="34" height="40" rx="3" fill="none" stroke="#c9a45c" stroke-width="4"/><path d="M16 34h18M16 44h18M16 54h10" stroke="#c9a45c" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="18" r="13" fill="#c9a45c"/><text x="52" y="24" text-anchor="middle" font-family="Inter" font-weight="800" font-size="17" fill="#14120e">%</text></svg>
+        <div class="t">Custo do crédito</div>
+        <div class="s">da empresa e do produtor</div>
+      </div>
+      <div class="card" data-in="fade-up" data-at="@caixa" data-dur=".4">
+        <svg width="70" height="70" viewBox="0 0 70 70"><ellipse cx="35" cy="54" rx="24" ry="8" fill="none" stroke="#c9a45c" stroke-width="4"/><ellipse cx="35" cy="42" rx="24" ry="8" fill="none" stroke="#c9a45c" stroke-width="4"/><ellipse cx="35" cy="30" rx="24" ry="8" fill="#c9a45c"/></svg>
+        <div class="t">Rendimento do caixa</div>
+        <div class="s">o dinheiro parado na conta</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 4. PATRIMÔNIO: não é adivinhar o Copom; é estar pronto para os dois lados -->
+<div class="scene" id="patrimonio">
+  <div class="hud" data-in="fade-up" data-at="@pergunta" data-dur=".35" data-out="@lados-0.3">
+    <div class="lbl">Para quem tem patrimônio</div>
+    <div class="say" style="margin-top:18px">a pergunta não é <span class="mute">adivinhar</span> o próximo Copom.</div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@lados" data-dur=".35">
+    <div class="lbl">Carteira e dívidas</div>
+    <div class="say" style="margin-top:18px">prontas para os <span class="gold">dois lados</span> da montanha?</div>
+  </div>
+  <div class="abs" style="left:0;right:0;top:1262px;text-align:center;font-size:19px;letter-spacing:.2em;color:#6f6a62" data-in="fade" data-at="@lados+0.4">ILUSTRATIVO · SEM PROJEÇÃO DE JUROS</div>
+</div>
+
+<!-- 5. CTA -->
+<div class="scene" id="cta">
+  <div class="hud" style="text-align:center;top:320px">
+    <div class="lbl" style="color:var(--gold)" data-in="fade-up" data-at="@cta" data-dur=".35">E você?</div>
+    <div class="say" style="margin-top:22px" data-in="pop" data-at="@cta+0.4" data-dur=".45">Em que ponto da <span class="gold">montanha</span> começou a investir?</div>
+  </div>
+  <div class="abs" style="left:0;right:0;top:640px;display:flex;justify-content:center;gap:22px">
+    <div class="btn card" data-in="pop" data-at="@cta+1.4" data-dur=".35">2020</div>
+    <div class="btn card" data-in="pop" data-at="@cta+1.6" data-dur=".35">2022</div>
+    <div class="btn card" data-in="pop" data-at="@cta+1.8" data-dur=".35">2024</div>
+    <div class="btn card" data-in="pop" data-at="@cta+2.0" data-dur=".35"><span class="gold">2026</span></div>
+  </div>
+  <div class="abs" style="left:0;right:0;top:820px;text-align:center" data-in="pop" data-at="@comenta" data-dur=".45"><span class="chip" style="font-size:34px;padding:14px 36px">Comenta o ano ↓</span></div>
+  <div class="abs" style="left:80px;right:80px;top:950px;text-align:center" data-in="fade-up" data-at="@comenta+0.4" data-dur=".5">
+    <div class="serif" style="font-size:50px">Tiago Acordi <span class="gold" style="font-size:36px;margin-left:14px">@tiagoassessorxp</span></div>
+    <div class="tagp" style="font-size:19px;margin-top:10px">Assessor Alta Renda da XP Investimentos</div>
+    <div class="mute" style="font-size:21px;line-height:1.45;margin-top:18px">Conteúdo informativo. Não é recomendação de investimento.<br>Fonte: decisões do Copom/Banco Central (ago/2020 a dez/2026),<br>via Agência Brasil, CNN Brasil, InfoMoney, Exame, Suno e O Povo.<br>Linha do gráfico simplificada entre as decisões citadas.</div>
+  </div>
+</div>
+
+</div>
+<script>
+(function () {
+  const NS = 'http://www.w3.org/2000/svg';
+  const $ = id => document.getElementById(id);
+  const lin = (t, t0, d) => Math.max(0, Math.min(1, (t - t0) / d));
+  const mix = (a, b, k) => a + (b - a) * k;
+  const mk = (tag, at, parent) => { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); parent.appendChild(e); return e; };
+  const pct = v => v.toLocaleString('pt-BR', { maximumFractionDigits: 2 }) + '%';
+
+  // Meta Selic (decisões citadas; entre elas a linha é simplificada). x em anos decimais.
+  const P = [[2020.58, 2], [2021.17, 2], [2022.58, 13.75], [2023.58, 13.75], [2023.6, 13.25], [2024.35, 10.5], [2024.71, 10.5],
+    [2025.46, 15], [2026.21, 15], [2026.215, 14.75], [2026.32, 14.75], [2026.325, 14.5], [2026.46, 14.5], [2026.465, 14.25],
+    [2026.6, 14.25], [2026.605, 14], [2026.71, 14], [2026.715, 13.75], [2026.95, 13.75]];
+  // marcos mostrados no número grande (data, valor)
+  const M = [[2020.58, 'ago/2020', 2], [2021.17, 'mar/2021', 2], [2022.58, 'ago/2022', 13.75], [2023.6, 'ago/2023', 13.25], [2024.35, 'mai/2024', 10.5],
+    [2025.46, 'jun/2025', 15], [2026.215, 'mar/2026', 14.75], [2026.325, 'abr/2026', 14.5], [2026.465, 'jun/2026', 14.25],
+    [2026.605, 'ago/2026', 14], [2026.715, 'set/2026', 13.75], [2026.95, 'dez/2026', 13.75]];
+  const val = x => { if (x <= P[0][0]) return P[0][1]; for (let i = 1; i < P.length; i++) if (x <= P[i][0]) { const [a0, v0] = P[i - 1], [a1, v1] = P[i]; return v0 + (v1 - v0) * (x - a0) / (a1 - a0); } return P[P.length - 1][1]; };
+
+  const X0 = 130, X1 = 1010, Y = v => 1180 - v * 32.5;
+  // grade fixa (eixo vertical não muda)
+  [2, 10, 15].forEach(v => {
+    mk('line', { x1: X0, x2: X1, y1: Y(v), y2: Y(v), stroke: '#c9a45c', 'stroke-opacity': .1, 'stroke-width': 2 }, $('grade'));
+    mk('text', { x: 116, y: Y(v) + 8, 'text-anchor': 'end', 'font-family': 'Inter', 'font-size': 24, fill: '#6f6a62' }, $('grade')).textContent = v + '%';
+  });
+  mk('line', { x1: X0, x2: X1, y1: 1200, y2: 1200, stroke: '#3a3328', 'stroke-width': 3 }, $('grade'));
+  const anos = [];
+  for (let a = 2020; a <= 2028; a++) {
+    const g = mk('g', {}, $('anos'));
+    mk('line', { y1: 1200, y2: 1214, stroke: '#3a3328', 'stroke-width': 3 }, g);
+    mk('text', { y: 1246 }, g).textContent = a;
+    anos.push([a, g]);
+  }
+  // rótulos dos pontos-chave (aparecem quando a ponta passa)
+  const R = [[2020.58, 2, '2%', 1], [2022.58, 13.75, '13,75%', -1], [2024.35, 10.5, '10,5%', 1], [2025.46, 15, '15%', -1], [2026.95, 13.75, '13,75%', 1]];
+  const rot = R.map(r => { const e = mk('text', { opacity: 0 }, $('rotulos')); e.textContent = r[2]; return e; });
+
+  // câmera: [centro, largura em anos]
+  const C0 = [2026.4, 1.7], C1 = [2024.55, 5.3], C2 = [2023.75, 7.0], C3 = [2025.6, 4.4], C4 = [2024.7, 5.0];
+  const SPAN = 2.6;
+
+  window.onSeek = function (t) {
+    // 1. ponta da linha (ano revelado)
+    const rev = [[cue('d20') - 0.1, 0.3, 2020.58, 2020.58], [cue('d21'), 1.2, 2020.58, 2021.17], [cue('doze') - 0.2, 2.0, 2021.17, 2022.58],
+      [cue('d23') - 0.2, 1.0, 2022.58, 2023.58], [cue('dez') - 0.7, 1.0, 2023.58, 2024.35], [cue('dez') + 0.5, 0.8, 2024.35, 2024.71],
+      [cue('sete') - 0.3, 1.0, 2024.71, 2025.46], [cue('d26') - 0.2, 1.0, 2025.46, 2026.21], [cue('cortes') - 0.1, 1.5, 2026.21, 2026.71],
+      [cue('volta'), 0.8, 2026.71, 2026.95]];
+    let tip = null;
+    rev.forEach(([t0, d, a0, a1]) => { const k = lin(t, t0, d); if (t >= t0) tip = a0 + (a1 - a0) * k; });
+
+    // 2. câmera
+    const follow = tip === null ? 2021.5 : Math.max(2020.25 + SPAN / 2, tip - 0.15 * SPAN);
+    let cam = C0.slice();
+    const segs = [[cue('mesmo') - 0.2, 1.1, C1], [cue('d20') - 0.5, 1.0, [follow, SPAN]], [cue('volta') + 0.3, 1.0, C4], [cue('ouseja') - 0.2, 1.2, C2], [cue('pergunta') - 0.1, 1.2, C3], [cue('cta') - 0.1, 1.0, C2]];
+    segs.forEach(([t0, d, alvo]) => { const k = ease(lin(t, t0, d)); if (t >= t0) cam = [mix(cam[0], alvo[0], k), mix(cam[1], alvo[1], k)]; });
+    const SX = a => X0 + (a - (cam[0] - cam[1] / 2)) / cam[1] * (X1 - X0);
+
+    // 3. eixo de anos (marca em janeiro)
+    anos.forEach(([a, g]) => { const x = SX(a); g.setAttribute('transform', `translate(${x} 0)`); g.setAttribute('opacity', x < X0 + 30 || x > X1 - 10 ? 0 : 1); });
+
+    // 4. linha fantasma (todo o caminho, só depois de "no meio do caminho")
+    const kf = lin(t, cue('meio') + 0.1, 1.2);
+    const caminho = (ate) => { const pts = []; for (const [a, v] of P) { if (a > ate) break; pts.push([a, v]); } if (ate < P[P.length - 1][0]) pts.push([ate, val(ate)]); return pts; };
+    const pathD = pts => pts.map((p, i) => (i ? 'L' : 'M') + SX(p[0]).toFixed(1) + ' ' + Y(p[1]).toFixed(1)).join(' ');
+    const fant = caminho(mix(2020.58, 2026.95, ease(kf)));
+    $('fantasma').setAttribute('d', kf > 0 ? pathD(fant) : '');
+    $('fantasma').setAttribute('opacity', 1 - lin(t, cue('volta') + 0.5, 0.6));
+
+    // 5. linha dourada + área
+    if (tip !== null) {
+      const pts = caminho(tip), d = pathD(pts);
+      $('linha').setAttribute('d', d);
+      $('area').setAttribute('d', d + ` L${SX(tip).toFixed(1)} 1200 L${SX(2020.58).toFixed(1)} 1200 Z`);
+    } else { $('linha').setAttribute('d', ''); $('area').setAttribute('d', ''); }
+
+    // 6. ponta e brilho
+    const fimPt = [2026.95, 13.75];
+    let px, py, vis = 1;
+    if (tip === null) { px = SX(fimPt[0]); py = Y(fimPt[1]); vis = lin(t, cue('a') - 0.1, 0.4); }
+    else { px = SX(tip); py = Y(val(tip)); }
+    $('ponta').setAttribute('cx', px); $('ponta').setAttribute('cy', py); $('ponta').setAttribute('opacity', vis);
+    $('brilho').setAttribute('cx', px); $('brilho').setAttribute('cy', py); $('brilho').setAttribute('opacity', vis * (.45 + .2 * Math.sin(t * 5)));
+
+    // 7. agosto/2022 = fim de 2026 (no gancho e depois do "voltou")
+    const kIg = Math.max(lin(t, cue('mesmo') + 0.2, 0.6) * (1 - lin(t, cue('d20') - 0.5, 0.4)), lin(t, cue('volta') + 0.6, 0.6) * (1 - lin(t, cue('ouseja') + 0.6, 0.5)));
+    const xa = SX(2022.58), xb = SX(2026.95), yi = Y(13.75);
+    $('p22').setAttribute('cx', xa); $('p22').setAttribute('cy', yi); $('p22').setAttribute('opacity', lin(t, cue('mesmo') + 0.1, 0.3) * (1 - lin(t, cue('d20') - 0.5, 0.4)));
+    $('igual').setAttribute('x1', xa); $('igual').setAttribute('x2', xa + (xb - xa) * Math.min(1, kIg * 1.4)); $('igual').setAttribute('y1', yi); $('igual').setAttribute('y2', yi);
+    $('igual').setAttribute('opacity', kIg);
+    $('igualTxt').setAttribute('x', SX(2024.4)); $('igualTxt').setAttribute('y', yi - 16); $('igualTxt').setAttribute('opacity', kIg);
+
+    // 8. rótulos dos pontos
+    R.forEach(([a, v, txt, lado], i) => {
+      const on = tip !== null && tip >= a - 0.005;
+      const xr = SX(a) + (i === 4 ? -40 : 0), yr = Y(v) + (lado > 0 ? 62 : -26);
+      const dentro = xr > X0 + 55 && xr < X1 - 30;
+      rot[i].setAttribute('x', xr); rot[i].setAttribute('y', yr);
+      rot[i].setAttribute('opacity', on && dentro ? (i === 1 && kIg > 0.1 ? 0 : 1) * (1 - 0.6 * lin(t, cue('cta') + 0.2, 0.5)) : 0);
+    });
+
+    // 9. 2% e 15% em destaque ("em seis anos")
+    const kA = lin(t, cue('seis'), 0.4) * (1 - lin(t, cue('credito') + 0.8, 0.5));
+    [['aneisMin', 2020.58, 2], ['aneisMax', 2025.46, 15]].forEach(([id, a, v]) => { const e = $(id); e.setAttribute('cx', SX(a)); e.setAttribute('cy', Y(v)); e.setAttribute('r', 22 + 10 * Math.sin(t * 6) ** 2); e.setAttribute('opacity', kA); });
+
+    // 10. futuro: dois lados da montanha (ilustrativo, sem valores)
+    const kG = lin(t, cue('lados') + 0.1, 0.8) * (1 - lin(t, cue('cta') - 0.1, 0.4));
+    const xf = SX(2027.0);
+    $('futuro').setAttribute('x', xf); $('futuro').setAttribute('width', Math.max(0, X1 - xf)); $('futuro').setAttribute('opacity', Math.max(kG, lin(t, cue('pergunta') + 0.5, 0.6) * (1 - lin(t, cue('cta') - 0.1, 0.4))));
+    $('futTxt').setAttribute('x', xf + 18); $('futTxt').setAttribute('opacity', $('futuro').getAttribute('opacity'));
+    const xe = SX(2026.95), ye = Y(13.75), dx = SX(2027.6) - xe;
+    $('gUp').setAttribute('d', `M${xe} ${ye} C${xe + dx * .4} ${ye} ${xe + dx * .6} ${ye - 90} ${xe + dx} ${ye - 110}`);
+    $('gDn').setAttribute('d', `M${xe} ${ye} C${xe + dx * .4} ${ye} ${xe + dx * .6} ${ye + 90} ${xe + dx} ${ye + 110}`);
+    $('gUpT').setAttribute('x', xe + dx * .45); $('gUpT').setAttribute('y', ye - 112);
+    $('gDnT').setAttribute('x', xe + dx * .45); $('gDnT').setAttribute('y', ye + 136);
+    $('garfo').setAttribute('opacity', kG);
+
+    // 11. número e data da ponta (montanha)
+    if (tip !== null) {
+      let m = M[0]; M.forEach(mm => { if (tip >= mm[0] - 0.003) m = mm; });
+      $('dataPonta').textContent = m[1];
+      $('numPonta').textContent = pct(m[2]);
+    }
+
+    // 12. nota de rodapé e esmaecer no CTA
+    $('nota').setAttribute('opacity', lin(t, cue('d20'), 0.5) * (1 - lin(t, cue('pergunta') - 0.2, 0.3)));
+    $('mundo').style.opacity = 1 - 0.9 * lin(t, cue('cta') + 0.1, 0.6);
+    $('mundo').style.transform = `translateY(${120 * ease(lin(t, cue('cta') + 0.1, 0.8))}px)`;
+  };
+})();
+</script>
+</body></html>
