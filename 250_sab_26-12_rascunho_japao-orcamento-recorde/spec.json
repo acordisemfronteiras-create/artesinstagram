@@ -1,0 +1,13 @@
+{
+ "kicker": "Fiscal lá fora · Japão",
+ "date": "26.12.2026",
+ "headline_html": "Japão aprova orçamento recorde de <em>¥ 151,7 tri</em>.",
+ "sub": "O gabinete aprovou ontem a proposta para o ano fiscal que começa em abril; o texto ainda vai ao Parlamento.",
+ "cells": [
+  {"label": "Orçamento 2027", "value": "+24%", "arrow": "↑", "note": "ante ¥ 122,3 tri do inicial de 2026"},
+  {"label": "Defesa", "value": "¥ 13,4 tri", "arrow": "↑", "note": "ante ¥ 9 tri em 2026"},
+  {"label": "Novos títulos", "value": "¥ 39,5 tri", "note": "emissão de dívida prevista"},
+  {"label": "Serviço da dívida", "value": "¥ 34,7 tri", "arrow": "↑", "note": "ante ¥ 31,3 tri neste ano fiscal"}
+ ],
+ "source": "Reuters, AFP, Exame"
+}
