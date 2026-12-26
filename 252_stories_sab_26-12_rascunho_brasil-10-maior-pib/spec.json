@@ -1,0 +1,29 @@
+{
+ "kicker": "PIB · Ranking mundial",
+ "date": "26.12.2026",
+ "headline_html": "Brasil é o <em>10º PIB</em> e encosta na Itália.",
+ "sub": "De janeiro a setembro, o PIB brasileiro somou US$ 1,977 trilhão, pouco mais de US$ 11 bilhões abaixo do italiano, segundo levantamento do Valor.",
+ "cells": [
+  {
+   "label": "Brasil · 10º",
+   "value": "US$ 1,977 tri",
+   "note": "PIB de jan. a set."
+  },
+  {
+   "label": "Itália · 9º",
+   "value": "US$ 1,989 tri",
+   "note": "pouco mais de US$ 11 bi à frente"
+  },
+  {
+   "label": "Rússia · 8º",
+   "value": "US$ 2,130 tri",
+   "note": "PIB de jan. a set."
+  },
+  {
+   "label": "Canadá · 11º",
+   "value": "US$ 1,842 tri",
+   "note": "PIB de jan. a set."
+  }
+ ],
+ "source": "Valor, DGABC, Brasil 247"
+}
