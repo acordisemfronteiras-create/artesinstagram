@@ -1,0 +1,13 @@
+{
+ "kicker": "Agenda · Última semana de 2026",
+ "date": "27.12.2026",
+ "headline_html": "Emprego e ata do Fed fecham a agenda de <em>2026</em>.",
+ "sub": "A B3 opera só de segunda (28) a quarta (30); na quinta (31) e na sexta (1º) não há pregão.",
+ "cells": [
+  {"label": "Desemprego · PNAD", "value": "Terça, 29.12", "note": "último dado: 5,1%, mínima da série"},
+  {"label": "Caged de novembro", "value": "Quarta, 30.12", "note": "outubro teve só 3,3 mil vagas"},
+  {"label": "Ata do Fed", "value": "Quarta, 30.12", "note": "às 16h; juro subiu a 4%–4,25%"},
+  {"label": "Pregões na B3", "value": "28 a 30.12", "note": "o último pregão do ano é na quarta"}
+ ],
+ "source": "IBGE, MTE, InfoMoney, BPMoney"
+}
