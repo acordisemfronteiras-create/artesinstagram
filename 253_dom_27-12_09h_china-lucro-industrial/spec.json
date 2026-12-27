@@ -1,0 +1,32 @@
+{
+ "kicker": "Cenário global · China",
+ "date": "27.12.2026",
+ "headline_html": "Lucro industrial chinês desacelera para <em>4,9%</em>.",
+ "sub": "Menor ritmo em três meses; no ano, o lucro sobe 14,8%, puxado por eletrônicos e alta tecnologia.",
+ "cells": [
+  {
+   "label": "Novembro",
+   "value": "+4,9%",
+   "arrow": "↓",
+   "note": "ante +20,1% em outubro"
+  },
+  {
+   "label": "Jan. a nov.",
+   "value": "+14,8%",
+   "note": "¥ 7,45 trilhões de lucro"
+  },
+  {
+   "label": "Alta tecnologia",
+   "value": "+51,3%",
+   "arrow": "↑",
+   "note": "no acumulado do ano"
+  },
+  {
+   "label": "Mineração",
+   "value": "+38,3%",
+   "arrow": "↑",
+   "note": "no acumulado do ano"
+  }
+ ],
+ "source": "NBS via Xinhua, Reuters"
+}
