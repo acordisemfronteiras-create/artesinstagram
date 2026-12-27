@@ -1,0 +1,30 @@
+{
+ "kicker": "Petróleo · Ormuz",
+ "date": "27.12.2026",
+ "tag": "Urgente",
+ "headline_html": "Irã: <em>4 petroleiros</em> bateram em minas.",
+ "sub": "Marinha e Guarda Revolucionária afirmam que os navios pegaram fogo neste domingo, perto do Estreito de Ormuz; não houve confirmação independente.",
+ "cells": [
+  {
+   "label": "Marinha do Irã",
+   "value": "2 navios",
+   "note": "a leste do estreito"
+  },
+  {
+   "label": "Guarda Revolucionária",
+   "value": "2 navios",
+   "note": "a oeste e perto de Ghanam"
+  },
+  {
+   "label": "Restrições em Ormuz",
+   "value": "desde 28/02",
+   "note": "início da guerra"
+  },
+  {
+   "label": "Portos do Irã",
+   "value": "bloqueio",
+   "note": "naval dos EUA há meses"
+  }
+ ],
+ "source": "EFE, Xinhua, Anadolu, Lusa, Estadão Conteúdo"
+}
