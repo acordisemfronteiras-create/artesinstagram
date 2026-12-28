@@ -1,0 +1,137 @@
+{
+ "cenas": [
+  {
+   "id": "mundo",
+   "ini": 0.0,
+   "fim": 51.19
+  },
+  {
+   "id": "cta",
+   "ini": 51.19,
+   "fim": 59.815
+  }
+ ],
+ "legendas": [
+  {
+   "cena": "mundo",
+   "ini": 0.45,
+   "fim": 2.147,
+   "texto": "Esse quadradinho é um Pix."
+  },
+  {
+   "cena": "mundo",
+   "ini": 2.307,
+   "fim": 7.905,
+   "texto": "Na sexta, 18 de dezembro, o Brasil fez 331 milhões deles. Num dia só."
+  },
+  {
+   "cena": "mundo",
+   "ini": 8.065,
+   "fim": 10.771,
+   "texto": "R$ 220 bilhões. Recorde."
+  },
+  {
+   "cena": "mundo",
+   "ini": 10.931,
+   "fim": 16.423,
+   "texto": "Um ano antes, o recorde era 313 milhões. E o Pix acabou de fazer 6 anos."
+  },
+  {
+   "cena": "mundo",
+   "ini": 16.583,
+   "fim": 18.158,
+   "texto": "Agora presta atenção."
+  },
+  {
+   "cena": "mundo",
+   "ini": 18.318,
+   "fim": 23.082,
+   "texto": "Pensa em 100 pagamentos e transferências feitos no Brasil no 1º semestre."
+  },
+  {
+   "cena": "mundo",
+   "ini": 23.242,
+   "fim": 25.618,
+   "texto": "Os dourados são Pix. 55."
+  },
+  {
+   "cena": "mundo",
+   "ini": 25.778,
+   "fim": 27.6,
+   "texto": "Os azuis, cartão. 31."
+  },
+  {
+   "cena": "mundo",
+   "ini": 27.76,
+   "fim": 29.607,
+   "texto": "E os cinzas, todo o resto junto."
+  },
+  {
+   "cena": "mundo",
+   "ini": 29.767,
+   "fim": 33.525,
+   "texto": "Agora troca a pergunta. Não é quantos pagamentos. É quanto dinheiro."
+  },
+  {
+   "cena": "mundo",
+   "ini": 33.685,
+   "fim": 35.738,
+   "texto": "Aí o Pix encolhe para 28."
+  },
+  {
+   "cena": "mundo",
+   "ini": 35.898,
+   "fim": 38.963,
+   "texto": "E quem passa na frente é a TED, com 33."
+  },
+  {
+   "cena": "mundo",
+   "ini": 39.123,
+   "fim": 44.262,
+   "texto": "Ou seja: o Pix ganhou o dia a dia. O dinheiro grande ainda viaja por outros caminhos."
+  },
+  {
+   "cena": "mundo",
+   "ini": 44.422,
+   "fim": 51.015,
+   "texto": "E pra quem tem empresa ou patrimônio, a pergunta muda. O dinheiro já anda em segundos. A sua organização acompanha?"
+  },
+  {
+   "cena": "cta",
+   "ini": 51.365,
+   "fim": 55.815,
+   "texto": "Me conta aqui: na sua empresa, mais da metade do que entra já chega por Pix?"
+  }
+ ],
+ "cues": {
+  "pix": 1.45,
+  "dia": 4.087,
+  "total": 4.687,
+  "valor": 8.065,
+  "recorde": 9.885,
+  "ano": 12.331,
+  "seis": 14.171,
+  "atencao": 16.583,
+  "cem": 18.918,
+  "dourados": 23.242,
+  "c55": 24.362,
+  "azuis": 25.778,
+  "c31": 26.778,
+  "cinzas": 27.76,
+  "troca": 29.767,
+  "naoquantos": 31.127,
+  "quanto": 32.527,
+  "encolhe": 33.685,
+  "c28": 34.765,
+  "verdes": 35.898,
+  "c33": 37.758,
+  "ouseja": 39.123,
+  "grande": 41.503,
+  "patrimonio": 44.422,
+  "segundos": 47.682,
+  "org": 49.542,
+  "cta": 51.365,
+  "metade": 52.285
+ },
+ "duracao": 59.815
+}

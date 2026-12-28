@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_kit_reels/base.css">
+<script src="../_kit_reels/base.js"></script>
+<style>
+/* Formato A, metáfora única: um Pix vira um mar de Pix; depois 100 quadradinhos contados duas vezes (quantos x quanto) */
+#cap p{font-size:42px;line-height:1.24}
+#cap{top:1345px}
+#luz{position:absolute;left:0;right:0;top:420px;height:1000px;background:radial-gradient(ellipse 620px 480px at 50% 50%,rgba(201,164,92,.16),transparent 70%)}
+#mar{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#heroi{position:absolute;left:390px;top:790px;width:300px;height:300px;border-radius:64px;will-change:transform,opacity;
+  background:linear-gradient(160deg,#fff6df,#e2c07c);box-shadow:0 0 90px rgba(226,192,124,.65)}
+#heroi b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:"Fraunces",serif;font-weight:500;font-size:96px;color:#3b2f17;letter-spacing:-.02em}
+#persp{position:absolute;inset:0;perspective:1500px;perspective-origin:50% 48%}
+#world{position:absolute;left:540px;top:960px;width:0;height:0;transform-origin:0 0;transform-style:preserve-3d;will-change:transform}
+#veu-topo{position:absolute;left:0;right:0;top:0;height:700px;background:linear-gradient(180deg,rgba(11,11,10,.97) 0,rgba(11,11,10,.93) 560px,rgba(11,11,10,0) 700px)}
+#veu-base{position:absolute;left:0;right:0;top:1220px;bottom:0;background:linear-gradient(180deg,rgba(10,10,10,0) 0,rgba(10,10,10,.94) 110px,#0a0a0a 200px)}
+.sq{position:absolute;width:76px;height:76px;border-radius:17px}
+.hud{position:absolute;left:60px;right:60px;top:285px;text-align:center}
+.tagc{font-size:27px;letter-spacing:.3em;text-transform:uppercase;color:#cfc6b6;font-weight:600}
+.tagc i{display:inline-block;width:20px;height:20px;border-radius:6px;margin-right:16px;vertical-align:-1px}
+.num{font-family:"Fraunces",serif;font-weight:500;font-size:176px;line-height:1.02;letter-spacing:-.02em;color:#f6eedf}
+.num.m{font-size:128px;line-height:1.1}
+.sub{font-size:33px;color:#cfc6b6;margin-top:6px;line-height:1.3}
+.say{font-family:"Fraunces",serif;font-weight:500;font-size:104px;line-height:1.05;color:#f6eedf;margin-top:34px}
+.say.s{font-size:68px;line-height:1.12;margin-top:20px}
+.pre{font-size:30px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-top:10px}
+.risca{position:relative;display:inline-block}
+.risca b{position:absolute;left:-2%;right:-2%;top:54%;height:9px;background:#d98a6c;border-radius:5px;transform-origin:0 50%}
+.cmp{display:flex;align-items:center;gap:22px;margin:0 auto 22px;width:860px;text-align:left}
+.cmp .ano{width:250px;font-size:28px;color:#cfc6b6;line-height:1.2}
+.cmp .ano b{display:block;font-size:22px;letter-spacing:.2em;color:#8f8a82;font-weight:600}
+.cmp .barra{height:56px;border-radius:14px;transform-origin:0 50%}
+.cmp .v{font-family:"Fraunces",serif;font-size:44px;color:#f6eedf;white-space:nowrap}
+.linha{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:22px;font-size:32px;color:#cfc6b6}
+.linha .rot{width:230px;text-align:right;font-size:24px;letter-spacing:.24em;font-weight:600;color:#8f8a82}
+.pill{display:inline-flex;align-items:center;gap:12px;border-radius:999px;padding:10px 26px;border:1.5px solid #3a3328;background:rgba(19,18,15,.85);font-size:32px;color:#f1e8d8}
+.pill i{width:22px;height:22px;border-radius:6px;display:inline-block}
+.leg{position:absolute;top:640px;width:300px;text-align:center}
+.leg i{display:block;width:150px;height:150px;border-radius:32px;margin:0 auto 22px}
+.leg .n{font-family:"Fraunces",serif;font-size:44px;color:#f6eedf}
+.leg .d{font-size:25px;color:#a9a39a;margin-top:6px;line-height:1.25}
+</style></head>
+<body><div id="stage">
+
+<div class="scene" id="mundo">
+  <div id="luz"></div>
+  <canvas id="mar" width="1080" height="1920"></canvas>
+  <div id="persp"><div id="world"></div></div>
+  <div id="heroi"><b>Pix</b></div>
+  <div id="veu-topo"></div><div id="veu-base"></div>
+
+  <!-- 1. um Pix -->
+  <div class="hud" data-in="fade" data-at="0.15" data-dur=".4" data-out="@pix-0.25"><div class="pre" style="margin-top:120px">Esse quadradinho</div></div>
+  <div class="hud" data-in="pop" data-at="@pix-0.05" data-dur=".35" data-out="@dia-0.3"><div class="say" style="margin-top:70px">é um <span class="gold">Pix.</span></div></div>
+  <!-- 2. 331 milhões num dia -->
+  <div class="hud" data-in="fade-up" data-at="@dia" data-dur=".35" data-out="@valor-0.3">
+    <div class="pre">sexta, 18 de dezembro</div>
+    <div class="num m" data-count="331.3" data-from="1" data-dec="1" data-suf=" mi" data-at="@total" data-dur="1.6">331,3 mi</div>
+    <div class="sub">de Pix em <span class="gold">um único dia</span></div>
+  </div>
+  <!-- 3. R$ 220,7 bi, recorde -->
+  <div class="hud" data-in="fade-up" data-at="@valor" data-dur=".35" data-out="@ano-0.3">
+    <div class="pre">movimentados no dia</div>
+    <div class="num m" data-count="220.7" data-from="0" data-dec="1" data-pre="R$ " data-suf=" bi" data-at="@valor" data-dur="1.3">R$ 220,7 bi</div>
+    <div style="margin-top:22px" data-in="pop" data-at="@recorde-0.05" data-dur=".4"><span class="chip">Recorde · dados do Banco Central</span></div>
+  </div>
+  <!-- 4. um ano antes -->
+  <div class="hud" data-in="fade-up" data-at="@ano-0.1" data-dur=".35" data-out="@atencao-0.3">
+    <div class="pre" style="margin-bottom:30px">recorde de um dia</div>
+    <div class="cmp"><div class="ano"><b>5/12/2025</b>um ano antes</div><div class="barra" style="width:356px;background:#6d675d" data-in="grow-x" data-at="@ano" data-dur=".7"></div><div class="v" data-in="fade" data-at="@ano+0.4" data-dur=".4">313,3 mi</div></div>
+    <div class="cmp"><div class="ano"><b>18/12/2026</b>agora</div><div class="barra" style="width:377px;background:linear-gradient(90deg,#b8924d,#e6c88a)" data-in="grow-x" data-at="@ano+0.5" data-dur=".7"></div><div class="v gold" data-in="fade" data-at="@ano+0.9" data-dur=".4">331,3 mi</div></div>
+    <div style="margin-top:12px" data-in="pop" data-at="@seis" data-dur=".4"><span class="chip">Pix: 6 anos em novembro</span></div>
+  </div>
+  <div class="hud" data-in="pop" data-at="@atencao" data-dur=".4" data-out="@cem-0.3"><div class="say" style="margin-top:70px">presta <span class="gold">atenção.</span></div></div>
+
+  <!-- 5. 100 pagamentos: quantos -->
+  <div class="hud" data-in="fade-up" data-at="@cem" data-dur=".3" data-out="@dourados-0.3">
+    <div class="num" data-count="100" data-from="1" data-at="@cem+0.05" data-dur="0.9">100</div>
+    <div class="sub">pagamentos e transferências<br>1º semestre de 2026</div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@dourados" data-dur=".35" data-out="@azuis-0.3">
+    <div class="tagc"><i style="background:#e2c07c"></i>Dourados · Pix</div>
+    <div class="num" data-count="55" data-from="0" data-at="@dourados+0.2" data-dur="1.0">55</div>
+    <div class="sub" data-in="fade" data-at="@c55" data-dur=".4">55,2% das transações</div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@azuis" data-dur=".35" data-out="@cinzas-0.3">
+    <div class="tagc"><i style="background:#4f8df0"></i>Azuis · cartão</div>
+    <div class="num" data-count="31" data-from="0" data-at="@azuis+0.2" data-dur="0.9">31</div>
+    <div class="sub" data-in="fade" data-at="@azuis+0.3" data-dur=".4">crédito, débito e pré-pago · 30,8%</div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@cinzas" data-dur=".35" data-out="@troca-0.3">
+    <div class="tagc"><i style="background:#55555a"></i>Cinzas · o resto</div>
+    <div class="say s" style="margin-top:30px">TED, cheque<br>e outros meios</div>
+  </div>
+
+  <!-- 6. a virada: quanto dinheiro -->
+  <div class="hud" data-in="pop" data-at="@troca" data-dur=".4" data-out="@naoquantos-0.08"><div class="say s" style="margin-top:70px">Agora troca<br>a <span class="gold">pergunta.</span></div></div>
+  <div class="hud" data-in="fade-up" data-at="@naoquantos" data-dur=".3" data-out="@encolhe+0.05">
+    <div class="pre" style="margin-top:20px">não é</div>
+    <div class="say" style="margin-top:6px"><span class="risca">quantos<b data-in="grow-x" data-at="@quanto-0.35" data-dur=".35"></b></span></div>
+    <div class="say s gold" style="margin-top:14px" data-in="pop" data-at="@quanto-0.2" data-dur=".4">é quanto dinheiro</div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@encolhe+0.3" data-dur=".35" data-out="@verdes-0.3">
+    <div class="tagc"><i style="background:#e2c07c"></i>Pix · em valor</div>
+    <div class="num" data-count="28" data-from="55" data-at="@encolhe+0.2" data-dur="1.0">28</div>
+    <div class="sub" data-in="fade" data-at="@encolhe+0.3" data-dur=".4">28,1% do dinheiro movimentado</div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@verdes" data-dur=".35" data-out="@ouseja-0.3">
+    <div class="tagc"><i style="background:#3fd9a0"></i>Verdes · TED</div>
+    <div class="num" data-count="33" data-from="0" data-at="@verdes+0.2" data-dur="1.4">33</div>
+    <div class="sub" data-in="fade" data-at="@verdes+0.3" data-dur=".4">32,7% do dinheiro movimentado</div>
+  </div>
+
+  <!-- 7. ou seja -->
+  <div class="hud" data-in="fade-up" data-at="@ouseja" data-dur=".4" data-out="@patrimonio-0.3">
+    <div class="say s" style="margin-top:0">O Pix ganhou<br>o <span class="gold">dia a dia.</span></div>
+    <div class="linha" data-in="fade" data-at="@grande-0.1" data-dur=".4"><span class="rot">QUANTOS</span><span class="pill"><i style="background:#e2c07c"></i>Pix 55</span><span class="pill"><i style="background:#4f8df0"></i>cartão 31</span></div>
+    <div class="linha" data-in="fade" data-at="@grande+0.4" data-dur=".4"><span class="rot">QUANTO</span><span class="pill"><i style="background:#e2c07c"></i>Pix 28</span><span class="pill"><i style="background:#3fd9a0"></i>TED 33</span></div>
+  </div>
+  <!-- 8. patrimônio -->
+  <div class="hud" data-in="fade-up" data-at="@patrimonio" data-dur=".4" data-out="@segundos-0.3"><div class="say s" style="margin-top:50px">Pra quem tem <span class="gold">empresa</span><br>ou <span class="gold">patrimônio</span>,<br>a pergunta muda.</div></div>
+  <div class="hud" data-in="fade-up" data-at="@segundos" data-dur=".35" data-out="@org-0.3">
+    <div class="pre" style="margin-top:40px">o dinheiro já anda</div>
+    <div class="say">em segundos.</div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@org" data-dur=".35">
+    <div class="pre" style="margin-top:40px">e a sua</div>
+    <div class="say s" style="margin-top:8px"><span class="gold">organização</span><br>acompanha?</div>
+  </div>
+</div>
+
+<div class="scene" id="cta">
+  <div class="hud">
+    <div class="pre" data-in="fade-up" data-at="@cta" data-dur=".35">Me conta aqui</div>
+    <div class="say s" style="font-size:60px" data-in="pop" data-at="@metade-0.1" data-dur=".45">Na sua empresa, <span class="gold">mais da metade</span><br>do que entra já<br>chega por Pix?</div>
+  </div>
+  <div class="leg" style="left:200px" data-in="pop" data-at="@metade+0.6" data-dur=".4"><i style="background:linear-gradient(160deg,#f6e3b4,#c9a45c);box-shadow:0 0 40px rgba(230,200,138,.55)"></i><div class="n">Sim</div><div class="d">mais da metade</div></div>
+  <div class="leg" style="left:580px" data-in="pop" data-at="@metade+0.85" data-dur=".4"><i style="background:linear-gradient(160deg,#9af0cf,#3fd9a0);box-shadow:0 0 40px rgba(63,217,160,.55)"></i><div class="n">Não</div><div class="d">menos da metade</div></div>
+  <div class="abs" style="left:0;right:0;top:985px;text-align:center" data-in="pop" data-at="@metade+1.5" data-dur=".45"><span class="chip" style="font-size:36px;padding:16px 38px">Comenta sim ou não ↓</span></div>
+  <div class="abs" style="left:80px;right:80px;top:1095px;text-align:center" data-in="fade-up" data-at="@metade+1.2" data-dur=".5">
+    <div class="serif" style="font-size:50px">Tiago Acordi <span class="gold" style="font-size:36px;margin-left:14px">@tiagoassessorxp</span></div>
+    <div class="tagp" style="font-size:19px;margin-top:10px">Assessor Alta Renda da XP Investimentos</div>
+    <div class="mute" style="font-size:20px;line-height:1.45;margin-top:16px">Conteúdo informativo. Não é recomendação de investimento.<br>Fonte: Banco Central (recordes diários do Pix e estatísticas de pagamentos<br>do 1º semestre de 2026, via imprensa). Grade arredondada.</div>
+  </div>
+</div>
+
+</div>
+<script>
+(function () {
+  const N = 10, P = 90, S = 76;
+  const CREME = [233, 223, 205], BRANCO = [255, 255, 255], CINZA = [62, 62, 66], AZUL = [79, 141, 240], OURO = [226, 192, 124], VERDE = [63, 217, 160];
+  const world = document.getElementById('world');
+  const heroi = document.getElementById('heroi');
+  const cv = document.getElementById('mar'), ctx = cv.getContext('2d');
+  const C = n => cue(n);
+  const lin = (t, t0, d) => Math.max(0, Math.min(1, (t - t0) / d));
+  const mix = (a, b, k) => a.map((v, i) => v + (b[i] - v) * k);
+
+  // mar de Pix (canvas): pontinhos que acendem do centro para fora
+  let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const dots = [];
+  for (let y = 560; y <= 1300; y += 20) for (let x = 40; x <= 1040; x += 20) {
+    const d = Math.hypot(x - 540, (y - 940) * 1.25);
+    dots.push({ x, y, d, f: rnd() * 6.28, s: 0.6 + rnd() * 0.8 });
+  }
+  const dmax = Math.max(...dots.map(p => p.d));
+
+  // grade de 100
+  const cells = [];
+  for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) {
+    const el = document.createElement('div'); el.className = 'sq';
+    el.style.left = (c * P + (P - S) / 2) + 'px'; el.style.top = (r * P + (P - S) / 2) + 'px';
+    world.appendChild(el);
+    cells.push({ el, r, c, d: Math.hypot(c, r) + c * 1e-3 + r * 1e-4, dc: Math.hypot(c - 4.5, r - 4.5) });
+  }
+  // ordem a partir do canto superior esquerdo: quantos = 55 Pix, 31 cartão, 14 resto; quanto = 28 Pix, 33 TED, 39 resto
+  [...cells].sort((a, b) => a.d - b.d).forEach((q, i) => {
+    q.rank = i;
+    q.g1 = i < 55 ? 'ouro' : i < 86 ? 'azul' : 'cinza';
+    q.g2 = i < 28 ? 'ouro' : i < 61 ? 'verde' : 'cinza';
+  });
+  const maxdc = Math.max(...cells.map(q => q.dc));
+
+  // câmera: [instante, duração, foco x, foco y, zoom, inclinação, giro]
+  const cam = [
+    [0, 0.01, 450, 450, 0.8, 42, -10],
+    [C('cem') - 0.15, 1.6, 450, 450, 0.82, 38, -6],
+    [C('dourados') - 0.15, 1.4, 300, 300, 1.25, 40, -10],
+    [C('azuis') - 0.15, 1.3, 600, 620, 1.3, 40, 8],
+    [C('cinzas') - 0.15, 1.2, 800, 790, 1.65, 36, -4],
+    [C('troca') - 0.15, 1.4, 450, 450, 0.8, 30, 0],
+    [C('encolhe') - 0.15, 1.3, 250, 250, 1.45, 40, -8],
+    [C('verdes') - 0.15, 1.4, 520, 470, 1.15, 40, 8],
+    [C('ouseja') - 0.15, 1.6, 450, 450, 0.78, 42, -4],
+    [C('patrimonio') - 0.15, 1.5, 450, 450, 0.88, 34, 6],
+    [C('segundos') - 0.1, 1.2, 450, 450, 0.95, 28, -3],
+  ];
+  function pose(t) {
+    let i = 0; while (i + 1 < cam.length && t >= cam[i + 1][0]) i++;
+    if (i === 0) return cam[0].slice(2);
+    const a = cam[i - 1].slice(2), b = cam[i].slice(2), k = ease((t - cam[i][0]) / cam[i][1]);
+    return a.map((v, j) => v + (b[j] - v) * k);
+  }
+  const focos = [
+    [C('azuis'), C('cinzas'), 1, ['azul']], [C('cinzas'), C('troca'), 1, ['cinza']],
+    [C('encolhe') + 0.6, C('verdes'), 2, ['ouro']], [C('verdes'), C('ouseja'), 2, ['verde']],
+    [C('patrimonio'), 1e9, 2, ['ouro', 'verde']],
+  ];
+  const alvo = (q, t) => {
+    const f = focos.find(f => t >= f[0] && t < f[1]); if (!f) return [1, 0];
+    const g = f[2] === 1 ? q.g1 : q.g2; return f[3].includes(g) ? [1, 1] : [0.35, 0];
+  };
+
+  window.onSeek = function (t) {
+    // herói: um Pix grande que encolhe e vira um pontinho do mar
+    const kh = ease(lin(t, C('dia') - 0.1, 1.1));
+    const ph = 1 + 0.04 * Math.sin(t * 4) * (1 - kh);
+    const ent = ease(lin(t, 0, 0.6));
+    heroi.style.opacity = (ent * (1 - lin(t, C('dia') + 0.6, 0.5))).toFixed(3);
+    heroi.style.transform = `scale(${((0.6 + 0.4 * ent) * (1 - 0.96 * kh) * ph).toFixed(4)})`;
+
+    // mar
+    ctx.clearRect(0, 0, 1080, 1920);
+    const fora = lin(t, C('atencao') - 0.2, 1.4);
+    if (t > C('dia') && fora < 1) {
+      const onda = (t - C('dia') - 0.4) / 2.2; // fração do raio aceso
+      const ano = t >= C('ano') - 0.1 && t < C('atencao');
+      for (const p of dots) {
+        const k = lin(onda * dmax, p.d, 60);
+        if (k <= 0) continue;
+        const tw = 0.55 + 0.45 * Math.sin(t * 2.3 * p.s + p.f);
+        const a = k * tw * (1 - fora) * (ano ? 0.55 : 1);
+        const z = 1 + 0.12 * Math.sin(t * 1.1 + p.d * 0.02);
+        const s = 8 * z;
+        ctx.fillStyle = `rgba(${p.f > 5.6 ? '255,246,223' : '226,192,124'},${(a * 0.85).toFixed(3)})`;
+        ctx.fillRect(p.x - s / 2, p.y - s / 2 - fora * 60 * (p.y - 940) / 400, s, s);
+      }
+    }
+
+    // grade
+    const [fx, fy, s, rx, rz] = pose(t);
+    const dz = 1 + 0.012 * Math.sin(t * 0.6);
+    world.style.transform = `rotateX(${rx + Math.sin(t * 0.37)}deg) rotateZ(${rz + 1.5 * Math.sin(t * 0.5)}deg) scale(${s * dz}) translate(${-fx}px,${-fy}px)`;
+    const tq = C('quanto');
+    for (const q of cells) {
+      const ka = ease(lin(t, C('cem') + 0.05 + (q.dc / maxdc) * 0.9, 0.4));
+      let col = CREME;
+      // fase 1: quantos
+      if (q.g1 === 'ouro') col = mix(col, OURO, lin(t, C('dourados') + 0.15 + q.rank / 55 * 0.9, 0.3));
+      if (q.g1 === 'azul') col = mix(col, AZUL, lin(t, C('azuis') + 0.15 + (q.rank - 55) / 31 * 0.8, 0.3));
+      if (q.g1 === 'cinza') col = mix(col, CINZA, lin(t, C('cinzas') + 0.15 + (q.rank - 86) / 14 * 0.5, 0.3));
+      // virada: todos giram e voltam neutros
+      const kv = lin(t, tq - 0.1 + q.rank * 0.006, 0.5);
+      const flip = Math.abs(Math.cos(Math.PI * ease(kv)));
+      if (kv >= 0.5) col = CREME;
+      // fase 2: quanto
+      if (t > tq) {
+        if (q.g2 === 'ouro') col = mix(col, OURO, lin(t, C('encolhe') + 0.1, 0.4));
+        else col = mix(col, CINZA, lin(t, C('encolhe') + 0.1 + (q.rank - 28) / 72 * 0.8, 0.3));
+        if (q.g2 === 'verde') col = mix(col, VERDE, lin(t, C('verdes') + 0.15 + (q.rank - 28) / 33 * 1.2, 0.3));
+      }
+      let op = 0, fo = 0; for (let j = 0; j < 5; j++) { const a = alvo(q, t - j * 0.1); op += a[0] / 5; fo += a[1] / 5; }
+      const cinza = (t < tq ? (q.g1 === 'cinza' ? lin(t, C('cinzas') + 0.15, 0.3) : 0) : (q.g2 === 'cinza' ? lin(t, C('encolhe') + 0.1, 0.4) : 0));
+      const pulso = 1 + fo * 0.05 * Math.sin(2 * Math.PI * (t * 1.1 - q.rank * 0.07));
+      const luz = (1 - cinza) * (0.3 + 0.45 * fo);
+      const c2 = mix(col, BRANCO, 0.35 * (1 - cinza));
+      q.el.style.opacity = (ka * op).toFixed(3);
+      q.el.style.transform = `scale(${((0.3 + 0.7 * ka) * pulso).toFixed(4)}) scaleX(${(t > tq - 0.2 && kv < 1 ? Math.max(0.04, flip) : 1).toFixed(3)})`;
+      q.el.style.background = `linear-gradient(160deg, rgb(${c2.map(Math.round)}), rgb(${col.map(Math.round)}))`;
+      q.el.style.boxShadow = luz > 0.02 ? `0 0 ${Math.round(18 + 34 * luz)}px rgba(${col.map(Math.round)},${Math.min(.9, luz).toFixed(2)})` : 'none';
+    }
+  };
+})();
+</script>
+</body></html>

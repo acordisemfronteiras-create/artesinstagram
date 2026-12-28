@@ -1,0 +1,249 @@
+{
+ "titulo": "O Pix bateu recorde. Mas onde anda o dinheiro grande?",
+ "kicker": "Entenda em 1 minuto",
+ "formato": "metafora-unica",
+ "conceito": "Cada quadradinho é um Pix: 331,3 milhões num dia (recorde de 18/12/2026), R$ 220,7 bi. Depois, 100 quadradinhos = 100 pagamentos e transferências do 1º semestre: 55 Pix, 31 cartão, o resto outros meios. Virada: contando em dinheiro, o Pix cai para 28 e a TED passa na frente com 33. O Pix ganhou o dia a dia; o dinheiro grande viaja por outros caminhos.",
+ "voz": {
+  "motor": "kokoro",
+  "nome": "pm_alex",
+  "velocidade": 1.06
+ },
+ "fontes": [
+  "Recorde de 18/12/2026 (sexta): 331,3 milhões de transações e R$ 220,7 bilhões, dados do Banco Central divulgados em 21/12; recorde anterior 330,5 mi em 4/12/2026: SpaceMoney https://www.spacemoney.com.br/economia/pix-novo-recorde-transacoes-diarias/ ; Folha PE/Estadão Conteúdo https://folhape.com.br/economia/pix-bate-novo-recorde-e-registra-3313-milhoes-de-transacoes-em-um/530945 ; ICL Notícias https://iclnoticias.com.br/economia/pix-bate-novo-recorde-e-movimenta-220/ ; Convergência Digital https://convergenciadigital.com.br/mercado/pix-bate-novo-recorde-com-3313-milhoes-de-transacoes-em-um-unico-dia/",
+  "Recorde de 5/12/2025: 313,3 milhões de transações (BC): Gazeta do Povo https://www.gazetadopovo.com.br/economia/pix-atinge-3133-milhoes-de-operacoes-e-registra-novo-recorde/ e Let's Money https://www.letsmoney.com.br/banco-central/pix-recorde-331-milhoes-transacoes-dia/",
+  "Pix completou 6 anos em 16/11/2026 (lançado em 16/11/2020): Rankia https://rankia.com.br/pix-6-anos-1-bilhao-chaves-recorde-319-milhoes-transacoes/ e Gazeta do Povo (série desde 16/11/2020, acima)",
+  "1º semestre de 2026 (BC, estatísticas de pagamentos de varejo): Pix 55,2% das transações de pagamento (quantidade), cartões (crédito, débito e pré-pago) 30,8%; em valor, Pix 28,1% e TED 32,7%: Consumidor Moderno https://consumidormoderno.com.br/pix-consolida-soberania-no-varejo-e-concentra-552-das-transacoes-no-primeiro-semestre/ ; The Rio Times https://www.riotimesonline.com/brazil-pix-55-percent-payments-central-bank-2026/ ; Seu Crédito Digital https://seucreditodigital.com.br/pix-supera-cartoes-552-das-transacoes/ ; Finsiders https://finsidersbrasil.com.br/giro-noticias/pix-automatico-cresce-no-1o-semestre-de-2026-diz-bc/",
+  "Grade arredondada: 55 + 31 + 14 (quantidade) e 28 + 33 + 39 (valor); 'o resto' e 'os outros' sem número na tela porque as fontes não dão a soma dos demais meios"
+ ],
+ "cenas": [
+  {
+   "id": "mundo",
+   "falas": [
+    {
+     "fala": "Esse quadradinho {pix} é um Pix.",
+     "legenda": "Esse quadradinho é um Pix."
+    },
+    {
+     "fala": "Na sexta, dezoito de dezembro, {dia} o Brasil fez {total} trezentos e trinta e um milhões deles. Num dia só.",
+     "legenda": "Na sexta, 18 de dezembro, o Brasil fez 331 milhões deles. Num dia só."
+    },
+    {
+     "fala": "{valor} Duzentos e vinte bilhões de reais. {recorde} Recorde.",
+     "legenda": "R$ 220 bilhões. Recorde."
+    },
+    {
+     "fala": "Um ano antes, o recorde era {ano} trezentos e treze milhões. {seis} E o Pix acabou de fazer seis anos.",
+     "legenda": "Um ano antes, o recorde era 313 milhões. E o Pix acabou de fazer 6 anos."
+    },
+    {
+     "fala": "{atencao} Agora presta atenção.",
+     "legenda": "Agora presta atenção."
+    },
+    {
+     "fala": "Pensa em {cem} cem pagamentos e transferências feitos no Brasil no primeiro semestre.",
+     "legenda": "Pensa em 100 pagamentos e transferências feitos no Brasil no 1º semestre."
+    },
+    {
+     "fala": "{dourados} Os dourados são Pix. {c55} Cinquenta e cinco.",
+     "legenda": "Os dourados são Pix. 55."
+    },
+    {
+     "fala": "{azuis} Os azuis, cartão. {c31} Trinta e um.",
+     "legenda": "Os azuis, cartão. 31."
+    },
+    {
+     "fala": "{cinzas} E os cinzas, todo o resto junto.",
+     "legenda": "E os cinzas, todo o resto junto."
+    },
+    {
+     "fala": "{troca} Agora troca a pergunta. {naoquantos} Não é quantos pagamentos. {quanto} É quanto dinheiro.",
+     "legenda": "Agora troca a pergunta. Não é quantos pagamentos. É quanto dinheiro."
+    },
+    {
+     "fala": "{encolhe} Aí o Pix encolhe para {c28} vinte e oito.",
+     "legenda": "Aí o Pix encolhe para 28."
+    },
+    {
+     "fala": "{verdes} E quem passa na frente é a TED, {c33} com trinta e três.",
+     "legenda": "E quem passa na frente é a TED, com 33."
+    },
+    {
+     "fala": "{ouseja} Ou seja: o Pix ganhou o dia a dia. {grande} O dinheiro grande ainda viaja por outros caminhos.",
+     "legenda": "Ou seja: o Pix ganhou o dia a dia. O dinheiro grande ainda viaja por outros caminhos."
+    },
+    {
+     "fala": "{patrimonio} E pra quem tem empresa ou patrimônio, a pergunta muda. {segundos} O dinheiro já anda em segundos. {org} A sua organização acompanha?",
+     "legenda": "E pra quem tem empresa ou patrimônio, a pergunta muda. O dinheiro já anda em segundos. A sua organização acompanha?"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "falas": [
+    {
+     "fala": "{cta} Me conta aqui: {metade} na sua empresa, mais da metade do que entra já chega por Pix?",
+     "legenda": "Me conta aqui: na sua empresa, mais da metade do que entra já chega por Pix?"
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "em": "@pix",
+   "tipo": "riser",
+   "ganho": 0.8
+  },
+  {
+   "em": "@pix",
+   "tipo": "impacto"
+  },
+  {
+   "em": "@dia",
+   "tipo": "whoosh",
+   "ganho": 1.1
+  },
+  {
+   "em": "@total",
+   "tipo": "contagem"
+  },
+  {
+   "em": "@total+0.1",
+   "tipo": "varredura",
+   "ganho": 0.7
+  },
+  {
+   "em": "@valor",
+   "tipo": "impacto",
+   "ganho": 0.9
+  },
+  {
+   "em": "@recorde",
+   "tipo": "brilho",
+   "ganho": 0.8
+  },
+  {
+   "em": "@ano",
+   "tipo": "pop"
+  },
+  {
+   "em": "@seis",
+   "tipo": "tique"
+  },
+  {
+   "em": "@atencao",
+   "tipo": "bip"
+  },
+  {
+   "em": "@cem",
+   "tipo": "whoosh",
+   "ganho": 1.2
+  },
+  {
+   "em": "@cem+0.1",
+   "tipo": "varredura",
+   "ganho": 0.8
+  },
+  {
+   "em": "@dourados",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@dourados+0.1",
+   "tipo": "brilho",
+   "ganho": 0.8
+  },
+  {
+   "em": "@c55",
+   "tipo": "pop"
+  },
+  {
+   "em": "@azuis",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@azuis+0.1",
+   "tipo": "varredura",
+   "ganho": 0.7
+  },
+  {
+   "em": "@c31",
+   "tipo": "pop"
+  },
+  {
+   "em": "@cinzas",
+   "tipo": "whoosh",
+   "ganho": 0.8
+  },
+  {
+   "em": "@troca",
+   "tipo": "bip"
+  },
+  {
+   "em": "@quanto",
+   "tipo": "impacto",
+   "ganho": 0.8
+  },
+  {
+   "em": "@encolhe",
+   "tipo": "whoosh",
+   "ganho": 1.1
+  },
+  {
+   "em": "@c28",
+   "tipo": "pop"
+  },
+  {
+   "em": "@verdes",
+   "tipo": "riser",
+   "ganho": 0.6
+  },
+  {
+   "em": "@verdes+0.1",
+   "tipo": "varredura",
+   "ganho": 0.7
+  },
+  {
+   "em": "@c33",
+   "tipo": "impacto"
+  },
+  {
+   "em": "@ouseja",
+   "tipo": "whoosh",
+   "ganho": 1.2
+  },
+  {
+   "em": "@grande",
+   "tipo": "brilho",
+   "ganho": 0.7
+  },
+  {
+   "em": "@patrimonio",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@segundos",
+   "tipo": "tique"
+  },
+  {
+   "em": "@org",
+   "tipo": "impacto",
+   "ganho": 0.8
+  },
+  {
+   "em": "@cta",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@metade",
+   "tipo": "pop"
+  },
+  {
+   "em": "@metade+2.6",
+   "tipo": "brilho",
+   "ganho": 0.7
+  }
+ ],
+ "ritmo": {
+  "final": 4.0
+ }
+}
