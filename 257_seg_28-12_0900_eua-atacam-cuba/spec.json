@@ -1,0 +1,14 @@
+{
+ "kicker": "Geopolítica · Mercados",
+ "date": "28.12.2026",
+ "tag": "Urgente",
+ "headline_html": "EUA atacam Cuba; Nasdaq futuro cai <em>1,1%</em>.",
+ "sub": "Ofensiva no porto de Havana e lei que restringe chips para a China pesam na última semana do ano.",
+ "cells": [
+  {"label": "Alvo do ataque", "value": "Porto de Havana", "note": "estaleiro naval e instalação militar"},
+  {"label": "Nasdaq futuro", "value": "−1,1%", "arrow": "↓", "note": "na manhã desta segunda"},
+  {"label": "S&P 500 futuro", "value": "−0,5%", "arrow": "↓", "note": "na manhã desta segunda"},
+  {"label": "Lei dos chips", "value": "Sem veto", "note": "Trump deixa a lei entrar em vigor"}
+ ],
+ "source": "Truth Social, Exame, IstoÉ, ABC News"
+}
