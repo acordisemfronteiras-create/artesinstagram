@@ -1,0 +1,14 @@
+{
+ "kicker": "Contas públicas · Tesouro",
+ "date": "28.12.2026",
+ "tag": "",
+ "headline_html": "Tesouro vê dívida no pico de <em>92,1%</em> do PIB em 2031.",
+ "sub": "Em junho, o pico previsto era menor e mais cedo. Juros altos explicam a piora.",
+ "cells": [
+  {"label": "Pico projetado", "value": "92,1%", "arrow": "↑", "note": "do PIB, em 2031"},
+  {"label": "Projeção de junho", "value": "87,9%", "note": "pico previsto para 2029"},
+  {"label": "Fim de 2026", "value": "83,8%", "note": "do PIB (era 83,5% em junho)"},
+  {"label": "Início da queda", "value": "2032", "note": "88% do PIB em 2036"}
+ ],
+ "source": "Tesouro, Reuters, O Globo"
+}
