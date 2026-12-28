@@ -1,0 +1,29 @@
+{
+ "kicker": "Inflação · Focus",
+ "date": "28.12.2026",
+ "headline_html": "Focus vê IPCA de <em>5,21%</em> em 2026.",
+ "sub": "No último boletim do ano, a projeção do mercado subiu de 5,20% e segue acima do teto da meta, de 4,5%.",
+ "cells": [
+  {
+   "label": "IPCA 2027",
+   "value": "5,38%",
+   "note": "igual à semana anterior"
+  },
+  {
+   "label": "PIB 2026",
+   "value": "1,67%",
+   "note": "era 1,69%"
+  },
+  {
+   "label": "Selic fim de 2027",
+   "value": "12,75%",
+   "note": "hoje em 13,75%"
+  },
+  {
+   "label": "Dólar fim de 2026",
+   "value": "R$ 5,68",
+   "note": "R$ 5,60 há 4 semanas"
+  }
+ ],
+ "source": "Boletim Focus (BC), Bora Investir, Exame"
+}
