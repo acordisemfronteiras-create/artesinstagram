@@ -1,0 +1,30 @@
+{
+ "kicker": "Emprego · IBGE",
+ "date": "29.12.2026",
+ "headline_html": "Desemprego tem mínima de <em>5,0%</em>.",
+ "sub": "Taxa do trimestre até novembro recua de 5,3% (até agosto) e é a mais baixa desde o início da PNAD, em 2012.",
+ "cells": [
+  {
+   "label": "Há um ano",
+   "value": "5,2%",
+   "note": "trimestre até nov. de 2025"
+  },
+  {
+   "label": "Ocupados",
+   "value": "103,8 mi",
+   "note": "recorde da série"
+  },
+  {
+   "label": "Renda média",
+   "value": "R$ 3.843",
+   "note": "alta de 2,8% em um ano"
+  },
+  {
+   "label": "Desocupados",
+   "value": "5,5 mi",
+   "arrow": "↓",
+   "note": "279 mil a menos em 3 meses"
+  }
+ ],
+ "source": "IBGE (PNAD), CNN Brasil, Estadão"
+}
