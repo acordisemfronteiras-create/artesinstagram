@@ -1,0 +1,14 @@
+{
+ "kicker": "Inflação · IGP-M",
+ "date": "29.12.2026",
+ "tag": "",
+ "headline_html": "IGP-M fecha 2026 com alta de <em>6,73%</em>.",
+ "sub": "Dezembro desacelera a 0,43%, mas o ano reverte a deflação de 2025 e pesa nos reajustes de aluguel.",
+ "cells": [
+  {"label": "IGP-M de dezembro", "value": "0,43%", "arrow": "↓", "note": "ante 1,24% em novembro"},
+  {"label": "Acumulado em 2026", "value": "6,73%", "arrow": "↑", "note": "em 2025: queda de 1,05%"},
+  {"label": "Atacado (IPA)", "value": "0,37%", "note": "ante 1,62% em novembro"},
+  {"label": "Consumidor (IPC)", "value": "0,74%", "note": "ante 0,39% em novembro"}
+ ],
+ "source": "FGV, TradeMap, SpaceMoney"
+}
