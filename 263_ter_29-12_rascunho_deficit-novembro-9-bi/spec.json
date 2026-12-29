@@ -1,0 +1,14 @@
+{
+ "kicker": "Contas públicas · Tesouro",
+ "date": "29.12.2026",
+ "tag": "",
+ "headline_html": "Déficit do governo central cai <em>55%</em> em novembro.",
+ "sub": "Rombo de R$ 9,1 bi no mês, ante R$ 20,1 bi um ano antes. Receita cresceu mais que a despesa.",
+ "cells": [
+  {"label": "Déficit de novembro", "value": "R$ 9,1 bi", "arrow": "↓", "note": "era R$ 20,1 bi em nov/2025"},
+  {"label": "Janeiro a novembro", "value": "R$ 47 bi", "note": "déficit; R$ 83,8 bi em 2025"},
+  {"label": "Receita líquida", "value": "+10,5%", "note": "real, com royalties de petróleo"},
+  {"label": "Despesa total", "value": "+3,2%", "note": "real, com benefícios previdenciários"}
+ ],
+ "source": "Tesouro Nacional, Reuters, SBT News"
+}
