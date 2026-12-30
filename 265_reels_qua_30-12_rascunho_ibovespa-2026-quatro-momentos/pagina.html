@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_kit_reels/base.css">
+<script src="../_kit_reels/base.js"></script>
+<style>
+/* Formato C (texto cinético + etapas + barra de status) — o ano da bolsa em 4 momentos
+   Conceito: uma coluna de vidro só (o acumulado do Ibovespa em 2026, 0% embaixo, 30% em cima) que enche e esvazia;
+   uma marca fantasma guarda o pico de 9/10; no fim, o vidro guarda as marcas de cada mês: a chegada não conta o caminho. */
+.claro-bg{position:absolute;inset:0;background:radial-gradient(ellipse 900px 800px at 50% 35%,#f6f1e6 0%,#ebe3d3 70%,#e2d8c5 100%)}
+.cin{top:910px;font-size:72px}
+.ctr{position:absolute;left:60px;right:60px;text-align:center}
+.num-etapa{position:absolute;left:0;right:0;top:250px;text-align:center;font-family:"Fraunces",serif;font-weight:500;font-size:560px;line-height:1;color:var(--gold);letter-spacing:-.04em}
+.claro .num-etapa{color:#a47c2f}
+.etq{position:absolute;left:80px;top:240px;display:flex;align-items:baseline;gap:22px}
+.etq b{font-family:"Fraunces",serif;font-weight:500;font-size:64px;color:var(--gold);line-height:1}
+.etq span{font-size:28px;letter-spacing:.3em;text-transform:uppercase;color:#8f8a82;font-weight:600}
+.claro .etq b{color:#a47c2f}.claro .etq span{color:#6d665b}
+.mega{font-family:"Fraunces",serif;font-weight:500;font-size:230px;line-height:1;letter-spacing:-.03em;color:#f6eedf}
+.lbl{font-size:26px;letter-spacing:.28em;text-transform:uppercase;color:#8f8a82;font-weight:600}
+.claro .lbl{color:#6d665b}
+/* rótulos à direita da coluna (x ≥ 680) */
+.rt{position:absolute;left:676px;right:30px}
+.rt b{display:block;font-family:"Fraunces",serif;font-weight:500;font-size:92px;line-height:1;letter-spacing:-.02em;color:#e6c88a}
+.rt span{display:block;font-size:25px;letter-spacing:.16em;text-transform:uppercase;color:#8f8a82;font-weight:600;margin-top:8px}
+.claro .rt b{color:#8f6a1f}.claro .rt span{color:#6d665b}
+.rt.red b{color:#e59a86}.claro .rt.red b{color:#a8402e}
+.stamp{position:absolute;left:96px;top:420px;transform:rotate(-8deg);border:6px solid #a8402e;color:#a8402e;border-radius:18px;padding:12px 22px;text-align:center;font-weight:800;letter-spacing:.12em;font-size:34px;line-height:1.15;background:rgba(246,241,230,.85)}
+.stamp small{display:block;font-size:24px;letter-spacing:.2em;font-weight:700}
+/* coluna (camada global, controlada em onSeek) */
+#tubo{position:absolute;left:0;top:0;width:1080px;height:860px;opacity:0;pointer-events:none}
+/* barra de status */
+#status{position:absolute;left:150px;right:150px;top:1215px;height:96px;border-radius:999px;background:rgba(16,15,13,.92);border:1.5px solid #3a3328;display:flex;align-items:center;padding:0 34px 0 18px;gap:24px;box-shadow:0 20px 60px rgba(0,0,0,.45);opacity:0}
+#glow{position:absolute;left:250px;right:250px;top:1170px;height:190px;border-radius:50%;filter:blur(60px);opacity:0}
+#status .ic{width:62px;height:62px;border-radius:50%;background:#1d1a14;border:1.5px solid var(--gold);display:flex;align-items:center;justify-content:center;flex:none}
+#status .ic svg{width:40px;height:40px}
+#status .tx{font-size:29px;color:#efe6d6;font-weight:500;flex:1}
+#status .tx i{font-style:normal;color:#8f8a82}
+#status .dots{display:flex;gap:10px}
+#status .dots s{width:14px;height:14px;border-radius:50%;background:#3a352c;display:block}
+#status .dots s.on{background:var(--gold)}
+.st{position:absolute;inset:0;display:flex;align-items:center;gap:24px;padding:0 34px 0 18px;opacity:0}
+/* fim */
+.fim{position:absolute;left:90px;right:90px;top:960px;text-align:center}
+.fim .nm{font-family:"Fraunces",serif;font-size:66px;color:#f1e8d8}
+.fim .rl{font-size:24px;letter-spacing:.26em;color:#8f8a82;text-transform:uppercase;margin-top:10px}
+.fim .hd{font-family:"Fraunces",serif;font-size:46px;color:var(--gold);margin-top:22px}
+.fim .bio{font-size:30px;color:#cfc6b6;margin-top:16px}
+.fim .disc{font-size:25px;color:#8f8a82;margin-top:30px;line-height:1.45}
+.chips4{position:absolute;left:50px;right:50px;top:560px;display:flex;flex-wrap:wrap;justify-content:center;gap:18px 18px}
+.chips4 .chip{font-size:30px}
+</style></head>
+<body><div id="stage">
+
+<!-- ABERTURA (escuro) -->
+<div class="scene" id="abre">
+  <div class="ctr" style="top:360px" data-in="zoom" data-at="@fecha-0.2" data-dur=".45" data-out="@acima-0.35">
+    <div class="lbl">Ibovespa · último pregão</div>
+    <div class="mega" style="margin-top:20px;color:#e6c88a">2026</div>
+  </div>
+  <div class="rt" style="top:698px" data-in="left" data-at="@acima+0.5" data-dur=".4" data-out="@calmo-0.2"><b>+3,6%</b><span>no ano, até 28/12</span></div>
+  <div class="num-etapa" style="top:300px;font-size:480px" data-in="zoom" data-at="@presta-0.1" data-dur=".4">4</div>
+  <div class="ctr" style="top:790px" data-in="fade" data-at="@presta+0.2" data-dur=".3"><span class="lbl">momentos</span></div>
+  <div class="cin" data-cin="L1" data-cin-hold="auto">Nesta quarta, a bolsa fecha <em>2026.</em></div>
+  <div class="cin" data-cin="L2" data-cin-hold="auto">E o Ibovespa chega pouco acima de <em>onde começou.</em></div>
+  <div class="cin" data-cin="L3" data-cin-hold="auto">Mas o caminho foi tudo, menos <em>calmo.</em></div>
+  <div class="cin" data-cin="L4" data-cin-hold="0.4">São <em>4 momentos.</em> Presta atenção.</div>
+</div>
+
+<!-- MOMENTO 1: JANEIRO (claro) -->
+<div class="scene claro" id="m1">
+  <div class="claro-bg" data-in="fade" data-at="0" data-dur=".12"></div>
+  <div class="num-etapa" data-in="zoom" data-at="@e1-0.05" data-dur=".35" data-out="@janeiro+0.2">1</div>
+  <div class="etq" data-in="left" data-at="@janeiro+0.3" data-dur=".4"><b>1</b><span>Janeiro</span></div>
+  <div class="rt" style="top:566px" data-in="left" data-at="@doze+0.2" data-dur=".4"><b data-count="12.6" data-from="0" data-dec="1" data-pre="+" data-suf="%" data-at="@doze" data-dur="1.0">+12,6%</b><span>só em janeiro</span></div>
+  <div class="cin claro" data-cin="L1" data-cin-hold="auto">Momento 1: <em>janeiro.</em></div>
+  <div class="cin claro" data-cin="L2" data-cin-hold="auto">A bolsa subiu <em>12,6%</em></div>
+  <div class="cin claro" data-cin="L3" data-cin-hold="0.3">num mês <em>só.</em></div>
+</div>
+
+<!-- MOMENTO 2: O TOPO (escuro) -->
+<div class="scene" id="m2">
+  <div class="num-etapa" data-in="zoom" data-at="@e2-0.05" data-dur=".35" data-out="@topo+0.2">2</div>
+  <div class="etq" data-in="left" data-at="@topo+0.3" data-dur=".4"><b>2</b><span>O topo</span></div>
+  <div class="rt" style="top:330px" data-in="left" data-at="@recorde+0.6" data-dur=".4"><b style="font-size:76px">209.066</b><span>pontos · recorde · 9/10</span></div>
+  <div class="rt" style="top:500px" data-in="pop" data-at="@trinta" data-dur=".4"><b data-count="29.75" data-from="12.6" data-dec="2" data-pre="+" data-suf="%" data-at="@trinta" data-dur=".8">+29,75%</b><span>no ano</span></div>
+  <div class="cin" data-cin="L1" data-cin-hold="auto">Momento 2: <em>o topo.</em></div>
+  <div class="cin" data-cin="L2" data-cin-hold="auto">Em 9 de outubro, o recorde: <em>209 mil pontos.</em></div>
+  <div class="cin" data-cin="L3" data-cin-hold="0.3">Quase <em>30%</em> no ano.</div>
+</div>
+
+<!-- MOMENTO 3: CIRCUIT BREAKER (claro) -->
+<div class="scene claro" id="m3">
+  <div class="claro-bg" data-in="fade" data-at="0" data-dur=".12"></div>
+  <div id="flash" class="abs" style="inset:0;background:#c0533f;opacity:0"></div>
+  <div class="num-etapa" data-in="zoom" data-at="@e3-0.05" data-dur=".35" data-out="@circuit+0.4">3</div>
+  <div class="etq" data-in="left" data-at="@circuit+0.5" data-dur=".4"><b>3</b><span>Circuit breaker</span></div>
+  <div class="rt" style="top:370px" data-in="left" data-at="@turno-0.2" data-dur=".4" data-out="@menos-0.3"><b style="font-size:76px">26/10</b><span>depois do 2º turno</span></div>
+  <div class="stamp" style="left:690px;top:500px" data-in="pop" data-at="@parou" data-dur=".35">NEGÓCIOS<br>SUSPENSOS<small>30 minutos</small></div>
+  <div class="rt red" style="top:640px" data-in="pop" data-at="@menos+0.3" data-dur=".4"><b style="font-size:80px" data-count="13.88" data-from="0" data-dec="2" data-pre="−" data-suf="%" data-at="@menos+0.3" data-dur=".9">−13,88%</b><span>no dia · 176.608 pts</span></div>
+  <div class="cin claro" data-cin="L1" data-cin-hold="auto">Momento 3: o <em>circuit breaker.</em></div>
+  <div class="cin claro" data-cin="L2" data-cin-hold="auto">26 de outubro, depois do <em>2º turno.</em></div>
+  <div class="cin claro" data-cin="L3" data-cin-hold="auto">A queda passou de <em>10%,</em> e a bolsa parou por <em>meia hora.</em></div>
+  <div class="cin claro" data-cin="L4" data-cin-hold="auto">Fechou em <em>−13,88%.</em></div>
+  <div class="cin claro" data-cin="L5" data-cin-hold="0.3">A maior queda desde <em>2020.</em></div>
+</div>
+
+<!-- MOMENTO 4: DEZEMBRO (escuro) -->
+<div class="scene" id="m4">
+  <div class="num-etapa" data-in="zoom" data-at="@e4-0.05" data-dur=".35" data-out="@dezembro+0.25">4</div>
+  <div class="etq" data-in="left" data-at="@dezembro+0.35" data-dur=".4"><b>4</b><span>Dezembro</span></div>
+  <div class="rt red" style="top:500px" data-in="left" data-at="@seis+0.2" data-dur=".4"><b>−6,4%</b><span>no mês, até 28/12</span></div>
+  <div class="rt" style="top:690px" data-in="pop" data-at="@tres" data-dur=".4"><b>+3,6%</b><span>no ano, até 28/12</span></div>
+  <div class="cin" data-cin="L1" data-cin-hold="auto">Momento 4: <em>dezembro.</em></div>
+  <div class="cin" data-cin="L2" data-cin-hold="auto">Até segunda, o mês caía <em>6,4%.</em></div>
+  <div class="cin" data-cin="L3" data-cin-hold="0.3">E o ano subia <em>3,6%.</em></div>
+</div>
+
+<!-- VIRADA -->
+<div class="scene" id="virada">
+  <div class="claro-bg" id="vclaro" style="opacity:0"></div>
+  <div class="rt" style="top:698px" data-in="left" data-at="@chegada" data-dur=".35" data-out="@patrimonio-0.3"><b style="font-size:64px">chegada</b><span>+3,6%</span></div>
+  <div class="rt" style="top:330px" data-in="left" data-at="@caminho-0.05" data-dur=".35" data-out="@patrimonio-0.3"><b style="font-size:64px">caminho</b></div>
+  <div class="cin" data-cin="L1" data-cin-hold="auto">Ou seja: o número do fim do ano mostra a <em>chegada,</em></div>
+  <div class="cin" data-cin="L2" data-cin-hold="auto">não o <em>caminho.</em></div>
+  <div class="cin claro" data-cin="L3" data-cin-hold="auto">Pra quem tem <em>patrimônio,</em> a pergunta muda:</div>
+  <div class="cin claro" data-cin="L4" data-cin-hold="0.5">a carteira foi montada pra <em>atravessar</em> um ano assim?</div>
+</div>
+
+<!-- CTA + cartão final -->
+<div class="scene" id="cta">
+  <div class="cin" style="top:330px" data-cin="L1" data-cin-hold="0.1">Qual <em>momento</em> você mais sentiu?</div>
+  <div class="cin" style="top:330px" data-cin="L2" data-cin-out="L2+60">Responde de <em>1 a 4.</em></div>
+  <div class="chips4">
+    <span class="chip" data-in="pop" data-at="@um+0.3" data-dur=".35">1 · janeiro</span>
+    <span class="chip" data-in="pop" data-at="@um+0.5" data-dur=".35">2 · o topo</span>
+    <span class="chip" style="border-color:#c0533f;color:#e59a86" data-in="pop" data-at="@um+0.7" data-dur=".35">3 · circuit breaker</span>
+    <span class="chip" style="border-color:#d98a4c;color:#e8a274" data-in="pop" data-at="@um+0.9" data-dur=".35">4 · dezembro</span>
+  </div>
+  <div class="fim" data-in="fade-up" data-at="@momento-0.1" data-dur=".5">
+    <div class="nm">Tiago Acordi</div>
+    <div class="rl">Assessor Alta Renda da XP Investimentos</div>
+    <div class="hd">@tiagoassessorxp</div>
+    <div class="bio">Fale comigo pelo link da bio</div>
+    <div class="disc">Conteúdo informativo. Não é recomendação de investimento.<br>Fontes: B3, Estadão Conteúdo, InfoMoney, Money Times,<br>Agência Estado. Ibovespa até 28/12/2026; base 161.125 pts (30/12/2025).<br>Marcas mensais pelos fechamentos de cada mês.</div>
+  </div>
+</div>
+
+<!-- coluna de vidro: camada global -->
+<svg id="tubo" viewBox="0 0 1080 900">
+  <defs>
+    <linearGradient id="gF" x1="0" x2="1"><stop offset="0" stop-color="#a8853f"/><stop offset=".45" stop-color="#e6c88a"/><stop offset="1" stop-color="#b08d48"/></linearGradient>
+    <linearGradient id="gR" x1="0" x2="1"><stop offset="0" stop-color="#9c3f2e"/><stop offset=".45" stop-color="#e08a72"/><stop offset="1" stop-color="#a8402e"/></linearGradient>
+    <clipPath id="cl"><rect x="456" y="326" width="168" height="488" rx="26"/></clipPath>
+  </defs>
+  <g id="escala"></g>
+  <rect id="vidro" x="450" y="320" width="180" height="500" rx="32" fill="rgba(255,255,255,.04)" stroke-width="3"/>
+  <g clip-path="url(#cl)">
+    <rect id="liq" x="456" y="810" width="168" height="10" fill="url(#gF)"/>
+    <rect id="sup" x="456" y="810" width="168" height="5" fill="#fff6dc" opacity=".55"/>
+  </g>
+  <g id="marcas"></g>
+  <g id="pico" opacity="0">
+    <line x1="430" x2="650" y1="0" y2="0" stroke-width="4" stroke-dasharray="10 9"/>
+    <text id="picoT" x="420" y="10" text-anchor="end" font-family="Inter,sans-serif" font-weight="700" font-size="24" letter-spacing="3">PICO 9/10</text>
+  </g>
+  <text id="zero" x="420" y="818" text-anchor="end" font-family="Inter,sans-serif" font-weight="600" font-size="24" letter-spacing="3">INÍCIO</text>
+</svg>
+
+<!-- barra de status: só durante os 4 momentos -->
+<div id="glow"></div>
+<div id="status">
+  <div class="st" data-n="1"><div class="ic"><svg viewBox="0 0 100 100"><rect x="36" y="14" width="28" height="72" rx="10" fill="none" stroke="#c9a45c" stroke-width="6"/><rect x="42" y="50" width="16" height="30" rx="4" fill="#c9a45c"/></svg></div><div class="tx">Janeiro <i>· momento 1 de 4</i></div><div class="dots"><s class="on"></s><s></s><s></s><s></s></div></div>
+  <div class="st" data-n="2"><div class="ic"><svg viewBox="0 0 100 100"><rect x="36" y="14" width="28" height="72" rx="10" fill="none" stroke="#c9a45c" stroke-width="6"/><rect x="42" y="22" width="16" height="58" rx="4" fill="#c9a45c"/></svg></div><div class="tx">O topo <i>· momento 2 de 4</i></div><div class="dots"><s class="on"></s><s class="on"></s><s></s><s></s></div></div>
+  <div class="st" data-n="3"><div class="ic"><svg viewBox="0 0 100 100"><rect x="36" y="14" width="28" height="72" rx="10" fill="none" stroke="#c0533f" stroke-width="6"/><rect x="42" y="56" width="16" height="24" rx="4" fill="#c0533f"/></svg></div><div class="tx">Circuit breaker <i>· momento 3 de 4</i></div><div class="dots"><s class="on"></s><s class="on"></s><s class="on"></s><s></s></div></div>
+  <div class="st" data-n="4"><div class="ic"><svg viewBox="0 0 100 100"><rect x="36" y="14" width="28" height="72" rx="10" fill="none" stroke="#d98a4c" stroke-width="6"/><rect x="42" y="70" width="16" height="10" rx="4" fill="#d98a4c"/></svg></div><div class="tx">Dezembro <i>· momento 4 de 4</i></div><div class="dots"><s class="on"></s><s class="on"></s><s class="on"></s><s class="on"></s></div></div>
+</div>
+
+</div>
+<script>
+// Coluna em escala: y = 780 − acumulado% × 15 (0% embaixo, 30% em y=330).
+const Y = p => 810 - p * 15;
+// Acumulado no ano pelos fechamentos (base 161.125 em 30/12/2025):
+// jan +12,6 · fev 17,2 · mar 16,3 · abr 16,2 · mai 7,8 · jun 6,7 · jul 10,4 · ago 10,1 · set 15,7 (186.340)
+// 9/10 pico 29,75 (209.066,90) · 23/10 27,3 (205.082) · 26/10 9,6 (176.608) · out 4,2 (167.921) · nov 10,7 (178.348) · 28/12 3,6 (166.997)
+const MESES = [12.6, 17.2, 16.3, 16.2, 7.8, 6.7, 10.4, 10.1, 15.7, 4.2, 10.7, 3.6];
+const lerp = (a, b, k) => a + (b - a) * k;
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const CLARO = ['m1', 'm3'];
+
+// escala da coluna
+(function () {
+  let h = '';
+  [0, 10, 20, 30].forEach(p => {
+    h += `<line x1="430" x2="446" y1="${Y(p)}" y2="${Y(p)}" stroke-width="3" class="tk"/>`;
+    if (p) h += `<text x="420" y="${Y(p) + 9}" text-anchor="end" font-family="Fraunces,serif" font-size="34" class="tt" data-p="${p}">${p}%</text>`;
+  });
+  document.getElementById('escala').innerHTML = h;
+  let m = '';
+  MESES.forEach((p, i) => { m += `<line class="mk" data-i="${i}" x1="634" x2="664" y1="${Y(p)}" y2="${Y(p)}" stroke-width="5" stroke-linecap="round" opacity="0"/>`; });
+  document.getElementById('marcas').innerHTML = m;
+})();
+
+// nível da coluna em cada instante (em % acumulado no ano)
+function nivel(t) {
+  let p = 0;
+  // abertura: enche até 3,6; em "calmo", sobe ao pico e volta
+  p = 3.6 * ease((t - cue('acima', 0.1)) / 0.8);
+  const s = (t - cue('calmo', -0.4));
+  if (s > 0) p = s < 0.6 ? lerp(3.6, 29.75, ease(s / 0.6)) : lerp(29.75, 3.6, ease((s - 0.6) / 0.6));
+  if (t >= cue('e1', -0.1)) p = 12.6 * ease((t - cue('doze')) / 1.0);
+  if (t >= cue('e2', -0.1)) p = lerp(12.6, 29.75, ease((t - cue('recorde', -0.2)) / 1.0));
+  if (t >= cue('e3', -0.1)) {
+    p = 27.3;
+    const a = ease((t - cue('dez', -0.1)) / 0.5);            // passou de 10% de queda no dia: 205.082 → ~184.574
+    p = lerp(27.3, 14.6, a);
+    const b = ease((t - cue('menos', 0.3)) / 0.9);           // fechou em −13,88%: 176.608
+    p = lerp(p, 9.6, b);
+  }
+  if (t >= cue('e4', -0.1)) {
+    p = lerp(9.6, 10.7, ease((t - cue('e4', 0.2)) / 0.6));   // novembro: 178.348
+    p = lerp(p, 3.6, ease((t - cue('seis', -0.1)) / 1.1));   // dezembro até 28/12: 166.997
+  }
+  if (t >= cue('caminho', -0.05)) {                          // replay mês a mês, deixando marcas
+    const k = (t - cue('caminho', -0.05)) / 0.17;
+    const i = Math.floor(k), f = ease(k - i);
+    const seq = [0].concat(MESES);
+    p = i >= MESES.length ? 3.6 : lerp(seq[i], seq[i + 1], f);
+  }
+  return p;
+}
+
+const ETAPAS = [['m1', '#c9a45c'], ['m2', '#c9a45c'], ['m3', '#c0533f'], ['m4', '#d98a4c']];
+window.onSeek = function (t) {
+  const cen = id => TL.cenas.find(c => c.id === id);
+  let atual = TL.cenas[0].id;
+  TL.cenas.forEach(c => { if (t >= c.ini) atual = c.id; });
+  const claro = CLARO.includes(atual) || (atual === 'virada' && t >= cue('patrimonio', -0.25));
+
+  // visibilidade da coluna: some nos números gigantes de cada momento e fora dos momentos
+  const jan = [[cue('acima', -0.1), cue('presta', -0.25)], [cue('janeiro', 0.25), cue('e2', -0.1)],
+               [cue('topo', 0.25), cue('e3', -0.1)], [cue('circuit', 0.45), cue('e4', -0.1)],
+               [cue('dezembro', 0.3), cue('e4') + 99]];
+  let vis = 0;
+  jan.forEach(([a, b]) => { vis = Math.max(vis, clamp(Math.min((t - a) / 0.3, (b - t) / 0.2), 0, 1)); });
+  if (t >= cen('cta').ini - 0.3) vis = clamp((cen('cta').ini - t) / 0.3, 0, 1);
+  const tubo = document.getElementById('tubo');
+  tubo.style.opacity = vis;
+
+  // cores por tema
+  const ink = claro ? '#6d665b' : '#8f8a82', glass = claro ? '#b5ab98' : '#5f5a52';
+  document.getElementById('vidro').setAttribute('stroke', glass);
+  document.getElementById('vidro').setAttribute('fill', claro ? 'rgba(255,255,255,.35)' : 'rgba(255,255,255,.04)');
+  tubo.querySelectorAll('.tk').forEach(e => e.setAttribute('stroke', glass));
+  tubo.querySelectorAll('.tt').forEach(e => e.setAttribute('fill', ink));
+  document.getElementById('zero').setAttribute('fill', ink);
+
+  // líquido
+  const p = Math.max(0, nivel(t)), y = Y(p);
+  const liq = document.getElementById('liq'), sup = document.getElementById('sup');
+  liq.setAttribute('y', y); liq.setAttribute('height', Math.max(0, 820 - y));
+  sup.setAttribute('y', y); sup.style.opacity = p > 0.2 ? .55 : 0;
+  const vermelho = atual === 'm3' && t >= cue('dez', -0.1);
+  liq.setAttribute('fill', vermelho ? 'url(#gR)' : 'url(#gF)');
+
+  // pico fantasma (a partir do recorde)
+  const pk = document.getElementById('pico');
+  pk.setAttribute('transform', `translate(0,${Y(29.75)})`);
+  pk.style.opacity = t >= cue('trinta', 0.3) ? clamp((t - cue('trinta', 0.3)) / 0.4, 0, 1) : 0;
+  tubo.querySelectorAll('.tt[data-p="30"]').forEach(e => e.style.opacity = 1 - parseFloat(pk.style.opacity || 0));
+  pk.querySelector('line').setAttribute('stroke', claro ? '#a47c2f' : '#c9a45c');
+  document.getElementById('picoT').setAttribute('fill', claro ? '#8f6a1f' : '#c9a45c');
+
+  // marcas do caminho (virada)
+  tubo.querySelectorAll('.mk').forEach(m => {
+    const i = +m.dataset.i, t0 = cue('caminho', -0.05) + (i + 1) * 0.17;
+    m.setAttribute('opacity', t >= t0 ? 1 : 0);
+    m.setAttribute('stroke', claro ? '#8f6a1f' : '#e6c88a');
+  });
+
+  // flash do circuit breaker
+  const fl = document.getElementById('flash');
+  if (fl) { const d = t - cue('parou'); fl.style.opacity = d >= 0 && d < 0.5 ? 0.35 * (1 - d / 0.5) : 0; }
+
+  // barra de status
+  const ini = cen('m1').ini + 0.2, fim = cen('m4').fim - 0.1;
+  const sv = clamp(Math.min((t - ini) / 0.3, (fim - t) / 0.3), 0, 1);
+  const st = document.getElementById('status'), gl = document.getElementById('glow');
+  st.style.opacity = sv; gl.style.opacity = 0.55 * sv;
+  st.style.transform = `translateY(${(1 - ease(sv)) * 40}px)`;
+  let k = 0;
+  ETAPAS.forEach(([id], i) => { if (t >= cen(id).ini) k = i; });
+  document.querySelectorAll('#status .st').forEach((el, i) => {
+    const c = cen(ETAPAS[i][0]);
+    el.style.opacity = clamp(Math.min((t - c.ini) / 0.25, (c.fim + 0.1 - t) / 0.2), 0, 1);
+  });
+  gl.style.background = ETAPAS[k][1];
+
+  // virada: fundo claro
+  document.getElementById('vclaro').style.opacity = t >= cue('patrimonio', -0.25) ? 1 : 0;
+};
+</script>
+</body></html>

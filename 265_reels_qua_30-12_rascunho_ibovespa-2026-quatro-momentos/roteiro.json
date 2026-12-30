@@ -1,0 +1,228 @@
+{
+ "titulo": "O ano da bolsa em 4 momentos",
+ "kicker": "2026 em 1 minuto",
+ "formato": "C (texto cinético com etapas e barra de status 'momento N de 4'), com um fio visual só: uma coluna de vidro (o acumulado do Ibovespa em 2026) que enche e esvazia; uma marca fantasma guarda o pico",
+ "conceito": "Último pregão de 2026: o Ibovespa chega ao fim do ano pouco acima de onde começou, depois de subir quase 30% até o recorde de 9/10 e sofrer o circuit breaker de 26/10. O número de chegada esconde o caminho.",
+ "legenda_na_tela": false,
+ "voz": {
+  "motor": "kokoro",
+  "nome": "pm_alex",
+  "velocidade": 1.06
+ },
+ "ritmo": {
+  "pausa_fala": 0.12,
+  "pausa_cena": 0.3,
+  "intro": 0.4,
+  "final": 4.0
+ },
+ "fontes": [
+  "Fechamento de 2025: 161.125 pontos. B3 (30/12/2025) https://www.b3.com.br/pt_br/noticias/ibovespa-b3-encerra-2025-com-32-recordes-historicos-e-alta-acumulada-de-34.htm ; Forbes (30/12/2025) https://forbes.com.br/geral/2025/12/ibovespa-fecha-o-ultimo-pregao-do-ano-em-alta-de-04-a-161-12537-pontos-e-termina-2025-com-ganho-de-3395/ ; Genial Analisa (28/12/2026) https://analisa.genialinvestimentos.com.br/macro-strategy/analises/manchetes-que-marcaram-o-ibovespa-em-2026",
+  "Janeiro de 2026: +12,56%. InfoMoney (28/12/2026) https://infomoney.com.br/mercados/da-euforia-ao-circuit-breaker-os-momentos-que-marcaram-o-ibovespa-em-2026 ; Money Times (28/12/2026) https://www.moneytimes.com.br/fluxo-estrangeiro-guerra-e-eleicao-os-cinco-fatores-que-ditaram-o-rumo-do-ibovespa-em-2026-lils/ ; Genial (+12,6%)",
+  "Recorde de fechamento: 209.066,90 pontos em 9/10/2026. B3 Bora Investir (09/10/2026) https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-bate-novo-recorde-e-fecha-em-209-mil-pontos-dolar-cai-a-r-498/ ; Canal Rural/Estadão Conteúdo (09/10/2026, +29,75% no ano) https://www.canalrural.com.br/economia/ibovespa-sobe-138-no-fechamento-e-dolar-comercial-cai-para-r-49851/ ; Genial (+29,8% no pico)",
+  "Circuit breaker em 26/10/2026, primeiro pregão após o segundo turno: negociação suspensa por 30 minutos após queda de 10%; fechamento −13,88% a 176.608 pontos, maior queda desde março de 2020. InfoMoney (28/12) acima; Money Times (28/12) acima; Genial acima; BB Investalk https://investalk.bb.com.br/noticias/mercado/b3-aciona-circuit-break-pela-1-vez-desde-pandemia-e-suspende-negociacoes-a-vista-por-30-minutos ; brapi https://brapi.dev/news/ibovespa-cai-13-88-no-pos-eleicao-dolar-sobe-8-21-e-0a0d00cb",
+  "Até 28/12/2026: 166.996,88 pontos, dezembro −6,36%. Jornal do Comércio/agências (28/12) https://www.jornaldocomercio.com/economia/2026/12/1275566-ibovespa-fecha-quase-estavel-tensoes-geopoliticas-e-incertezas-domesticas-pesam.html ; 2026 +3,64% e dezembro −6,37% em 23/12 (166.987,43): O Povo/Agência Estado https://www.opovo.com.br/noticias/economia/2026/12/23/fechamento-do-mercado-finaneiro.html ; Genial (+3,6% em 23/12)"
+ ],
+ "cenas": [
+  {
+   "id": "abre",
+   "falas": [
+    {
+     "fala": "Nesta quarta, a bolsa {fecha}fecha dois mil e vinte e seis.",
+     "legenda": "Nesta quarta, a bolsa fecha 2026."
+    },
+    {
+     "fala": "E o Ibovespa chega pouco {acima}acima de onde começou.",
+     "legenda": "E o Ibovespa chega pouco acima de onde começou."
+    },
+    {
+     "fala": "Mas o caminho foi tudo, menos {calmo}calmo.",
+     "legenda": "Mas o caminho foi tudo, menos calmo."
+    },
+    {
+     "fala": "São {quatro}quatro momentos. {presta}Presta atenção.",
+     "legenda": "São 4 momentos. Presta atenção."
+    }
+   ]
+  },
+  {
+   "id": "m1",
+   "falas": [
+    {
+     "fala": "{e1}Momento um: {janeiro}janeiro.",
+     "legenda": "Momento 1: janeiro."
+    },
+    {
+     "fala": "A bolsa subiu {doze}doze vírgula seis por cento",
+     "legenda": "A bolsa subiu 12,6%"
+    },
+    {
+     "fala": "num mês {so}só.",
+     "legenda": "num mês só."
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "falas": [
+    {
+     "fala": "{e2}Momento dois: o {topo}topo.",
+     "legenda": "Momento 2: o topo."
+    },
+    {
+     "fala": "Em nove de outubro, o {recorde}recorde: duzentos e nove mil pontos.",
+     "legenda": "Em 9 de outubro, o recorde: 209 mil pontos."
+    },
+    {
+     "fala": "Quase {trinta}trinta por cento no ano.",
+     "legenda": "Quase 30% no ano."
+    }
+   ]
+  },
+  {
+   "id": "m3",
+   "falas": [
+    {
+     "fala": "{e3}Momento três: o {circuit}circuit breaker.",
+     "legenda": "Momento 3: o circuit breaker."
+    },
+    {
+     "fala": "Vinte e seis de outubro, depois do segundo {turno}turno.",
+     "legenda": "26 de outubro, depois do 2º turno."
+    },
+    {
+     "fala": "A queda passou de {dez}dez por cento, e a bolsa {parou}parou por meia hora.",
+     "legenda": "A queda passou de 10%, e a bolsa parou por meia hora."
+    },
+    {
+     "fala": "Fechou em {menos}menos treze vírgula oito oito por cento.",
+     "legenda": "Fechou em −13,88%."
+    },
+    {
+     "fala": "A maior queda desde {pandemia}dois mil e vinte.",
+     "legenda": "A maior queda desde 2020."
+    }
+   ]
+  },
+  {
+   "id": "m4",
+   "falas": [
+    {
+     "fala": "{e4}Momento quatro: {dezembro}dezembro.",
+     "legenda": "Momento 4: dezembro."
+    },
+    {
+     "fala": "Até segunda, o mês caía {seis}seis vírgula quatro por cento.",
+     "legenda": "Até segunda, o mês caía 6,4%."
+    },
+    {
+     "fala": "E o ano subia {tres}três vírgula seis.",
+     "legenda": "E o ano subia 3,6%."
+    }
+   ]
+  },
+  {
+   "id": "virada",
+   "falas": [
+    {
+     "fala": "{ouseja}Ou seja: o número do fim do ano mostra a {chegada}chegada,",
+     "legenda": "Ou seja: o número do fim do ano mostra a chegada,"
+    },
+    {
+     "fala": "não o {caminho}caminho.",
+     "legenda": "não o caminho."
+    },
+    {
+     "fala": "Pra quem tem {patrimonio}patrimônio, a pergunta muda:",
+     "legenda": "Pra quem tem patrimônio, a pergunta muda:"
+    },
+    {
+     "fala": "a carteira foi montada pra {atravessar}atravessar um ano assim?",
+     "legenda": "a carteira foi montada pra atravessar um ano assim?"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "falas": [
+    {
+     "fala": "Qual {momento}momento você mais sentiu?",
+     "legenda": "Qual momento você mais sentiu?"
+    },
+    {
+     "fala": "Responde de {um}um a quatro.",
+     "legenda": "Responde de 1 a 4."
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "em": "@fecha",
+   "tipo": "pop",
+   "ganho": 0.7
+  },
+  {
+   "em": "@calmo",
+   "tipo": "impacto",
+   "ganho": 0.7
+  },
+  {
+   "em": "@presta",
+   "tipo": "bip"
+  },
+  {
+   "em": "@e1-0.15",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@doze",
+   "tipo": "contagem",
+   "ganho": 0.7
+  },
+  {
+   "em": "@e2-0.15",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@recorde-1.0",
+   "tipo": "riser",
+   "ganho": 0.6
+  },
+  {
+   "em": "@recorde",
+   "tipo": "brilho",
+   "ganho": 0.7
+  },
+  {
+   "em": "@e3-0.15",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@parou",
+   "tipo": "impacto",
+   "ganho": 0.9
+  },
+  {
+   "em": "@e4-0.15",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@tres",
+   "tipo": "pop"
+  },
+  {
+   "em": "@ouseja-0.1",
+   "tipo": "whoosh",
+   "ganho": 0.7
+  },
+  {
+   "em": "@atravessar",
+   "tipo": "brilho",
+   "ganho": 0.6
+  },
+  {
+   "em": "@um",
+   "tipo": "pop"
+  }
+ ]
+}

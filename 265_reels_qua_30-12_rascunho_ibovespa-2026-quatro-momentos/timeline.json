@@ -1,0 +1,219 @@
+{
+ "cenas": [
+  {
+   "id": "abre",
+   "ini": 0.0,
+   "fim": 10.756
+  },
+  {
+   "id": "m1",
+   "ini": 10.756,
+   "fim": 15.938
+  },
+  {
+   "id": "m2",
+   "ini": 15.938,
+   "fim": 23.277
+  },
+  {
+   "id": "m3",
+   "ini": 23.277,
+   "fim": 37.43
+  },
+  {
+   "id": "m4",
+   "ini": 37.43,
+   "fim": 44.764
+  },
+  {
+   "id": "virada",
+   "ini": 44.764,
+   "fim": 54.215
+  },
+  {
+   "id": "cta",
+   "ini": 54.215,
+   "fim": 61.873
+  }
+ ],
+ "legendas": [
+  {
+   "cena": "abre",
+   "ini": 0.4,
+   "fim": 3.414,
+   "texto": "Nesta quarta, a bolsa fecha 2026."
+  },
+  {
+   "cena": "abre",
+   "ini": 3.534,
+   "fim": 6.266,
+   "texto": "E o Ibovespa chega pouco acima de onde começou."
+  },
+  {
+   "cena": "abre",
+   "ini": 6.386,
+   "fim": 8.339,
+   "texto": "Mas o caminho foi tudo, menos calmo."
+  },
+  {
+   "cena": "abre",
+   "ini": 8.459,
+   "fim": 10.606,
+   "texto": "São 4 momentos. Presta atenção."
+  },
+  {
+   "cena": "m1",
+   "ini": 10.906,
+   "fim": 12.155,
+   "texto": "Momento 1: janeiro."
+  },
+  {
+   "cena": "m1",
+   "ini": 12.275,
+   "fim": 14.77,
+   "texto": "A bolsa subiu 12,6%"
+  },
+  {
+   "cena": "m1",
+   "ini": 14.89,
+   "fim": 15.788,
+   "texto": "num mês só."
+  },
+  {
+   "cena": "m2",
+   "ini": 16.088,
+   "fim": 17.586,
+   "texto": "Momento 2: o topo."
+  },
+  {
+   "cena": "m2",
+   "ini": 17.706,
+   "fim": 21.107,
+   "texto": "Em 9 de outubro, o recorde: 209 mil pontos."
+  },
+  {
+   "cena": "m2",
+   "ini": 21.227,
+   "fim": 23.127,
+   "texto": "Quase 30% no ano."
+  },
+  {
+   "cena": "m3",
+   "ini": 23.427,
+   "fim": 25.458,
+   "texto": "Momento 3: o circuit breaker."
+  },
+  {
+   "cena": "m3",
+   "ini": 25.578,
+   "fim": 28.404,
+   "texto": "26 de outubro, depois do 2º turno."
+  },
+  {
+   "cena": "m3",
+   "ini": 28.524,
+   "fim": 31.963,
+   "texto": "A queda passou de 10%, e a bolsa parou por meia hora."
+  },
+  {
+   "cena": "m3",
+   "ini": 32.083,
+   "fim": 34.997,
+   "texto": "Fechou em −13,88%."
+  },
+  {
+   "cena": "m3",
+   "ini": 35.117,
+   "fim": 37.28,
+   "texto": "A maior queda desde 2020."
+  },
+  {
+   "cena": "m4",
+   "ini": 37.58,
+   "fim": 39.171,
+   "texto": "Momento 4: dezembro."
+  },
+  {
+   "cena": "m4",
+   "ini": 39.291,
+   "fim": 42.405,
+   "texto": "Até segunda, o mês caía 6,4%."
+  },
+  {
+   "cena": "m4",
+   "ini": 42.525,
+   "fim": 44.614,
+   "texto": "E o ano subia 3,6%."
+  },
+  {
+   "cena": "virada",
+   "ini": 44.914,
+   "fim": 47.606,
+   "texto": "Ou seja: o número do fim do ano mostra a chegada,"
+  },
+  {
+   "cena": "virada",
+   "ini": 47.726,
+   "fim": 48.605,
+   "texto": "não o caminho."
+  },
+  {
+   "cena": "virada",
+   "ini": 48.725,
+   "fim": 51.238,
+   "texto": "Pra quem tem patrimônio, a pergunta muda:"
+  },
+  {
+   "cena": "virada",
+   "ini": 51.358,
+   "fim": 54.065,
+   "texto": "a carteira foi montada pra atravessar um ano assim?"
+  },
+  {
+   "cena": "cta",
+   "ini": 54.365,
+   "fim": 56.219,
+   "texto": "Qual momento você mais sentiu?"
+  },
+  {
+   "cena": "cta",
+   "ini": 56.339,
+   "fim": 57.873,
+   "texto": "Responde de 1 a 4."
+  }
+ ],
+ "cues": {
+  "fecha": 1.6,
+  "acima": 4.874,
+  "calmo": 7.726,
+  "quatro": 8.619,
+  "presta": 9.719,
+  "e1": 10.906,
+  "janeiro": 11.566,
+  "doze": 12.675,
+  "so": 15.43,
+  "e2": 16.088,
+  "topo": 17.108,
+  "recorde": 18.806,
+  "trinta": 21.547,
+  "e3": 23.427,
+  "circuit": 24.367,
+  "turno": 27.818,
+  "dez": 29.224,
+  "parou": 31.184,
+  "menos": 32.383,
+  "pandemia": 36.137,
+  "e4": 37.58,
+  "dezembro": 38.54,
+  "seis": 40.131,
+  "tres": 42.905,
+  "ouseja": 44.914,
+  "chegada": 47.114,
+  "caminho": 48.006,
+  "patrimonio": 49.365,
+  "atravessar": 52.798,
+  "momento": 54.485,
+  "um": 57.119
+ },
+ "duracao": 61.873
+}
