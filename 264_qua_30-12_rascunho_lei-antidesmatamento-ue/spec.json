@@ -1,0 +1,30 @@
+{
+ "kicker": "Agro · União Europeia",
+ "date": "30.12.2026",
+ "tag": "Urgente",
+ "headline_html": "Lei da UE alcança <em>US$&nbsp;18&nbsp;bi</em> do agro.",
+ "sub": "Desde hoje, soja, café, carne bovina e madeira só entram no bloco com origem comprovada.",
+ "cells": [
+  {
+   "label": "Em vigor",
+   "value": "30.12.2026",
+   "note": "médias e grandes empresas"
+  },
+  {
+   "label": "Data de corte",
+   "value": "31.12.2020",
+   "note": "sem desmatamento após essa data"
+  },
+  {
+   "label": "Exportações cobertas",
+   "value": "US$ 18 bi",
+   "note": "por ano, em produtos brasileiros"
+  },
+  {
+   "label": "Risco do Brasil",
+   "value": "Padrão",
+   "note": "na classificação europeia"
+  }
+ ],
+ "source": "Comissão Europeia, SpaceMoney"
+}
