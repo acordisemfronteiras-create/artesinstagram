@@ -1,0 +1,14 @@
+{
+ "kicker": "Juros nos EUA · Ata do Fed",
+ "date": "30.12.2026",
+ "tag": "",
+ "headline_html": "Ata do Fed: quase todos os dirigentes veem <em>novas altas</em>.",
+ "sub": "Para o comitê, os riscos de inflação seguem elevados e inclinados para cima.",
+ "cells": [
+  {"label": "Juros nos EUA", "value": "4% a 4,25%", "arrow": "↑", "note": "alta de 0,25 p.p. em 9/12, unânime"},
+  {"label": "Projeção para 2027", "value": "+2 altas", "note": "mediana; 8 de 18 projetam três"},
+  {"label": "Inflação (PCE)", "value": "3,8%", "note": "em 12 meses até nov.; núcleo 3,4%"},
+  {"label": "Próxima reunião", "value": "26 e 27/1", "note": "a primeira de 2027"}
+ ],
+ "source": "Ata do Fed, Bloomberg Línea, BPMoney"
+}
