@@ -1,0 +1,32 @@
+{
+ "kicker": "Emprego · Caged",
+ "date": "30.12.2026",
+ "headline_html": "Brasil fecha <em>12,7 mil</em> vagas.",
+ "sub": "Novembro tem o primeiro saldo negativo de empregos formais para o mês desde 2020, início da série. O mercado esperava abertura de vagas.",
+ "cells": [
+  {
+   "label": "Jan. a nov. de 2026",
+   "value": "1,25 mi",
+   "note": "vagas criadas no ano"
+  },
+  {
+   "label": "Indústria",
+   "value": "−36,7 mil",
+   "arrow": "↓",
+   "note": "vagas em novembro"
+  },
+  {
+   "label": "Agropecuária",
+   "value": "−19,3 mil",
+   "arrow": "↓",
+   "note": "vagas em novembro"
+  },
+  {
+   "label": "Comércio",
+   "value": "+56,0 mil",
+   "arrow": "↑",
+   "note": "vagas em novembro"
+  }
+ ],
+ "source": "Min. do Trabalho (Caged), Estadão Conteúdo"
+}
