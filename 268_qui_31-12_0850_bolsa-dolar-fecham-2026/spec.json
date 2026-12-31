@@ -1,0 +1,14 @@
+{
+ "kicker": "Mercados · Balanço de 2026",
+ "date": "31.12.2026",
+ "tag": "",
+ "headline_html": "Ibovespa fecha 2026 com alta de <em>4,33%</em>, longe do recorde.",
+ "sub": "O dólar termina o ano a R$ 5,73, com alta de mais de 4% sobre o real.",
+ "cells": [
+  {"label": "Ibovespa em 2026", "value": "+4,33%", "arrow": "↑", "note": "168,1 mil pontos em 30/12"},
+  {"label": "Recorde do ano", "value": "209.066", "note": "pontos no fechamento de 9/10"},
+  {"label": "Dólar", "value": "R$ 5,73", "arrow": "↑", "note": "alta de mais de 4% no ano"},
+  {"label": "Próximo pregão", "value": "4/1", "note": "segunda; B3 fechada hoje e amanhã"}
+ ],
+ "source": "O Tempo, SpaceMoney, SBT News, BPMoney, B3"
+}
