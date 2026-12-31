@@ -1,0 +1,14 @@
+{
+ "kicker": "Petróleo · Agora",
+ "date": "31.12.2026",
+ "tag": "Urgente",
+ "headline_html": "Petróleo chega a subir <em>6%</em>.",
+ "sub": "Alta veio após relato do New York Times de que Trump avalia novos ataques ao Irã. A decisão ainda não foi tomada, diz a imprensa dos EUA.",
+ "cells": [
+  {"label": "Brent às 7h53", "value": "US$ 89,40", "arrow": "↑", "note": "alta de 6,02%"},
+  {"label": "WTI", "value": "US$ 80+", "arrow": "↑", "note": "alta de mais de 5,7%"},
+  {"label": "Brent em 2026", "value": "Mais de 40%", "note": "rumo à maior alta anual desde 2021"},
+  {"label": "Decisão dos EUA", "value": "Em aberto", "note": "Trump ainda não decidiu"}
+ ],
+ "source": "Lusa, Exame, Invezz, Vero Notícias"
+}
