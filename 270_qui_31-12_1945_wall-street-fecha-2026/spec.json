@@ -1,0 +1,33 @@
+{
+ "kicker": "Mercados · Wall Street",
+ "date": "31.12.2026",
+ "tag": "",
+ "headline_html": "S&amp;P 500 fecha 2026 com alta de <em>6,1%</em>.",
+ "sub": "Último pregão do ano tem a quarta queda seguida, com petróleo e juros em alta.",
+ "cells": [
+  {
+   "label": "S&P 500 no ano",
+   "value": "+6,1%",
+   "arrow": "↑",
+   "note": "queda de 0,9% em 31/12"
+  },
+  {
+   "label": "Nasdaq no ano",
+   "value": "+5,4%",
+   "arrow": "↑",
+   "note": "índice de tecnologia"
+  },
+  {
+   "label": "Dow Jones no ano",
+   "value": "+3,0%",
+   "arrow": "↑",
+   "note": "os três com menor alta desde 2022"
+  },
+  {
+   "label": "Próximo pregão",
+   "value": "4/1",
+   "note": "segunda; NY fechada em 1º/1"
+  }
+ ],
+ "source": "Exame, Estadão, O Sul, Reuters"
+}
