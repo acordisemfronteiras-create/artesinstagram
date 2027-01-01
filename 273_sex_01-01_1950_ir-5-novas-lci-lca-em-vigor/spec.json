@@ -1,0 +1,30 @@
+{
+ "kicker": "Renda fixa · Lei 15.588",
+ "date": "01.01.2027",
+ "tag": "Em vigor",
+ "headline_html": "IR de <em>5%</em> em novas LCI e LCA começa hoje.",
+ "sub": "Regra vale também para CRI, CRA e LIG, com imposto retido na fonte sobre o rendimento de pessoas físicas.",
+ "cells": [
+  {
+   "label": "Alíquota",
+   "value": "5%",
+   "note": "retida na fonte, pessoa física"
+  },
+  {
+   "label": "Alcance",
+   "value": "5 títulos",
+   "note": "LCI, LCA, CRI, CRA e LIG"
+  },
+  {
+   "label": "Estoque",
+   "value": "Segue isento",
+   "note": "emitido e pago até 31/12/2026"
+  },
+  {
+   "label": "FII e Fiagro",
+   "value": "5% no fundo",
+   "note": "isenção ao cotista PF mantida"
+  }
+ ],
+ "source": "Lei 15.588, Ag. Brasil, Estadão"
+}
