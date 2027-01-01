@@ -1,0 +1,31 @@
+{
+ "kicker": "Combustíveis · Tributos",
+ "date": "01.01.2027",
+ "tag": "",
+ "headline_html": "Desconto de imposto na gasolina cai para <em>R$ 0,79</em> por litro.",
+ "sub": "Decreto prorroga a desoneração até 31 de janeiro, com volta parcial do PIS/Cofins.",
+ "cells": [
+  {
+   "label": "Desconto em janeiro",
+   "value": "R$ 0,79",
+   "arrow": "↓",
+   "note": "por litro; era R$ 0,89"
+  },
+  {
+   "label": "Tributo a mais",
+   "value": "R$ 0,10",
+   "note": "por litro; a Cide segue zerada"
+  },
+  {
+   "label": "Renúncia no mês",
+   "value": "R$ 1,78 bi",
+   "note": "ante R$ 2 bi na etapa anterior"
+  },
+  {
+   "label": "Diesel",
+   "value": "R$ 2,12",
+   "note": "subvenção por litro, renovada por 30 dias"
+  }
+ ],
+ "source": "Fazenda, Bloomberg Línea, Eixos"
+}
