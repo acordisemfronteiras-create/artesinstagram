@@ -1,0 +1,30 @@
+{
+ "kicker": "Petróleo · Ormuz",
+ "date": "01.01.2027",
+ "headline_html": "Irã veta Ormuz por <em>24 meses</em> a quem passar por Israel.",
+ "sub": "Regra anunciada pelo Irã em dezembro vale a partir de hoje para quem fizer escala em portos israelenses. Navios ligados a Israel já eram barrados.",
+ "cells": [
+  {
+   "label": "Vigência",
+   "value": "1º/1/2027",
+   "note": "anúncio da autoridade do estreito"
+  },
+  {
+   "label": "Incidentes em novembro",
+   "value": "31",
+   "note": "27 deles ataques (UKMTO)"
+  },
+  {
+   "label": "Brent no fim de 2026",
+   "value": "US$ 90+",
+   "arrow": "↑",
+   "note": "fechamento de 31/12"
+  },
+  {
+   "label": "Restrições em Ormuz",
+   "value": "Desde 28/2",
+   "note": "início da guerra"
+  }
+ ],
+ "source": "Agência Brasil/Lusa, EFE, Reuters"
+}
