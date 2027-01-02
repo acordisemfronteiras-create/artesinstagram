@@ -1,0 +1,164 @@
+{
+ "cenas": [
+  {
+   "id": "mundo",
+   "ini": 0.0,
+   "fim": 53.24
+  },
+  {
+   "id": "cta",
+   "ini": 53.24,
+   "fim": 62.023
+  }
+ ],
+ "legendas": [
+  {
+   "cena": "mundo",
+   "ini": 0.45,
+   "fim": 2.746,
+   "texto": "Imagina o petróleo que o mundo usa num dia."
+  },
+  {
+   "cena": "mundo",
+   "ini": 2.906,
+   "fim": 4.078,
+   "texto": "Em 100 barris."
+  },
+  {
+   "cena": "mundo",
+   "ini": 4.238,
+   "fim": 6.629,
+   "texto": "Presta atenção nesses 20 dourados."
+  },
+  {
+   "cena": "mundo",
+   "ini": 6.789,
+   "fim": 8.184,
+   "texto": "Passam por um lugar só:"
+  },
+  {
+   "cena": "mundo",
+   "ini": 8.344,
+   "fim": 10.689,
+   "texto": "o estreito de Ormuz, entre o Irã e Omã."
+  },
+  {
+   "cena": "mundo",
+   "ini": 10.849,
+   "fim": 14.857,
+   "texto": "E mais de 8 em cada 10 barris de petróleo bruto dali vão pra Ásia."
+  },
+  {
+   "cena": "mundo",
+   "ini": 15.017,
+   "fim": 18.122,
+   "texto": "Em 2026, a guerra travou a passagem."
+  },
+  {
+   "cena": "mundo",
+   "ini": 18.282,
+   "fim": 21.739,
+   "texto": "O barril do Brent bateu US$ 126 em abril."
+  },
+  {
+   "cena": "mundo",
+   "ini": 21.899,
+   "fim": 24.893,
+   "texto": "E fechou o ano com alta de 48%."
+  },
+  {
+   "cena": "mundo",
+   "ini": 25.053,
+   "fim": 28.867,
+   "texto": "Neste sábado, os EUA suspenderam a escolta dos navios."
+  },
+  {
+   "cena": "mundo",
+   "ini": 29.027,
+   "fim": 30.63,
+   "texto": "E Ormuz travou de novo."
+  },
+  {
+   "cena": "mundo",
+   "ini": 30.79,
+   "fim": 32.634,
+   "texto": "E o Brasil, que produz petróleo?"
+  },
+  {
+   "cena": "mundo",
+   "ini": 32.794,
+   "fim": 34.581,
+   "texto": "O barril tem preço em dólar."
+  },
+  {
+   "cena": "mundo",
+   "ini": 34.741,
+   "fim": 36.982,
+   "texto": "E parte do diesel daqui é importada."
+  },
+  {
+   "cena": "mundo",
+   "ini": 37.142,
+   "fim": 40.955,
+   "texto": "O governo paga R$ 2,12 por litro pra amortecer o preço."
+  },
+  {
+   "cena": "mundo",
+   "ini": 41.115,
+   "fim": 44.317,
+   "texto": "Ou seja: se você tem caminhão, lavoura ou frigorífico,"
+  },
+  {
+   "cena": "mundo",
+   "ini": 44.477,
+   "fim": 46.753,
+   "texto": "esses 20 barris chegam no seu custo."
+  },
+  {
+   "cena": "mundo",
+   "ini": 46.913,
+   "fim": 49.426,
+   "texto": "Pra quem tem patrimônio, a pergunta muda:"
+  },
+  {
+   "cena": "mundo",
+   "ini": 49.586,
+   "fim": 53.065,
+   "texto": "quanto do seu negócio e da sua carteira depende desse corredor?"
+  },
+  {
+   "cena": "cta",
+   "ini": 53.415,
+   "fim": 58.223,
+   "texto": "Me conta aqui: na sua atividade, o petróleo entra por onde? Frete, insumo ou carteira?"
+  }
+ ],
+ "cues": {
+  "cem": 3.106,
+  "presta": 4.238,
+  "vinte": 5.498,
+  "so": 7.729,
+  "ormuz": 8.884,
+  "oito": 11.349,
+  "asia": 14.549,
+  "travou": 16.997,
+  "cento": 19.482,
+  "quarenta": 23.139,
+  "suspenderam": 26.913,
+  "denovo": 30.187,
+  "brasil": 30.95,
+  "dolar": 34.094,
+  "diesel": 35.381,
+  "dois": 37.982,
+  "ouseja": 41.115,
+  "caminhao": 42.355,
+  "lavoura": 42.995,
+  "frigorifico": 43.575,
+  "custo": 46.217,
+  "patrimonio": 47.553,
+  "depende": 51.686,
+  "cta": 53.415,
+  "frete": 56.635
+ },
+ "duracao": 62.023
+}

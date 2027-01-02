@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_kit_reels/base.css">
+<script src="../_kit_reels/base.js"></script>
+<style>
+/* Formato A, metáfora única: 100 barris = o petróleo do mundo num dia; 20 dourados atravessam Ormuz, param com a guerra e chegam ao custo de quem produz */
+#cap p{font-size:42px;line-height:1.24}
+#cap{top:1345px}
+#luz{position:absolute;left:0;right:0;top:520px;height:900px;background:radial-gradient(ellipse 620px 460px at 50% 50%,rgba(201,164,92,.13),transparent 70%)}
+#cv{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.hud{position:absolute;left:60px;right:60px;top:285px;text-align:center}
+.tagc{font-size:27px;letter-spacing:.3em;text-transform:uppercase;color:#cfc6b6;font-weight:600}
+.tagc i{display:inline-block;width:20px;height:20px;border-radius:6px;margin-right:16px;vertical-align:-1px}
+.num{font-family:"Fraunces",serif;font-weight:500;font-size:176px;line-height:1.02;letter-spacing:-.02em;color:#f6eedf}
+.num.m{font-size:140px;line-height:1.06}
+.sub{font-size:33px;color:#cfc6b6;margin-top:6px;line-height:1.3}
+.say{font-family:"Fraunces",serif;font-weight:500;font-size:104px;line-height:1.05;color:#f6eedf;margin-top:34px}
+.say.s{font-size:70px;line-height:1.12;margin-top:20px}
+.pre{font-size:30px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-top:10px}
+.red{color:#e8785e}
+.chip.r{border-color:#e8785e;color:#e8785e}
+.linha{display:flex;align-items:center;justify-content:center;gap:22px;margin-top:30px;font-size:52px;color:#f1e8d8}
+.linha .rot{font-size:26px;letter-spacing:.24em;font-weight:600;color:#8f8a82}
+.opc{position:absolute;top:700px;width:280px;text-align:center}
+.opc .n{display:inline-block;font-family:"Fraunces",serif;font-size:50px;color:#f6eedf;border:2px solid var(--gold);border-radius:999px;padding:14px 38px;background:rgba(19,18,15,.85)}
+</style></head>
+<body><div id="stage">
+
+<div class="scene" id="mundo">
+  <div id="luz"></div>
+  <canvas id="cv" width="1080" height="1920"></canvas>
+
+  <!-- 1. o petróleo do mundo num dia -->
+  <div class="hud" data-in="fade" data-at="0.15" data-dur=".4" data-out="@cem-0.3">
+    <div class="pre" style="margin-top:40px">imagina</div>
+    <div class="say s">o petróleo que o mundo<br>usa em <span class="gold">um dia</span></div>
+  </div>
+  <!-- 2. 100 barris -->
+  <div class="hud" data-in="fade-up" data-at="@cem-0.05" data-dur=".3" data-out="@presta-0.25">
+    <div class="num" data-count="100" data-from="1" data-at="@cem" data-dur="0.9">100</div>
+    <div class="sub">barris</div>
+  </div>
+  <div class="hud" data-in="pop" data-at="@presta-0.05" data-dur=".35" data-out="@vinte-0.25"><div class="say" style="margin-top:60px">presta <span class="gold">atenção.</span></div></div>
+  <!-- 3. 20 dourados -->
+  <div class="hud" data-in="fade-up" data-at="@vinte-0.05" data-dur=".35" data-out="@so-0.25">
+    <div class="tagc"><i style="background:#e2c07c"></i>Dourados</div>
+    <div class="num" data-count="20" data-from="0" data-at="@vinte+0.1" data-dur="0.8">20</div>
+    <div class="sub">de cada 100</div>
+  </div>
+  <!-- 4. Ormuz -->
+  <div class="hud" data-in="fade-up" data-at="@so" data-dur=".35" data-out="@oito-0.3">
+    <div class="pre" style="margin-top:20px">passam por um lugar só</div>
+    <div class="say s">estreito de <span class="gold">Ormuz</span></div>
+    <div class="sub" data-in="fade" data-at="@so+0.4" data-dur=".4">cerca de 20% do consumo mundial de petróleo</div>
+  </div>
+  <!-- 5. Ásia -->
+  <div class="hud" data-in="fade-up" data-at="@oito-0.05" data-dur=".35" data-out="@travou-0.3">
+    <div class="pre">vão para a Ásia</div>
+    <div class="num" data-count="84" data-from="0" data-suf="%" data-at="@oito+0.1" data-dur="1.0">84%</div>
+    <div class="sub">do petróleo bruto que cruza Ormuz (2024)</div>
+  </div>
+  <!-- 6. travou -->
+  <div class="hud" data-in="fade-up" data-at="@travou-0.1" data-dur=".35" data-out="@cento-0.3">
+    <div class="pre" style="margin-top:30px">2026, a guerra</div>
+    <div class="say s"><span class="red">travou</span> a passagem</div>
+  </div>
+  <!-- 7. US$ 126 -->
+  <div class="hud" data-in="fade-up" data-at="@cento-0.1" data-dur=".35" data-out="@quarenta-0.3">
+    <div class="pre">Brent · 30 de abril de 2026</div>
+    <div class="num m" data-count="126" data-from="60" data-pre="US$ " data-at="@cento" data-dur="1.3">US$ 126</div>
+    <div class="sub">o maior nível desde 2022</div>
+  </div>
+  <!-- 8. +48% -->
+  <div class="hud" data-in="fade-up" data-at="@quarenta-0.1" data-dur=".35" data-out="@suspenderam-0.3">
+    <div class="pre">Brent em 2026</div>
+    <div class="num m" data-count="48" data-from="0" data-pre="+" data-suf="%" data-at="@quarenta" data-dur="1.1">+48%</div>
+    <div class="sub">fechou o ano perto de US$ 90</div>
+  </div>
+  <!-- 9. sábado -->
+  <div class="hud" data-in="fade-up" data-at="@suspenderam-0.1" data-dur=".35" data-out="@brasil-0.25">
+    <div class="pre">sábado, 2 de janeiro</div>
+    <div class="say s" style="font-size:62px">os EUA suspendem a<br>escolta dos navios</div>
+    <div style="margin-top:26px" data-in="pop" data-at="@suspenderam+1.3" data-dur=".4"><span class="chip r">Ormuz travou de novo</span></div>
+  </div>
+  <!-- 10. Brasil -->
+  <div class="hud" data-in="fade-up" data-at="@brasil-0.05" data-dur=".35" data-out="@dolar-0.25">
+    <div class="say s" style="margin-top:50px">E o <span class="gold">Brasil</span>,<br>que produz petróleo?</div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@dolar-0.1" data-dur=".35" data-out="@dois-0.3">
+    <div class="linha" style="margin-top:40px"><span class="rot">O BARRIL</span><span>tem preço em <span class="gold">dólar</span></span></div>
+    <div class="linha" data-in="fade-up" data-at="@diesel-0.05" data-dur=".35"><span class="rot">O DIESEL</span><span>parte é <span class="gold">importada</span></span></div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@dois-0.1" data-dur=".35" data-out="@ouseja-0.3">
+    <div class="pre">subvenção do governo ao diesel</div>
+    <div class="num m" data-count="2.12" data-from="0" data-dec="2" data-pre="R$ " data-at="@dois" data-dur="1.0">R$ 2,12</div>
+    <div class="sub">por litro · renovada em 27 de dezembro</div>
+  </div>
+  <!-- 11. ou seja -->
+  <div class="hud" data-in="fade-up" data-at="@ouseja-0.1" data-dur=".35" data-out="@frigorifico+0.45">
+    <div class="pre" style="margin-top:20px">ou seja: se você tem</div>
+    <div class="say s">caminhão, lavoura<br>ou frigorífico…</div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="@frigorifico+0.6" data-dur=".35" data-out="L18-0.3">
+    <div class="say s" style="margin-top:40px">os 20 dourados<br>chegam no seu <span class="gold">custo.</span></div>
+  </div>
+  <!-- 12. patrimônio -->
+  <div class="hud" data-in="fade-up" data-at="L18-0.05" data-dur=".4" data-out="L19-0.3">
+    <div class="say s" style="margin-top:40px">Pra quem tem <span class="gold">patrimônio</span>,<br>a pergunta muda.</div>
+  </div>
+  <div class="hud" data-in="fade-up" data-at="L19-0.05" data-dur=".35">
+    <div class="pre" style="margin-top:20px">quanto do negócio e da carteira</div>
+    <div class="say s">depende desse<br><span class="gold">corredor?</span></div>
+  </div>
+</div>
+
+<div class="scene" id="cta">
+  <div class="hud">
+    <div class="pre" data-in="fade-up" data-at="@cta" data-dur=".35">Me conta aqui</div>
+    <div class="say s" style="font-size:62px" data-in="pop" data-at="@cta+0.3" data-dur=".45">Na sua atividade,<br>o petróleo entra<br>por <span class="gold">onde?</span></div>
+  </div>
+  <div class="opc" style="left:40px" data-in="pop" data-at="@frete" data-dur=".4"><span class="n">Frete</span></div>
+  <div class="opc" style="left:400px" data-in="pop" data-at="@frete+0.35" data-dur=".4"><span class="n">Insumo</span></div>
+  <div class="opc" style="left:760px" data-in="pop" data-at="@frete+0.7" data-dur=".4"><span class="n">Carteira</span></div>
+  <div class="abs" style="left:0;right:0;top:840px;text-align:center" data-in="fade" data-at="@frete+1.1" data-dur=".45"><span class="chip" style="font-size:32px;padding:12px 34px">Comenta aqui embaixo ↓</span></div>
+  <div class="abs" style="left:70px;right:70px;top:990px;text-align:center" data-in="fade-up" data-at="@frete+1.3" data-dur=".5">
+    <div class="serif" style="font-size:50px">Tiago Acordi <span class="gold" style="font-size:36px;margin-left:14px">@tiagoassessorxp</span></div>
+    <div class="tagp" style="font-size:19px;margin-top:10px">Assessor Alta Renda da XP Investimentos</div>
+    <div class="mute" style="font-size:20px;line-height:1.45;margin-top:16px">Conteúdo informativo. Não é recomendação de investimento.<br>Fontes: EIA (fluxo em Ormuz, 2024); CNN Brasil e InfoMoney (Brent);<br>Bloomberg via InfoMoney e InvestNews (02/01/2027); ANP via Times Brasil<br>(diesel importado); Portaria MF 3.832/2026 (subvenção). Barris ilustrativos.</div>
+  </div>
+</div>
+
+</div>
+<script>
+(function () {
+  const cv = document.getElementById('cv'), ctx = cv.getContext('2d');
+  const C = n => cue(n);
+  const lin = (t, t0, d) => Math.max(0, Math.min(1, (t - t0) / d));
+  const mix = (a, b, k) => a + (b - a) * k;
+  const mixc = (a, b, k) => a.map((v, i) => v + (b[i] - v) * k);
+  const CREME = [233, 223, 205], OURO = [226, 192, 124], VERM = [232, 120, 94];
+  const rgb = (c, a) => `rgba(${c.map(Math.round).join(',')},${a})`;
+
+  function barril(x, y, w, col, a, glow, cifrao) {
+    if (a <= 0.003) return;
+    const h = w * 1.25;
+    ctx.save(); ctx.globalAlpha = Math.min(1, a);
+    if (glow > 0) { ctx.shadowColor = rgb(col, 0.8); ctx.shadowBlur = 30 * glow; }
+    const g = ctx.createLinearGradient(x - w / 2, 0, x + w / 2, 0);
+    g.addColorStop(0, rgb(mixc(col, [255, 255, 255], 0.35), 1)); g.addColorStop(0.55, rgb(col, 1)); g.addColorStop(1, rgb(mixc(col, [0, 0, 0], 0.3), 1));
+    ctx.fillStyle = g;
+    ctx.beginPath(); ctx.roundRect(x - w / 2, y - h / 2, w, h, w * 0.2); ctx.fill();
+    ctx.shadowBlur = 0;
+    ctx.strokeStyle = rgb(mixc(col, [0, 0, 0], 0.45), 0.9); ctx.lineWidth = Math.max(2, w * 0.06);
+    for (const f of [-0.24, 0.24]) { ctx.beginPath(); ctx.moveTo(x - w / 2 + 2, y + h * f); ctx.lineTo(x + w / 2 - 2, y + h * f); ctx.stroke(); }
+    ctx.fillStyle = rgb(mixc(col, [255, 255, 255], 0.5), 0.9);
+    ctx.beginPath(); ctx.ellipse(x, y - h / 2 + w * 0.12, w * 0.36, w * 0.09, 0, 0, 6.283); ctx.fill();
+    if (cifrao > 0) {
+      ctx.globalAlpha = Math.min(1, a) * cifrao; ctx.fillStyle = '#2d2414';
+      ctx.font = `700 ${Math.round(w * 0.55)}px Inter`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.fillText('$', x, y + 2);
+    }
+    ctx.restore();
+  }
+
+  // grade de 100
+  const grid = [];
+  for (let i = 0; i < 100; i++) {
+    const r = Math.floor(i / 10), c = i % 10;
+    grid.push({ x: 540 + (c - 4.5) * 80, y: 668 + r * 62, d: Math.hypot(c - 4.5, r - 4.5), gold: r >= 8, j: r >= 8 ? i - 80 : -1 });
+  }
+  const maxd = Math.max(...grid.map(g => g.d));
+
+  // caminho pelo estreito (do Golfo Pérsico, à esquerda, ao Golfo de Omã, embaixo à direita)
+  const P = [[-90, 925], [180, 930], [400, 945], [560, 945], [700, 990], [880, 1080], [1170, 1215]];
+  const seg = []; let L = 0;
+  for (let i = 0; i < P.length - 1; i++) { const l = Math.hypot(P[i + 1][0] - P[i][0], P[i + 1][1] - P[i][1]); seg.push(l); L += l; }
+  function noCaminho(u) {
+    u = ((u % 1) + 1) % 1; let s = u * L;
+    for (let i = 0; i < seg.length; i++) {
+      if (s <= seg[i]) { const k = s / seg[i]; return [mix(P[i][0], P[i + 1][0], k), mix(P[i][1], P[i + 1][1], k)]; }
+      s -= seg[i];
+    }
+    return P[P.length - 1];
+  }
+  // velocidade do fluxo (fração do caminho por segundo)
+  function vel(t) {
+    const V = 0.055;
+    let v = V;
+    v *= 1 - lin(t, C('travou') - 0.1, 0.6);                 // trava
+    v += V * 0.8 * lin(t, C('quarenta') + 0.2, 0.8);         // volta devagar
+    v *= 1 - lin(t, C('suspenderam') + 0.7, 0.7);            // trava de novo
+    return Math.max(0, v);
+  }
+  const fase = []; { let f = 0; const dt = 1 / 60; for (let i = 0; i <= 80 * 60; i++) { fase.push(f); f += vel(i * dt) * dt; } }
+  const faseEm = t => fase[Math.max(0, Math.min(fase.length - 1, Math.round(t * 60)))];
+
+  // blocos e destinos das fases finais
+  const bloco = j => [540 + ((j % 5) - 2) * 74, 720 + Math.floor(j / 5) * 80];
+  const icones = [[220, 1135, 'caminhão'], [540, 1135, 'lavoura'], [860, 1135, 'frigorífico']];
+
+  function terra(a) {
+    if (a <= 0) return;
+    ctx.save(); ctx.globalAlpha = a;
+    const fill = '#221f19', borda = 'rgba(201,164,92,.55)';
+    ctx.fillStyle = fill; ctx.strokeStyle = borda; ctx.lineWidth = 3;
+    // norte: Irã
+    const norte = [[1090, 965], [1000, 950], [880, 930], [760, 915], [640, 902], [560, 900], [470, 893], [330, 855], [170, 812], [-10, 790]];
+    const gN = ctx.createLinearGradient(0, 600, 0, 760); gN.addColorStop(0, 'rgba(34,31,25,0)'); gN.addColorStop(1, fill);
+    ctx.fillStyle = gN;
+    ctx.beginPath(); ctx.moveTo(-10, 600); ctx.lineTo(1090, 600); norte.forEach(p => ctx.lineTo(p[0], p[1])); ctx.closePath(); ctx.fill();
+    ctx.beginPath(); norte.forEach((p, i) => i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1])); ctx.stroke();
+    ctx.fillStyle = fill;
+    // sul: Omã (península) e a costa árabe
+    const sul = [[-10, 1085], [190, 1065], [370, 1045], [490, 1008], [555, 988], [605, 998], [650, 1050], [700, 1140], [760, 1270]];
+    const gS = ctx.createLinearGradient(0, 1160, 0, 1290); gS.addColorStop(0, fill); gS.addColorStop(1, 'rgba(34,31,25,0)');
+    ctx.fillStyle = gS;
+    ctx.beginPath(); ctx.moveTo(-10, 1290); sul.forEach(p => ctx.lineTo(p[0], p[1])); ctx.lineTo(780, 1290); ctx.closePath(); ctx.fill();
+    ctx.beginPath(); sul.forEach((p, i) => i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1])); ctx.stroke();
+    ctx.fillStyle = '#8f8a82'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.font = '600 30px Inter'; ctx.letterSpacing = '8px';
+    ctx.fillText('IRÃ', 760, 720); ctx.fillText('OMÃ', 330, 1175);
+    ctx.font = 'italic 400 26px Fraunces'; ctx.letterSpacing = '0px'; ctx.fillStyle = 'rgba(207,198,182,.55)';
+    ctx.fillText('Golfo Pérsico', 170, 985); ctx.fillText('Golfo de Omã', 920, 1215);
+    ctx.restore();
+  }
+  function barreira(a, pulso) {
+    if (a <= 0) return;
+    ctx.save(); ctx.globalAlpha = a; ctx.shadowColor = 'rgba(232,120,94,.9)'; ctx.shadowBlur = 24 + 16 * pulso;
+    ctx.strokeStyle = '#e8785e'; ctx.lineWidth = 10; ctx.lineCap = 'round';
+    ctx.beginPath(); ctx.moveTo(585, 905); ctx.lineTo(585, 990); ctx.stroke();
+    ctx.restore();
+  }
+  function seta(a) {
+    if (a <= 0) return;
+    ctx.save(); ctx.globalAlpha = a; ctx.strokeStyle = '#e6c88a'; ctx.fillStyle = '#e6c88a'; ctx.lineWidth = 4;
+    ctx.setLineDash([12, 10]);
+    ctx.beginPath(); ctx.moveTo(760, 1035); ctx.quadraticCurveTo(900, 1010, 1010, 1060); ctx.stroke(); ctx.setLineDash([]);
+    ctx.beginPath(); ctx.moveTo(1030, 1072); ctx.lineTo(1000, 1040); ctx.lineTo(994, 1074); ctx.closePath(); ctx.fill();
+    ctx.font = '600 28px Inter'; ctx.textAlign = 'center'; ctx.letterSpacing = '5px'; ctx.fillText('ÁSIA', 900, 990);
+    ctx.restore();
+  }
+  function bomba(a, brilho) {
+    if (a <= 0) return;
+    const x = 540, y = 1130;
+    ctx.save(); ctx.globalAlpha = a;
+    if (brilho > 0) { ctx.shadowColor = 'rgba(226,192,124,.8)'; ctx.shadowBlur = 40 * brilho; }
+    ctx.fillStyle = '#2a261f'; ctx.strokeStyle = '#e6c88a'; ctx.lineWidth = 4;
+    ctx.beginPath(); ctx.roundRect(x - 60, y - 90, 120, 180, 16); ctx.fill(); ctx.stroke(); ctx.shadowBlur = 0;
+    ctx.fillStyle = '#0f0e0c'; ctx.beginPath(); ctx.roundRect(x - 40, y - 68, 80, 50, 8); ctx.fill();
+    ctx.fillStyle = '#e6c88a'; ctx.font = '600 22px Inter'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('DIESEL', x, y - 43);
+    ctx.strokeStyle = '#e6c88a'; ctx.beginPath(); ctx.moveTo(x + 60, y - 50); ctx.lineTo(x + 92, y - 50); ctx.lineTo(x + 92, y + 40); ctx.lineTo(x + 76, y + 62); ctx.stroke();
+    ctx.restore();
+  }
+  function icone(k, a, brilho) {
+    if (a <= 0) return;
+    const [x, y, nome] = icones[k];
+    ctx.save(); ctx.globalAlpha = a; ctx.strokeStyle = brilho > 0.05 ? '#e6c88a' : '#cfc6b6'; ctx.lineWidth = 5; ctx.lineJoin = 'round';
+    if (brilho > 0) { ctx.shadowColor = 'rgba(226,192,124,.9)'; ctx.shadowBlur = 36 * brilho; }
+    ctx.fillStyle = rgb(mixc([34, 31, 25], [90, 74, 44], brilho), 1);
+    if (k === 0) {        // caminhão
+      ctx.beginPath(); ctx.roundRect(x - 95, y - 50, 120, 75, 8); ctx.fill(); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(x + 30, y + 25); ctx.lineTo(x + 30, y - 25); ctx.lineTo(x + 70, y - 25); ctx.lineTo(x + 92, y + 2); ctx.lineTo(x + 92, y + 25); ctx.closePath(); ctx.fill(); ctx.stroke();
+      for (const wx of [-60, 0, 65]) { ctx.beginPath(); ctx.arc(x + wx, y + 38, 15, 0, 6.283); ctx.fill(); ctx.stroke(); }
+    } else if (k === 1) { // lavoura: brotos em fileiras
+      ctx.beginPath(); ctx.moveTo(x - 100, y + 50); ctx.lineTo(x + 100, y + 50); ctx.stroke();
+      for (const sx of [-66, -22, 22, 66]) {
+        ctx.beginPath(); ctx.moveTo(x + sx, y + 50); ctx.lineTo(x + sx, y - 20); ctx.stroke();
+        ctx.beginPath(); ctx.ellipse(x + sx - 14, y - 2, 16, 7, -0.6, 0, 6.283); ctx.fill(); ctx.stroke();
+        ctx.beginPath(); ctx.ellipse(x + sx + 14, y - 28, 16, 7, 0.6, 0, 6.283); ctx.fill(); ctx.stroke();
+      }
+    } else {              // frigorífico: galpão com telhado em serra e um floco
+      ctx.beginPath(); ctx.moveTo(x - 95, y + 50); ctx.lineTo(x - 95, y - 20); ctx.lineTo(x - 50, y - 50); ctx.lineTo(x - 50, y - 20); ctx.lineTo(x - 5, y - 50); ctx.lineTo(x - 5, y - 20); ctx.lineTo(x + 40, y - 50); ctx.lineTo(x + 40, y - 20); ctx.lineTo(x + 95, y - 20); ctx.lineTo(x + 95, y + 50); ctx.closePath(); ctx.fill(); ctx.stroke();
+      ctx.lineWidth = 4;
+      for (let i = 0; i < 3; i++) { const an = i * Math.PI / 3; ctx.beginPath(); ctx.moveTo(x + 50 * 0 - 20 * Math.cos(an), y + 15 - 20 * Math.sin(an)); ctx.lineTo(x + 20 * Math.cos(an), y + 15 + 20 * Math.sin(an)); ctx.stroke(); }
+    }
+    ctx.shadowBlur = 0; ctx.fillStyle = '#cfc6b6'; ctx.font = '600 26px Inter'; ctx.textAlign = 'center'; ctx.letterSpacing = '4px';
+    ctx.fillText(nome.toUpperCase(), x, y + 100);
+    ctx.restore();
+  }
+
+  window.onSeek = function (t) {
+    ctx.clearRect(0, 0, 1080, 1920);
+    const tCem = C('cem'), tVinte = C('vinte'), tSo = C('so'), tBr = C('brasil'), tOu = C('ouseja'), tCusto = C('custo'), tPat = C('patrimonio');
+    // 0. um barril grande
+    const kg = ease(lin(t, tCem - 0.2, 0.8));
+    const eg = ease(lin(t, 0.1, 0.7));
+    barril(540, 930, mix(210, 60, kg), CREME, eg * (1 - kg), 0.6 * (1 - kg), 0);
+
+    // terra, barreira e seta
+    const aT = lin(t, tSo + 0.1, 0.8) * (1 - lin(t, tBr - 0.1, 0.7));
+    terra(aT);
+    const b1 = lin(t, C('travou') - 0.1, 0.3) * (1 - lin(t, C('quarenta') + 0.1, 0.4));
+    const b2 = lin(t, C('suspenderam') + 1.0, 0.3);
+    const aBar = Math.max(b1, b2) * (1 - lin(t, tBr - 0.1, 0.5));
+    seta(lin(t, C('asia') - 0.1, 0.5) * (1 - lin(t, C('travou'), 0.5)));
+
+    // bomba de diesel e ícones
+    bomba(lin(t, C('diesel') - 0.1, 0.5) * (1 - lin(t, tOu - 0.1, 0.5)), lin(t, C('dois'), 0.4) * (0.6 + 0.4 * Math.sin(t * 5)));
+    const sai = 1 - lin(t, tPat - 0.1, 0.6);
+    icone(0, lin(t, C('caminhao') - 0.1, 0.4) * sai, lin(t, tCusto + 0.5, 0.4));
+    icone(1, lin(t, C('lavoura') - 0.1, 0.4) * sai, lin(t, tCusto + 0.65, 0.4));
+    icone(2, lin(t, C('frigorifico') - 0.1, 0.4) * sai, lin(t, tCusto + 0.8, 0.4));
+
+    const ph = faseEm(t);
+    for (const g of grid) {
+      // entrada da grade a partir do centro
+      const ka = ease(lin(t, tCem - 0.05 + (g.d / maxd) * 0.8, 0.45));
+      let x = mix(540, g.x, ka), y = mix(930, g.y, ka), w = mix(20, 48, ka), a = ka;
+      let col = CREME, glow = 0, cif = 0;
+      if (!g.gold) {
+        // os 80 cremes somem quando o foco vai para Ormuz e voltam apagados no fim
+        const out = lin(t, tSo - 0.2, 0.7);
+        a *= 1 - out; y += out * 60;
+        const volta = ease(lin(t, tPat + (g.d / maxd) * 0.5, 0.5));
+        if (volta > 0) { a = 0.32 * volta; x = g.x; y = g.y; w = 48; }
+        barril(x, y, w, col, a, 0, 0);
+        continue;
+      }
+      const j = g.j;
+      col = mixc(CREME, OURO, lin(t, tVinte + 0.05 + j * 0.025, 0.3));
+      glow = lin(t, tVinte + 0.05 + j * 0.025, 0.3) * 0.7;
+      // para o estreito
+      const kf = ease(lin(t, tSo - 0.15 + j * 0.03, 1.1));
+      const [cx, cy] = noCaminho(j / 20 + ph);
+      x = mix(x, cx, kf); y = mix(y, cy, kf); w = mix(w, 44, kf);
+      if (kf > 0.98) { const u = (((j / 20 + ph) % 1) + 1) % 1; a *= Math.min(1, u / 0.05, (1 - u) / 0.05); }
+      // para o bloco (Brasil)
+      const kb = ease(lin(t, tBr - 0.05 + j * 0.02, 0.9));
+      if (kb > 0) { const [bx, by] = bloco(j); x = mix(x, bx, kb); y = mix(y, by, kb); w = mix(w, 50, kb); a = mix(a, 1, kb); }
+      cif = lin(t, C('dolar') - 0.05 + j * 0.02, 0.3) * (1 - lin(t, tOu, 0.4));
+      // para os ícones (custo)
+      const kc = ease(lin(t, tCusto - 0.25 + j * 0.025, 0.8));
+      if (kc > 0) {
+        const [ix, iy] = icones[j % 3];
+        const k2 = kc; x = mix(x, ix + ((j % 7) - 3) * 8, k2); y = mix(y, iy - 10 - (kc < 1 ? Math.sin(k2 * Math.PI) * 140 : 0), k2);
+        w = mix(w, 26, k2); a *= 1 - lin(kc, 0.75, 0.25);
+      }
+      // volta à grade no fim
+      const kv = ease(lin(t, tPat + 0.3 + j * 0.02, 0.5));
+      if (kv > 0) { x = g.x; y = g.y; w = 48; a = kv; }
+      const pulso = lin(t, C('depende') - 0.1, 0.4) * (0.5 + 0.5 * Math.sin(t * 5 - j * 0.4));
+      glow = Math.max(glow * (kc > 0 && kv === 0 ? 0.3 : 1), pulso);
+      barril(x, y, w * (1 + 0.06 * pulso), col, a, glow, cif);
+    }
+    barreira(aBar, 0.5 + 0.5 * Math.sin(t * 7));
+  };
+})();
+</script>
+</body></html>

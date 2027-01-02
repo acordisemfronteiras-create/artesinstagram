@@ -1,0 +1,185 @@
+{
+ "titulo": "De cada 100 barris de petróleo, 20 passam por um corredor de mar",
+ "kicker": "Entenda em 1 minuto",
+ "formato": "A (metáfora única com dados): 100 barris = o petróleo que o mundo usa num dia; 20 dourados atravessam o estreito de Ormuz, param com a guerra e, no fim, chegam ao custo de quem tem caminhão, lavoura ou frigorífico",
+ "conceito": "No dia em que o tráfego em Ormuz volta a travar (EUA suspendem a escolta após os novos ataques ao Irã), mostrar por que um estreito do outro lado do mundo chega ao custo do Oeste de SC: 20% do consumo mundial de petróleo passa ali; em 2026 o Brent tocou US$ 126 e subiu 48% no ano; o barril tem preço em dólar, parte do diesel é importada e o governo subsidia R$ 2,12 por litro.",
+ "voz": {
+  "motor": "kokoro",
+  "nome": "pm_alex",
+  "velocidade": 1.06
+ },
+ "fontes": [
+  "20 milhões de barris por dia passaram por Ormuz em 2024, cerca de 20% do consumo mundial de líquidos de petróleo; 84% do petróleo bruto e condensado que cruza o estreito foi para a Ásia: EIA (16/06/2025) https://www.eia.gov/TODAYinEnergy/detail.php?id=65504 ; 'cerca de um quinto do consumo mundial': Iraqi News (02/01/2027) https://www.iraqinews.com/business/gulf-energy-shipping-disrupted-as-us-suspends-hormuz-transit-support-and-ports-restrict-operations/",
+  "Guerra desde 28/2/2026; navegação em Ormuz travada em março e novos ataques a navios em julho e dezembro: InfoMoney, cronologia (01/01/2027) https://www.infomoney.com.br/mundo/guerra-no-ira-veja-a-cronologia-do-conflito-do-ataque-de-fevereiro-a-nova-ofensiva/ ; Malay Mail (01/03/2026) https://www.malaymail.com/news/money/2026/03/01/major-tankers-suspend-hormuz-transits-as-iran-closes-strait-carrying-20pc-of-global-oil-supply/210798",
+  "Brent tocou US$ 126,41 em 30/04/2026, maior nível desde 2022: CNN Brasil (30/04/2026) https://www.cnnbrasil.com.br/economia/mercado/precos-petroleo-hoje-30-abril-2026/ ; ABC7/CNN Wire https://abc7news.com/post/gas-prices-oil-briefly-touches-126-highest-price-years/19004912/ ; InfoMoney (cronologia, acima)",
+  "Brent +48% em 2026 e fechamento de US$ 90,33 em 31/12 (+7,1% no dia): InfoMoney (01/01/2027) https://www.infomoney.com.br/mercados/petroleo-fechamento-ano-eua-ira-01012027/ ; InfoMoney cronologia (acima); InvestNews (02/01/2027) https://investnews.com.br/negocios/eua-novos-ataques-ira-petroleo/ ; também TV Sim e Agora Litoral (posts 271 e 274)",
+  "02/01/2027: militares dos EUA suspendem o apoio de segurança aos navios em Ormuz e as travessias param de novo: InfoMoney/Bloomberg (02/01, 9h20) https://www.infomoney.com.br/mundo/ataques-ao-ira-travam-ormuz-de-novo-e-portos-do-golfo-suspendem-cargas/ ; InvestNews (02/01, 8h51, acima); Seoul Economic Daily/Bloomberg https://en.sedaily.com/world/2027/01/02/us-tells-ships-to-avoid-hormuz-halts-security-support ; ROIC AI/Bloomberg https://www.roic.ai/news/hormuz-shipping-freezes-as-us-suspends-security-support-oil-surges-01-02-2027",
+  "Parte do diesel consumido no Brasil é importada (cerca de um terço, dados da ANP; 30% em janeiro e 31% em fevereiro de 2026): Times Brasil (07/10/2026) https://timesbrasil.com.br/empresas-e-negocios/energia/brasil-importou-96-bilhoes-de-litros-de-diesel-ate-agosto/ ; número exato fora do vídeo porque as fontes não batem",
+  "Subvenção de R$ 2,12 por litro de diesel, paga a produtores e importadores, renovada por 30 dias a partir de 27/12/2026 (Portaria MF 3.832): A Crítica (25/12/2026) https://acritica.net/economia/diesel-subsidio-2-12-prorrogado-30-dias-portaria-3832-dezembro-2026/ ; Agrolink https://www.agrolink.com.br/noticias/governo-prorroga-subsidio-de-r--2-12-ao-diesel-por-mais-30-dias_521571.html ; O Povo (26/11/2026) https://www.opovo.com.br/noticias/economia/2026/11/26/governo-prorroga-subsidio-de-rs-212-ao-diesel-por-mais-30-dias.html ; também Bloomberg Línea, O Estado e Campo Grande News (post 271)"
+ ],
+ "sfx": [
+  {
+   "em": "@cem",
+   "tipo": "varredura",
+   "ganho": 0.7
+  },
+  {
+   "em": "@presta",
+   "tipo": "bip"
+  },
+  {
+   "em": "@vinte",
+   "tipo": "pop"
+  },
+  {
+   "em": "@ormuz",
+   "tipo": "whoosh",
+   "ganho": 1.1
+  },
+  {
+   "em": "@asia",
+   "tipo": "whoosh",
+   "ganho": 0.7
+  },
+  {
+   "em": "@travou",
+   "tipo": "impacto"
+  },
+  {
+   "em": "@cento",
+   "tipo": "riser",
+   "ganho": 0.8
+  },
+  {
+   "em": "@cento",
+   "tipo": "contagem"
+  },
+  {
+   "em": "@quarenta",
+   "tipo": "pop"
+  },
+  {
+   "em": "@denovo",
+   "tipo": "impacto",
+   "ganho": 1.1
+  },
+  {
+   "em": "@brasil",
+   "tipo": "whoosh"
+  },
+  {
+   "em": "@dois",
+   "tipo": "pop"
+  },
+  {
+   "em": "@custo",
+   "tipo": "impacto",
+   "ganho": 0.8
+  },
+  {
+   "em": "@patrimonio",
+   "tipo": "whoosh",
+   "ganho": 0.8
+  },
+  {
+   "em": "@cta",
+   "tipo": "brilho",
+   "ganho": 0.8
+  }
+ ],
+ "cenas": [
+  {
+   "id": "mundo",
+   "falas": [
+    {
+     "fala": "Imagina o petróleo que o mundo usa num dia.",
+     "legenda": "Imagina o petróleo que o mundo usa num dia."
+    },
+    {
+     "fala": "Em {cem}cem barris.",
+     "legenda": "Em 100 barris."
+    },
+    {
+     "fala": "{presta}Presta atenção nesses {vinte}vinte dourados.",
+     "legenda": "Presta atenção nesses 20 dourados."
+    },
+    {
+     "fala": "Passam por um lugar {so}só:",
+     "legenda": "Passam por um lugar só:"
+    },
+    {
+     "fala": "o estreito de {ormuz}Ormuz, entre o Irã e Omã.",
+     "legenda": "o estreito de Ormuz, entre o Irã e Omã."
+    },
+    {
+     "fala": "E mais de {oito}oito em cada dez barris de petróleo bruto dali vão pra {asia}Ásia.",
+     "legenda": "E mais de 8 em cada 10 barris de petróleo bruto dali vão pra Ásia."
+    },
+    {
+     "fala": "Em dois mil e vinte e seis, a guerra {travou}travou a passagem.",
+     "legenda": "Em 2026, a guerra travou a passagem."
+    },
+    {
+     "fala": "O barril do Brent bateu {cento}cento e vinte e seis dólares em abril.",
+     "legenda": "O barril do Brent bateu US$ 126 em abril."
+    },
+    {
+     "fala": "E fechou o ano com alta de {quarenta}quarenta e oito por cento.",
+     "legenda": "E fechou o ano com alta de 48%."
+    },
+    {
+     "fala": "Neste sábado, os Estados Unidos {suspenderam}suspenderam a escolta dos navios.",
+     "legenda": "Neste sábado, os EUA suspenderam a escolta dos navios."
+    },
+    {
+     "fala": "E Ormuz travou de {denovo}novo.",
+     "legenda": "E Ormuz travou de novo."
+    },
+    {
+     "fala": "E o {brasil}Brasil, que produz petróleo?",
+     "legenda": "E o Brasil, que produz petróleo?"
+    },
+    {
+     "fala": "O barril tem preço em {dolar}dólar.",
+     "legenda": "O barril tem preço em dólar."
+    },
+    {
+     "fala": "E parte do {diesel}diesel daqui é importada.",
+     "legenda": "E parte do diesel daqui é importada."
+    },
+    {
+     "fala": "O governo paga {dois}dois reais e doze por litro pra amortecer o preço.",
+     "legenda": "O governo paga R$ 2,12 por litro pra amortecer o preço."
+    },
+    {
+     "fala": "{ouseja}Ou seja: se você tem {caminhao}caminhão, {lavoura}lavoura ou {frigorifico}frigorífico,",
+     "legenda": "Ou seja: se você tem caminhão, lavoura ou frigorífico,"
+    },
+    {
+     "fala": "esses vinte barris chegam no seu {custo}custo.",
+     "legenda": "esses 20 barris chegam no seu custo."
+    },
+    {
+     "fala": "Pra quem tem {patrimonio}patrimônio, a pergunta muda:",
+     "legenda": "Pra quem tem patrimônio, a pergunta muda:"
+    },
+    {
+     "fala": "quanto do seu negócio e da sua carteira {depende}depende desse corredor?",
+     "legenda": "quanto do seu negócio e da sua carteira depende desse corredor?"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "falas": [
+    {
+     "fala": "{cta}Me conta aqui: na sua atividade, o petróleo entra por onde? {frete}Frete, insumo ou carteira?",
+     "legenda": "Me conta aqui: na sua atividade, o petróleo entra por onde? Frete, insumo ou carteira?"
+    }
+   ]
+  }
+ ],
+ "ritmo": {
+  "final": 3.8
+ }
+}
