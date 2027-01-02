@@ -1,0 +1,14 @@
+{
+ "kicker": "Geopolítica · Petróleo",
+ "date": "02.01.2027",
+ "tag": "Urgente",
+ "headline_html": "EUA e Israel voltam a atacar o Irã no <em>1º dia</em> de 2027.",
+ "sub": "Irã revida com mísseis contra Israel e alvos dos EUA no Golfo. Petróleo volta a ser negociado no domingo à noite.",
+ "cells": [
+  {"label": "Ofensiva", "value": "1º/1/2027", "note": "ataques em larga escala ao Irã"},
+  {"label": "Resposta do Irã", "value": "Mísseis e drones", "note": "Israel e bases dos EUA no Golfo"},
+  {"label": "Brent em 31/12", "value": "US$ 90,33", "arrow": "↑", "note": "+7,1% no último pregão de 2026"},
+  {"label": "Reabertura", "value": "Domingo, 20h", "note": "petróleo; B3 e NY na segunda (4/1)"}
+ ],
+ "source": "Reuters, AFP, EFE, InfoMoney"
+}
